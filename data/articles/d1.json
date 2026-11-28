@@ -874,6 +874,69 @@
       "curated_categories": []
     },
     {
+      "id": "d1113006191c31f6eb6247bb331382367ebfffe8b4b3a3d5ddaea8215b88c25b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.23.768748v1",
+        "https://doi.org/10.64898/2026.11.23.768748",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.23.768748.source.xml"
+      ],
+      "title": "Temperature Scaling as a Free Lunch for De Novo Peptide Sequencing: Further Gains from Training-Free Candidate Rescoring",
+      "link": "https://doi.org/10.64898/2026.11.23.768748",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768748v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xiong",
+          "name": "Xiong, P"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Y"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, R"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, K"
+        },
+        {
+          "key": "xu",
+          "name": "Xu, H"
+        },
+        {
+          "key": "wu",
+          "name": "Wu, W"
+        },
+        {
+          "key": "zhao",
+          "name": "Zhao, W"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, X"
+        },
+        {
+          "key": "tang",
+          "name": "Tang, Z"
+        }
+      ],
+      "abstract_text": "De novo peptide sequencing infers peptide sequences directly from tandem mass spectra without relying on a reference database, enabling the identification of peptides absent from reference collections. Autoregressive models commonly decode with beam search and return the candidate with the highest model score. We first show that decoding temperature constitutes a free lunch for this pipeline: raising the decoding temperature alone improves top-1 peptide recall of Casanovo, InstaNovo, and ContraNovo by 0.5-1.0 percentage points without retraining, changes to model weights, or additional decoding passes. Temperature affects both the sequences admitted to the beam-search candidate pool and the final candidate scores, although the former effect depends on the implementation. Under the T=1.0 baseline ranking defined here, the proportion of spectra whose candidate pools contain the correct peptide exceeds top-1 peptide recall by 9-12 percentage points, revealing additional ranking headroom. To exploit this headroom, we then introduce FragR (Fragment-based Rescoring), a training-free method that combines model scores with fragment evidence computed directly from raw spectral peaks: intensity-weighted fragment coverage and b/y-ion ladder evidence. On the nine-species V1 dataset (approximately 1.53 million monoisotopic spectra), combining an elevated decoding temperature with FragR improves peptide recall over the T=1.0 baseline by 1.24-1.49 percentage points across the three models. The combined approach also improves recall on the nine-species V2 dataset (232,738 spectra), which includes isotope-shifted precursors. Asynchronous CPU rescoring overlaps with GPU decoding, so the additional FragR step adds little end-to-end inference overhead.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d114b5913ae8a7f2b5f74821977bebdb81fcdb95ff54f91ba8fc1a499f608c02",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01672-9",

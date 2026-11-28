@@ -4248,6 +4248,65 @@
       "curated_categories": []
     },
     {
+      "id": "88aa26ac88106ba9c4b23126b783729667cbefd0b2cf69e1aa66865c51bdff93",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.25.769346v1",
+        "https://doi.org/10.64898/2026.11.25.769346",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.25.769346.source.xml"
+      ],
+      "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+      "link": "https://doi.org/10.64898/2026.11.25.769346",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769346v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhao",
+          "name": "Zhao, Y"
+        },
+        {
+          "key": "gao",
+          "name": "Gao, Z"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, J"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, K"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, J"
+        },
+        {
+          "key": "gu",
+          "name": "Gu, C"
+        },
+        {
+          "key": "heng",
+          "name": "Heng, P.-A"
+        },
+        {
+          "key": "hsieh",
+          "name": "Hsieh, C.-Y"
+        }
+      ],
+      "abstract_text": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states. An aggregate score can reveal a poor design yet offer little guidance about which decision to revise. We introduce DASTevolve, which represents a design task as two linked abstract syntax trees. The functional tree specifies objectives and state relationships, and its links to the structural tree identify where edits are permitted for each objective. A large language model (LLM), as inspired by the recent works on coding agents, proposes program revisions from evaluation feedback, and a sequence optimizer searches within the compiled constraints. In an -synuclein binder-design ablation with 2,000 candidate evaluations per method, the best feasible DASTevolve candidate achieved an ESMFold binder-chain confidence score (pLDDT) of 63.1, compared with 52.9 for the strongest of three controls, a single-tree controller. In an enzyme-scaffold redesign comparison with one retained trajectory per condition, four of the first ten accepted proposals under region- and objective-specific feedback revised editing rules or functional mappings. Neither control trajectory showed such revisions over the same window. Additional case studies illustrate how the representation accommodates antibody design, peptide selectivity, and ligand-responsive design. Together, these results show how an LLM can use evaluation feedback to revise an executable protein design program while preserving a traceable link from functional objectives to individual sequence edits.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "88ac94dd7da5b3422bd83da3a2b607556395d68cfb8ea0b74dc278d0e682620c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68497-y",

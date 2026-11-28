@@ -4075,6 +4075,69 @@
       "curated_categories": []
     },
     {
+      "id": "e2e68b53ba5f6d36f46bba1ff0ac6b39fe57e3eae157fc446344dd84e321ad77",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.26.769339v1",
+        "https://doi.org/10.64898/2026.11.26.769339",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.26.769339.source.xml"
+      ],
+      "title": "Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?",
+      "link": "https://doi.org/10.64898/2026.11.26.769339",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769339v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "barraza chavez",
+          "name": "Barraza Chavez, J. M"
+        },
+        {
+          "key": "almada monter",
+          "name": "Almada Monter, R"
+        },
+        {
+          "key": "chau",
+          "name": "Chau, W"
+        },
+        {
+          "key": "barghout",
+          "name": "Barghout, R. A"
+        },
+        {
+          "key": "rakib",
+          "name": "Rakib, A. A"
+        },
+        {
+          "key": "kirby",
+          "name": "Kirby, M"
+        },
+        {
+          "key": "mahadevan",
+          "name": "Mahadevan, R"
+        },
+        {
+          "key": "jinich",
+          "name": "Jinich, A"
+        },
+        {
+          "key": "lengeling sanchez",
+          "name": "Sanchez-Lengeling, B"
+        }
+      ],
+      "abstract_text": "Protein language model (PLM) embeddings are a common representation for enzyme engineering tasks. PLMs are pretrained using vast protein data, and while enzymes are proteins, they are distinguished by their catalytic nature, which is dependent on substrates and reaction mechanisms. Current PLM evaluations test isolated properties with incompatible data, splits, and metrics, leaving open how PLMs can better serve enzymes and what drives their performance. We present Enzymado, a framework for evaluating enzyme representations, with property datasets curated from public databases and experimental protein engineering studies, spanning kinetics, mutation effects, function, binding, solubility, and residue annotations. Enzymado standardizes data cleaning, evaluation splits, prediction heads, and metrics throughout the comparison of 14 PLMs. Representations compete through paired-bootstrap matches with ties set by measured training-seed noise, and a weighted Bradley-Terry model aggregates these matches into ratings with confidence intervals. Datasets, models, and properties are presented as executable cards, so that rating differences trace to modeling attributes and become testable hypotheses. We find that newer PLMs do not rank higher: the six released after December 2024 have the six lowest ratings. Neither parameter count nor embedding size predicts the best rating, while structure-aware pretraining leads, most clearly on catalytic residue tasks. The predictor head has a comparable effect to PLM choice on ratings, and rankings transfer only partly to distant homologs and engineering campaigns. New datasets enter through a documented ingestion workflow, which an LLM coding agent followed to add 28 of the 36 case studies; code, data, and cards are publicly available on GitHub with a live leaderboard offering practical modeling recommendations.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "e2e6ba55d63809cad11b5176f3a57f0b8d5a89ea28f888838b99d2f3049dcd6b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65607-0",

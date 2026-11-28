@@ -2398,6 +2398,41 @@
       "curated_categories": []
     },
     {
+      "id": "46682f29c7b836ad4a55ce22dd8df74ca2d2fe00f44f65c8aed58c1dd7d61202",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.26.769488v1",
+        "https://doi.org/10.64898/2026.11.26.769488",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.26.769488.source.xml"
+      ],
+      "title": "A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction",
+      "link": "https://doi.org/10.64898/2026.11.26.769488",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769488v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "oluwafemi",
+          "name": "Oluwafemi, I. A"
+        },
+        {
+          "key": "yentumi",
+          "name": "Yentumi, J. A"
+        }
+      ],
+      "abstract_text": "Antimicrobial peptides (AMPs) are key alternatives to conventional antibiotics, but published machine learning models may overestimate predictive performance because of positive-class sequence redundancy and data leakage. We developed a leakage-aware pipeline using 13,469 peptides from DRAMP v5.0 and UniProt, clustered at 40% sequence identity with CD-HIT to enforce cluster-level splitting. A Random Forest trained on sequence and physicochemical features achieved an AUC-ROC of 0.939 and a Matthews correlation coefficient (MCC) of 0.671 on a cluster-disjoint test set (mean AUC-ROC 0.923 {+/-} 0.012 across 20 repeated cluster-disjoint splits, versus 0.945 {+/-} 0.004 under random splitting). Adding ESMFold-derived structural features did not improve aggregate metrics; a diagnostic analysis that separated directly folded from propagated sequences, and examined a length confound, showed a small positive difference (+0.010 AUC, not tested for significance) on directly folded sequences and a small negative difference (-0.007) on sequences with propagated features. SHAP analysis identified net cationic charge as the primary driver of predictions, consistent with known membrane-disruption mechanisms. Secondary classifiers of activity spectrum achieved AUC-ROCs of 0.871 (Gram-positive) and 0.851 (Gram-negative). Among 22 clinical-stage peptides with no exact-sequence match in the training or test sets, the mean predicted probability was 0.73; a high score for the non-antibacterial amphipathic peptide enfuvirtide suggests that the features capture broad membrane-interaction traits rather than antibacterial specificity. The pipeline is implemented as an open-source, 29-rule Snakemake workflow.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "466a124773779978d182184cb3dee529dfecf393278639feb71f7f4269bd829b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67244-z",
@@ -2850,6 +2885,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "46855c1b3ea19e838fd7089295bcc1126df62cdca744b9f4796f2c00d3af6ecd",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.26.769122v1",
+        "https://doi.org/10.64898/2026.11.26.769122",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.26.769122.source.xml"
+      ],
+      "title": "Computational and structure-based analysis of the conserved 5'-3' exoribonuclease (XRN) family in plant species suggests seven potentially functional amino acid motifs within the N-terminal catalytic core",
+      "link": "https://doi.org/10.64898/2026.11.26.769122",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769122v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "stark",
+          "name": "Stark, I"
+        },
+        {
+          "key": "schwarz",
+          "name": "Schwarz, C. G"
+        },
+        {
+          "key": "wippermann",
+          "name": "Wippermann, E"
+        },
+        {
+          "key": "rudack",
+          "name": "Rudack, T"
+        },
+        {
+          "key": "koch",
+          "name": "Koch, A"
+        }
+      ],
+      "abstract_text": "Plant diseases and pests cause substantial crop losses worldwide, underscoring the need for safe and effective plant protection measures. One potential approach is the foliar spraying of mRNA to induce transient protein expression in plants, but RNA instability limits its use. Plant 5'-3' exoribonucleases (XRNs) could degrade exogenous RNA after uptake, thereby contributing to an intracellular barrier, while viral exoribonuclease-resistant RNAs (xrRNAs) could protect exogenous RNA. However, the molecular mechanisms remain unclear. Here, XRNs from Arabidopsis thaliana, Zea mays, Hordeum vulgare, Nicotiana tabacum, and Nicotiana benthamiana were investigated using computational methods such as phylogenetic, sequence-based and structure-based analyses. Phylogenetic analysis of eleven plant XRN candidates, together with the A. thaliana XRNs, grouped into two clades designated XRN4-like and XRN2/3-like, and an outgroup comprising two monocot sequences. In twelve of fifteen predicted plant XRN structures in complex with a 5 nucleotide (nt) single-stranded RNA (ssRNA) and two magnesium ions, the active center reproduced the architecture described for homologous XRN crystal structures. Contact and sequence analyses identified conserved amino acids within seven conserved motifs, six of which contacted ssRNA or magnesium ions in the models. No signal peptides indicative of apoplastic secretion were detected. Furthermore, modeling of a ST9a xrRNA-tagged ssRNA in complex with NbXRN4-like 1 showed that the xrRNA motif occupies a structural volume comparable to that of the XRN model, suggesting steric hindrance to substrate entry. These findings provide testable structural hypotheses for XRN-RNA interactions in plants and support computational modeling to investigate RNA stability and to develop more stable RNA molecules for plant applications.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

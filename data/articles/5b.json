@@ -1434,6 +1434,41 @@
       "curated_categories": []
     },
     {
+      "id": "5b4ecce1fbc793043d84ba1d50313b4bd15814a5dd6f9e23bdab661782f1fcb8",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.27.769741v1",
+        "https://doi.org/10.64898/2026.11.27.769741",
+        "https://www.biorxiv.org/content/early/2026/11/27/2026.11.27.769741.source.xml"
+      ],
+      "title": "Target-specifc machine-learning scoring functions boost structure-based virtual screening for PfDHODH",
+      "link": "https://doi.org/10.64898/2026.11.27.769741",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769741v1.full.pdf",
+      "publication_date": "2026-11-27",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "caba",
+          "name": "Caba, K"
+        },
+        {
+          "key": "ballester",
+          "name": "Ballester, P"
+        }
+      ],
+      "abstract_text": "Plasmodium falciparum dihydroorotate dehydrogenase (PfDHODH) is a validated antimalarial target for which no inhibitor has yet been approved, and no target-specific machine learning scoring functions (ML SFs) have been reported for it. Here, we developed PfDHODH-specific ML SFs for structure-based virtual screening from a small dataset of 73 experimentally confirmed actives and 86 inactives, supplemented with property-matched (PM) and property-unmatched (PU) decoys. We compared five algorithms, several protein-ligand interaction featurisation schemes and classification and regression formulations under two evaluation designs: a Butina clustering split and a UMAP-based split in which each cluster of actives was held out in turn. The best model, a random forest regressor trained on PLEC fingerprints combined with Morgan fingerprints, was the strongest under both designs, reaching a normalised enrichment factor at 1% (NEF1%) of 0.617 on the Butina test set, compared with 0.323 for Smina, the best-performing generic SF, and an average NEF1% of 0.656 across the UMAP clusters (Smina: 0.362). Regression generally outperformed classification, and deep learning models were unstable with the limited training data. Adding PU decoys to the training set substantially improved enrichment for most held-out clusters, whereas the cluster most dissimilar to the training actives remained poorly predicted. These results show that target-specific ML SFs can be developed for a target with scarce bioactivity data, provided that algorithms, featurisation and evaluation design are tested comprehensively.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5b50426b6cc6cf4300ab7ad640adab04b7c376b1f3f06eee51b9b2d227bebb3e",
       "identity_keys": [
         "https://doi.org/10.1021/acssynbio.6c00300",

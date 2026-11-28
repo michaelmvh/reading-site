@@ -6335,16 +6335,17 @@
     {
       "id": "f9bac27d2c173be6cfdc115c4a48564a0b154ea83f991ff786bd7841834d3dfa",
       "identity_keys": [
+        "https://doi.org/10.1038/s42256-026-01329-2",
         "https://doi.org/10.1101/2025.09.03.672144",
         "https://openalex.org/W4414026639"
       ],
-      "title": "Generating functional and multistate proteins with a multimodal diffusion transformer",
-      "link": "https://doi.org/10.1101/2025.09.03.672144",
-      "pdf_url": null,
-      "publication_date": "2025-09-04",
+      "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
+      "link": "https://doi.org/10.1038/s42256-026-01329-2",
+      "pdf_url": "https://www.nature.com/articles/s42256-026-01329-2.pdf",
+      "publication_date": "2026-11-27",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Nature Machine Intelligence",
       "authors": [
         {
           "key": "bowen jing",
@@ -6383,8 +6384,14 @@
           "name": "Bonnie Berger"
         }
       ],
-      "abstract_text": "Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here, we present ProDiT, a multimodal diffusion model that unifies sequence and structure modeling paradigms to enable the design of functional proteins at scale. Trained on sequences, 3D structures, and annotations for 214M proteins across the evolutionary landscape, ProDiT generates diverse, novel proteins that preserve known active and binding site motifs and can be successfully conditioned on a wide range of molecular functions, spanning 465 Gene Ontology terms. We introduce a diffusion sampling protocol to design proteins with multiple functional states, and demonstrate this protocol by scaffolding enzymatic active sites from carbonic anhydrase and lysozyme to be allosterically deactivated by a calcium effector. Our results showcase ProDiT's unique capacity to satisfy design specifications inaccessible to existing generative models, thereby expanding the protein design toolkit.",
+      "abstract_text": "Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here we present protein diffusion transformer (ProDiT), a multimodal diffusion model that unifies sequence and structure modelling paradigms to enable the generation of proteins with computationally predicted functions at scale. Trained on sequences, three-dimensional structures and annotations for 128 million proteins across the evolutionary landscape, ProDiT generates diverse, novel proteins that are computationally predicted to preserve known active- and binding-site motifs and can be conditioned on a wide range of molecular functions, spanning 463 Gene Ontology terms. We introduce a diffusion sampling protocol to design proteins with multiple functional states, and illustrate this protocol by computationally scaffolding enzymatic active sites from carbonic anhydrase and lysozyme such that they are predicted to be deactivated by a calcium effector. Our results showcase the capacity of ProDiT to satisfy design specifications inaccessible to existing generative models, thereby expanding the protein design toolkit.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "curated_collection",
           "key": "peldom-protein-design",

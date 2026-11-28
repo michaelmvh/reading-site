@@ -2674,6 +2674,41 @@
       "curated_categories": []
     },
     {
+      "id": "396a427ac7570c3c365c214ec5eb16711c02c8f8de2e248217a79a93bc4274d2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.27.769621v1",
+        "https://doi.org/10.64898/2026.11.27.769621",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.27.769621.source.xml"
+      ],
+      "title": "whittle: annotation-preserving trimming and filtering of long reads",
+      "link": "https://doi.org/10.64898/2026.11.27.769621",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769621v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "otlu",
+          "name": "Otlu, B"
+        },
+        {
+          "key": "kilic",
+          "name": "Kilic, E"
+        }
+      ],
+      "abstract_text": "Long reads from Oxford Nanopore and PacBio instruments can carry per-base annotations in unaligned BAM or FASTQ headers. These include base-modification calls, PacBio polymerase kinetics and Nanopore move tables that link bases to raw signal. Trimming and splitting remove bases or change their positions, so annotations that are not updated can refer to removed bases or the wrong positions. We present whittle, which removes adapters, barcodes and primers, splits chimeric reads, filters reads by quality and length, and rewrites the supported annotations of each retained segment. With supplied sequences, its mean base-level trimming F1 on simulated reads was 95.6% (ONT) and 95.9% (PacBio). In the tested reads, its move tables, retained modification calls and PacBio kinetic arrays matched values calculated independently from the untrimmed input. At eight threads, whittle cropped and filtered untagged gzip FASTQ 1.2 to 1.4 times as fast as chopper and 5.1 to 5.8 times as fast as fastplong.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "396e28df30a856ad7c70ae6a90338c32a3b58890543663b7748856fbc6f1d594",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02276-z",
@@ -4980,6 +5015,85 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "39c229c3f538623465a3ea1b1ec452b7c718e83b40594b6a67032fb444468722",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.27.767303v1",
+        "https://doi.org/10.64898/2026.11.27.767303",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.27.767303.source.xml"
+      ],
+      "title": "Identification of HIV-1 infected cells in single-cell multiome datasets using Kraken2",
+      "link": "https://doi.org/10.64898/2026.11.27.767303",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.767303v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "garrido sanz",
+          "name": "Garrido-Sanz, L"
+        },
+        {
+          "key": "urrea",
+          "name": "Urrea, V"
+        },
+        {
+          "key": "lorenzo redondo",
+          "name": "Lorenzo-Redondo, R"
+        },
+        {
+          "key": "soriaga",
+          "name": "Soriaga, L. B"
+        },
+        {
+          "key": "puertas",
+          "name": "Puertas, M. C"
+        },
+        {
+          "key": "dalmau",
+          "name": "Dalmau, J"
+        },
+        {
+          "key": "coll",
+          "name": "Coll, P"
+        },
+        {
+          "key": "mothe",
+          "name": "Mothe, B"
+        },
+        {
+          "key": "brander",
+          "name": "Brander, C"
+        },
+        {
+          "key": "clotet",
+          "name": "Clotet, B"
+        },
+        {
+          "key": "telenti",
+          "name": "Telenti, A"
+        },
+        {
+          "key": "martinez picado",
+          "name": "Martinez-Picado, J"
+        },
+        {
+          "key": "lopez moron",
+          "name": "Moron-Lopez, S"
+        }
+      ],
+      "abstract_text": "Detecting HIV-1-infected cells in single-cell sequencing studies is challenging primarily due to low transcriptional activity, scarcity of infected cells, and high viral genetic variability. Here, we present a novel pipeline integrating multiple HIV-1 subtype B genomes with Kraken2 (K2) for k-mer-based classification, bypassing the need for exact sequence alignment. Peripheral blood mononuclear cells from five individuals were analyzed at three time points: before HIV acquisition, at the time of HIV diagnosis, and after one year on antiretroviral therapy (ART). Single-cell multiome libraries -comprising nuclei ATAC-seq (ATAC) and gene expression (GEX) data- were processed using K2 against a curated HIV-1 subtype B reference library. Calibration was performed using pre-HIV acquisition samples, and optimized parameters applied to post-HIV and post-ART samples. For comparison, the standard Cell Ranger-ARC (CR) pipeline was also used. Out of 150,060 single nuclei analyzed, our pipeline identified 32 HIV-infected cells (13 in ATAC datasets, 18 in GEX datasets, and 1 in both), whereas CR detected 11 infected cells exclusively in GEX and yielded one false positive. This innovative bioinformatic approach enhances the detection of HIV-infected cells compared to CR and may complement studies aimed at defining cellular markers identifying infected cells",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

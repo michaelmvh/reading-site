@@ -1807,6 +1807,53 @@
       "curated_categories": []
     },
     {
+      "id": "ff55a4c2e6ec82352cb8196401add1bfb2a0866b7c2c3c6022427cb59b30cb45",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.25.769178v1",
+        "https://doi.org/10.64898/2026.11.25.769178",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.25.769178.source.xml"
+      ],
+      "title": "A data engine for AI-assisted labeling of high-density sperm microscopy videos",
+      "link": "https://doi.org/10.64898/2026.11.25.769178",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769178v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hart",
+          "name": "Hart, D. M"
+        },
+        {
+          "key": "premasinghe",
+          "name": "Premasinghe, J"
+        },
+        {
+          "key": "bier",
+          "name": "Bier, M"
+        },
+        {
+          "key": "cashwell",
+          "name": "Cashwell, K. D"
+        },
+        {
+          "key": "schmidt",
+          "name": "Schmidt, C. A"
+        }
+      ],
+      "abstract_text": "Computer-aided semen analysis (CASA) systems are the standard tools for quantifying sperm motility, concentration, and morphology, but they rely on classical algorithms that struggle with overlapping cells, collisions, and the imaging artifacts that accumulate in long, high-density recordings. As a result, analyses are typically restricted to short videos of diluted samples. AI-based trackers could overcome these limitations, but they require large, accurately labeled training datasets, and manually labeling crowded sperm videos is prohibitively slow. Here we present a data engine for sperm tracking, where an AI model can be trained from low-density data to assist in labeling higher-density cases. We first obtain ground-truth trajectories from easy-to-label, low-density videos using a classical tracker (Trackpy) followed by human correction. From these trajectories, we generate synthetic videos that reproduce the motility characteristics of real sperm, and we further augment the real data by compositing existing videos together. This combined dataset trains an initial YOLO-based detector paired with ByteTrack, which then serves as an assistive labeler for the denser tier of videos. Through this process, we found the trained AI model was able to eliminate many of the crossovers that prevent effective labeling of sperm trajectories, with the crossover failure rate going from 44.8% down to 6.64% on medium density videos, and from 74.0% to 46.68% on high density videos. We release the videos, corrected trajectory datasets at each density, a purpose-built labeling tool, trained models with weights, and a software package for labeling, synthetic and augmented video generation, training, and evaluation. This framework provides a practical path toward AI-based semen analysis that remains reliable at high sperm densities and over long recordings.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ff57fb826bacbbaea45d7e75db1153d330c11f34d278ecce3a124267079f9887",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69810-5",
