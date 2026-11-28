@@ -5195,6 +5195,49 @@
       "curated_categories": []
     },
     {
+      "id": "a1f245eb7edc00df95374ff9dad87d7ec530200a76c8d9cb81f2bda0c2b36d2c",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.22.768403v1",
+        "https://doi.org/10.64898/2026.11.22.768403",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.22.768403.source.xml"
+      ],
+      "title": "StaRFM: Confidence-Aware Adaptation for Medical Image Segmentation Under Acquisition Shift",
+      "link": "https://doi.org/10.64898/2026.11.22.768403",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768403v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "khan",
+          "name": "Khan, B"
+        },
+        {
+          "key": "syed",
+          "name": "Syed, T. Q"
+        },
+        {
+          "key": "ahmad",
+          "name": "Ahmad, S"
+        },
+        {
+          "key": "bukhari chan",
+          "name": "Chan Bukhari, S. A"
+        }
+      ],
+      "abstract_text": "Medical image segmentation models can lose accuracy and produce unreliable confidence estimates when deployed across acquisition centres. We study StaRFM, an adaptation objective that combines a Fisher information penalty (FIP) with a confidence misalignment penalty (CMP), and examine how the spatial aggregation of CMP affects lesion segmentation. We evaluate a Segment Anything Model (SAM) adaptation on five MRI and CT datasets and conduct a controlled leave-centre-out experiment on ISLES 2022 using a 3D U-Net. The SAM experiments improve mean Dice by 2.3 percentage points relative to fine-tuned SAM; calibration was not measured for those models. In the ISLES experiment, the baseline achieved 73.0% Dice, 7.71% boundary expected calibration error (bECE), and 1.03 x10-2 negative log-likelihood (NLL) on 52 held-out-centre cases. A class-balanced CMP variant achieved 74.8% Dice, 6.57% bECE, and 0.59 x 10-2 NLL; a boundary-restricted variant achieved 74.1% Dice, 6.24% bECE, and 0.58 x 10-2 NLL. In contrast, stronger voxel-averaged CMP reduced Dice, and FIP offered no measurable additional benefit in this controlled study. Because the balanced and boundary variants were developed after an initial negative experiment, these results are exploratory. Complementary vision-language experiments and mathematical analysis characterise the broader objective, without establishing clinical reliability or a general calibration guarantee under shift. Our findings highlight the importance of class imbalance and boundary-aware evaluation when designing confidence penalties for medical segmentation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a1f8998efce63d5632d604c77d4c7d77169b9950ff52e440c3bee2151e91685e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75515-6",

@@ -475,6 +475,65 @@
       "curated_categories": []
     },
     {
+      "id": "381c39ec4095ff7eaf465d611af55017dc1849f17f0b62cb009fc40fffbb8ec2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.19.767847v1",
+        "https://doi.org/10.64898/2026.11.19.767847",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.19.767847.source.xml"
+      ],
+      "title": "Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra",
+      "link": "https://doi.org/10.64898/2026.11.19.767847",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767847v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dammann",
+          "name": "Dammann, M"
+        },
+        {
+          "key": "krishnan",
+          "name": "Krishnan, B"
+        },
+        {
+          "key": "willems",
+          "name": "Willems, S"
+        },
+        {
+          "key": "sanders",
+          "name": "Sanders, J"
+        },
+        {
+          "key": "theis",
+          "name": "Theis, F. J"
+        },
+        {
+          "key": "bittremieux",
+          "name": "Bittremieux, W"
+        },
+        {
+          "key": "rosenberger",
+          "name": "Rosenberger, G"
+        },
+        {
+          "key": "noble",
+          "name": "Noble, W. S"
+        }
+      ],
+      "abstract_text": "Deep learning has substantially advanced de novo peptide sequencing, yet most models have been developed using Orbitrap mass spectra, limiting their ability to recover peptide sequence information from other mass spectrometry platforms. Here, we demonstrate how instrument-specific learning can overcome this limitation by introducing Casanovotims, a transformer-based model trained on nearly seven million peptide-spectrum matches from trapped ion mobility-time-of-flight (timsTOF) mass spectrometry data. On a held-out timsTOF benchmark, Casanovotims substantially outperforms existing Orbitrap-trained de novo sequencing methods, achieving over fourfold higher peptide prediction coverage at 90% precision and more than eightfold higher coverage at 95% precision compared with the strongest baseline. Importantly, these gains extend beyond benchmark performance to challenging biological applications. In immunopeptidomics, high-confidence Casanovotims predictions increase the number of unique peptides recovered from an HLA class I pulldown by 15% over database search alone, including 280 non-canonical candidates absent from the reference proteome. In gut metaproteomics, Casanovotims adds 16% more peptides confirmed in a 13.8-million-cluster microbial catalogue and proposes further plausible sequences that are not included in the catalogue. Together, these findings demonstrate that instrument-specific learning can recover peptide sequence information missed by existing de novo sequencing models, expanding opportunities for peptide discovery in complex biological samples where reference-based detection remains incomplete.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "381cf38f196aa4df607021bccf819bb31e1ae86f9ccb4fad37781406b28ecc8f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-73454-w",

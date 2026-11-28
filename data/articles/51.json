@@ -5018,6 +5018,61 @@
       "curated_categories": []
     },
     {
+      "id": "51c31ffca1f0d7926bb8da1e51052a3b28ef43a85e00e68ae756df2dc6a11b6a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.19.767787v1",
+        "https://doi.org/10.64898/2026.11.19.767787",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.19.767787.source.xml"
+      ],
+      "title": "MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information",
+      "link": "https://doi.org/10.64898/2026.11.19.767787",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767787v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zang",
+          "name": "Zang, J"
+        },
+        {
+          "key": "yang",
+          "name": "Yang, H"
+        },
+        {
+          "key": "ma",
+          "name": "Ma, S"
+        },
+        {
+          "key": "qian",
+          "name": "Qian, K"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, S"
+        },
+        {
+          "key": "nie",
+          "name": "Nie, Y"
+        },
+        {
+          "key": "wu",
+          "name": "Wu, X.-L"
+        }
+      ],
+      "abstract_text": "The composition and dynamics of microbial communities are shaped by complex ecological interactions among taxa, yet most existing microbiome foundation models rely largely on the categorical identity of microbial taxa, giving limited attention to the association structure and quantitative abundance within communities. Here we present Microbial Interaction Network (MINet), a microbiome foundation model that integrates microbial co-occurrence priors with an abundance-aware mechanism. Specifically, we construct a large-scale microbial co-occurrence network from the standardized data of the Earth Microbiome Project (EMP) to provide co-occurrence-based association priors for the model, and then pretrain MINet autoregressively on more than 260,000 microbiome samples (MicroCorpus-260K). In addition to standard attention, MINet encodes z-score-normalized abundance values as input features through a two-layer multilayer perceptron, and superimposes a co-occurrence bias matrix onto the attention scores with a learnable weight, so that the attention distribution reflects both the sequence context and interactions among microorganisms. Our results show that (i) the full model consistently outperforms ablated variants with the co-occurrence bias or abundance removed in terms of pretraining loss; (ii) on the task of predicting naphthalene degradation rates for 14-strain synthetic consortia, the Transformer architecture with abundance learning significantly outperforms the vanilla Transformer and conventional machine learning methods; (iii) on downstream tasks such as biome classification and prediction of infant gut microbiota developmental stages, MINet achieves performance comparable to or better than MGM; and (iv) in generation tasks trained on data from different environments, MINet produces ecologically plausible synthetic communities whose diversity, compositional structure and co-occurrence patterns closely match those of real communities. These findings demonstrate that explicitly incorporating microbial co-occurrence priors and abundance information into pretraining can effectively enhance the representational capacity and ecological plausibility of microbiome foundation models, providing a new modelling paradigm for community-scale microbiome analysis.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "51c6a8ebd26a717e56b6c8dd5cc3d04252008cbc1b75c186249c2f478b2c6f01",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75594-5",

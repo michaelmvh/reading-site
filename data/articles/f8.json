@@ -715,6 +715,41 @@
       "curated_categories": []
     },
     {
+      "id": "f828781da3b15a76b67cf0a0a97c328da578e563331c2b652fc9b4615769a020",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.19.767779v1",
+        "https://doi.org/10.64898/2026.11.19.767779",
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.19.767779.source.xml"
+      ],
+      "title": "CubaTrie: A mapper for ultra-short reference sequences",
+      "link": "https://doi.org/10.64898/2026.11.19.767779",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767779v1.full.pdf",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bin hajis",
+          "name": "Bin Hajis, M. I"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, T"
+        }
+      ],
+      "abstract_text": "BackgroundAligning reads to ultra-short reference sequences is an important step for many genomics and sequencing applications. Conventional aligners are primarily designed for the alignment to genome-scale references.\n\nResultsWe developed CubaTrie (Compressed Ultra-short sequence Backtracking Aligner), a lightweight framework for fast, accurate mapping to ultra-short references. It combines a compressed radix trie with a k-mer bitset index for efficient seed identification and trie-guided traversal, with configurable mismatch and indel tolerance. We evaluated CubaTrie on published datasets including pooled CRISPR screens, antiviral guide RNA analysis and long-read cassette detection. CubaTrie was able to generate count profiles highly concordant with those obtained using established workflows. On CRISPR screen data, it reduced execution time by approximately 1.8-fold and peak memory usage by more than 2.2-fold, while on long-read data it reduced runtime by more than an order of magnitude.\n\nConclusionsThese results suggest that CubaTrie provides an efficient and flexible approach for the alignment for ultra-short nucleotide sequences.\n\nAvailability and ImplementationCubaTrie is implemented in C, and the source code is available at https://github.com/micro-irfan/CubaTrie under the GPLv3 license.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f82b4d74ebd9fc8ce0f3310db61a67c833912d925df88a214e8b8d081b2b469f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77244-2",
