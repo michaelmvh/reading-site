@@ -246,6 +246,72 @@
       "curated_categories": []
     },
     {
+      "id": "ed1205aeb7d4378ea86586fee9dbb00dce1a882274b1eaa8141287e9304426d3",
+      "identity_keys": [
+        "arxiv:2611.35055",
+        "https://doi.org/10.48550/arXiv.2611.35055"
+      ],
+      "title": "Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena",
+      "link": "https://doi.org/10.48550/arXiv.2611.35055",
+      "pdf_url": "https://arxiv.org/pdf/2611.35055",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "alireza moradzadeh",
+          "name": "Alireza Moradzadeh"
+        },
+        {
+          "key": "ben fauber",
+          "name": "Ben Fauber"
+        },
+        {
+          "key": "lee youhan",
+          "name": "Youhan Lee"
+        },
+        {
+          "key": "corley nathaniel",
+          "name": "Nathaniel Corley"
+        },
+        {
+          "key": "krishna rohith",
+          "name": "Rohith Krishna"
+        },
+        {
+          "key": "baker david",
+          "name": "David Baker"
+        },
+        {
+          "key": "gill michelle",
+          "name": "Michelle Gill"
+        },
+        {
+          "key": "emine kucukbenli",
+          "name": "Emine Kucukbenli"
+        },
+        {
+          "key": "paliwal saee",
+          "name": "Saee Paliwal"
+        },
+        {
+          "key": "olivia viessmann",
+          "name": "Olivia Viessmann"
+        }
+      ],
+      "abstract_text": "Triangle attention (TriAttn) and triangle multiplication (TriMul) are core operations in protein structure models, but their cubic scaling limits training and inference on large biomolecules. We introduce TriHyena, a gated FFT-based triangle mixer with O(L^2 logL) compute complexity. At sequence length 2048, TriHyena trains 3.2 - 7.0x faster than TriAttn and 1.5 - 1.7x faster than TriMul across NVIDIA B300, B200, H200, H100, and A100 GPUs, with further gains at wider pair representations. In reduced-scale RoseTTAFold3 (RF3) ablations, replacing TriAttn with TriHyena preserves baseline protein and protein-protein interface lDDT. Replacing both TriAttn and TriMul with TriHyena, yielding an all-TriHyena model, retains baseline lDDT for monomers and is close in lDDT (-0.04) for protein interfaces. In protein generation with Genie2, replacing TriMul with TriHyena yields comparable designability and diversity. TriHyena is thus an efficient substitute for TriAttn and TriMul, and a basis for architectures that further reduce computational cost. Code: https://github.com/NVIDIA-BioNeMo/nvSubquadratic .",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ed12f2cef2da7d459bc6700a3f47696904a3cc58a86da38f014d1d16dbaa1b4c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66236-3",

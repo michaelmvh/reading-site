@@ -3107,6 +3107,40 @@
       "curated_categories": []
     },
     {
+      "id": "5893f5d1a498e92a85ddad3733fba378acabbb754678b3169d91ee3570d3e2fd",
+      "identity_keys": [
+        "arxiv:2605.13789",
+        "https://doi.org/10.48550/arXiv.2605.13789"
+      ],
+      "title": "ENSEMBITS: an alphabet of protein conformational ensembles",
+      "link": "https://doi.org/10.48550/arXiv.2605.13789",
+      "pdf_url": "https://arxiv.org/pdf/2605.13789",
+      "publication_date": "2026-05-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kaiwen shi",
+          "name": "Kaiwen Shi"
+        },
+        {
+          "key": "carlos oliver",
+          "name": "Carlos Oliver"
+        }
+      ],
+      "abstract_text": "Protein structure tokenizers (PSTs) are workhorses in protein language modeling, function prediction, and evolutionary analysis. However, existing PSTs encode local geometry of static structures and miss the correlated motions and alternative conformational states revealed by protein ensembles. Here we introduce ENSEMBITS, the first learned tokenizer that maps a conformational ensemble to a single token per residue. ENSEMBITS addresses challenges inherent to tokenizing dynamics: deriving informative geometric descriptors across conformations, permutation-invariant encoding of variable-size ensembles, and conquering sparsity in dynamics data. Trained with a Residual VQ-VAE using a frame distillation objective on a large molecular dynamics corpus, ENSEMBITS outperforms all tokenizer baselines on RMSF prediction and leads a token-conditioned ANOVA test on per-residue motion amplitude. On EC, GO, binding site/affinity prediction and zero-shot mutation effect prediction ENSEMBITS is competitive with existing static tokenizers despite using far less pretraining data than ESM3 and AminoAseed. The distillation objective enables ENSEMBITS to predict dynamics tokens from a single predicted structure, alleviating dynamics data sparsity. As the field moves from static structure prediction toward ensemble generation, ENSEMBITS offers the discrete vocabulary needed to bring dynamics into protein language modeling. Our code is available at: https://github.com/OliverLaboratory/Ensembits.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5897bf6376277a8daea19629a24db660cc13c697c7fe71bb9a718e5a6c4882a3",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.01.763377v1",

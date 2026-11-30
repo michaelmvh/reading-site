@@ -3192,6 +3192,60 @@
       "curated_categories": []
     },
     {
+      "id": "d67c715e41a215c981bcbfe149aaa3f78035f9ef549aac28ec318f25b72b10d1",
+      "identity_keys": [
+        "arxiv:2611.34994",
+        "https://doi.org/10.48550/arXiv.2611.34994"
+      ],
+      "title": "Diagnosing Before the Answer: A Gated Environment for Evaluating LLM Agents on Real Emergency Chest-Pain Encounters",
+      "link": "https://doi.org/10.48550/arXiv.2611.34994",
+      "pdf_url": "https://arxiv.org/pdf/2611.34994",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "feng wu",
+          "name": "Feng Wu"
+        },
+        {
+          "key": "hongfei yang",
+          "name": "Hongfei Yang"
+        },
+        {
+          "key": "chen pengpeng",
+          "name": "Pengpeng Chen"
+        },
+        {
+          "key": "he kai",
+          "name": "Kai He"
+        },
+        {
+          "key": "lin qika",
+          "name": "Qika Lin"
+        },
+        {
+          "key": "hao sicheng",
+          "name": "Sicheng Hao"
+        },
+        {
+          "key": "feng mengling",
+          "name": "Mengling Feng"
+        }
+      ],
+      "abstract_text": "Large language models (LLMs) are increasingly evaluated on clinical diagnosis, but mostly on curated cases written after the answer was known, with closed label sets and accuracy as the only measure. Although this evaluation paradigm can measure LLM capabilities in a human-like way, it is far removed from clinical practice. To narrow this gap, we present EDBench-CP, a benchmark that turns 9{,}302 real emergency department chest-pain encounters from MIMIC-IV into an interactive environment, which contains beginning (history of present illness), process (examinations), and ending (diagnosis). In this environment, the agent needs to start from the triage record and arrival information, assess the patient's condition and order different tests, and based on the test results choose whether to continue testing or provide a diagnosis. To better reflect reality, diagnoses are given in free-text format, so we introduced LLM-as-a-judge, where the LLM scores the results according to a rubric calibrated by physicians. Across ten open-weight models, we find systematic gaps in choosing evidence, deciding when to stop, and recognising high-risk disease. Even the best agent is correct on only about half of the encounters, and every model misses 24\\% to 45\\% of time-critical diagnoses.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d67ca9f50b8ee82d0b5eab8a1ab50b02f3ed535030863d53a89e4a6a234a1b71",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70909-y",

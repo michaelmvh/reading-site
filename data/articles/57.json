@@ -1917,6 +1917,42 @@
       "curated_categories": []
     },
     {
+      "id": "575b799ea0351c6a71c47222d92ed37302a30fee0b3a81e6fb48baa010d3d9fd",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.08.28.747885v2",
+        "https://doi.org/10.64898/2026.08.28.747885",
+        "https://www.biorxiv.org/content/early/2026/09/01/2026.08.28.747885.source.xml",
+        "https://www.biorxiv.org/content/early/2026/11/29/2026.08.28.747885.source.xml"
+      ],
+      "title": "GNMCADS: Sampling For Conformation Diversity With Gaussian Network Model Guided Condition Annealed Diffusion Sampler",
+      "link": "https://doi.org/10.64898/2026.08.28.747885",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.28.747885v2.full.pdf",
+      "publication_date": "2026-11-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "uzum",
+          "name": "Uzum, A. S"
+        },
+        {
+          "key": "haliloglu",
+          "name": "Haliloglu, T"
+        }
+      ],
+      "abstract_text": "Biomolecules exist in diverse conformations underlying their biological functions. Although recent approaches on molecular dynamics emulation, evolutionary information perturbation, or diffusion steering enabled sampling of distinct conformations, capturing major domain motions or long-timescale transitions still remains a challenge. Here, we introduce GNMCADS, an inference-time conformational sampling strategy that enhances the sampling diversity of biomolecular diffusion models. Using the intrinsic dynamics of biomolecules, GNMCADS identifies dynamical domains of biomolecular systems, revealing residues with correlated and anti-correlated motions, and selectively anneals the diffusion conditioning signal, informed by these dynamical domains allowing the sampling of diverse yet biologically relevant conformations. When implemented in AlphaFold3, GNMCADS exhibits improved conformational coverage compared to other conformational sampling methods, without requiring additional training or sampling with multiple seeds, across a set of 92 proteins comprising GPCRs, transporters, and proteins undergoing large domain movements . Similarly, GNMCADS captures experimentally resolved conformations that AlphaFold3 cannot sample for the de novo designed rhodamine binder, which lacks tractable evolutionary information. Beyond proteins, GNMCADS also uncovers experimentally resolved HIV-1 TAR and RNase P RNA conformations that cannot be sampled by AlphaFold3. Together, these results highlight the potential of utilizing intrinsic dynamics during diffusion to sample diverse biologically relevant conformations without additional training.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "575f3ccea3f214845b565cf3af37f9f5e6b271a6102938d22af77b4ed6fd4dfe",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72059-7",

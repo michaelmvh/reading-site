@@ -3896,6 +3896,45 @@
       "curated_categories": []
     },
     {
+      "id": "6b93608d89845be8471e092f34c48c282b8d17721580e6bf59927ed4734ee3e0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.26.769166v1",
+        "https://doi.org/10.64898/2026.11.26.769166",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.26.769166.source.xml"
+      ],
+      "title": "Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor",
+      "link": "https://doi.org/10.64898/2026.11.26.769166",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gao",
+          "name": "Gao, Z"
+        },
+        {
+          "key": "diez suarez",
+          "name": "Suarez-Diez, M"
+        },
+        {
+          "key": "candry",
+          "name": "Candry, P"
+        }
+      ],
+      "abstract_text": "Whole-cell biosensors based on transcription factors (TFs) provide a powerful approach for metabolite sensing, but their dynamic range can be constrained by the coupling of ligand recognition and reporter expression within a single transcriptional regulatory layer. Here, we developed a modular transcription factor-toehold switch (TF-TS) biosensor architecture. This architecture couples TF-mediated metabolite recognition to downstream translational activation with a toehold switch as an additional RNA regulatory layer. Using two rounds of Design-Build-Test-Learn cycles guided by Design of Experiments, we systematically optimized the toehold switch module by tuning plasmid copy number, ribosome binding site (RBS) strength, and inducer-controlled RNA expression. A medium-copy-number construct with a strong RBS achieved the highest ON/OFF ratio of 33.70 {+/-} 2.36. This optimized module was coupled to the pyruvate-responsive transcription factor PdhR. The resulting Pyr-toehold biosensor showed a 44.7-fold higher dynamic range and a 210-fold lower basal expression compared with the conventional PdhR-based biosensor. Temporal induction experiments further demonstrated that the two regulatory layers could be activated independently, enabling modulation of the timing and magnitude of reporter activation. Together, these results demonstrate that coupling TF-mediated metabolite recognition with programmable RNA-level translational control can improve both the dynamic range and temporal controllability of whole-cell biosensors. This modular architecture provides a potential framework for engineering biosensors with independently tunable signal output and regulatory dynamics.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:synthetic_biology",
+          "label": "bioRxiv: Synthetic Biology",
+          "url": "https://www.biorxiv.org/collection/synthetic-biology"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6b968dc2cd2ba7f07d130537d5519113eb60fc4bd375f560842aec14e4bbb60f",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00819-y",
@@ -5042,7 +5081,7 @@
         },
         {
           "key": "alex lu",
-          "name": "Alex X Lu"
+          "name": "Alex X. Lu"
         }
       ],
       "abstract_text": "Deep learning has been instrumental in our understanding of how enhancers encode regulatory information in their DNA sequence and has demonstrated preliminary success with enhancer design. However, the prevailing approach for enhancer design, cell type label conditioning, depends on labeled data from massively parallel reporter assays, which only exists for a handful of cell types. We propose EnhancAR, an autoregressive model trained on sets of unaligned homologous enhancer sequences to learn the function of the enhancer conserved over evolution and generate sequences that resemble real homologs. By training EnhancAR on 1.7 million human enhancer homolog sets spanning 1,888 cell types, EnhancAR generates enhancers for a variety of contexts without being conditioned on a cell type label. We computationally validate that when conditioned on a set of enhancer homologs, EnhancAR generates novel and diverse sequences that preserve the functional properties of the homologs. By prompting EnhancAR with homologs for existing cell type specific enhancers, we design enhancers with similar predicted cell type specificity. We further demonstrate that when trained on length sorted homologs, EnhancAR can design enhancers shorter than the conditioning homologs that preserve the predicted activity. In summary, we find that leveraging evolutionary information in enhancer homologs enables a more flexible and general paradigm for designing enhancers with specific functions.",

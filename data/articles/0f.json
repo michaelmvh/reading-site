@@ -1180,6 +1180,56 @@
       "curated_categories": []
     },
     {
+      "id": "0f376e2519f341695d47ed55d6f9d4f93ac2f0e85e2335f95070dcf47cb9f9c0",
+      "identity_keys": [
+        "arxiv:2611.35785",
+        "https://doi.org/10.48550/arXiv.2611.35785"
+      ],
+      "title": "EmbeddingProstate: A Unified Model Integrating Diagnostic, Spatial, and Semantic Representations for Prostate MRI",
+      "link": "https://doi.org/10.48550/arXiv.2611.35785",
+      "pdf_url": "https://arxiv.org/pdf/2611.35785",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "liu zhonghao",
+          "name": "Zhonghao Liu"
+        },
+        {
+          "key": "gu hanxue",
+          "name": "Hanxue Gu"
+        },
+        {
+          "key": "dong yu zhang",
+          "name": "Yu-Dong Zhang"
+        },
+        {
+          "key": "bao jie",
+          "name": "Jie Bao"
+        },
+        {
+          "key": "kang wang",
+          "name": "Kang Wang"
+        },
+        {
+          "key": "yang",
+          "name": "Yang Yang"
+        }
+      ],
+      "abstract_text": "Training examples for prostate MRI are scattered across institutions, tasks, and training objectives. A segmentation model is trained on the exams with lesion masks, a classification model on the exams labeled for clinically significant prostate cancer (csPCa), and an image-report model on the exams with reports, which leaves several specialist models, each optimized on its own data, and a radiologist needs all of them to read one exam. Hence, we investigate whether the same training examples can instead produce one model that matches or even beats each specialist. We present EmbeddingProstate, a unified model for prostate MRI distilled from three specialists, which performs csPCa classification, lesion segmentation, and image-report retrieval with a single encoder. In addition, we introduce Teacher-Residual Supervision, which reduces the uneven overfitting across tasks that occurs when ground-truth labels are added to distillation. Extensive experiments on prostate MRI from three hospitals and two public datasets (PI-CAI and PROMIS) show that EmbeddingProstate matches the specialists in csPCa classification and lesion segmentation, with average gains of 2.5% in AUROC and 3.4% in Dice, and improves image-to-report R@10 by 27.4%. As a foundation model, its frozen encoder also outperforms five public encoders on three external datasets, with an average gain of 18.4% in linear-probe csPCa AUROC over the best of them. To our knowledge, EmbeddingProstate is both the first foundation model for prostate MRI and the first model specifically developed for image-report alignment in prostate MRI. We will publicly release the code and pretrained weights upon acceptance.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0f37d0acceaecd3371f9c4954ec1ad3b8c03936dd26dfe598fc49c1e6890e131",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.19.760096v1",
@@ -1938,7 +1988,7 @@
       ],
       "title": "Hallucinating symmetric protein assemblies",
       "link": "https://doi.org/10.1126/science.add1964",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2022/06/09/2022.06.09.493773.full.pdf",
+      "pdf_url": null,
       "publication_date": "2022-09-15",
       "publication_date_precision": "unknown",
       "collection_date": null,

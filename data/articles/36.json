@@ -2828,6 +2828,52 @@
       "curated_categories": []
     },
     {
+      "id": "365cd1f72f73b1993011ee2b4979f3bf07091af965e3df47630e0e4ffc75cf8f",
+      "identity_keys": [
+        "arxiv:2611.34982",
+        "https://doi.org/10.48550/arXiv.2611.34982"
+      ],
+      "title": "MotionPlan: Training-Free LLM-Guided Residue Motion Planning for Protein Dynamics Generation",
+      "link": "https://doi.org/10.48550/arXiv.2611.34982",
+      "pdf_url": "https://arxiv.org/pdf/2611.34982",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chenyu liu",
+          "name": "Chenyu Liu"
+        },
+        {
+          "key": "bowen gao",
+          "name": "Bowen Gao"
+        },
+        {
+          "key": "haichuan tan",
+          "name": "Haichuan Tan"
+        },
+        {
+          "key": "jianhui wang",
+          "name": "Jianhui Wang"
+        },
+        {
+          "key": "lan yanyan",
+          "name": "Yanyan Lan"
+        }
+      ],
+      "abstract_text": "Protein dynamics generators can produce plausible states and temporally ordered rollouts, yet their objectives largely fit marginal distributions rather than the inter-residue coordination organizing transitions; coordination errors therefore accumulate over long horizons. Retraining for explicit residue-level control is costly and requires paired motion supervision rarely available in MD data. We introduce MotionPlan, a training-free framework in which a large language model (LLM) infers per-residue coordination roles and confidence from sequence and structural context. The plan becomes a localized, confidence-weighted intervention on a frozen generator's pair representations throughout reverse-SDE sampling, without parameter updates or coordinate editing. Because Pairformer-based generators share pair representations, this provides a reusable inference-time control interface. On the complete 82-protein ATLAS test split, MotionPlan reduces trajectory-level C-alpha MAE from 4.60 Angstrom to 3.309 Angstrom on the stride-256, L=9 benchmark and improves frame/consecutive-frame Pearson correlation from 0.62/0.53 to 0.67/0.59. On the 100 ns benchmark, it lowers JSD from 0.52 to 0.44 and raises state recall from 0.36 to 0.59 while retaining comparable molecular quality. These results show that LLM reasoning can translate structural evidence into actionable motion priors for frozen protein dynamics generators.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3662c2af59f4e7fe8d75ad67c94357ef59272cd1bfacce87636b495d21e53572",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77714-7",

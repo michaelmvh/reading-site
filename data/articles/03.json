@@ -434,6 +434,128 @@
       "curated_categories": []
     },
     {
+      "id": "031de8a3b3312fe89282ef21f4738dd5150f44713474de47bc8239529732f6bd",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.27.769697v1",
+        "https://doi.org/10.64898/2026.11.27.769697",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.27.769697.source.xml"
+      ],
+      "title": "Paired scTCR-seq as a Complementary Reference for RNA-Based Doublet Detection",
+      "link": "https://doi.org/10.64898/2026.11.27.769697",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769697v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "weng",
+          "name": "Weng, Y.-T"
+        },
+        {
+          "key": "lo",
+          "name": "Lo, S.-H"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, Y.-H"
+        },
+        {
+          "key": "lai",
+          "name": "Lai, S.-K"
+        },
+        {
+          "key": "chiu",
+          "name": "Chiu, I.-H"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, P.-L"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, C.-Y"
+        }
+      ],
+      "abstract_text": "Computational doublet detection is a routine step in single-cell RNA sequencing (scRNA-seq), but real datasets lack the ground truth needed to check it. Paired single-cell T-cell receptor sequencing (scTCR-seq) offers a signal that is independent of the features used by RNA-based algorithms: a barcode carrying three or more productive chains of either TRA or TRB is unlikely to contain a single T cell. We compared six RNA-based doublet-detection methods with this pipeline-derived TCR potential-multiplet flag in 96,003 cells from 44 Parse Evercode peripheral blood samples, of which 70,959 had detectable TCR sequences and 6,208 were flagged. Flag prevalence rose with RNA-tool agreement, from 2.6% among cells called by no method to 50.2% among cells called by four, before declining at five and six; the association was attenuated but persisted after adjustment for within-sample RNA depth. Methods differed several-fold in call rate, and requiring four rather than three positive methods increased precision against the flag by 4.3 percentage points but reduced recall by 22.7 points. Discordance occurred in both directions. The 1,453 flagged cells called by no RNA method had RNA content close to that of non-flagged TCR-positive cells called by no method (median UMI count, 6,549 versus 6,227), so their multichain signal was not accompanied by the RNA excess typical of conventional multiplets. Conversely, of 208 non-flagged cells called by all six methods, 32.2% carried B-cell, myeloid, or platelet signal, compared with 10.5% of 54,914 cells called by none (sample-stratified odds ratio, 4.08; 95% confidence interval, 3.03 to 5.50), consistent with mixtures of T and non-T cells that a chain-count rule cannot detect; most of the remainder carried about twice the RNA content of reference cells. Paired scTCR-seq therefore provides a complementary reference that supports RNA-based consensus, while each modality reveals events that the other misses. In immune-profiling data, combining both and retaining the consensus count as graded evidence offers a more complete approach to doublet detection.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "0322b15cd3b28353639c7bf3e51da9f406a60be16d2dac5bc5b93b6fcbb3991e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.28.769850v1",
+        "https://doi.org/10.64898/2026.11.28.769850",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.28.769850.source.xml"
+      ],
+      "title": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
+      "link": "https://doi.org/10.64898/2026.11.28.769850",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769850v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhang",
+          "name": "Zhang, D"
+        },
+        {
+          "key": "ai",
+          "name": "Ai, C"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, Y"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, X"
+        },
+        {
+          "key": "ma",
+          "name": "Ma, S"
+        },
+        {
+          "key": "liang",
+          "name": "Liang, C"
+        },
+        {
+          "key": "su",
+          "name": "Su, H"
+        },
+        {
+          "key": "zheng",
+          "name": "Zheng, S"
+        },
+        {
+          "key": "meng",
+          "name": "Meng, Q"
+        },
+        {
+          "key": "guo",
+          "name": "Guo, F"
+        }
+      ],
+      "abstract_text": "Protein-ligand recognition is governed by the mutual resolution of steric conflicts as protein and ligand establish compatible interactions within a shared binding environment. Local chemical differences alter intermolecular interactions and influence both ligand discrimination and the conformational rearrangements required to achieve a physically compatible bound state. However, how steric conflict resolution links ligand discrimination to coupled conformational adaptation remains incompletely understood. Here, we develop CoupleDiff, a physics-guided generative approach for coupled protein-ligand conformational generation. Lennard-Jones interaction priors are incorporated into cross-molecular attention to distinguish repulsive, near-equilibrium, and attractive contact regimes, while geometric and force-based constraints guide the reverse diffusion process through the progressive resolution of intermolecular steric conflicts. Across six cross-docking datasets, CoupleDiff achieves the highest docking success rate, improving by 9.8% over the strongest competing method, together with the lowest RMSD among the evaluated methods, while reducing unfavorable intermolecular contacts. In alpha-1-acid glycoprotein 2, comparison of the structurally similar ligands disopyramide and isopropamide reveals how a single-atom chemical difference alters local interaction patterns, including a stabilizing hydrogen bond with Arg90, and determines binding-site compatibility. In carbonic anhydrase II, CoupleDiff recovers ligand-associated rearrangements of HIS200 and TRP209 from the apo structure, accompanied by conformational adjustment of the ligand. Molecular dynamics simulations further support the stability of the generated complex, while steric conflicts progressively decrease during reverse diffusion. Steric conflict resolution thus provides a physical link between ligand discrimination and coupled conformational adaptation, offering insight into the physical basis of protein-ligand recognition.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0323361e30865f725b526d840ffd24d5f2fe9ae1e5fad43903632e00e5992120",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-71385-0",
@@ -998,8 +1120,8 @@
           "name": "Sine Reker Hadrup"
         },
         {
-          "key": "johansen kristoffer",
-          "name": "Kristoffer H. Johansen"
+          "key": "haurum johansen kristoffer",
+          "name": "Kristoffer Haurum Johansen"
         },
         {
           "key": "jenkins timothy",
@@ -4243,7 +4365,7 @@
       ],
       "title": "Multiple rereads of single proteins at single–amino acid resolution using nanopores",
       "link": "https://doi.org/10.1126/science.abl4381",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2021/07/14/2021.07.13.452225.full.pdf",
+      "pdf_url": null,
       "publication_date": "2021-11-04",
       "publication_date_precision": "unknown",
       "collection_date": null,

@@ -760,6 +760,40 @@
       "curated_categories": []
     },
     {
+      "id": "861c3709dffa7b4a2ec62cf3ccf5ee7a944a65aeafcd50d7c865ad64b68760a4",
+      "identity_keys": [
+        "arxiv:2611.35330",
+        "https://doi.org/10.48550/arXiv.2611.35330"
+      ],
+      "title": "Diagnosing source-nested label confounding in pooled biological data",
+      "link": "https://doi.org/10.48550/arXiv.2611.35330",
+      "pdf_url": "https://arxiv.org/pdf/2611.35330",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "robert schuler",
+          "name": "Robert Schuler"
+        },
+        {
+          "key": "carol schuler",
+          "name": "Carol Schuler"
+        }
+      ],
+      "abstract_text": "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, including genetic background and acquisition protocol, and each typically examines only one or a few conditions, such as a gene mutation, a disease, or a treatment. A model that learns to recognize where a sample came from can then predict what it is without learning the biology. Accuracy and other metrics may suggest strong performance, and the model's errors can masquerade as biological insight. We demonstrate this with deep-learning classifiers trained on thousands of pooled micro-CT scans of mouse skulls. Landmark-based shape analysis shows the same pattern, indicating that the problem is inherent to how the data were collected and combined rather than to any particular method. We call this hazard source-nested label confounding. Changing the model alone cannot resolve it, because where labels are nested within sources, the data cannot show whether a prediction reflects the biology or the source. Instead, we recommend six diagnostic checks as an audit that requires only provenance metadata and model predictions. Together, these checks show when apparent performance reflects a sample's source and how much remains once the source is held fixed. The same nesting of labels within sites, cohorts, or batches can arise in other pooled data, such as radiographs, multi-site neuroimaging, and genomics. Beyond diagnosis, we encourage curators of pooled collections to publish provenance summary tables alongside their data, making source-label overlap visible before further analysis.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "861f4604f1c90a6b2e3e98c36270b13f1e05a985c9c8f366fe70cb03261de296",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70324-3",

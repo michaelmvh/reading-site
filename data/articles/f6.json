@@ -2129,6 +2129,36 @@
       "curated_categories": []
     },
     {
+      "id": "f662a55543a726431f35563b7de1a7716129c7b61f6e2c0c6296f7eeb845874f",
+      "identity_keys": [
+        "arxiv:2611.36326",
+        "https://doi.org/10.48550/arXiv.2611.36326"
+      ],
+      "title": "Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?",
+      "link": "https://doi.org/10.48550/arXiv.2611.36326",
+      "pdf_url": "https://arxiv.org/pdf/2611.36326",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "huang xuanrui",
+          "name": "Xuanrui Huang"
+        }
+      ],
+      "abstract_text": "Methods that infer cell dynamics from single-cell snapshots, from RNA velocity to optimal transport, flow matching and neural differential equations, often support their dynamics with one test: predict the fate of early cells and compare it with the fate their sister cells reach, as recorded by heritable barcodes. We ask whether this test measures dynamics. As an opponent we use a random walk that ignores direction, on the same neighbour graph and towards the same terminal states. Of 48 method-data set pairs (18 methods, three lineage-traced data sets), none beats it: 36 score below it and 12 cannot be separated from it. On the 335 test cells of the published LARRY benchmark, the walk reaches Pearson r = 0.33-0.42 across graph settings, the range of the best published dynamical model (0.40-0.41) and above the three methods the benchmark was introduced with (0.15-0.23). The score comes from how close an early cell already is to each mature population, in its own expression and through later cells on the shared graph; the walk reads both. We therefore score each method by its gain over the walk, with a paired interval over clones and a minimum detectable difference. A simulation with known dynamics calibrates this score: at the level of the real data sets, dynamics that carry fate would add 0.05-0.10 AUROC, large enough for the test to detect. Scored this way, one method rises above the walk, by a small margin and mostly through one rare fate (StationaryOT over six fates on LARRY, +0.012). What the learned models do learn shows at the level of populations: on a held-out time point, four of them beat a control without dynamics. Code: https://github.com/xuanruihuang/fatescore.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f6657ad3f9e868986884d862bd3aaeec854d9d55417a98e58622367e7ff4c836",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01335-9",
@@ -3012,7 +3042,7 @@
         },
         {
           "key": "dana rocha",
-          "name": "Dana Rocha"
+          "name": "Dana B. Rocha"
         },
         {
           "key": "nadiya shapovalova",

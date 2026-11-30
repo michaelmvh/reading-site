@@ -2677,24 +2677,26 @@
       "id": "396a427ac7570c3c365c214ec5eb16711c02c8f8de2e248217a79a93bc4274d2",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.27.769621v1",
+        "biorxiv:10.64898/2026.11.27.769621v2",
         "https://doi.org/10.64898/2026.11.27.769621",
-        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.27.769621.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/28/2026.11.27.769621.source.xml",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.27.769621.source.xml"
       ],
       "title": "whittle: annotation-preserving trimming and filtering of long reads",
       "link": "https://doi.org/10.64898/2026.11.27.769621",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769621v1.full.pdf",
-      "publication_date": "2026-11-28",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769621v2.full.pdf",
+      "publication_date": "2026-11-30",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
       "authors": [
         {
-          "key": "otlu",
-          "name": "Otlu, B"
-        },
-        {
           "key": "kilic",
           "name": "Kilic, E"
+        },
+        {
+          "key": "otlu",
+          "name": "Otlu, B"
         }
       ],
       "abstract_text": "Long reads from Oxford Nanopore and PacBio instruments can carry per-base annotations in unaligned BAM or FASTQ headers. These include base-modification calls, PacBio polymerase kinetics and Nanopore move tables that link bases to raw signal. Trimming and splitting remove bases or change their positions, so annotations that are not updated can refer to removed bases or the wrong positions. We present whittle, which removes adapters, barcodes and primers, splits chimeric reads, filters reads by quality and length, and rewrites the supported annotations of each retained segment. With supplied sequences, its mean base-level trimming F1 on simulated reads was 95.6% (ONT) and 95.9% (PacBio). In the tested reads, its move tables, retained modification calls and PacBio kinetic arrays matched values calculated independently from the untrimmed input. At eight threads, whittle cropped and filtered untagged gzip FASTQ 1.2 to 1.4 times as fast as chopper and 5.1 to 5.8 times as fast as fastplong.",
@@ -5308,6 +5310,81 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "39ca35abc80c6c4944bb0d1d7e2a9e132536eb68ca69ba698b3b5cf4258a3977",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.27.769702v1",
+        "https://doi.org/10.64898/2026.11.27.769702",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.27.769702.source.xml"
+      ],
+      "title": "General-purpose LLMs outperform single-cell language models at cell type annotation when expected types are known",
+      "link": "https://doi.org/10.64898/2026.11.27.769702",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769702v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "brunn",
+          "name": "Brunn, N"
+        },
+        {
+          "key": "fritz",
+          "name": "Fritz, A"
+        },
+        {
+          "key": "menger",
+          "name": "Menger, J"
+        },
+        {
+          "key": "kumar",
+          "name": "Kumar, A"
+        },
+        {
+          "key": "krissmer",
+          "name": "Krissmer, S. M"
+        },
+        {
+          "key": "videm",
+          "name": "Videm, P"
+        },
+        {
+          "key": "koeksal",
+          "name": "Koeksal, R"
+        },
+        {
+          "key": "guitart",
+          "name": "Guitart, L. C"
+        },
+        {
+          "key": "giessler",
+          "name": "Giessler, L"
+        },
+        {
+          "key": "hackenberg",
+          "name": "Hackenberg, M"
+        },
+        {
+          "key": "binder",
+          "name": "Binder, H"
+        },
+        {
+          "key": "backofen",
+          "name": "Backofen, R"
+        }
+      ],
+      "abstract_text": "Cell type annotation is the first interpretive step in almost every single-cell RNA sequencing study. General-purpose large language models (LLMs) can assign cell type labels to single cells in a zero-shot setting, without ask-specific fine-tuning. In contrast, domain-adapted single-cell language models (scLMs) are trained on gene expression paired with text. Benchmarks comparing them cover only a subset of scLMs and provide models with different contextual information, such as a list of expected cell types, leaving the effect of context on annotation performance unclear. We built a benchmarking pipeline that covers a variety of scLMs, LLMs, and established marker- and reference-based baselines, and scores predicted labels against the Cell Ontology. We evaluated each method with and without a list of expected cell types. With the list, LLMs were most accurate on average. Without it, their advantage shrank, and neither LLMs nor scLMs consistently outperformed the baselines. LLMs and embedding-based scLMs benefited strongly from the list, whereas generative scLMs were barely affected. Ablations of the provided context further showed that the list mattered most and that omitting types from the list hurt more than adding types absent from the data. Overall, rare cell types were the hardest to annotate. The baselines often lacked labels for them, while LLMs achieved the highest accuracy for rare types, although accuracy remained lower than for common types. Our results suggest that LLMs are the best choice among the evaluated methods for zero-shot annotation when a comprehensive list of expected types is available.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

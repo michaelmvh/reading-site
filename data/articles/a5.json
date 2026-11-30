@@ -916,6 +916,36 @@
       "curated_categories": []
     },
     {
+      "id": "a52bb4cf2c865a1ed8f0f8008605a6f3aa6d776cc86b883bfcf9fce46a05451f",
+      "identity_keys": [
+        "arxiv:2311.08559",
+        "https://doi.org/10.48550/arXiv.2311.08559"
+      ],
+      "title": "Alternatives to the ROC Curve AUC and C-statistic for Risk Prediction Models",
+      "link": "https://doi.org/10.48550/arXiv.2311.08559",
+      "pdf_url": "https://arxiv.org/pdf/2311.08559",
+      "publication_date": "2023-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ralph stern",
+          "name": "Ralph H. Stern"
+        }
+      ],
+      "abstract_text": "Assessment of risk prediction models has primarily utilized measures of discrimination, the ROC curve AUC and C-statistic. These derive from the risk distributions of patients and nonpatients, which in turn are derived from a population risk distribution. As greater dispersion of the population risk distribution produces greater separation of patient and nonpatient risks (discrimination), its parameters can be used as alternatives to the ROC curve AUC and C-statistic. Here continuous probability distributions are employed to develop insight into the relationship between their parameters and the ROC curve AUC and C-statistic derived from them. The ROC curve AUC and C-statistic are shown to have a straight-line relationship with the SD for uniform, half-sine, and symmetric triangular probability distributions, with slight differences in the slope: AUC approx 1/2+0.28 SD/(mean(1-mean)). This also characterizes the beta distribution over the same range of SD's. But at larger beta distribution SD's the plot of AUC versus SD deviates downward from this straight-line relationship, approaching the ROC curve AUC and SD of a perfect model (AUC=1, SD= $\\sqrt{\\rm mean(1-mean)}$). A simpler and more intuitive discrimination metric is the coefficient of discrimination, the difference between the mean risk in patients and nonpatients. This is SD2/(mean(1-mean)), which is also the same for any distribution. Since estimating parameters or metrics discards information, the population risk distribution should always be presented. As the ROC curve AUC and C-statistic are functions of this distribution's parameters, the parameters represent simpler, intuitive alternatives to these discrimination metrics. Among discrimination metrics, the coefficient of discrimination provides a simple, intuitive alternative to the ROC curve AUC and C-statistic.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a53043a8c397329d00e78de8cb4949d4bc79af0069370559de743a82b0b60a3a",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76797-6",
@@ -1540,19 +1570,19 @@
       "authors": [
         {
           "key": "stoll timo",
-          "name": "Stoll, Timo"
+          "name": "Timo Stoll"
         },
         {
           "key": "chendi qian",
-          "name": "Qian, Chendi"
+          "name": "Chendi Qian"
         },
         {
           "key": "ben finkelshtein",
-          "name": "Finkelshtein, Ben"
+          "name": "Ben Finkelshtein"
         },
         {
           "key": "ali parviz",
-          "name": "Parviz, Ali"
+          "name": "Ali Parviz"
         },
         {
           "key": "darius weber",
@@ -1564,23 +1594,23 @@
         },
         {
           "key": "hadar shavit",
-          "name": "Shavit, Hadar"
+          "name": "Hadar Shavit"
         },
         {
           "key": "antoine siraudin",
-          "name": "Siraudin, Antoine"
+          "name": "Antoine Siraudin"
         },
         {
           "key": "arman mielke",
-          "name": "Mielke, Arman"
+          "name": "Arman Mielke"
         },
         {
           "key": "anastacio marie",
-          "name": "Anastacio, Marie"
+          "name": "Marie Anastacio"
         },
         {
           "key": "erik müller",
-          "name": "Müller, Erik"
+          "name": "Erik Müller"
         },
         {
           "key": "bechler maya speicher",
@@ -1592,11 +1622,11 @@
         },
         {
           "key": "galkin mikhail",
-          "name": "Galkin, Mikhail"
+          "name": "Mikhail Galkin"
         },
         {
           "key": "holger hoos",
-          "name": "Hoos, Holger"
+          "name": "Holger H. Hoos"
         },
         {
           "key": "mathias niepert",
@@ -1604,7 +1634,7 @@
         },
         {
           "key": "bryan perozzi",
-          "name": "Perozzi, Bryan"
+          "name": "Bryan Perozzi"
         },
         {
           "key": "jan tönshoff",
@@ -1612,7 +1642,7 @@
         },
         {
           "key": "christopher morris",
-          "name": "Morris, Christopher"
+          "name": "Christopher Morris"
         }
       ],
       "abstract_text": "Machine learning on graphs has made substantial progress across domains such as molecular property prediction and chip design. Yet benchmarking practices remain fragmented, often relying on narrow, task-specific datasets and inconsistent evaluation protocols, hindering reproducibility and broader progress. With the recent popularity of graph foundation models, these weaknesses have become apparent, as existing benchmarks are insufficient for thorough evaluation. To address these challenges, we introduce GraphBench, a comprehensive benchmark suite spanning diverse real-world domains and task settings, including node-level, edge-level, graph-level, and generative tasks. GraphBench provides standardized evaluation protocols, including consistent dataset splits and metrics for assessing out-of-distribution generalization across selected tasks, as well as a unified hyperparameter-tuning framework. We further evaluate GraphBench with recent message-passing neural networks and graph transformer models, establishing principled baselines for future research. See www.graphbench.io for further details.",
