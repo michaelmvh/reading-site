@@ -2717,6 +2717,49 @@
       "curated_categories": []
     },
     {
+      "id": "3e63287c3082534c876b211e1f2856b059c64f94d3c68701a52524cbedc17ce5",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.24.769011v1",
+        "https://doi.org/10.64898/2026.11.24.769011",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.24.769011.source.xml"
+      ],
+      "title": "Default template search through the ColabFold server supplies OpenFold3 benchmark targets with their own structures: frequency and bounds on the accuracy effect",
+      "link": "https://doi.org/10.64898/2026.11.24.769011",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769011v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "soultana",
+          "name": "Soultana, M"
+        },
+        {
+          "key": "odesanya",
+          "name": "Odesanya, O. I"
+        },
+        {
+          "key": "gaitho",
+          "name": "Gaitho, M"
+        },
+        {
+          "key": "richman",
+          "name": "Richman, G"
+        }
+      ],
+      "abstract_text": "Protein structure prediction models are tested on structures released after their training data, but at prediction time they also search a database of known structures for templates, and that database can contain the test structures themselves. We measured how often this happens for OpenFold3 0.4.2 run with its default template search through the ColabFold MMseqs2 server, and whether it changes accuracy. Of 61 X-ray structures released after the 2021-09-30 training cutoff, only the 30 released on or before 17 May 2023, the inferred date of the servers template database, could retrieve their own entry. For 16 of these 30, the default search supplied the targets own entry or an entry released the same day with at least 99.3% sequence identity. We predicted all 61 targets (monomers and protein, small-molecule and nucleic-acid complexes) with the default search, with templates limited to the cutoff, without templates, and with only own and same-day entries removed; all settings of a category ran in one job, on one graphics card, from one set of alignments and template hits. The accuracy comparison bounds an effect rather than measuring it. Limiting templates to the cutoff changed monomer accuracy by a median of 0.036 [A] (adjusted p = 0.11), and with 15 monomers only shifts of about 0.26 [A] were detectable; without the seven targets used during pipeline development the median was 0.041 [A] (unadjusted p = 0.005). Interface accuracy of complexes was equivalent within 0.05 DockQ or 0.5 [A]; templates act per protein chain, so partner placement was not tested. Under this configuration, exposure of benchmark targets to their own structures is common, and its average effect was below what this target set can detect. Date-based benchmarks should limit templates to the training cutoff and report which templates were supplied.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3e6433c3e6cb4dd627571210db296bcdb6000295fe0c8eaaea3789e0ac7939c9",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72676-2",
