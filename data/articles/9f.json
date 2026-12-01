@@ -717,6 +717,52 @@
       "curated_categories": []
     },
     {
+      "id": "9f26981cc325c05ba3c8d07f54e9173a8a4e3c8f7771f3fbed02546794d71215",
+      "identity_keys": [
+        "https://doi.org/10.1093/bioinformatics/btag880",
+        "https://openalex.org/W7241634497"
+      ],
+      "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding",
+      "link": "https://doi.org/10.1093/bioinformatics/btag880",
+      "pdf_url": "https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btag880/74124165/btag880.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Bioinformatics",
+      "authors": [
+        {
+          "key": "rongchao zhang",
+          "name": "Rongchao Zhang"
+        },
+        {
+          "key": "lou yiwei",
+          "name": "Yiwei Lou"
+        },
+        {
+          "key": "chen hongguang",
+          "name": "Hongguang Chen"
+        },
+        {
+          "key": "hanpin wang",
+          "name": "Hanpin Wang"
+        },
+        {
+          "key": "huang yu",
+          "name": "Yu Huang"
+        }
+      ],
+      "abstract_text": "MOTIVATION: Protein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequences makes it challenging to generate diverse sequences while preserving structural compatibility. Although existing autoregressive and diffusion-based approaches have advanced inverse folding, sequential decoding limits the revision of previously generated residues, while uniform refinement schedules may insufficiently accommodate heterogeneous structural constraints across residue positions. These limitations motivate the development of a more flexible generative framework that enables position-aware sequence refinement while maintaining sequence diversity. RESULTS: To address these issues, we present AminSFlow, a position-aware discrete flow-matching framework for inverse folding of protein backbone structures, which progressively refines structure-derived sequence priors through residue-specific stochastic updates. During training, AminSFlow constructs discrete probability paths between structure-derived sequence priors and native residue sequences, with position-dependent interpolation schedules and compatibility-weighted training. During inference, residue-specific update probabilities modulate the refinement process, while Bernoulli sampling introduces stochasticity into token revisions. This approach is designed to accommodate heterogeneous residue constraints while retaining variability across generated sequences. Through extensive experiments, we demonstrate that AminSFlow excels at generating suitable residue sequences for desired protein scaffolds and exhibits excellent performance in a variety of application scenarios. AVAILABILITY AND IMPLEMENTATION: The source code of the proposed method are available at GitHub (https://github.com/alideroo/AminSFlow.).",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9f2af8186b088828ca57bba1b0e1671bc274aeba8bcce4dd0efc2ba1308fc77c",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10394-x",

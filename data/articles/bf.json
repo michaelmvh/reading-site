@@ -2349,6 +2349,56 @@
       "curated_categories": []
     },
     {
+      "id": "bf70798eb9af21138460177b163f3bfb16bf81298cdc1ccfdf25841a44c8fd32",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.24693871",
+        "https://openalex.org/W7241582432"
+      ],
+      "title": "Source data and results for \"On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints\"",
+      "link": "https://doi.org/10.5281/zenodo.24693871",
+      "pdf_url": null,
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "kyrle money sam",
+          "name": "Sam Money-Kyrle"
+        },
+        {
+          "key": "dablander markus",
+          "name": "Markus Dablander"
+        },
+        {
+          "key": "hanser thierry",
+          "name": "Thierry Hanser"
+        },
+        {
+          "key": "stéphane werner",
+          "name": "Stéphane Werner"
+        },
+        {
+          "key": "charlotte deane mary",
+          "name": "Charlotte Mary Deane"
+        },
+        {
+          "key": "garrett morris",
+          "name": "Garrett M. Morris"
+        }
+      ],
+      "abstract_text": "Source data and results for \"On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints\" This record contains the source data for every data figure in the paper and its Supplementary Information, together with the result files needed to reproduce the analyses. The code, pre-trained models, and notebooks are in the accompanying software record: [code DOI] (GitHub: https://github.com/oxpig/topological-pretraining)figure_source_data.zipOne CSV per figure (or per figure panel) for main-text and Supplementary Figures; figures that are diagrams (main text Figures 9 and 10, Supplementary Figure 72) have no source data. Files ending in _significance hold the statistical test results shown as significance annotations. manifest.csv maps every file to its figure, LaTeX label, the notebook that produced it and a short description. README.md explains the file conventions, metric definitions and statistical tests. results.zipResult files read by the analysis notebooks, laid out as in the code repository: results/benchmark_results.npz: test-set metrics for every featurisation method, dataset and cross-validation split in the benchmark. results/importance/: substructure importance estimates for PT-GIN and Sort & Slice ECFP on FreeSolv, Human CLint, MUV-858, Solubility and Tox21 SR-ARE. results/ablations/<notebook>/: outputs of the ablation studies, in one folder per notebook in notebooks/ablations/: 00_atom_features: Morgan substructure tokenisation vs conventional atom features (Supplementary Figures 55–58); 01_message_passing: PT-GIN without message passing (Supplementary Figures 64–67); 02_scratch_size: Scratch GIN matched to PT-GIN size (Supplementary Figure 68); 08_random_init_gin: PT-GIN vs randomly initialised GINs (Figure 3, Supplementary Figures 59–63); 09_lightgbm_vs_kernel_ridge: LightGBM vs kernel ridge downstream models (Figure 5, Supplementary Figures 43–48). Usage Unzip both archives in the root of the code repository. The notebooks then find the files at their default paths; set RESULTS_DIR to use another location. No file requires pickle-based loading. Arrays are stored as NumPy .npz files and load with numpy.load(path, allow_pickle=False). Files of nested results use flattened \"dataset,metric\" keys; the code repository's renest_dict (in notebooks/ablations/plotting_funcs.py) restores the nesting. The .pt files in 00_atom_features and 01_message_passing contain pre-training loss curves and load with torch.load(path, weights_only=True). All other files are plain text (CSV, YAML or TeX). Not includedPer-split model predictions (about 52 GB) and pre-training checkpoints. They can be regenerated with the code, and the predictions are available on request. Source datasetsResults are derived from the Biogen datasets [1], ChEMBL affinity datasets [2], MoleculeNet [3], and QMugs [4]. Please cite the original datasets as well as the paper when using these data. Fang, C. et al. (2023) Prospective Validation of Machine Learning Algorithms for Absorption, Distribution, Metabolism, and Excretion Prediction: An Industrial Perspective. J Chem Inf Model 63:3263–3274. https://doi.org/10.1021/acs.jcim.3c00160 Dablander, M. et al. (2023) Exploring QSAR models for activity-cliff prediction. Journal of Cheminformatics 15:47. https://doi.org/10.1186/s13321-023-00708-w Wu, Z. et al. (2018) MoleculeNet: a benchmark for molecular machine learning. Chemical Science 9:513–530. https://doi.org/10.1039/C7SC02664A Isert, C. et al. (2022) QMugs, quantum mechanical properties of drug-like molecules. Sci Data 9:273. https://doi.org/10.1038/s41597-022-01390-7 CitationIf you use these data, please cite: Money-Kyrle, S., Dablander, M., Hanser, T., Werner, S., Deane, C.M., Morris, G.M., 2026. On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints. https://doi.org/10.48550/arXiv.2605.10722.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "bf747b7df0ba2c0b8da8e6ad02191612da24d0a1f460f6353fdca48ef9d47645",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74210-w",

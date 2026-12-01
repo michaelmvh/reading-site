@@ -1875,6 +1875,60 @@
       "curated_categories": []
     },
     {
+      "id": "8f4ff3cea2719a41cae828f1701400eaf7684a709c9afd742a607f2296da9fa0",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2611.36026",
+        "https://openalex.org/W7241641491"
+      ],
+      "title": "Simple Endpoint Reward Finetuning",
+      "link": "https://doi.org/10.48550/arxiv.2611.36026",
+      "pdf_url": "https://arxiv.org/pdf/2611.36026",
+      "publication_date": "2026-11-26",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "passaro romeo",
+          "name": "Romeo Passaro"
+        },
+        {
+          "key": "francesco ruscio",
+          "name": "Francesco M. Ruscio"
+        },
+        {
+          "key": "ishan nath",
+          "name": "Nath Ishan"
+        },
+        {
+          "key": "jeongjae lee",
+          "name": "Jeongjae Lee"
+        },
+        {
+          "key": "bronstein michael",
+          "name": "Michael M. Bronstein"
+        },
+        {
+          "key": "avishek bose joey",
+          "name": "Avishek Joey Bose"
+        },
+        {
+          "key": "tong",
+          "name": "A. Tong"
+        }
+      ],
+      "abstract_text": "Reward fine-tuning adapts pretrained diffusion and flow models to meet downstream objectives by optimizing a specified reward. Rewards are evaluated on generated samples, while fine-tuning must improve the dynamics at intermediate noisy states. Propagating reward gradients backward through sampling trajectories provides a training signal at these states, but incurs substantial computational cost. Existing first-order alternatives reduce this cost through approximations, often using few-step sample predictions and evaluating reward gradients off-policy. To address these limitations, we introduce SIMPLE ENDPOINT REWARD FINETUNING (SERF), a simple regression objective that turns endpoint reward gradients into training targets at noisy states. SERF generates a sample, computes its reward gradient, and independently re-noises the sample to obtain intermediate training states, where the model's velocity is regressed toward the reference velocity shifted by the endpoint reward gradient. We motivate this simple objective through stochastic optimal control, replacing costly gradient transport with a principled approximation to the true reward gradient direction. Each endpoint reward gradient can supervise multiple independently re-noised states, decoupling endpoint generation from optimization. When post-training Stable Diffusion 3.5 Medium on PickScore and HPSv2.1, SERF achieves favorable trade-offs among reward improvement, image quality, and output diversity compared with existing methods. SERF is shown to be highly efficient, substantially improving training efficiency relative to other first-order finetuning methods while remaining effective with as few as five sampling steps per training rollout.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8f55add8d87a7b60303e3865503ae39f5418746bbcb26a519041bda6c29c15b6",
       "identity_keys": [
         "arxiv:2610.26304",
