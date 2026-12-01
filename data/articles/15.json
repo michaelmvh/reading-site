@@ -4965,6 +4965,49 @@
       "curated_categories": []
     },
     {
+      "id": "15b4ba34656c20fc9193509a9ed801da655018bc97fd402b1543ae71e856b54d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.770113v1",
+        "https://doi.org/10.64898/2026.11.30.770113",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.770113.source.xml"
+      ],
+      "title": "AneurysmDB: a vessel-bed-resolved evidence base for arterial aneurysm genetics",
+      "link": "https://doi.org/10.64898/2026.11.30.770113",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770113v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ding",
+          "name": "Ding, S"
+        },
+        {
+          "key": "gao",
+          "name": "Gao, B"
+        },
+        {
+          "key": "xie",
+          "name": "Xie, J"
+        },
+        {
+          "key": "yuan",
+          "name": "Yuan, Z"
+        }
+      ],
+      "abstract_text": "Motivation: Aneurysm is often studied genetically as a single disease but comprises several distinct diseases. Abdominal aortic, thoracic aortic, and intracranial aneurysms differ in anatomy, clinical management, and the genes that reach genome-wide significance; Mendelian aortopathies are defined by causal genes rather than the affected vessel. A researcher seeking to quantify the genetic evidence for a gene across distinct vessel beds has no dedicated resource. General-purpose resources index variants or gene-disease scores without vessel-level annotation, and existing vessel-specific resources each cover only one vessel bed. Consequently, clinically meaningful cross-vessel comparisons are performed manually, if they are performed at all. Results: We constructed AneurysmDB by integrating data from 17 public sources into 68 tables containing 1,160,925 records. Every evidence row is assigned to one of 16 partitions: 12 annotated vessel segments or defined syndromes, and four bins for entries with undetermined vessel assignment. These four bins are retained as distinct categories instead of being merged into named vessel groups, because unassigned records are biologically distinct from vessel-annotated records and must not be aggregated together. Gene-level evidence, variants, genome-wide association results, colocalisation outputs, Mendelian randomisation tests, and links connecting datasets to their source publications are organised within a unified schema. This enables single-query access to data layers that are otherwise scattered across disparate files: 23,479 ClinVar variants, 636 published loci derived from 126 studies, 56,531 causal inference tests, 42 of which reach the strong-evidence class, and 34,089 links between deposited datasets and their corresponding publications. All data are accessible via a 14-tab web portal provided as a single offline-capable HTML file. Availability and implementation: AneurysmDB is freely available via Zenodo (https://doi.org/10.5281/zenodo.24524971). The portal can be run locally by opening index.html without internet access. Both source code and database contents are released under the CC BY 4.0 licence.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "15b4f5456c6b2140b9ad59b2a2926aaf9ab4bae3f79bc772b3f70bc355651ef3",
       "identity_keys": [
         "https://doi.org/10.1016/j.ejmech.2026.118568",
@@ -5844,6 +5887,56 @@
         "3. Function to Scaffold",
         "3.4 Diffusion-based"
       ]
+    },
+    {
+      "id": "15cd3f26c2bfd097093e9c07d213a01cd4ecff8af1949e31f9c5330773fd1cfc",
+      "identity_keys": [
+        "arxiv:2611.38058",
+        "https://doi.org/10.48550/arXiv.2611.38058"
+      ],
+      "title": "Spatiotemporal Graph Contrastive Learning with Dual-Graph Regularized Sparse Canonical Correlation Analysis for Longitudinal Imaging-Multi-Omics Integration in Early Mild Cognitive Impairment",
+      "link": "https://doi.org/10.48550/arXiv.2611.38058",
+      "pdf_url": "https://arxiv.org/pdf/2611.38058",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "deng jin",
+          "name": "Jin Deng"
+        },
+        {
+          "key": "tao xu",
+          "name": "Tao Xu"
+        },
+        {
+          "key": "luo yinning",
+          "name": "Yinning Luo"
+        },
+        {
+          "key": "mulian wang",
+          "name": "Mulian Wang"
+        },
+        {
+          "key": "li ying",
+          "name": "Ying Li"
+        },
+        {
+          "key": "nizhuan wang",
+          "name": "Nizhuan Wang"
+        }
+      ],
+      "abstract_text": "Early mild cognitive impairment (EMCI) is a critical neurobiological window for blocking the conversion from Alzheimer's disease (AD) to dementia. However, longitudinal brain imaging is affected by measurement noise and nonlinear atrophy, and existing association algorithms are limited by single-time-point slices, linear temporal assumptions, and lack of epigenetics and molecular intrinsic topology modeling. To address this, we propose a two-stage framework: deep spatiotemporal purification followed by topology-cooperative target hunting. The front end builds a spatiotemporal graph contrastive learning feature purification engine (ST-GCL) using graph convolution and dynamic temporal self-attention to purify multi-time-point longitudinal imaging sequences, unsupervised, into a robust individual-level spatiotemporal representation. The back end builds a dual-graph regularized multi-task SCCA (DG-MTSCCA) model that, with molecular topology priors, enables dual-omics cooperative target hunting between dynamic imaging trajectories and underlying SNPs and DNA methylation. Simulation tests and ADNI longitudinal cohort experiments show that this framework outperforms advanced longitudinal and multimodal models in association mapping accuracy, feature detection under high noise and small samples, and downstream EMCI early classification and diagnostic performance. Longitudinal association consistency analysis identifies established AD risk genes and vulnerable cortical networks and highlights a set of exploratory candidate biomarkers consistently associated with longitudinal brain structural trajectories. This study bridges the scale gap between brain spatiotemporal phenotypes and omics association analysis and provides a computational system for in-depth analysis of early AD conversion mechanisms. The source code for the STGSCCA framework is available at https://github.com/XT2024-OO/STGSCCA.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
     },
     {
       "id": "15cd82b151b947482a832868aee70ec917a3c690d387b24cd2903f1295b6084a",

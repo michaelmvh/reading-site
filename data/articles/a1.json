@@ -2016,6 +2016,60 @@
       "curated_categories": []
     },
     {
+      "id": "a1576dff2ea79e43964b3ae5e235439a76284ca56762b5270f02d48b15ed7238",
+      "identity_keys": [
+        "arxiv:2609.01673",
+        "https://doi.org/10.48550/arXiv.2609.01673"
+      ],
+      "title": "CliffRank: A Dual-Branch Framework for Activity-Cliff Ranking Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2609.01673",
+      "pdf_url": "https://arxiv.org/pdf/2609.01673",
+      "publication_date": "2026-09-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kewei li",
+          "name": "Kewei Li"
+        },
+        {
+          "key": "rongying zhang",
+          "name": "Rongying Zhang"
+        },
+        {
+          "key": "peiyu yang",
+          "name": "Peiyu Yang"
+        },
+        {
+          "key": "wang zhongjian",
+          "name": "Zhongjian Wang"
+        },
+        {
+          "key": "qiuchen zhao",
+          "name": "Qiuchen Zhao"
+        },
+        {
+          "key": "huang lan",
+          "name": "Lan Huang"
+        },
+        {
+          "key": "fengfeng zhou",
+          "name": "Fengfeng Zhou"
+        }
+      ],
+      "abstract_text": "Activity-cliff ranking remains difficult because local structural changes can cause large activity differences, while high-quality data that resolve the underlying mechanisms remain limited. To use available activity labels more effectively, we combine absolute-activity regression with ranking-consistency learning. CliffRank trains two parallel predictors with mean squared error, a thresholded listwise loss, and Pairwise Preference Consistency (PPC), which aligns relative ordering in the preference-probability space. On three antimicrobial peptide datasets, CliffRank with ESM2-t12 achieved the highest mean Spearman correlation of 0.5393 and mean Recall@50 of 21.4, although the leading method varied across individual datasets. On three small-molecule datasets, CliffRank with PNA, where PPC was activated after 120 epochs, achieved the highest mean Spearman correlation of 0.6890, while its mean Recall@50 of 30.4 matched that of ACANet-PNA. The PPC results also define its practical limits. Asymmetric initialization improved the MolCLR-GIN averages but did not improve every target. For PNA without pretrained weights, delayed PPC improved selected metrics, but no schedule was best for both mean Spearman correlation and mean Recall@50. Future work should evaluate more targets and antimicrobial peptide systems, develop adaptive PPC schedules, and incorporate protein or membrane context when available.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a158cd579a38016c057e3c2baa25843220ba48d9721b5d87ad1338bb99604c94",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66246-1",

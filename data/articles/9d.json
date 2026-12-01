@@ -999,6 +999,40 @@
       "curated_categories": []
     },
     {
+      "id": "9d2af72d864f69a4679857e6c0e9b18c3ac4bf53e423c438e84fa47b13e802a4",
+      "identity_keys": [
+        "arxiv:2611.38045",
+        "https://doi.org/10.48550/arXiv.2611.38045"
+      ],
+      "title": "Small-lesion evidence under budgeted whole-slide acquisition: a CAMELYON17 audit with held-out centres",
+      "link": "https://doi.org/10.48550/arXiv.2611.38045",
+      "pdf_url": "https://arxiv.org/pdf/2611.38045",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ahmed iftikhar",
+          "name": "Iftikhar Ahmed"
+        },
+        {
+          "key": "adiba namira rahman",
+          "name": "Adiba Rahman Namira"
+        }
+      ],
+      "abstract_text": "Cost-saving whole-slide analysis encodes only part of each slide at high magnification and is judged by slide-level accuracy. We measured what it loses on lymph node slides with isolated tumour cells (ITC). On 492 CAMELYON17 slides from five centres, in leave-one-centre-out folds over constructed cases, we audited a learned acquisition policy (SASHA, adapted to foundation-model features, three seeds) against scout and random comparators matched per slide in encoder passes, with attention over all tiles as reference. The endpoint was capture of 976 annotated lesions. At 0.375 of full cost, SASHA captured 0.495 (95% CI 0.336-0.677) of lesions on 29 ITC slides, against 0.884 for attention. Against its own full-slide classifier, SASHA's area under the ROC curve (AUROC) fell from 0.931 to 0.867 overall but from 0.753 to 0.563 for ITC versus negative slides (ITC AUROC), exceeding the pooled loss by 0.126 (post hoc; 95% CI 0.019-0.237); the direction held in every seed. Under one frozen classifier at the same cost, ITC AUROC fell by 0.08-0.17 for SASHA's tiles and both random comparators, while pooled AUROC fell by 0.02-0.06; a lesion-supervised scout policy's ITC loss was not established. A calibrated fallback rule on SASHA's score released 16/98 small-lesion slides as negative in development. A lesion-supervised scout gatekeeper met three frozen criteria once on 858 held-out same-family slides (1/130 small-lesion slides released; 0.836 of full cost; specificity change -0.014), saving mainly through early stops on macrometastases. Evaluations of cost-saving acquisition should report lesion capture by metastasis category at matched total cost.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9d2c7807dd4fb1febf3a747db1a7787a51ec2ca8fc55e2aa9fb40f723605470d",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72762-5",

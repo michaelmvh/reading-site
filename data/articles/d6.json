@@ -1015,13 +1015,15 @@
       "id": "d614ebd93122123400412011367eb578f0316c883b8b15db56bdf4441c43d80f",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.15.759369v1",
+        "biorxiv:10.64898/2026.10.15.759369v2",
         "https://doi.org/10.64898/2026.10.15.759369",
-        "https://www.biorxiv.org/content/early/2026/10/21/2026.10.15.759369.source.xml"
+        "https://www.biorxiv.org/content/early/2026/10/21/2026.10.15.759369.source.xml",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.10.15.759369.source.xml"
       ],
       "title": "BiNVaST: niche boundary-preserving and synthetic data-guided variational autoencoders for concordant inference across high-resolution spatial transcriptomic platforms",
       "link": "https://doi.org/10.64898/2026.10.15.759369",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759369v1.full.pdf",
-      "publication_date": "2026-10-21",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.15.759369v2.full.pdf",
+      "publication_date": "2026-11-30",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -1063,7 +1065,7 @@
           "name": "Li, Q"
         }
       ],
-      "abstract_text": "High-resolution spatial transcriptomics (ST) enables subcellular spatially resolved transcript profiling but remains difficult to annotate in complex tissues because of gene coverage and super sparseness in expression. These challenges are amplified in cancer research, where neoplastic cell states and rare immune cells in tumor microenvironment are often poorly captured by generic references and/or cell typing tools exclusively built on molecular profile. Here, we present BiNVaST, a niche boundary-preserving and dual-branch variational autoencoder fused with statistical simulator for reliable cell typing across multiple spatial platforms. It generates platform-adjusted in silico training data by integrating query spatial profile and user-defined pre-annotated single-cell reference through Singular Value Decomposition and Optimal Transport, combining molecular similarity and spatial proximity to predict segmented cell labels. BiNVaST was benchmarked against existing methods across Xenium, CosMx, Stereo-seq, Visium HD platforms using six specimens from four tissue types. This tool is sensitive in detecting divergent tumor cell states and improves the cross-platform concordance, distinguishing disease-specific neoplastic and non-neoplastic cellular subpopulations and supporting robust cellular or niche inferences in heterogeneous tissues.",
+      "abstract_text": "High-resolution spatial transcriptomics (ST) enables subcellular spatially resolved transcript profiling but remains difficult to annotate in complex tissues because of gene coverage and super sparseness in expression. These challenges are amplified in cancer research, where neoplastic cell states and rare tumor microenvironment populations are often poorly captured by generic references and/or cell typing tools exclusively built on molecular profile. Here, we present BiNVaST, a niche boundary-preserving and dual-branch variational autoencoder fused with statistical simulator for reliable cell typing across multiple spatial platforms. It generates platform-adjusted synthetic tissue by integrating query spatial profile and user-defined pre-annotated single-cell reference through Singular Value Decomposition and entropy-regularized Optimal Transport, combining molecular similarity and spatial proximity to predict segmented cell labels. BiNVaST was benchmarked against existing methods across Xenium, CosMx, Stereo-seq, Visium HD platforms using six specimens from four tissue types. This tool is sensitive in detecting divergent tumor cell states and improves the cross-platform concordance, distinguishing disease-specific neoplastic and non-neoplastic cellular subpopulations and supporting robust cellular or niche inferences in heterogeneous tissues.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
@@ -3983,6 +3985,60 @@
           "key": "biorxiv:bioinformatics",
           "label": "bioRxiv: Bioinformatics",
           "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "d69ff24c046a86937b3a02f8ea7e69ca09623c92904ee541731e0ab9f55f3eaa",
+      "identity_keys": [
+        "arxiv:2611.38367",
+        "https://doi.org/10.48550/arXiv.2611.38367"
+      ],
+      "title": "Mechanistic Modeling of mRNA Precipitation in Batch and Continuous Operation via Population Balance Models (PBMs)",
+      "link": "https://doi.org/10.48550/arXiv.2611.38367",
+      "pdf_url": "https://arxiv.org/pdf/2611.38367",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "al hasan mahayni",
+          "name": "Hasan Al-Mahayni"
+        },
+        {
+          "key": "bhawnani rajan",
+          "name": "Rajan R. Bhawnani"
+        },
+        {
+          "key": "kim younghyeon",
+          "name": "Younghyeon Kim"
+        },
+        {
+          "key": "ganko krystian",
+          "name": "Krystian Ganko"
+        },
+        {
+          "key": "carme del maria pons royo",
+          "name": "Maria del Carme Pons Royo"
+        },
+        {
+          "key": "allan myerson",
+          "name": "Allan S. Myerson"
+        },
+        {
+          "key": "braatz richard",
+          "name": "Richard D. Braatz"
+        }
+      ],
+      "abstract_text": "Messenger RNA (mRNA) therapeutics require scalable and cost-effective purification. Precipitation offers a promising alternative to chromatography, but its rational design requires understanding precipitate formation mechanisms. This article develops mechanistic population balance models (PBMs) for mRNA precipitation, calibrated using in-line concentration and chord length measurements for two constructs, COVID and Firefly Luciferase (FLuc). Conventional nucleation-and-growth models required unusually high supersaturation exponents to fit batch data and failed to predict the observed particle size response to reduced feed concentration. Instead, the data support aggregation-driven precipitate formation. A model combining primary nucleation, shear aggregation, and size-dependent breakage provides the best fit for both constructs according to the Akaike information criterion, with well-constrained posteriors for the estimated parameters. Size-dependent breakage improves model performance only together with shear aggregation, and their balance establishes a stable precipitate size. At half the feed concentration, the selected model reduces prediction error three-fold relative to Brownian aggregation and ten-fold relative to the best growth model. The five-fold larger COVID precipitates are associated with a 24-fold higher effective aggregation-to-breakage rate ratio. Without refitting, the batch-calibrated model predicts the outlet of a continuous tubular precipitator, with the outlet concentration within the tight prediction band and the mean chord length within 20% of the measured value. These findings establish aggregation and breakage as key mechanisms governing mRNA precipitate size and demonstrate the predictive potential of batch-calibrated PBMs for continuous precipitation.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

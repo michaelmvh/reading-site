@@ -2959,6 +2959,40 @@
       "curated_categories": []
     },
     {
+      "id": "2f7904f2aae7bb246aff7b01f974786b8b7ed51917c319bd928e6e48b4f699a8",
+      "identity_keys": [
+        "arxiv:2611.38426",
+        "https://doi.org/10.48550/arXiv.2611.38426"
+      ],
+      "title": "Reinforcement Learning for Antibiotic Stewardship in a Simulated Hospital Ward with Coupled Within-Host and Transmission Dynamics",
+      "link": "https://doi.org/10.48550/arXiv.2611.38426",
+      "pdf_url": "https://arxiv.org/pdf/2611.38426",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hsuan lee wei",
+          "name": "Hsuan-Wei Lee"
+        },
+        {
+          "key": "chun liu te",
+          "name": "Te-Chun Liu"
+        }
+      ],
+      "abstract_text": "Antimicrobial resistance is driven in part by how antibiotics are prescribed, which makes stewardship a central but difficult task. Each prescribing decision affects both the patient treated now and the resistance faced by the whole ward later. We study this trade-off with reinforcement learning. We build a virtual hospital ward that couples a dual-channel transmission model to a within-host competition between susceptible and resistant bacteria, where resistant bacteria carry a fitness cost. A prescriber agent, trained with Proximal Policy Optimization, chooses among antibiotics of different kill rate, cost, and residual activity against resistance, and optimizes a multi-objective reward that places treatment efficacy, resistance control, cost, and adverse effects on a common scale. The agent learns a severity-dependent, tiered strategy without a fixed severity-to-drug rule, although the reward's severity-dependent terms favor this pattern. In 50 evaluation episodes of a 200-slot, 30-day simulation, the PPO policy had a lower mean terminal ward-averaged resistant fraction than random prescribing (48.24% versus 62.63%) and a higher model-defined cure rate among ever-infected patients (48.18% versus 32.85%). The policy trained at the highest resistance penalty had a higher resistant fraction and a lower cure rate than the others. These results describe the specified simulation and have not been validated against hospital data.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2f80256e13367d5067c6f635802f453907e0debd5462d92324e5bbd31aee3163",
       "identity_keys": [
         "https://doi.org/10.3389/fbioe.2026.1858951",
@@ -4037,6 +4071,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "2fb5612fa18237e71aa3b86c0da88235c7cf0d8614dde448fec8997ad17a0923",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.29.770059v1",
+        "https://doi.org/10.64898/2026.11.29.770059",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.29.770059.source.xml"
+      ],
+      "title": "RhoBAST-ID enables proximity labeling using a genetically encoded light-up aptamer",
+      "link": "https://doi.org/10.64898/2026.11.29.770059",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770059v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "sathyan",
+          "name": "Sathyan, D"
+        },
+        {
+          "key": "koch",
+          "name": "Koch, N"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, X.-X"
+        },
+        {
+          "key": "stevens",
+          "name": "Stevens, J. A. C"
+        },
+        {
+          "key": "sunbul",
+          "name": "Sunbul, M"
+        }
+      ],
+      "abstract_text": "Fluorescence light-up aptamers (FLAPs) are genetically encoded RNA tags that enhance the fluorescence of bound dyes, revealing RNA localization and dynamics in living cells. Here, we repurposed RhoBAST, a tetramethylrhodamine (TMR)-binding FLAP, to develop RhoBAST-ID for RNA-centric proximity labeling. To this end, we conjugated TMR to the photosensitizer Thio12 to create a heterobivalent probe that exploits avidity by engaging both binding sites of dimeric RhoBAST (biRhoBAST). TMR-Thio12 binds biRhoBAST with an apparent KD of 980 pM. In the unbound probe, the two chromophores form an intramolecular hetero H-dimer that suppresses fluorescence and singlet oxygen generation. Binding to biRhoBAST disrupts the H-dimer, increasing the rate of singlet oxygen generation 58-fold under illumination and enabling biotinylation of nearby proteins. RhoBAST-ID thus requires no auxiliary RNA-binding proteins or labeling enzymes such as APEX2 or BioID. We next mapped the proximal proteome of NEAT1-1, the short isoform of the long non-coding RNA NEAT1, recovering established NEAT1-associated proteins and identifying additional candidates. Super-resolution microscopy confirmed that two candidates localized near NEAT1-1 foci. Overall, exchanging ligands on the same biRhoBAST tag provides two complementary approaches to studying RNA function: visualizing a transcript in living cells and mapping its protein environment by photoproximity labeling.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:synthetic_biology",
+          "label": "bioRxiv: Synthetic Biology",
+          "url": "https://www.biorxiv.org/collection/synthetic-biology"
         }
       ],
       "curated_categories": []

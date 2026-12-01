@@ -2480,6 +2480,49 @@
       "curated_categories": []
     },
     {
+      "id": "237671c98d579cb9520b941751841393bb344bb44c0a9642d6c77d807899c482",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.24.768982v1",
+        "https://doi.org/10.64898/2026.11.24.768982",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.24.768982.source.xml"
+      ],
+      "title": "RNA profile selection and reuse in pseudo-multiome construction influence downstream gene regulatory network inference",
+      "link": "https://doi.org/10.64898/2026.11.24.768982",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768982v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zheng",
+          "name": "Zheng, C"
+        },
+        {
+          "key": "zhai",
+          "name": "Zhai, T"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Z"
+        },
+        {
+          "key": "shen",
+          "name": "Shen, L"
+        }
+      ],
+      "abstract_text": "Computational integration of separately measured single-cell RNA sequencing (scRNA-seq) and chromatin accessibility (scATAC-seq) enables enhancer-linked gene regulatory network (GRN) inference, but the effects of RNA-ATAC partner selection and repeated RNA profile assignments on downstream networks remain incompletely characterized. In this study, we applied two previously published pairing constructions to a longitudinal pediatric acute myeloid leukemia cohort as inputs to SCENIC+ and found that they produced substantially divergent inferred networks: shared eRegulons exhibited median cell-type activity correlations of 0.72 to 0.81, whereas median target-gene Jaccard indices ranged from 0.07 to 0.10 across diagnosis and relapse samples. To separately quantify the effects of RNA partner selection and RNA reuse on the downstream network, we benchmarked pairing constructions against native-pairing SCENIC+ networks in peripheral blood and bone marrow datasets, with reuse multiplicities matched in the bone marrow comparison. In the bone marrow benchmark, inference-based pairing recovered more native RNA-ATAC partners than random pairing (982 versus 209 of 69,249 cells at reuse 2.008) but showed lower agreement across all seven network metrics. Across increasing reuse levels, the relative advantage of inference-based pairing reversed, accompanied by lower retention of within-cell-type AUCell variance than reuse-matched random pairing (94.9% versus 99.9% at reuse 2.008). A low-reuse random pairing approach was subsequently applied to the longitudinal leukemia cohort, substantially altering the inferred networks and yielding 55 candidate relapse-associated eRegulons, whose expression-score changes showed directional agreement in 59 paired adult AML patients. Our study demonstrates that cell-matching accuracy and cell-type activity correlation do not necessarily predict downstream GRN agreement, highlighting the importance of evaluating RNA reuse and input-construction sensitivity in multimodal regulatory inference.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "237674a80abaa8bf39f706715ed068240861a4bdd2eb25ed76ee9d4e4d430fa4",
       "identity_keys": [
         "arxiv:2610.30588",

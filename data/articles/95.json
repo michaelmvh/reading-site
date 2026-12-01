@@ -2057,6 +2057,58 @@
       "curated_categories": []
     },
     {
+      "id": "955f5ce480393c6ae2c6f6557fd461f6ec9b7184ef535e80b4fe83f533d2cb45",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.04.08.717138v2",
+        "https://doi.org/10.64898/2026.04.08.717138",
+        "https://www.biorxiv.org/content/early/2026/04/13/2026.04.08.717138.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.04.08.717138.source.xml"
+      ],
+      "title": "TB-AMR-Bench: A Systematic Benchmark of Machine Learning and Deep Learning Methods for Second-Line TB Drug Resistance Prediction",
+      "link": "https://doi.org/10.64898/2026.04.08.717138",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.04.08.717138v2.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "vp",
+          "name": "VP, B"
+        },
+        {
+          "key": "jaiswal",
+          "name": "Jaiswal, S"
+        },
+        {
+          "key": "meshram",
+          "name": "Meshram, A"
+        },
+        {
+          "key": "pvs",
+          "name": "PVS, D"
+        },
+        {
+          "key": "c s",
+          "name": "S C, S"
+        },
+        {
+          "key": "narayanan",
+          "name": "Narayanan, M"
+        }
+      ],
+      "abstract_text": "Drug-resistant tuberculosis (TB), characterized by prolonged treatment regimens and suboptimal treatment outcomes, remains a major obstacle to global TB elimination. Advances in sequencing technologies have enabled the development of machine-learning (ML), including deep-learning (DL) approaches, to predict drug resistance directly from genomic data. However, a significant gap remains in translating these advances into clinical practice. While current approaches reliably predict resistance to first-line drugs, their performance on second-line drugs remains lower and more variable compared with traditional drug-susceptibility testing. Comprehensive benchmarking using large, diverse datasets is therefore needed to better characterize these limitations and assess the practical utility of ML and DL methods for second-line drug resistance prediction. However, most existing benchmarking studies have focused on first-line drugs or relied on relatively small datasets. To address this gap, we conducted a systematic survey and standardized benchmarking of approaches for predicting TB drug resistance from large-scale whole-genome sequencing (WGS) data. Using systematic selection criteria, we identified 20 traditional ML and DL models from multiple published studies and evaluated drug-specific versions across 14 second-line drugs within a unified framework. The models were assessed using three distinct feature sets reflecting variability in input representations. We trained and evaluated the models on different subsets of a filtered WHO dataset comprising 49,266 high-quality isolates obtained from an original collection of 50,801 samples, and assessed generalizability using an external validation subset of 1,199 isolates selected from an independent cohort of 9,071 samples. In the internal evaluation on the held-out WHO test dataset, traditional ML models using binary features achieved higher predictive performance than DL models. For example, XGBoost achieved the highest area under the precision-recall curve (PRAUC) scores for 10 of the 14 drugs, but its performance varied substantially across drugs (0.46-0.93), likely due to class imbalance and spurious variant associations driven by cross-/co-resistance. The competitive performance of traditional ML models, even with reduced feature sets, highlights their suitability in low-resource settings. When evaluated on the external validation dataset, traditional ML and DL models exhibited comparable performance, with neither class consistently outperforming the other across all drugs, underscoring the challenges of cross-dataset generalization. Overall, the comprehensive and systematic evaluation of different methods in this benchmarking study not only identifies existing models with competitive performance, but also recommends specific challenges such as spurious associations from cross-/co-resistance, multi-country generalization, and competitiveness against well-established baselines that future studies should tackle. To facilitate reproducibility and extension to additional datasets and models, all source code has been made publicly available at https://github.com/BIRDSgroup/TB-AMR-Bench, providing a rigorous framework for future evaluations and comparisons.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9561a446e4c84561d33fa8d1d0c6fd00033049875fb424c10da4dd4569ed2728",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67337-9",

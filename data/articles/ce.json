@@ -3191,6 +3191,41 @@
       "curated_categories": []
     },
     {
+      "id": "ce6bb37415863e4dd1c932888f6221cb6f6746a7def70ff9b7b4abb3b3815569",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.770199v1",
+        "https://doi.org/10.64898/2026.11.30.770199",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.770199.source.xml"
+      ],
+      "title": "fastmixture2: Scalable genetic ancestry estimation for biobank-scale cohorts and beyond",
+      "link": "https://doi.org/10.64898/2026.11.30.770199",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770199v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "thunegard",
+          "name": "Thunegard, L"
+        },
+        {
+          "key": "meisner",
+          "name": "Meisner, J"
+        }
+      ],
+      "abstract_text": "Genetic ancestry estimation is widely used to characterize population structure, but growing sample sizes and genomic coverage make analyses computationally demanding. Here, we introduce fastmixture2, a scalable framework for unsupervised ancestry estimation on CPUs and GPUs. The method combines randomized singular value decomposition and alternating least squares initialization with subset refinement and accelerated optimization of the standard admixture likelihood. Memory-mapped genotype access, blockwise CPU processing, and GPU streaming enable out-of-core analysis of datasets larger than system RAM or device memory, extending inference to resource-constrained cloud environments. In 1000 Genomes Project and HAPNEST benchmarks, fastmixture2 achieved competitive log-likelihoods with much lower runtimes than other evaluated methods. With one million SNPs, it was the only tested method to analyze 1,008,000 individuals on both CPU and GPU within practical computational limits, with mean runtimes below five hours. Previous All of Us studies estimated ancestry proportions using reference-based methods. We jointly estimated ancestry proportions and ancestral allele frequencies across 465,702 participants from one million SNPs, without predefined reference populations, in less than two hours. Together, these advances provide an efficient and flexible framework for unsupervised genome-wide ancestry estimation in the biobanks of tomorrow.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ce6da0ffcfccd7c0bf04cc639556d77c5d98608bef4912dae552bf9da3fa1a91",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00656-z",

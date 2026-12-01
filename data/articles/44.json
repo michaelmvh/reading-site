@@ -3489,6 +3489,57 @@
       "curated_categories": []
     },
     {
+      "id": "449b20e90baef1d4e8d045487876d19a84f998e78d8a3f3548df4354dda14682",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.770167v1",
+        "https://doi.org/10.64898/2026.11.30.770167",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.770167.source.xml"
+      ],
+      "title": "SeqArc: fast and compact FASTQ archiving",
+      "link": "https://doi.org/10.64898/2026.11.30.770167",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770167v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, Y"
+        },
+        {
+          "key": "zhao",
+          "name": "Zhao, Z"
+        },
+        {
+          "key": "li",
+          "name": "Li, S"
+        },
+        {
+          "key": "li",
+          "name": "Li, X"
+        },
+        {
+          "key": "li",
+          "name": "Li, Y"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        }
+      ],
+      "abstract_text": "Background: Efficient FASTQ archiving requires high compression ratios and fast compression and decompression. Existing methods often achieve high compression ratios at substantial processing cost, creating a need for tools that combine storage efficiency with rapid processing. Uneven coverage of sequencing workloads in published evaluations further limits assessment of their practical performance. Objective: To develop SeqArc, a lossless FASTQ compressor combining high compression ratios with fast compression and decompression, and evaluate it on a benchmark reflecting the diversity and practical importance of sequencing workloads. Methods: SeqArc codes identifiers, sequences and quality scores separately within parallel record blocks, with optional reference-based sequence compression. Benchmark selection considered public-archive holdings, recent releases and sequencing applications. Results: The benchmark comprises 52 datasets across 8 sequencing technology groups and 91 gzip FASTQ files. SeqArc passed all 52 reference-free and 43 reference-based full-file validation tests. In the common 22-dataset larger short-read comparison, reference-based SeqArc reduced total compressed size by 5.8% relative to reference-based Genozip 13.0.8, with 2.11-fold compression and 1.38-fold decompression speedups and 45.8% less compression CPU time. Reference preparation and storage were excluded. Reference-free SeqArc also achieved the shortest total compression and decompression times on the common larger short-read and long-read cohorts. Conclusion: SeqArc supports efficient FASTQ archiving across short- and long-read workloads, offering fast reference-free processing and additional storage savings with external references. Its combined advantages in compression ratio and processing speed are most pronounced on larger short-read datasets with references. Keywords: FASTQ; lossless compression; benchmark dataset; sequencing archives; reference-based compression",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "449e8d1901755408e225041d3cb4bff7d86a5e925a3544b92bf83a75e146ba31",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74780-9",

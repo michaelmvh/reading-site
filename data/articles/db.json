@@ -3770,6 +3770,40 @@
       "curated_categories": []
     },
     {
+      "id": "db990db605bfcb21bf7e6799dc7fd43f2879539b57b8a318c1150f98fef06947",
+      "identity_keys": [
+        "arxiv:2611.37993",
+        "https://doi.org/10.48550/arXiv.2611.37993"
+      ],
+      "title": "Select-then-Knock: Multi-Split Feature Selection for Compact Biomarker Nomination",
+      "link": "https://doi.org/10.48550/arXiv.2611.37993",
+      "pdf_url": "https://arxiv.org/pdf/2611.37993",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "nir ronen",
+          "name": "Ronen Nir"
+        },
+        {
+          "key": "gal keinan",
+          "name": "Gal Keinan"
+        }
+      ],
+      "abstract_text": "Biomarkers can guide diagnosis and treatment decisions, but candidates identified from molecular data require independent experimental validation. Because validation can be costly, nomination methods should prioritize compact candidate sets with few false discoveries. Correlations among omics measurements complicate this task, making it difficult to limit false discoveries while maintaining recovery power. We present Select-then-Knock (STK), a multi-split method for biomarker nomination that combines elastic-net stability selection with approximate Model-X knockoff filtering. In each repetition, STK screens candidates on one sample subset and tests them on a disjoint subset. It then retains features selected in at least a prespecified fraction of repetitions. We analyze this frequency-based aggregation to characterize when it suppresses false selections and when it reinforces persistent errors. We derive deterministic bounds relating agreement across splits to the number of retained features, along with conditional bounds on expected false-selection counts under independent, identically distributed repetitions on a fixed dataset. Across benchmarks, STK generally selected smaller feature sets with lower mean false discovery proportion (FDP) than Stabl, which calibrates stability selection using artificial control features. Recovery power was comparable or lower. At 20,000 features, STK reduced peak memory by a factor of 7.1 and mean runtime by a factor of 1.6 relative to direct full-dimensional Model-X knockoff filtering. These results support STK as a computationally efficient approach to compact biomarker nomination, although its final support has no proven false discovery rate (FDR) guarantee, and benchmarks with synthetic outcomes do not establish biological validity.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "db9a4f0eefb4651d41b137abaa5758212e143337c57d25d3ecdee1346695aa52",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76228-6",

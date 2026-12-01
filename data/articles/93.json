@@ -4867,6 +4867,45 @@
       "curated_categories": []
     },
     {
+      "id": "93d7cd2b037423660c23345e6b46bed2f36a7889b15c3e280c336aeced8ee7fa",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.29.769998v1",
+        "https://doi.org/10.64898/2026.11.29.769998",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.29.769998.source.xml"
+      ],
+      "title": "vepyr: composable, query-optimised variant effect prediction for interactive analysis in the Python DataFrame ecosystem",
+      "link": "https://doi.org/10.64898/2026.11.29.769998",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769998v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wiewiorka",
+          "name": "Wiewiorka, M"
+        },
+        {
+          "key": "sitek",
+          "name": "Sitek, W"
+        },
+        {
+          "key": "gambin",
+          "name": "Gambin, T"
+        }
+      ],
+      "abstract_text": "Motivation: The Ensembl Variant Effect Predictor (VEP) is widely used to annotate genetic variants, and many pipelines depend on its exact output. Recent reimplementations of VEP in Rust, fastVEP and vep-rs, reduce annotation time from hours to minutes but do not reproduce all of its output. All three tools write annotated files, so filtering, combining with other data and summarising need separate tools and another pass over large files each time the question changes. Results: vepyr reproduced VEP 116.0 annotations for every HG002 and ClinVar record tested. With eight workers and the merged cache on macOS, vepyr annotated HG002 in 54.1 s, 99 times faster than VEP with eight processes and substantially faster than fastVEP and vep-rs. Like VEP, vepyr writes annotated Variant Call Format files, from the command line or in nf-core pipelines. It also makes annotation part of interactive analysis, on a composable architecture built on Apache Arrow, Parquet, Apache DataFusion and Polars. The annotation can instead be returned as a Polars LazyFrame, which is computed only for the columns and genomic regions a query uses, and the lookup of known variants reads only the cache pages that may contain the input positions. The results can be combined with other data, including files read from URLs, using Polars, SQL and polars-bio. The converted VEP cache is published on Hugging Face as indexed Parquet files. On a laptop, a trio analysis combining annotation with 12 remote files took 243.6 s in one Python session. Availability and implementation: vepyr is open source under the Apache 2.0 licence and is available from PyPI for Linux, macOS and Windows, from Bioconda and as an nf-core module. Documentation is at https://biodatageeks.org/vepyr/ and the source code at https://github.com/biodatageeks/vepyr; version 0.11.0 is archived at https://doi.org/10.5281/zenodo.24413980.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "93d8a624e2bdc97025cc20bed6c18a644303a69f1da9600ad964124c380f980e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74409-x",

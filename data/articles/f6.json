@@ -4442,6 +4442,40 @@
       "curated_categories": []
     },
     {
+      "id": "f6d351eb124de5f439ee90d5206398fe45cfc294c2a226254c30c66ff93a677b",
+      "identity_keys": [
+        "arxiv:2611.41579",
+        "https://doi.org/10.48550/arXiv.2611.41579"
+      ],
+      "title": "DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion",
+      "link": "https://doi.org/10.48550/arXiv.2611.41579",
+      "pdf_url": "https://arxiv.org/pdf/2611.41579v1",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hyoungseo son",
+          "name": "Hyoungseo Son"
+        },
+        {
+          "key": "seungmoon song",
+          "name": "Seungmoon Song"
+        }
+      ],
+      "abstract_text": "Neuromechanical simulation can advance research in human biomechanics and motor control, but detailed models remain computationally expensive. We present DiffNeuSim, a GPU-accelerated differentiable simulator of full-body musculoskeletal dynamics with 356 Hill-type muscles, elastic tendons, skeletal dynamics and ground contact. Across 4,096 parallel worlds, one RTX 4090 runs simulations at approximately 8,800 times real time in aggregate, or 3,800 times with gradients. We used a common gradient-based policy learning algorithm and neural network architecture across all muscle-driven tasks. Imitation policies learned diverse recorded motions from scratch within minutes, and generalist imitation achieved 93.5% success in 14.2 min, surpassing a model-free reinforcement learning benchmark with an estimated 1,300-fold training speedup while matching its tracking accuracy. Walking and running emerged within about 18-30 min without prescribed gait patterns or engineered control structures, enabling an LLM-assisted search of 42 reward settings within half a day. Predictive locomotion reproduced human-like walking kinematics, kinetics and muscle activations, a U-shaped walking cost-of-transport curve, and near-human optimal walking and energetic crossover speeds. Comparisons with rigid-tendon models highlighted the importance of modelling tendon elasticity for predicting walking gait, sprinting speed and jumping height. DiffNeuSim provides an open-source framework for investigating the biomechanical and neural mechanisms of human movement.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f6dfffdb08fe01082574c66fbef7f1797a7da5dec440ab3864491d25300dd3e6",
       "identity_keys": [
         "https://doi.org/10.64898/2026.05.07.723526",

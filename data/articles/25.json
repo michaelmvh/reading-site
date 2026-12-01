@@ -3039,6 +3039,45 @@
       "curated_categories": []
     },
     {
+      "id": "258de4c6bc2c7f9aac5398f3ccd8d554c651d7e6816c4485c21a0b38d75acf87",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.770108v1",
+        "https://doi.org/10.64898/2026.11.30.770108",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.770108.source.xml"
+      ],
+      "title": "ExprDecay: Source-Specific Rank-Calibrated Integration of Cross-Context Expression Profiles for Gene-Level Relative RNA Half-Life Ranking",
+      "link": "https://doi.org/10.64898/2026.11.30.770108",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770108v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bulut",
+          "name": "Bulut, T"
+        },
+        {
+          "key": "erol karadeniz",
+          "name": "Karadeniz Erol, I"
+        },
+        {
+          "key": "sefer",
+          "name": "Sefer, E"
+        }
+      ],
+      "abstract_text": "Background: Cross-context expression profiles may capture gene-level correlates of RNA stability, but heterogeneous sources and scales complicate integration. We developed ExprDecay to integrate public expression atlases and test whether they predict a separately derived, unitless consensus ranking of gene-level RNA half-life. Methods: ExprDecay fits separate Ridge candidates to ordered profiles from the Human Protein Atlas (HPA), Genotype-Tissue Expression (GTEx), and The Cancer Genome Atlas processed with Toil (TCGA/Toil), plus regularized LightGBM candidates to HPA and GTEx. Candidate outputs are calibrated to training-referenced percentiles and combined by a validation-guided convex blend under rotating cross-fitting. We assessed held-out benchmark performance, RNADecayCafe construct validation using frozen ExprDecay ensembles, source ablations, and post hoc context-removal controls. Results: ExprDecay achieved out-of-fold Spearman {rho} = 0.857. A post hoc descriptive component check gave a mean test-fold {rho} = 0.857 for the calibrated blend versus 0.845 for the validation-selected best individual candidate. Frozen ExprDecay RNADecayCafe scores correlated with within-cell-line half-life rankings (mean {rho} = 0.637), with agreement persisting after excluding mapped development homologs. Preserving named-context assignment improved held out agreement relative to the tested context-free controls; removing TCGA/Toil produced the largest conditional loss after ensemble reselection. Conclusions: ExprDecay rankings were associated with relative stability and showed higher held-out agreement than the tested marginal-summary controls. The method is associative, estimates neither absolute nor transcript-specific kinetics, and does not replace turnover assays. Our code is available at https://github.com/turgaybulut/ExprDecay.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "259367e47c5161b5fcb72cc33626d44fe38e221f0a29e5c75b48ab69b0c38fd3",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78782-5",

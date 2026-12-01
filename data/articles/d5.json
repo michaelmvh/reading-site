@@ -102,6 +102,78 @@
       "curated_categories": []
     },
     {
+      "id": "d504af1dff97d492474866529b4ff2f363aa5ee37a65040e9d73b25d4dfce5a2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.03.729984v2",
+        "https://doi.org/10.64898/2026.06.03.729984",
+        "https://www.biorxiv.org/content/early/2026/06/06/2026.06.03.729984.source.xml",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.06.03.729984.source.xml"
+      ],
+      "title": "Temporal Biodynamics: An AI Platform for Identification of Stage-Relevant Targets and Biomarkers",
+      "link": "https://doi.org/10.64898/2026.06.03.729984",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729984v2.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "natekar",
+          "name": "Natekar, P"
+        },
+        {
+          "key": "yao",
+          "name": "Yao, B"
+        },
+        {
+          "key": "mohammad taheri",
+          "name": "Mohammad-Taheri, S"
+        },
+        {
+          "key": "rusnak",
+          "name": "Rusnak, A"
+        },
+        {
+          "key": "freitas gort",
+          "name": "Gort-Freitas, N. A"
+        },
+        {
+          "key": "fillatre",
+          "name": "Fillatre, J"
+        },
+        {
+          "key": "raymond",
+          "name": "Raymond, J. J"
+        },
+        {
+          "key": "otto",
+          "name": "Otto, J. E"
+        },
+        {
+          "key": "saksena",
+          "name": "Saksena, S. D"
+        },
+        {
+          "key": "lipnick",
+          "name": "Lipnick, S"
+        },
+        {
+          "key": "sokolov",
+          "name": "Sokolov, A"
+        }
+      ],
+      "abstract_text": "Temporal modeling of disease progression is poised to revolutionize the process of target identification, leading to better characterization of and intervention at the critical early stages of chronic conditions. Accurate reconstruction of cell state trajectories requires longitudinal sampling to eliminate bias from patient-to-patient variability, but repeated tissue acquisition is not practical for most chronic conditions. In this work, we demonstrate that within-tissue spatial heterogeneity is a promising proxy for longitudinal data and that it can be accurately inferred from non-spatial single cell data. We introduce Temporal Biodynamics, an artificial intelligence-driven platform that assembles continuous trajectories of transcriptomic changes between health and disease using overlapping cell states from neighboring clinical stages. We demonstrate that the platform enriches for known disease-associated genes and proteins by more than 50% over the conventional case-control comparisons. When compared to other published pseudotime methods, our models were better at extracting disease-relevant signals in the presence of confounders and co-morbidities. The Temporal Biodynamics platform enables rich profiling of a disease continuum, providing temporal insights that are otherwise hidden by the traditional discrete staging of chronic diseases. This includes detecting cascades of molecular events, providing clues regarding causality, and increasing confidence in blood-based protein biomarkers using tissue-based context.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d505ab5f18e3a1ab3d2f5e36f92990b8c649ed6ec72fba316988664aa682ecee",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.28.762670v1",
@@ -5572,6 +5644,60 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "d5ab5c78ed57208da5cbe97441405c31760be73ddedc12a2234dbe3084f5fd5c",
+      "identity_keys": [
+        "arxiv:2611.38107",
+        "https://doi.org/10.48550/arXiv.2611.38107"
+      ],
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "link": "https://doi.org/10.48550/arXiv.2611.38107",
+      "pdf_url": "https://arxiv.org/pdf/2611.38107",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chen shangqian",
+          "name": "Shangqian Chen"
+        },
+        {
+          "key": "guojiang zhao",
+          "name": "Guojiang Zhao"
+        },
+        {
+          "key": "yu zeng",
+          "name": "Zeng Yu"
+        },
+        {
+          "key": "jiankun wang",
+          "name": "Jiankun Wang"
+        },
+        {
+          "key": "hongshuai wang",
+          "name": "Hongshuai Wang"
+        },
+        {
+          "key": "gao zhifeng",
+          "name": "Zhifeng Gao"
+        },
+        {
+          "key": "linfeng zhang",
+          "name": "Linfeng Zhang"
+        }
+      ],
+      "abstract_text": "Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors that cannot be retrained per campaign, out-of-distribution surrogate errors trigger reward hacking in reinforcement learning, and point-cloud generators suffer cross-scale gradient interference and charge artifacts. Here we introduce Loom, a composable framework weaving reusable property predictors, hot-swappable interatomic potentials, and 3D generators into a physics-grounded recursive self-improvement loop without modifying external predictor weights. First, a unified asset protocol and declarative critic bus mount differentiable 3D networks, QSAR ensembles, chemistry rules, and force fields behind applicability-domain and mechanical strain gates. Second, a heteroscedastic Gaussian-process atlas separates generator dispersion from epistemic uncertainty, confining inner reinforcement learning to trusted regimes while routing blindspot scaffolds to quantum calibration via zero-retrain Bayesian residual wrappers. Third, scale-decoupled topological policy optimization and zero-displacement valence grounding ensure low-strain, closed-shell 3D structures across octree autoregressive and flow-matching backbones. Across scaffold-disjoint OE62 benchmarks, Loom restores unit calibration slope, eliminates spurious zwitterions, cuts cross-foundation hacking gaps by $4.6\\times$ under synthesis constraints, and delivers $4.4\\times$ to $9.65\\times$ blind hit growth over offline and live PBE0/def2-TZVP self-improvement rounds, while sparse octree weaving surpasses $21.6\\times$ costlier flow matching in unbiased PBE0 hit yield.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
         }
       ],
       "curated_categories": []

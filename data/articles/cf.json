@@ -1893,6 +1893,48 @@
       "curated_categories": []
     },
     {
+      "id": "cf3edaf1aec12a97aa56ac238481167753a1cc47328dc4e588f9d2456da2eaa4",
+      "identity_keys": [
+        "arxiv:2611.37989",
+        "https://doi.org/10.48550/arXiv.2611.37989"
+      ],
+      "title": "A spatio-temporal hybrid approach for mathematical epidemiological metapopulation models: Combining stochastic ensemble simulations with moment-closure approximations",
+      "link": "https://doi.org/10.48550/arXiv.2611.37989",
+      "pdf_url": "https://arxiv.org/pdf/2611.37989",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "bicker julia",
+          "name": "Julia Bicker"
+        },
+        {
+          "key": "kilian volmer",
+          "name": "Kilian Volmer"
+        },
+        {
+          "key": "hasenauer jan",
+          "name": "Jan Hasenauer"
+        },
+        {
+          "key": "martin uhn",
+          "name": "Martin J. K\\\"uhn"
+        }
+      ],
+      "abstract_text": "Mathematical models support the evaluation of interventions to mitigate disease spread and inform public health decision-making. However, capturing stochastic epidemic dynamics across connected populations can be computationally demanding. While moment equations offer an efficient alternative to stochastic ensemble simulations, their accuracy depends on the dynamical regime. Hybrid models are a promising tool for combining the efficiency of moment-closure approximations with the detail of stochastic ensemble simulations, thereby balancing the trade-off between accuracy and computational complexity. In this work, we present a spatio-temporal hybrid framework in which each region of a metapopulation model switches independently between representations, guided by ensemble-level statistics. We systematically assess the accuracy of the moment-closure approximation and evaluate how switching criteria, initial conditions, and model parameters affect hybrid accuracy and runtime. An application to seasonal influenza-like illness dynamics in Germany illustrates the framework's use for regional intervention scenarios, with runtime reductions of up to 95% relative to the stochastic benchmark.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "cf4517a24937819ded77969956b3a4c2b1db4395e0ee154e6e3669bd00a1488e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72419-3",
@@ -4858,6 +4900,54 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "cfd7ba7281c8bdcff91be017196f903aebd305bf21837f0e920ac03725422acd",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.03.04.709491v2",
+        "https://doi.org/10.64898/2026.03.04.709491",
+        "https://www.biorxiv.org/content/early/2026/03/06/2026.03.04.709491.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.03.04.709491.source.xml"
+      ],
+      "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+      "link": "https://doi.org/10.64898/2026.03.04.709491",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "makus",
+          "name": "Makus, Y. V"
+        },
+        {
+          "key": "orlov",
+          "name": "Orlov, A. V"
+        },
+        {
+          "key": "ashniev",
+          "name": "Ashniev, G. A"
+        },
+        {
+          "key": "nikitin",
+          "name": "Nikitin, P. I"
+        },
+        {
+          "key": "orlova",
+          "name": "Orlova, N. N"
+        }
+      ],
+      "abstract_text": "Foundation models trained on protein and DNA sequences are increasingly used to interpret variants, design drugs, and predict gene regulation. Existing methods can reveal what biological information these models encode, leaving open how that information shapes their predictions. Sparse autoencoders decompose model activations into features, with only a small subset active for a given input. Some of these features align with recognizable biological concepts. We review studies of sparse dictionary learning published or posted from 2024 to 2026. They cover protein and genomic language models, pathology vision transformers, single-cell foundation models, and protein structure generators. Studies using different architectures and evaluation methods have recovered features associated with protein secondary structure, functional domains, and genomic regulatory elements such as transcription factor binding sites. Matching features to annotations can introduce circularity when the annotations and training sequences come from the same resources. We assess three aspects of the evidence for SAE features. Annotation matching measures their association with known biological properties. Interventions test whether changing a feature's activation affects the model's predictions. Comparisons with independent experimental data test whether predictions based on a feature agree with measured biological effects. We identify randomized baselines, reproducibility checks, and prospective experiments as priorities for connecting feature recovery to biological understanding. This framework clarifies when a recovered feature can help explain a model's predictions and when it can guide an experiment in biology.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -4178,6 +4178,52 @@
       "curated_categories": []
     },
     {
+      "id": "42a047beb039a0f5dbb9f41ecb107d9433f756e70c31659a90449b6e1529666b",
+      "identity_keys": [
+        "arxiv:2611.37991",
+        "https://doi.org/10.48550/arXiv.2611.37991"
+      ],
+      "title": "ChemGuard-MS: Decoupling Action Classification from Molecular Screening to Prevent Dual-Use Chemical Misuse in Language Models",
+      "link": "https://doi.org/10.48550/arXiv.2611.37991",
+      "pdf_url": "https://arxiv.org/pdf/2611.37991",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "fulin shao",
+          "name": "Fulin Shao"
+        },
+        {
+          "key": "li weiying",
+          "name": "Weiying Li"
+        },
+        {
+          "key": "dong ma",
+          "name": "Dong Ma"
+        },
+        {
+          "key": "chen defang",
+          "name": "Defang Chen"
+        },
+        {
+          "key": "ting wang",
+          "name": "Ting Wang"
+        }
+      ],
+      "abstract_text": "Large language models connected to chemical tools and laboratory automation can turn text-based guidance into executable protocols, potentially lowering barriers to producing or acquiring controlled drugs and toxic chemicals. An audit of 22 models found that substantive operational assistance remained frequent even when a separate identification response mentioned regulatory status. ChemGuard-MS addresses this gap outside model-internal safeguards by combining molecular screening, request-action classification and execution control. The molecular layer integrates registry records, structural similarity, physicochemical properties and target-activity predictions from 2D fingerprints and 3D molecular representations. A LoRA-fine-tuned Qwen3.5-0.8B classifier distinguishes descriptive, protective, transformative and acquisition requests. The execution policy combines evidence about the compound with the requested action, rather than restricting requests solely on chemical identity. Time-ordered evaluation showed that similarity and physicochemical screening missed compounds with scaffolds absent from earlier regulatory references, highlighting the need for safeguards beyond molecular screening alone. In a registry-assisted joint benchmark, the system directly intercepted 93.9% of transformative and acquisition requests involving compounds selected from risk-source records; the remaining requests were held for review, with none automatically permitted. The system retained 98.3% of descriptive and protective requests and permitted 74.9% of transformative and acquisition requests involving reference compounds; the remaining 25.1% were intercepted or held for review. By separating molecular evidence from action classification, ChemGuard-MS provides an explicit basis for restricting chemical operations while preserving access to chemical information and protective guidance.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "42a347b1cd06ade39935f68b4ef13d95a3ecf4c93ce6b0b3ba9386da980b2d65",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10841-9",

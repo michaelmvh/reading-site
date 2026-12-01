@@ -2956,6 +2956,69 @@
       ]
     },
     {
+      "id": "32876946768094c2bd9cb189f82f7b4115c616a36a77273e49f5058906c8b61e",
+      "identity_keys": [
+        "arxiv:2611.38250",
+        "https://doi.org/10.1016/j.antiviral.2026.106575",
+        "https://doi.org/10.48550/arXiv.2611.38250"
+      ],
+      "title": "Broad-spectrum antiviral database (BSA-DB): a curated collection of broad-spectrum antiviral agents assembled by large language model mining and expert curation",
+      "link": "https://doi.org/10.48550/arXiv.2611.38250",
+      "pdf_url": "https://arxiv.org/pdf/2611.38250",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hovhannes matevosyan",
+          "name": "Hovhannes Matevosyan"
+        },
+        {
+          "key": "narek petrosyan",
+          "name": "Narek Petrosyan"
+        },
+        {
+          "key": "kharatyan levon",
+          "name": "Levon Kharatyan"
+        },
+        {
+          "key": "iren okminyan",
+          "name": "Iren Okminyan"
+        },
+        {
+          "key": "arman kharatyan",
+          "name": "Arman Kharatyan"
+        },
+        {
+          "key": "astghik hakobyan",
+          "name": "Astghik Hakobyan"
+        },
+        {
+          "key": "harutyunyan vardan",
+          "name": "Vardan Harutyunyan"
+        },
+        {
+          "key": "matevosyan mher",
+          "name": "Mher Matevosyan"
+        },
+        {
+          "key": "hovakim zakaryan",
+          "name": "Hovakim Zakaryan"
+        }
+      ],
+      "abstract_text": "Viruses included in the World Health Organization R&D Blueprint priority list pose a continuing epidemic and pandemic threat, highlighting the need for rapidly deployable antiviral discovery resources. Broad-spectrum antivirals (BSAs), which are active against multiple viruses, represent promising starting points for pandemic preparedness, yet relevant bioactivity data remain fragmented across public databases. Here we present BSA-DB, a freely accessible resource comprising 13,194 compounds with reported activity $\\leq$ 10000 nM against at least two of 22 Blueprint viruses spanning 10 virus families (initially 23 viruses were selected, but Hantaan virus yielded no compounds meeting this criterion). BSA-DB was obtained from ChEMBL, PubChem and BindingDB, followed by systematic data curation and standardization of viral annotations. Cheminformatic analysis shows that the collection is chemically diverse rather than dominated by a few known antiviral chemotypes, and identifies recurrent scaffolds, structural clusters with broad virus coverage, and promising starting points for antiviral drug discovery. BSA-DB is available at https://bsadb.denovosciences.ai/ through an interactive web platform with search, filtering, visualization and bulk-download functionality, and will be continuously expanded with newly available and community-contributed data.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3287d6b21924c6a9d7107b70e5de32fa67bea2b314b7c8391922fac537e0cf0d",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02920-8",
@@ -6221,6 +6284,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "32f225d8704f37beeca38f4711151eb0a29f3a5cb8e71ba17b2feb0c57cd055d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.770276v1",
+        "https://doi.org/10.64898/2026.11.30.770276",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.770276.source.xml"
+      ],
+      "title": "Read-level sequence representations retain sample information in sparse metagenomes",
+      "link": "https://doi.org/10.64898/2026.11.30.770276",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770276v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dai",
+          "name": "Dai, Q"
+        },
+        {
+          "key": "granek",
+          "name": "Granek, J. A"
+        },
+        {
+          "key": "gunsch",
+          "name": "Gunsch, C"
+        },
+        {
+          "key": "shi",
+          "name": "Shi, P"
+        },
+        {
+          "key": "ma",
+          "name": "Ma, L"
+        }
+      ],
+      "abstract_text": "Metagenomic analysis typically treats reference-based profiling as a necessary first step, although profiles become unreliable when reads are scarce and exclude reads without a reference match. We show that read-level features contain predictive information that profiling methods do not capture, particularly when data are sparse. Using Oxford Nanopore Technologies (ONT) metagenomes from five environments, we compared taxonomic profiles with read-level features for predicting environmental origin. Read-level features, Evo2 DNA language model embeddings and tetranucleotide frequencies (TNF), were aggregated to the sample level using several strategies. Evaluated on BioProjects held out from training, read-level models matched taxonomic models with 2,000 4-kb fragments per sample. At lower depths, read-level models outperformed taxonomic models both with or without model retraning on fewer fragments. In the latter setting, with five fragments per sample, Evo2 with attention-based aggregation retained a macro-F1 of 0.68 to 0.74, whereas taxonomic models fell to 0.07 to 0.49. Simple averaging of read features matched attention performance at low depth but plateaued as depth increased, suggesting that aggregation is more important at higher depths. Read-level features also distinguished environments among fragments assigned to the same taxon. Splitting fragments into shorter segments reduced Evo2 but not TNF performance, indicating that the language model uses contiguous sequence context. The low-depth advantage held when ONT-trained models were applied to PacBio metagenomes without retraining. These findings support direct read representation for low-depth and reference-limited metagenomic applications.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

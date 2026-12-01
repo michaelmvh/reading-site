@@ -498,6 +498,41 @@
       "curated_categories": []
     },
     {
+      "id": "e81d7581130b43d5c3b490f5da869ede390324a90e32019f4c7e607af86f7ccf",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.29.769963v1",
+        "https://doi.org/10.64898/2026.11.29.769963",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.29.769963.source.xml"
+      ],
+      "title": "Memory-guided soft clustering for efficient single-cell integrationwith HarmonyEMA",
+      "link": "https://doi.org/10.64898/2026.11.29.769963",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769963v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "liu",
+          "name": "liu, f"
+        },
+        {
+          "key": "cui",
+          "name": "Cui, X"
+        }
+      ],
+      "abstract_text": "Integrating increasingly large single-cell atlases requires efficient optimization while retaining biologically useful structure. We introduce HarmonyEMA, an R/C++ implementation that adapts exponential moving average (EMA) mini-batch updates to Harmony's batch-aware soft clustering. The method combines e-means initialization, weighted soft statistics, guarded memory across correction rounds and a final responsibility refresh before mixture-of-experts regression. We analyzed 102 fits spanning large-scale benchmarks, a 24-setting component analysis and a multi-tissue validation. Compared with official Harmony v2.0.5 under matched outer stopping rules and iteration caps, HarmonyEMA reduced mean integration time in all six benchmark settings, with reductions of 17.9-73.6%. For one million OneK1K cells, mean time decreased from 1,809.8 to 477.9 seconds; for one million Human Lung Cell Atlas cells, it decreased from 2,070.2 to 1,415.3 seconds. Cell-weighted neighborhood purity increased in all six settings. Global clustering agreement showed a dataset-dependent tradeoff: OneK1K adjusted Rand index changed from 0.501 to 0.472, while type silhouette and local purity were similar. In 1,136,218 Tabula Sapiens 2.0 cells, HarmonyEMA satisfied the native stopping rule for all three seeds, compared with two for official Harmony v2.0.5. These results support memory-guided soft clustering as a practical optimization strategy for atlas-scale integration within the Harmony framework.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "e82197578eb03bf7e6723f2f4d4229ab62b0788ae8b0eb00ee54b643286c4c33",
       "identity_keys": [
         "https://doi.org/10.1146/annurev-anchem-071724-035726",
@@ -3513,6 +3548,60 @@
         "4.5 GNN-based",
         "4.Scaffold to Sequence"
       ]
+    },
+    {
+      "id": "e8b6edfe8ede9f50209ac800b20de0f89e305b0cd52156babb3e9040f40a0f6d",
+      "identity_keys": [
+        "arxiv:2602.06020",
+        "https://doi.org/10.48550/arXiv.2602.06020"
+      ],
+      "title": "Two Stages of Folding: Convergent Mechanisms in AI Protein Folding Trunks",
+      "link": "https://doi.org/10.48550/arXiv.2602.06020",
+      "pdf_url": "https://arxiv.org/pdf/2602.06020",
+      "publication_date": "2026-02-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kevin lu",
+          "name": "Kevin Lu"
+        },
+        {
+          "key": "brinkmann jannik",
+          "name": "Jannik Brinkmann"
+        },
+        {
+          "key": "huber stefan",
+          "name": "Stefan Huber"
+        },
+        {
+          "key": "aaron mueller",
+          "name": "Aaron Mueller"
+        },
+        {
+          "key": "belinkov yonatan",
+          "name": "Yonatan Belinkov"
+        },
+        {
+          "key": "bau david",
+          "name": "David Bau"
+        },
+        {
+          "key": "chris wendler",
+          "name": "Chris Wendler"
+        }
+      ],
+      "abstract_text": "How do protein structure prediction models fold proteins? We investigate this question through causal interventions on the folding trunks of ESMFold, OpenFold, and Boltz-1. Across all three models, we find a shared two-stage computational structure. In the first stage, early blocks initialize pairwise biochemical signals: features like charge propagate from sequence into pairwise representations through architecture-specific pathways. In the second stage, late blocks develop pairwise spatial features: distance and contact information accumulate in the pairwise representation. We verify these mechanisms causally by showing that steering charge and distance features induces predictable structural changes. Furthermore, these representations are functionally interchangeable: pairwise states can be linearly aligned and substituted across models. Together, these results suggest that folding trunks with different architectures, inputs, and training procedures converge on a shared representational organization for mapping sequence chemistry into spatial geometry.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
     },
     {
       "id": "e8ba3962d68c5bc626beb31b20bb72b372c94660eb0cf4a814cfd0912d1c1123",

@@ -345,6 +345,53 @@
       "curated_categories": []
     },
     {
+      "id": "9016a6438839bf3681f4e5a4793d1c85b94398639477335bb662de1faf3e1440",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.24.769054v1",
+        "https://doi.org/10.64898/2026.11.24.769054",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.24.769054.source.xml"
+      ],
+      "title": "Does the BioEmu2 Preview Improve on BioEmu-1 for Protein Conformational Ensembles?",
+      "link": "https://doi.org/10.64898/2026.11.24.769054",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769054v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wezen",
+          "name": "Wezen, X. C"
+        },
+        {
+          "key": "zhu",
+          "name": "Zhu, Y"
+        },
+        {
+          "key": "han",
+          "name": "Han, L. S"
+        },
+        {
+          "key": "teo",
+          "name": "Teo, A. J"
+        },
+        {
+          "key": "rahman",
+          "name": "Rahman, T"
+        }
+      ],
+      "abstract_text": "Generative deep-learning models such as BioEmu aim to sample the conformational ensembles of proteins, but it is not known whether BioEmu2 shows improvement over its predecessor BioEmu-1 in reaching experimentally solved states and reproducing measured populations. To test this, we compared BioEmu-1 with the preview release of BioEmu2 on 22 protein systems with 49 experimentally solved states. This is done together with ColabFold and all-atom molecular dynamics as reference methods. To this end, we found that BioEmu2 samples almost never fail a backbone geometry filter (median 0.010% per system, against 5.60% for BioEmu-1). However, BioEmu2 reached every state within 3.0 [A] in 10 of the 22 systems, against 15 for BioEmu - 1 (exact McNemar test, p = 0.0625). The difference lay mainly in states that need a ligand, nucleic acid, partner protein or phosphorylation that the sampled sequence lacks. When the missing phosphorylation was supplied, BioEmu2 reached the active states of ERK2 and p38. Additionally, adding DNA raised the percentage of filter-passing DNA polymerase {beta} samples in the DNA-bound arrangement from 2.1% to 60.0%. The two models favoured different states in most systems but neither model reproduced the populations measured in solution. Only one of six comparisons fell within the experimental tolerance, and BioEmu2 tended to place almost all its samples in a single state. Taken together, these results suggest that BioEmu2 produces cleaner samples but does not reach more states, and that the sampling frequencies of either model should not be read as populations.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9018b27a674b838fcf883862420aee90616730aeb7bce3f1bf97f6bb35a2c1ea",
       "identity_keys": [
         "https://doi.org/10.64898/2026.02.09.704813",
@@ -1619,6 +1666,50 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "904d71288518a24a68d5f0b7212b0e6fa80131526959c7671c3931993367b985",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.08.23.746524v2",
+        "https://doi.org/10.64898/2026.08.23.746524",
+        "https://www.biorxiv.org/content/early/2026/08/26/2026.08.23.746524.source.xml",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.08.23.746524.source.xml"
+      ],
+      "title": "ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening",
+      "link": "https://doi.org/10.64898/2026.08.23.746524",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.23.746524v2.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "oka",
+          "name": "Oka, G. U"
+        },
+        {
+          "key": "adan",
+          "name": "Adan, W. C"
+        },
+        {
+          "key": "calomeno",
+          "name": "Calomeno, C. Q"
+        },
+        {
+          "key": "de souza",
+          "name": "de Souza, R. F"
+        }
+      ],
+      "abstract_text": "Motivation. AlphaFold-based structure prediction has transformed structural biology by enabling accurate protein modelling and providing a powerful framework for inferring protein-protein interactions (PPIs). However, discovering candidate PPIs directly from genome sequences remains a fragmented and largely trial-and-error process, typically requiring separate tools for open reading frame (ORF) prediction, functional annotation, candidate selection, iterative testing of potential partners, manual preparation of individual structural-prediction jobs, and downstream interpretation of confidence metrics. Results. We present Protein-Protein Interaction Genomic Finder (ppigFinder), a standalone, cross-platform desktop application that integrates these steps into a project-oriented graphical workflow for genome-based PPI discovery from nucleotide sequence data. ppigFinder combines ORF prediction, functional annotation, genomic-neighbourhood inspection, AlphaFold 3 job generation, remote job submission, and structural-confidence analysis within a single environment. As a proof of concept, we performed a VirD4-centered AlphaFold 3 interactome screen in Xanthomonas citri pv. citri strain 306, modelling VirD4 (ORF2601) against all 4,303 predicted chromosomal ORFs. Ranking by the minimum interchain predicted aligned error (PAE_min) placed all 14 XVIPCD-containing effector candidates within the top 1% of predictions, with the six top-ranked models corresponding to XVIP candidates. The screen also recovered an XVIPCD-containing protein absent from the reference genome annotation and identified high-confidence candidates predicted to bind VirD4 at a surface opposite to the XVIPCD-binding site.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

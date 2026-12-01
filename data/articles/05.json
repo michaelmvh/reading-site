@@ -3929,6 +3929,52 @@
       "curated_categories": []
     },
     {
+      "id": "057b1d3ffaab1d1d7c84486b93141969fe365e7107f45442f35d90c637670214",
+      "identity_keys": [
+        "arxiv:2611.37992",
+        "https://doi.org/10.48550/arXiv.2611.37992"
+      ],
+      "title": "Learning Interaction Kernels for Nonlocal Bacterial Growth Models",
+      "link": "https://doi.org/10.48550/arXiv.2611.37992",
+      "pdf_url": "https://arxiv.org/pdf/2611.37992",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "jacob murri",
+          "name": "Jacob W. Murri"
+        },
+        {
+          "key": "cameron dudiak",
+          "name": "Cameron Dudiak"
+        },
+        {
+          "key": "james wilking",
+          "name": "James N. Wilking"
+        },
+        {
+          "key": "mccalla scott",
+          "name": "Scott G. McCalla"
+        },
+        {
+          "key": "hayden schaeffer",
+          "name": "Hayden Schaeffer"
+        }
+      ],
+      "abstract_text": "A previously developed system of geometric nonlocal differential equations models the growth of Paenibacillus dendritiformis bacterial colonies by tracking their boundaries using a Lagrangian approach. This model contains self-interaction and cross-interaction kernels which are difficult to derive from first principles. We consider the problem of using data to learn these interaction kernels. Image processing and segmentation techniques are employed to extract contours from videos of growing bacterial colonies, and interaction kernels are modeled using simple parametrized functions. Model parameters are trained using a constrained optimization approach with the Nelder-Mead simplex method and L-BFGS-B to minimize the error between simulated and target contours. The fitted interaction kernels accurately predict the evolution of P. dendritiformis colonies and reproduce the \"stationary fronts\" phenomenon whereby two nearby colonies inhibit each other's growth. We compare models using shared interaction kernels and colony growth rates with those using distinct self- and cross-interaction kernels and varying per-colony growth rates. We also introduce a nonlocal transport mechanism directed along the intercolony center-of-mass axis.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "057b986c6b3147abf99e03e91b1062ed5caff380236c14f2361030d2a8e670ba",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10205-3",
