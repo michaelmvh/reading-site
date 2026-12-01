@@ -4887,6 +4887,49 @@
       "curated_categories": []
     },
     {
+      "id": "21b66d4035f61fa38dd2afa081c8d6e9b86282edc0f151f4ae2c6a705c46d574",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.28.769882v1",
+        "https://doi.org/10.64898/2026.11.28.769882",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.28.769882.source.xml"
+      ],
+      "title": "UniPhase: phasing long-read assemblies with population haplotypes",
+      "link": "https://doi.org/10.64898/2026.11.28.769882",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769882v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wang",
+          "name": "Wang, Y"
+        },
+        {
+          "key": "du",
+          "name": "Du, Z"
+        },
+        {
+          "key": "zhi",
+          "name": "Zhi, D"
+        },
+        {
+          "key": "cheng",
+          "name": "Cheng, H"
+        }
+      ],
+      "abstract_text": "De novo assembly of human genomes from long reads has become routine. Overlapping reads reveal which nearby alleles lie on the same chromosome copy, but they often leave variants farther apart unconnected. Here we present UniPhase, which uses population haplotypes to phase diploid assemblies without Hi-C or parental sequencing. UniPhase uses unitigs, sequences assembled from overlapping reads, to link variants. A dynamic program infers local haplotypes by scoring their agreement with the unitigs and their similarity to haplotypes in a reference panel. SHAPEIT4 then uses the reference panel to orient the resulting phase blocks, and the phased variants guide read assignment for haplotype-resolved assembly. On the 22 autosomes of HG002, molecular phasing with UniPhase took 0.0093 CPU-hours from a prepared HiFi unitig matrix, compared with 1.60 CPU-hours for phasing from aligned reads. Across four PacBio HiFi and Oxford Nanopore datasets from HG002 and HG005, adding population scaffolding to unitig-only phasing increased assembly phased-block N50 by a factor of 2.6 to 4.3. UniPhase is available at https://github.com/wangyf1125/UniPhase.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "21be5cdd62159d2b20f782c2b9aa17980044b502ca7181cf81b1b41a244a31e6",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66582-2",

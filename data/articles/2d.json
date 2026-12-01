@@ -6800,6 +6800,41 @@
       "curated_categories": []
     },
     {
+      "id": "2de11b5a9d929d70026fc6ee8348eda5eac3605071e15b4368d332dd7fc044a2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.28.769723v1",
+        "https://doi.org/10.64898/2026.11.28.769723",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.28.769723.source.xml"
+      ],
+      "title": "scMultiSDE: Learning stochastic developmental dynamics from unpaired multimodal single-cell data",
+      "link": "https://doi.org/10.64898/2026.11.28.769723",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769723v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xing",
+          "name": "Xing, H"
+        },
+        {
+          "key": "yau",
+          "name": "Yau, C"
+        }
+      ],
+      "abstract_text": "Measuring multiple molecular modalities in single cells across developmental time can reveal how cellular programmes unfold, but such data are usually unpaired across modalities and time points, and irregularly sampled. Existing integration methods treat developmental data as a single static collection, while methods that model dynamics either take a single modality as input or rely on deterministic dynamics and cell-level matching whose cost grows at least quadratically with the number of cells. Here we propose scMultiSDE, a probabilistic model that learns a shared latent space and the developmental dynamics on it from unpaired multimodal single-cell data. A multimodal variational autoencoder maps each modality into the shared space, aligning modalities by matching their latent distributions within each developmental stage, and a latent neural stochastic differential equation, trained jointly with the autoencoder, transports the shared latents along developmental time. Because no cell-level coupling is required, the model scales to large atlases with standard minibatch training. On four public multi-omic developmental datasets, scMultiSDE ranked first or second in 23 of 27 comparisons against six existing methods. Applied to a human prefrontal cortex atlas of more than 240,000 nuclei, it aligned most cell types across modalities, recovered expected developmental destinations for glial lineages, and reconstructed known developmental expression programmes in held-out donors, including from chromatin accessibility alone.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2de4b8d003996bc0b030dbbb4e2a75d0547bf0f71ad601374f02f9192fcbc4d1",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00090-1",

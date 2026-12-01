@@ -345,6 +345,41 @@
       "curated_categories": []
     },
     {
+      "id": "5510a8c2bcb24cc91a0e7e1071dabc14314ea8f321319fef5cbe200e0d2b6bec",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.28.769908v1",
+        "https://doi.org/10.64898/2026.11.28.769908",
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.28.769908.source.xml"
+      ],
+      "title": "FlashAlign: Faster Long-Read Alignment with Better Chaining",
+      "link": "https://doi.org/10.64898/2026.11.28.769908",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769908v1.full.pdf",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, G"
+        },
+        {
+          "key": "korf",
+          "name": "Korf, I"
+        }
+      ],
+      "abstract_text": "Motivation: Nearly every long-read aligner follows the seed-chain-align recipe of minimap2: seed matches (anchors) between read and reference are collected from an index, anchors are chained colinearly by a dynamic programme, and base-level alignment after chaining. The chaining complexity is O(hN) for N anchors with a look-back of h predecessors. For accurate long reads the anchor pool N is too large to chain effectively. For noisy long reads, the chaining is hurt by noisier anchors that create more look-back during backtracing. Faster long-read alignment requires cheaper chaining. Results: FlashAlign is an aligner for long genomic and long spliced RNA reads that improves chaining by introducing a new stage before such a recipe. It first places each read by diagonal voting, as in minimap and GraphMap, and chains only within that placement. It replaces minimizers with closed syncmers to skip reverse-strand searching. It also optimises colinear chaining and base alignment for throughput. FlashAlign reaches around twice the throughput of minimap2 on long genomic reads. On long spliced reads, FlashAlign reaches better accuracy while achieving slightly faster throughput than minimap2. Availability and implementation: FlashAlign is implemented in C++17 with Python bindings and is available under the MIT licence at https://github.com/97YearsOldProgrammer/flashalign.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "55129f9ce996f9427eb782fc13bdf2843ef969f54f0c5a863e1aa4f039fc7b97",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02715-x",
