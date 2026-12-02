@@ -1918,6 +1918,48 @@
       "curated_categories": []
     },
     {
+      "id": "af4fb4bfffde03ae244c15a18cd631147e95776b378ebd25ac10f54f0db1d4a2",
+      "identity_keys": [
+        "https://doi.org/10.3390/molecules31234382",
+        "https://openalex.org/W7241962396"
+      ],
+      "title": "Goblet: An Open-Source Graph-Based Molecular Optimization Framework Guided by Boltz-2-Predicted Binding Affinity",
+      "link": "https://doi.org/10.3390/molecules31234382",
+      "pdf_url": null,
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Molecules",
+      "authors": [
+        {
+          "key": "suzuki takamasa",
+          "name": "Takamasa Suzuki"
+        },
+        {
+          "key": "masami sako",
+          "name": "Masami Sako"
+        },
+        {
+          "key": "nobuaki yasuo",
+          "name": "Nobuaki Yasuo"
+        },
+        {
+          "key": "masakazu sekijima",
+          "name": "Masakazu Sekijima"
+        }
+      ],
+      "abstract_text": "The efficient generation of candidate molecules with high target affinity remains an important challenge in computational drug discovery. Here, we present Goblet, an open-source graph-based molecular optimization framework that uses Boltz-2-predicted binding affinity as the reward for Monte Carlo tree search. Goblet combines fragment-level molecular modification with atom-level fragment generation and evaluates candidate molecules using protein–ligand structure and affinity predictions. The method was evaluated on eight targets from the DUD-E diverse subset, with all searches initialized from benzene. Across five independent runs for each target, 38.8–97.2% of the generated molecules showed higher re-evaluated Boltz-2-predicted pIC50 values than the corresponding initial molecule, with an overall improvement rate of 71.8%. The highest-reward compounds showed predicted pIC50 improvements of 1.688–4.013 units over the starting molecules. The generated molecular sets also exhibited complete validity, high uniqueness, near-complete novelty relative to ZINC-250k, and substantial structural diversity. A separate DRD2 case study initialized from the five ChEMBL-registered DRD2-active compounds with the weakest curated experimental activities showed strong dependence on the starting prediction: four starting compounds yielded positive unique-molecule fractions of 44.1–51.0%, whereas CHEMBL59 rarely improved from its higher initial prediction. These results demonstrate the feasibility of integrating structure and affinity prediction models into graph-based molecular optimization for structure-based drug discovery. The source code for Goblet is publicly available on GitHub.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "af51ccead714028a18b2450aff0341f289076cd8b32a97c0f3f25c726862458e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65840-7",

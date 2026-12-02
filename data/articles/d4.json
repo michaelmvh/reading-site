@@ -4759,6 +4759,56 @@
       "curated_categories": []
     },
     {
+      "id": "d4e50cd554a60450c69a99f31d265ae8ffbd79199594ca3dfa305ecebc65ffcc",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.24707480",
+        "https://openalex.org/W7242023977"
+      ],
+      "title": "topological-pretraining: code for 'On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints'",
+      "link": "https://doi.org/10.5281/zenodo.24707480",
+      "pdf_url": null,
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "kyrle money sam",
+          "name": "Sam Money-Kyrle"
+        },
+        {
+          "key": "dablander markus",
+          "name": "Markus Dablander"
+        },
+        {
+          "key": "hanser thierry",
+          "name": "Thierry Hanser"
+        },
+        {
+          "key": "stéphane werner",
+          "name": "Stéphane Werner"
+        },
+        {
+          "key": "charlotte deane mary",
+          "name": "Charlotte Mary Deane"
+        },
+        {
+          "key": "garrett morris",
+          "name": "Garrett M. Morris"
+        }
+      ],
+      "abstract_text": "Code accompanying \"On Improving Graph Neural Networks for QSAR via pre-training on Extended-Connectivity Fingerprints\" (arXiv:2605.10722). This is the version used for the results in the paper. Contents Pre-training of GIN models on ECFP substructure targets, plus fine-tuning and downstream evaluation (main.py) Pre-trained models used in the paper (pt_models/) and the benchmark datasets (data/) Notebooks to reproduce the figures and statistical tests: benchmark evaluation, substructure importance, and the ablation studies in notebooks/ablations/ (atom features, message passing, Scratch GIN size, random-initialised GIN, LightGBM vs kernel ridge) Scripts for the ablation experiments and their hyperparameter searches Export of each figure's source data to CSV (notebooks/source_data_utils.py) Data The figure source data, ablation results and substructure importance results are on Zenodo: 10.5281/zenodo.24693872. See the README for how to unzip them so the notebooks find them. No result file needs pickle to load. Requirements Python environment in environment.yaml (torch 2.8.0, PyTorch Geometric, RDKit 2024.09.03). CPU wheels by default; see the README for CUDA. Citation If you use this code, please cite the paper: Money-Kyrle, S., Dablander, M., Hanser, T., Werner, S., Deane, C.M., Morris, G.M., 2026. On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints. https://doi.org/10.48550/arXiv.2605.10722.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d4e7f52d0d1534b8b9b5b6c1bba52e1ec9a1c3f3d6e48572321650ab2a350910",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00570-4",

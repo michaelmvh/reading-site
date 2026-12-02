@@ -5777,6 +5777,48 @@
       "curated_categories": []
     },
     {
+      "id": "f994d9b7ce5d48e1f750578c63b6e4b9f21dee79dc3bd641f9388584e515d129",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2611.38486",
+        "https://openalex.org/W7241957749"
+      ],
+      "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+      "link": "https://doi.org/10.48550/arxiv.2611.38486",
+      "pdf_url": "https://arxiv.org/pdf/2611.38486",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "liyang zhu",
+          "name": "Liyang Zhu"
+        },
+        {
+          "key": "jonathan jou",
+          "name": "Jonathan Jou"
+        },
+        {
+          "key": "allen mcbride",
+          "name": "Allen C. McBride"
+        },
+        {
+          "key": "bruce donald",
+          "name": "Bruce R. Donald"
+        }
+      ],
+      "abstract_text": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a randomized algorithm that formulates partition function evaluation as a statistical estimation problem to drastically reduce the number of expensive local minimizations. To estimate partition functions via importance sampling, we construct a cheaper distribution called the L-distribution, over RC assignments. Dynamic programming on the branch decomposition exactly computes its normalization constant and enables independent sampling for importance reweighting. PACK* learns the L-distribution and yields finite-sample confidence intervals for the partition functions. The probability of reporting a confidence interval that meets the user-specified accuracy $\\varepsilon$ but fails to contain the true partition function is at most $δ$. We compared PACK* with MARK*, the previous state-of-the-art algorithm for provable partition function approximation in ensemble-based protein design. Across 873 sequence evaluations for 36 protein--ligand complexes, Spearman correlations between PACK* and MARK* binding scores had a median of 0.996. In a comprehensive scaling benchmark of 136 protein design problems derived from 38 protein--ligand complexes, with increasing numbers of mutable and flexible residue positions, PACK* achieved speedups of up to three orders of magnitude over MARK*.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f9992a08a65dcc11ffcec8f5c6dfa17cb45627a77f9726966d9bb038389d9025",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67498-7",

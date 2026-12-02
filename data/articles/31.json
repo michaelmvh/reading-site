@@ -5763,6 +5763,40 @@
       "curated_categories": []
     },
     {
+      "id": "31e4ff96e7c71a7947dd1044b376625d88ddb46a22aec8bad1354dca18ef40aa",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.24711765",
+        "https://openalex.org/W7242019138"
+      ],
+      "title": "Does Primal-Dual Continual Learning Help Across Antibody Design Rounds?",
+      "link": "https://doi.org/10.5281/zenodo.24711765",
+      "pdf_url": null,
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "islam tayeb",
+          "name": "Islam M. Tayeb"
+        },
+        {
+          "key": "naderializadeh navid",
+          "name": "Navid Naderializadeh"
+        }
+      ],
+      "abstract_text": "Surrogate models in antibody design are retrained after each design round, i.e. the rounds arrive sequentially and a model trained on the newest round can forget the earlier ones. Antibody DomainBed, the benchmark for this task, trains on all rounds jointly and selects checkpoints by validation accuracy on the training rounds. For joint ERM this rule misses overfitting: held-out accuracy drops from 66.7% to 63.3% over 15k steps and validation accuracy moves at most 1 point. Selection by validation loss gives ERM 66.3-66.6% at all lengths of 1.5k steps or more; V-REx, GroupDRO and CORAL, 0.7-0.9 points above ERM with the benchmark's rule, are then within 0.2. With this rule we train on the four rounds in sequence and test primal-dual continual learning (PDCL), i.e. replay weighted by dual variables that grow only while the loss on an earlier round is above a bound. PDCL is within 0.2 accuracy points of fine-tuning without memory (FT) at 6 training lengths (10 seeds, 5 at 30k), since FT forgets only 3-4 points on these rounds and the mean dual variable is 0.009 at 3k steps. On regroupings of the same data with more forgetting, PDCL is more than 2 standard errors above FT in 103 of 177 settings and below in 2, with no replay weight to tune; tuned replay is never below PDCL. PDCL thus fits campaigns where forgetting is not known in advance and the replay weight cannot be tuned. Code is available at https://github.com/IslamTayeb/PDCL-antibody-domainbed",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "31e869264f0da3930e21267699790d13e5d58fdc5d84bdc082fc57fd2a0c3500",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01670-x",

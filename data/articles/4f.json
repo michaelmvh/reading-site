@@ -3157,6 +3157,41 @@
       "curated_categories": []
     },
     {
+      "id": "4f8a71a31a6ee15b5564cfb2b25646e8532e51abbd1fe5342547d6ad80e9a1fd",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770694v1",
+        "https://doi.org/10.64898/2026.12.01.770694",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770694.source.xml"
+      ],
+      "title": "pyCurves: a modernized and expanded implementation of the Curves algorithm for DNA helical analysis",
+      "link": "https://doi.org/10.64898/2026.12.01.770694",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770694v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "li",
+          "name": "Li, J"
+        },
+        {
+          "key": "rohs",
+          "name": "Rohs, R"
+        }
+      ],
+      "abstract_text": "DNA shape provides a quantitative linkage between nucleotide sequence, molecular recognition, and genome regulation. The legacy Curves algorithm established an influential framework based on a global and deformable helical axis, but its requirements for a manually prepared topology, specialized input formats, and legacy Fortran77 code create barriers to integration with modern workflows. Here, we present pyCurves, a Python reimplementation and extension of Curves. pyCurves retains the global curvilinear-axis optimization while replacing derivatives with automatic differentiation and numerical optimization. It integrates PDB/mmCIF input, automatic topology inference, chemically modified nucleotides, machine-readable output, and workflows for experimental structures and molecular-dynamics trajectories. In a Protein Data Bank-scale benchmark, pyCurves expands structural coverage while reproducing Curves and Curves+ parameters for canonical DNA within the precision of the legacy output. Comparisons between globally optimized and locally smoothed axes show that these constructions provide distinct, non-interchangeable descriptions of DNA shape. To extend the analysis beyond canonical Watson-Crick base pairs, pyCurves introduces contact-geometry reference frames anchored to the interacting base edges. For molecular-dynamics trajectories, a vectorized in-memory pipeline using local-axis smoothing reduces the processing time relative to Curves+/Canal workflows. Together, pyCurves provides a compatible and extensible framework for analyzing DNA geometry across structure size and simulation scales.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4f8ad01cf6bcdbbb67ffa7108ccaf4368c697e68e8eb4c24fd6d093d3e86bd89",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.27.769642v1",
