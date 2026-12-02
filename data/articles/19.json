@@ -2075,6 +2075,52 @@
       "curated_categories": []
     },
     {
+      "id": "196d9d34fbe804b07e9deaab7bbabfc2166200c7b3e542d729426f42972e0376",
+      "identity_keys": [
+        "arxiv:2603.08300",
+        "https://doi.org/10.48550/arXiv.2603.08300"
+      ],
+      "title": "A thermodynamic metric quantitatively predicts disordered protein partitioning and multicomponent phase behavior",
+      "link": "https://doi.org/10.48550/arXiv.2603.08300",
+      "pdf_url": "https://arxiv.org/pdf/2603.08300",
+      "publication_date": "2026-03-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "liu zhuang",
+          "name": "Zhuang Liu"
+        },
+        {
+          "key": "beijia yuan",
+          "name": "Beijia Yuan"
+        },
+        {
+          "key": "mihir rao",
+          "name": "Mihir Rao"
+        },
+        {
+          "key": "gautam reddy",
+          "name": "Gautam Reddy"
+        },
+        {
+          "key": "jacobs william",
+          "name": "William M. Jacobs"
+        }
+      ],
+      "abstract_text": "Intrinsically disordered regions (IDRs) of proteins mediate sequence-specific interactions underlying diverse cellular processes, including the formation of biomolecular condensates. However, quantitatively describing IDR interactions and phase behavior in complex multicomponent mixtures remains a major challenge for existing sequence-based models. Here, we introduce a thermodynamic model that predicts the free energies of arbitrary mixtures of IDRs across a wide range of concentrations. The model learns low-dimensional feature vectors for IDR sequences that combine linearly to define mixture representations from which free energies are predicted. Applying this framework to a coarse-grained simulation dataset of mixtures of IDR fragments, we show that the model predicts multicomponent phase diagrams in quantitative agreement with direct-coexistence simulations without being trained on free-energy or phase-coexistence data. We further show that the learned feature vectors define a thermodynamic metric space in which distances between IDRs quantify differences in their excess chemical potentials across mixture environments. This metric space provides geometrically intuitive predictions of IDR partitioning, multicomponent condensation, and context-dependent mutational effects, addressing several central problems in IDR biophysics within a single model. Systematic interrogation of the learned feature vectors reveals how amino-acid composition and sequence patterning jointly determine mixture thermodynamics. Together, our results establish a unified and interpretable framework for predicting and understanding the behavior of complex mixtures of IDRs and other sequence-dependent biomolecules.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "196f5c27eab3238a1767b57bcc5a539442de3035ad82736ce532d59528420e92",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74755-w",
@@ -5281,6 +5327,41 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "19f668fad9209e0b1ea91bfa883ec1251b200ddacfb56dd30adbc3038f4a3710",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.769921v1",
+        "https://doi.org/10.64898/2026.11.30.769921",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.769921.source.xml"
+      ],
+      "title": "NeuroBind: De novo design of protein binders against arbitrary targets with programmable properties",
+      "link": "https://doi.org/10.64898/2026.11.30.769921",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769921v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "amani",
+          "name": "Amani, K"
+        },
+        {
+          "key": "amirabadi",
+          "name": "Amirabadi, D. G"
+        }
+      ],
+      "abstract_text": "The programmable design of high-affinity protein binders remains a central challenge in protein engineering, requiring the simultaneous optimization of molecular recognition, structural stability, and developability. Here, we introduce NeuroBind, a multimodal, closed-loop framework for de novo binder generation and automated affinity maturation. NeuroBind integrates deep learning, evolutionary constraints, and physics-based evaluation to guide the design of antibodies, nanobodies, scFvs, and peptides, with support for chemically modified targets and user-defined biophysical objectives. Its dedicated Affinity Module incorporates predicted binding affinity directly into candidate evaluation and optimization, achieving an absolute Spearman correlation of 0.635 with experimentally measured KD. Using 2,640 binder-target pairs from ProteinBase, we characterize associations between computational metrics and experimental binding and expression outcomes. Separately, we compare NeuroBind with BoltzGen, RFdiffusion3, RFAntibody, and FreeBindCraft across IL-6, PD-L1, and TNF-. Among the top 10 designs in each evaluated group, NeuroBind achieves the highest median predicted interface confidence, as measured by minimum ipSAE, in seven of nine target-modality combinations, outperforming all evaluated competing methods for VHH nanobody and Fab antibody design across all three targets. By unifying binder generation, affinity estimation, and property-aware refinement, NeuroBind provides an accessible platform for programmable binder discovery across diverse protein architectures.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

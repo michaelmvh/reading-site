@@ -1801,6 +1801,41 @@
       "curated_categories": []
     },
     {
+      "id": "2e39606b9c34585ab36293336aaad317a1a1a309c567b360311631225ddc0369",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.30.770268v1",
+        "https://doi.org/10.64898/2026.11.30.770268",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.11.30.770268.source.xml"
+      ],
+      "title": "Linkage-aware diploid genome inference using pangenome graphs",
+      "link": "https://doi.org/10.64898/2026.11.30.770268",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770268v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "doan",
+          "name": "Doan, W. T"
+        },
+        {
+          "key": "chandra",
+          "name": "Chandra, G"
+        }
+      ],
+      "abstract_text": "A pangenome graph represents haplotype-resolved assemblies of many individuals as a sequence graph. Each assembled haplotype, called a reference haplotype, is a walk in the graph. Genome inference uses the graph and a new sample's reads to infer its haplotypes. For a diploid genome, we model the two haplotypes as mosaics of the reference haplotypes. Read depth constrains genotypes but does not determine long-range phase, which can be informed by read-pair and panel linkage. In pipelines that fix genotypes before read-based phasing, linkage introduced during phasing cannot revise the genotypes. A reference haplotype may revisit a vertex, so inference must track positions along reference haplotypes. Results: We introduce Frequency-aware Diploid Path Inference (FDPI) for jointly inferring two mosaic haplotypes in a directed pangenome graph. FDPI combines a coverage score based on observed read k-mer counts with a linkage score based on read pairs and the reference panel, subject to a recombination constraint. We prove FDPI NP-hard and develop a joint dynamic programming algorithm that uses beam search for chromosome-scale inference. An upper bound on the optimum provides an instance-specific a posteriori approximation certificate for each returned pair. We implement FDPI in DipGenie v2 and compare it with the VG + HapCUT2 and PanGenie + HapCUT2 genotyping and phasing pipelines on HG002 chromosome 1 using the Human Pangenome Reference Consortium (HPRC) release 2 panel. We evaluate Illumina paired-end reads with and without Hi-C, using six coverage levels for each read type (2x to 58.7x for short reads and to 56.2x for Hi-C). With short reads and Hi-C, DipGenie v2 achieves the lowest switch and Hamming error rates up to 32x. It orients phase blocks along the chromosome from 8x, with 11.2% Hamming error. Both pipelines first reach a Hamming error rate below 11.2% at 32x. With all retained reads, VG + HapCUT2 has the lowest switch and Hamming error rates. DipGenie v2 also achieves the highest F1 score for structural variants (SVs) at every depth and for single-nucleotide polymorphisms (SNPs) up to 8x among the tested methods. With short reads alone, it retains its advantages in switch error, SV calling and low-depth SNP calling, but none of the tested methods consistently orients phase blocks across the chromosome without Hi-C. The results on HG002 chromosome 1 demonstrate the potential of joint genotyping and phasing in directed pangenome graphs, particularly at low sequencing depth.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2e3b1aa34b8f0f60ed2abafd7f5dc053b8a2725d330283f3202108142c793ba1",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.29.762908v1",

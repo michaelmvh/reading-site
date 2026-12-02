@@ -3673,6 +3673,141 @@
       "curated_categories": []
     },
     {
+      "id": "80c0bbba7db2c9d6ece7b1e1eb392188558b611b1b31ddc4a442e6b3fd1646b0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770178v1",
+        "https://doi.org/10.64898/2026.12.01.770178",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770178.source.xml"
+      ],
+      "title": "Beyond Identification Counts: Benchmarking Missingness, Quantitative Reliability, and Biological Inference Across Four DIA Proteomics Pipelines",
+      "link": "https://doi.org/10.64898/2026.12.01.770178",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770178v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "vadadokhau",
+          "name": "Vadadokhau, U"
+        },
+        {
+          "key": "choopanian",
+          "name": "Choopanian, P"
+        },
+        {
+          "key": "ramezani",
+          "name": "Ramezani, F"
+        },
+        {
+          "key": "shabanova",
+          "name": "Shabanova, A"
+        },
+        {
+          "key": "mago",
+          "name": "Mago, S"
+        },
+        {
+          "key": "cerullo",
+          "name": "Cerullo, A"
+        },
+        {
+          "key": "cheng",
+          "name": "Cheng, G"
+        },
+        {
+          "key": "poluianova",
+          "name": "Poluianova, A"
+        },
+        {
+          "key": "hilska",
+          "name": "Hilska, I"
+        },
+        {
+          "key": "wong",
+          "name": "Wong, H. H"
+        },
+        {
+          "key": "koochakkhani",
+          "name": "Koochakkhani, S"
+        },
+        {
+          "key": "mikhailava",
+          "name": "Mikhailava, N"
+        },
+        {
+          "key": "mansikkaviita",
+          "name": "Mansikkaviita, J"
+        },
+        {
+          "key": "terava",
+          "name": "Terava, I"
+        },
+        {
+          "key": "kumari",
+          "name": "Kumari, M"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, Y"
+        },
+        {
+          "key": "newman",
+          "name": "Newman, R"
+        },
+        {
+          "key": "aho",
+          "name": "Aho, N"
+        },
+        {
+          "key": "carpen",
+          "name": "Carpen, O"
+        },
+        {
+          "key": "soliymani",
+          "name": "Soliymani, R"
+        },
+        {
+          "key": "tuomivaara",
+          "name": "Tuomivaara, S. T"
+        },
+        {
+          "key": "muller",
+          "name": "Muller, T. D"
+        },
+        {
+          "key": "wein",
+          "name": "Wein, S"
+        },
+        {
+          "key": "wilhelm",
+          "name": "Wilhelm, M"
+        },
+        {
+          "key": "zubarev",
+          "name": "Zubarev, R"
+        },
+        {
+          "key": "varjosalo",
+          "name": "Varjosalo, M"
+        },
+        {
+          "key": "jafari",
+          "name": "Jafari, M"
+        }
+      ],
+      "abstract_text": "Data-independent acquisition mass spectrometry enables comprehensive quantitative proteomics, but computational algorithmic diversity inevitably leads to varying peptide and protein identification coverage, missing-value characteristics, and quantitative reliability. Evaluating software performance using identification counts alone therefore provides an incomplete assessment of their performance. Four proteomics analysis pipelines, namely AlphaDIA, DIA-NN, MaxDIA, and Spectronaut, were compared using a high-grade serous ovarian carcinoma dataset investigating the effects of c-Jun knockout and their responses to cisplatin and JNK-IN-8, an irreversible pan-JNK inhibitor. Identification coverage and missingness were evaluated across technically accepted mass spectrometry runs, while quantitative precision and downstream biological inference were assessed using a curated subset of 68 runs. Performance was evaluated through identification overlap, complete-submatrix analysis, missingness, nestedness, abundance-dependent variability, fold-change agreement, differential abundance testing, and genotype-by-treatment interaction analyses. JUN quantification was additionally examined as a targeted measure of the intended biological perturbation. The pipelines differed substantially in identification yield, missing-value patterns, and quantitative precision. MaxDIA reported the largest initial precursor feature set, whereas Spectronaut exhibited the highest observed-entry fractions and strongly nested precursor-level missingness. Complete-submatrix analysis revealed differences in the trade-off between retaining features and samples. Despite its comparatively high completeness, Spectronaut exhibited a multimodal precursor-intensity distribution, including a pronounced low-intensity population, and elevated residual variability among low-abundance proteins. AlphaDIA and DIA-NN generally exhibited lower quantitative variability and frequently identified larger sets of significantly differentially abundant protein groups. Fold-change estimates showed broadly consistent directions but differed in magnitude. Among the 7,460 protein groups testable across all four pipelines, only 16 were significant for the joint genotype-by-treatment interaction in every pipeline. Targeted JUN analysis revealed reduced protein abundance in knockout samples across all four pipelines, although estimated effect sizes and genotype discrimination differed. DIA-NN achieved the highest JUN-based genotype-discrimination area under the receiver operating characteristic curve (AUC = 0.937), followed by AlphaDIA (0.871), Spectronaut (0.859), and MaxDIA (0.790). No single pipeline consistently outperformed the others across all benchmarking criteria, demonstrating that greater identification yield does not provide more complete quantitative data and that greater completeness does not consistently correspond to higher measurement precision. Nevertheless, DIA-NN emerged as the preferred pipeline for this experimental dataset when quantification of the intended c-Jun knockout-associated response was prioritized, supported by its low quantitative variability, consistent detection of JUN reduction, and highest within-dataset genotype discrimination. These results emphasize the importance of selecting proteomics analysis software according to study-specific objectives while considering identification coverage, missing-value structure, and quantitative reliability.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "80c1b46dcdb1f204459b41e03065b5e2fba604b502d75912183c1b6033c8e3ba",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70760-1",

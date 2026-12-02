@@ -3974,6 +3974,56 @@
       "curated_categories": []
     },
     {
+      "id": "c69ed422561506f571f4835310097954a107b60abdcf180a4277a9e7c6c29d24",
+      "identity_keys": [
+        "arxiv:2602.00663",
+        "https://doi.org/10.48550/arXiv.2602.00663"
+      ],
+      "title": "SEISMO: LLMs can be sample-efficient molecular optimisers",
+      "link": "https://doi.org/10.48550/arXiv.2602.00663",
+      "pdf_url": "https://arxiv.org/pdf/2602.00663",
+      "publication_date": "2026-02-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "fabian kr uger",
+          "name": "Fabian P. Kr\\\"uger"
+        },
+        {
+          "key": "andrea hunklinger",
+          "name": "Andrea Hunklinger"
+        },
+        {
+          "key": "adrian wolny",
+          "name": "Adrian Wolny"
+        },
+        {
+          "key": "adler tim",
+          "name": "Tim J. Adler"
+        },
+        {
+          "key": "igor tetko",
+          "name": "Igor Tetko"
+        },
+        {
+          "key": "david santiago villalba",
+          "name": "Santiago David Villalba"
+        }
+      ],
+      "abstract_text": "Optimising molecules to achieve desired properties is a central bottleneck across the chemical sciences, particularly in the pharmaceutical industry, where it underlies the discovery of new drugs. Since molecular property evaluation often relies on costly and rate-limited oracles, such as experimental assays, molecular optimisation must be highly sample-efficient. To address this, we introduce SEISMO, an LLM agent for inference-time molecular optimisation that turns information routinely available alongside the oracle score, but discarded by existing methods, into an explicit guidance signal. By conditioning each proposal on the full optimisation trajectory and on explanatory feedback derived from post-hoc explainability methods, we consistently increase sample efficiency across a wide range of drug-discovery-relevant tasks compared to existing optimisers as well as zero-shot LLM generation, with gains growing as explanatory feedback is enriched. In practice, medicinal chemists can inspect the agent's reasoning and intervene to steer generation in natural language, keeping them central to molecular optimisation projects. Scientific Contribution: We introduce SEISMO, a trajectory-conditioned LLM agent for molecular optimisation that, unlike prior work, requires neither populations or batches, nor fine-tuning. Rather than treating the oracle as a scalar black box, SEISMO incorporates context such as sub-score decompositions, feature attributions, and structural-similarity differences as a novel machine-readable learning signal. We show that this setup substantially improves sample efficiency over existing methods on a range of drug-discovery tasks.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c69f174825914a1bf88191ec24ef3db445792428f01bca258b0725fb20430ec1",
       "identity_keys": [
         "biorxiv:10.64898/2026.04.16.718468v2",

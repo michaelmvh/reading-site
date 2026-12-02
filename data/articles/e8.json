@@ -3719,13 +3719,15 @@
       "id": "e8ba90d497cc50a9e372eb01e7d130a497ea2539e4c6f8e014a35444c1db5bac",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.18.759956v1",
+        "biorxiv:10.64898/2026.10.18.759956v2",
         "https://doi.org/10.64898/2026.10.18.759956",
-        "https://www.biorxiv.org/content/early/2026/10/21/2026.10.18.759956.source.xml"
+        "https://www.biorxiv.org/content/early/2026/10/21/2026.10.18.759956.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.10.18.759956.source.xml"
       ],
       "title": "G-ALN: a GPU-accelerated BWA-aln algorithm for palaeogenomics",
       "link": "https://doi.org/10.64898/2026.10.18.759956",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.18.759956v1.full.pdf",
-      "publication_date": "2026-10-21",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.18.759956v2.full.pdf",
+      "publication_date": "2026-12-01",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -3751,7 +3753,7 @@
           "name": "Dalen, L"
         }
       ],
-      "abstract_text": "Abstract Summary: The most commonly used method to achieve optimal mapping for short and damaged ancient DNA (aDNA) reads is the BWA-aln algorithm with seeding disabled. However, this CPU-based algorithm is computationally demanding, as the aligner must tolerate mismatches and indels across the entire read. To improve alignment speed, we present G-ALN: a GPU implementation of the BWA-aln and indexing algorithms. G-ALN first searches all reads on GPU cores, with reads that need a long search being shared dynamically between the GPU and any spare CPU cores. Every read is searched using the same algorithm as BWA, so the output is byte-identical, which we confirmed here using woolly mammoth and Neanderthal datasets with aDNA-specific parameters. In our benchmarking, G-ALN indexed a reference genome ~32 times faster than BWA, and read alignment speed increased ~6-fold. G-ALN was developed through AI-assisted coding (Claude Opus 5.5). It processes thousands of reads in parallel on each GPU and aligns more than twice as many aDNA reads per unit of energy. These results show that G-ALN offers a practical route to using GPU resources in established aDNA analysis workflows. Availability and Implementation: G-ALN is implemented in C++ and CUDA and is freely available under the GPLv3 license at https://github.com/bilalbioinfo/galn. It requires an NVIDIA GPU with compute capability 7.0 or higher and CUDA 11.8 or later.",
+      "abstract_text": "Summary: The most widely used approach for mapping short and damaged ancient DNA (aDNA) reads is BWA-aln with seeding disabled. However, this CPU-based search is computationally demanding because the aligner must allow mismatches and gaps along the entire read. Here we present G-ALN, a GPU implementation of the BWA-aln and BWA indexing algorithms. G-ALN first searches all reads on the GPU, then shares the reads that need a long search between the GPU and any spare CPU cores. Every read is searched with the same algorithm as BWA, so the output files are byte-identical, which we confirmed with mammoth and neanderthal datasets. On a GPU node, G-ALN indexed a mammalian genome ~200 times faster, and aligned reads ~6 times faster, than BWA run on a modern CPU node. Indexing and mapping 50 million reads took three to five minutes instead of about an hour (15-20 times faster), with a three to four fold reduction in energy consumption. In addition, G-ALN can report multiple alignments per read, thereby allowing for its implementation in metagenomics pipelines that typically use Bowtie2. Using a database of 99 mammal, bird, and fish genomes (195.6 Gbp), G-ALN built the index 97 times faster than Bowtie2. With default settings, G-ALN mapped the reads 1.3 times faster than Bowtie2, and indexing and mapping together were 68 times faster and used 13 times less energy. Although, with the addition of aDNA settings in G-ALN, the mapping took 16.8 times longer than with default settings (or 12.5 times longer than Bowtie2). However, indexing and mapping together were still 11.7 times faster than Bowtie2 and used 1.6 times less energy. G-ALN thus makes GPU resources usable in established aDNA workflows without changing their results. Availability and Implementation: G-ALN is implemented in C and CUDA and is freely available under the GPLv3 license at https://github.com/bilalbioinfo/galn and from Bioconda. It runs on x86-64 and ARM64 (aarch64) Linux systems with an NVIDIA GPU of compute capability 7.0 or higher.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

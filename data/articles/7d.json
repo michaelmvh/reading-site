@@ -1901,6 +1901,60 @@
       "curated_categories": []
     },
     {
+      "id": "7d4f32118501734d621ca249b4bc54e28548572d3dce885d9dfa4cbe78f3f64f",
+      "identity_keys": [
+        "arxiv:2606.00955",
+        "https://doi.org/10.48550/arXiv.2606.00955"
+      ],
+      "title": "CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps",
+      "link": "https://doi.org/10.48550/arXiv.2606.00955",
+      "pdf_url": "https://arxiv.org/pdf/2606.00955",
+      "publication_date": "2026-06-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "dan luo",
+          "name": "Dan Luo"
+        },
+        {
+          "key": "lin xuan",
+          "name": "Xuan Lin"
+        },
+        {
+          "key": "peng zhou",
+          "name": "Peng Zhou"
+        },
+        {
+          "key": "junwen zhu",
+          "name": "Junwen Zhu"
+        },
+        {
+          "key": "ma tengfei",
+          "name": "Tengfei Ma"
+        },
+        {
+          "key": "xiangxiang zeng",
+          "name": "Xiangxiang Zeng"
+        },
+        {
+          "key": "liu yiping",
+          "name": "Yiping Liu"
+        }
+      ],
+      "abstract_text": "Despite the growing availability of cryo-electron microscopy (cryo-EM) density maps, effectively leveraging them for protein representation remains challenging. First, current methods lack a general-purpose protein pretraining framework tailored for cryo-EM density maps, designed for protein-related property prediction. Second, existing approaches typically partition density maps into local box regions and model them independently, overlooking interactions across boxes which are essential for capturing global structural context in cryo-EM density map. To address these challenges, we propose CryoProt, a protein pretraining framework designed for cryo-EM density maps. CryoProt introduces a Map Encoder based on multi-head latent attention (MLA), where box-level representations interact through a shared latent space, enabling explicit modeling of cross-box dependencies within the density map. Furthermore, we adopt a multi-task pretraining strategy to learn generalizable representations that can be effectively transferred to diverse downstream tasks, such as protein flexibility prediction, where cryo-EM density maps are not required and can be inferred implicitly by the pretrained model. Experimental results demonstrate that CryoProt consistently outperforms existing state-of-the-art methods across multiple benchmarks, achieving up to 12% improvement over the best-performing baselines, highlighting the importance of modeling cross-box interactions in cryo-EM data. The source code is publicly available at https://anonymous.4open.science/r/CryoProt.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7d52b581fd0f500d3160f6181343217cd11717488d8e8de204037d45b1d0750f",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-03164-2",
@@ -5631,23 +5685,23 @@
       ],
       "title": "Adaptive Representations for Real-World Enzyme Optimization",
       "link": "https://doi.org/10.64898/2026.11.26.768777",
-      "pdf_url": null,
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.768777v1.full.pdf",
       "publication_date": "2026-11-27",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "saumya thakur",
-          "name": "Saumya Thakur"
+          "key": "thakur",
+          "name": "Thakur, S"
         },
         {
-          "key": "david ming segura",
-          "name": "David Ming Segura"
+          "key": "segura",
+          "name": "Segura, D. M"
         },
         {
-          "key": "philippe schwaller",
-          "name": "Philippe Schwaller"
+          "key": "schwaller",
+          "name": "Schwaller, P"
         }
       ],
       "abstract_text": "Protein fitness landscapes are highly rugged, giving rise to complex optimization landscapes. Bayesian optimization (BO) with Gaussian processes (GPs) is widely used in protein engineering for its sample efficiency and calibrated uncertainty estimates. Here, we study a joint fine-tuning framework of a protein language model (PLM) and a GP across enzyme fitness landscapes that span various distinct mutation regimes encountered in real-world engineering campaigns. Joint fine-tuning optimizes the PLM and GP parameters together in an uncertainty-calibrated manner, providing an adaptive representation that utilizes the information from previously acquired points in addition to the existing knowledge from pretraining. Across seven combinatorial enzyme landscapes, this approach yields a median relative improvement in top-5% coverage of 45% over one-hot encoding and 120% over mean-pooled static ESM-C embeddings. We further explore several new pooling strategies beyond standard mean pooling within the joint fine-tuning framework and show that mutation-site pooling, which localizes the representation to mutated residues, is the most consistent performer across all landscapes, outperforming both established baselines and alternative pooling schemes. Finally, we show that the finetuned approach makes more effective use of training-split information, yielding better coverage across test-split BO rounds. These results suggest that adapting the representation during a campaign, rather than fixing it in advance, is the better design choice for BO-guided enzyme engineering.",

@@ -2213,6 +2213,57 @@
       "curated_categories": []
     },
     {
+      "id": "1b6c30e4b78291f760968dfab546f01df489ac9d45784b966279a3465a0d8c91",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770427v1",
+        "https://doi.org/10.64898/2026.12.01.770427",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770427.source.xml"
+      ],
+      "title": "SOAPnuke3: fast and memory-efficient FASTQ preprocessing",
+      "link": "https://doi.org/10.64898/2026.12.01.770427",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770427v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, Y"
+        },
+        {
+          "key": "gong",
+          "name": "Gong, C"
+        },
+        {
+          "key": "li",
+          "name": "Li, S"
+        },
+        {
+          "key": "li",
+          "name": "Li, X"
+        },
+        {
+          "key": "li",
+          "name": "Li, Y"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        }
+      ],
+      "abstract_text": "FASTQ quality control is an early step in workflows for human variant calling, RNA-seq quantification and metagenomic pathogen surveillance. In nf-core/sarek, users can trim adapters before read alignment [1]. RASflow uses a quality report to guide the decision to trim before quantifying gene expression [2], while PathoGFAIR uses fastp v0.23.2 to assess and filter reads before pathogen identification [3]. These choices determine which reads, and which bases within them, enter the downstream analysis. The cost of preprocessing accumulates across samples. In 2025, UK Biobank reported whole-genome sequencing (WGS) data for 490,640 participants at an average depth of 32.5x [4]. At this scale, even a modest reduction in the time needed to filter one sample can save substantial computing time across a cohort. When memory limits the number of jobs a cluster node can accommodate, a smaller memory footprint can also allow more samples to run concurrently. On rented infrastructure, it can make a less expensive instance suitable for the same job. Established tools such as SOAPnuke [5], fastp, Trimmomatic and Cutadapt already support common trimming and filtering operations (Additional file 1). Here we present SOAPnuke v3, a re-engineered version for fast, low-memory FASTQ preprocessing. SOAPnuke v3 supports configurable workflows for single-end and paired-end reads. On the complete HG002 whole-genome dataset, v3 had a shorter median runtime and lower median peak resident set size (RSS) than the tested SOAPnuke v2 and fastp profiles at 8, 16 and 32 threads. The three profiles yielded similar single-nucleotide polymorphism (SNP) and indel F1 scores in downstream variant calling.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "1b6d2ded6309ef7a8384de8a2dde774cb5a9ca687457ef96d0f215c7dfe19cda",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65851-4",

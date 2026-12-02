@@ -4165,6 +4165,45 @@
       "curated_categories": []
     },
     {
+      "id": "83881cc847690b66e44b052d31dbec661ab6060ed323a878d665fdfa29183af6",
+      "identity_keys": [
+        "biorxiv:10.1101/2023.02.01.526717v2",
+        "https://doi.org/10.1101/2023.02.01.526717",
+        "https://www.biorxiv.org/content/early/2026/12/02/2023.02.01.526717.source.xml"
+      ],
+      "title": "Masked superstrings for compact k-mer set representation beyond de Bruijn graphs",
+      "link": "https://doi.org/10.1101/2023.02.01.526717",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2023.02.01.526717v2.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "sladky",
+          "name": "Sladky, O"
+        },
+        {
+          "key": "vesely",
+          "name": "Vesely, P"
+        },
+        {
+          "key": "brinda",
+          "name": "Brinda, K"
+        }
+      ],
+      "abstract_text": "Global sequence search increasingly operates on k-mer sets rather than assemblies, but de Bruijn-graph-based representations lose compactness in data regimes typical of raw-read archives. Here, we present masked superstrings, a compact representation of arbitrary k-mer sets, combining a k-mer superstring with a binary mask marking which k-mer occurrences belong to the set and enabling overlaps of arbitrary lengths. We develop BiGreedy, a scalable superstring algorithm that constructs near-optimal superstrings across genomes, pangenomes, raw reads, and sampled k-mer sets, with little computational overhead over unitigs. We show that the resulting superstrings exceed the theoretical length lower bound by a median of only 0.0046%. Across raw-read and sampled data, masked superstrings reduce compressed sizes up to 4-fold relative to state-of-the-art spectrum-preserving string sets and 5.5-fold relative to ESS-Compress. Extending masked superstrings into a storage format for unitigs with abundances, we demonstrate a 3-fold lossless reduction in the compressed sizes of Logan unitigs across a sample of 400 accessions (from 61.7 GB to 20.0 GB). Overall, masked superstrings enable reduction in k-mer set storage and indexing cost across genomics with minimal computational overheads.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "838cfbf4a280941c82d0a585dfdf246157f988e1bceb3c83b0f9d5d535ec99f1",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67380-6",

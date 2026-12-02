@@ -6470,6 +6470,41 @@
       "curated_categories": []
     },
     {
+      "id": "d9f99677db82d5b564a2fdcbb1df8ed8ee18c79930d3c658aa8503ad095f73ad",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770548v1",
+        "https://doi.org/10.64898/2026.12.01.770548",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770548.source.xml"
+      ],
+      "title": "Training text shapes DNA dependence in BioReason-style models",
+      "link": "https://doi.org/10.64898/2026.12.01.770548",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770548v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ramamurthy",
+          "name": "Ramamurthy, A"
+        },
+        {
+          "key": "shen",
+          "name": "Shen, L"
+        }
+      ],
+      "abstract_text": "Connecting DNA encoders to large language models offers a route to genome reasoners that interpret sequence in biological context. A central challenge is ensuring that predictions draw on DNA when accompanying text offers an easier route to the answer. We evaluated released BioReason checkpoints and trained BioReason-style models to examine how training text shapes DNA use and whether combining the inputs improves prediction. On the KEGG variant-to-disease benchmark, models relied strongly on gene names and showed limited DNA dependence under the benchmark's substring-match scoring. On ClinVar, models made predictions that substantially depended on DNA for genes absent from training. Yet combining DNA embeddings with text did not consistently outperform single-input baselines across the two tasks, despite an advantage over text-only LLMs on the KEGG held-out-question split. Controlled experiments linked DNA dependence to the reliability of a text hint during training: more reliable hints reduced reliance on DNA. A nearly perfect hint left useful DNA-based predictions after its removal, whereas a perfectly reliable hint left performance at chance. Written explanations provided another source of influence. When we supplied explanations generated for other examples while keeping the original inputs fixed, forced-choice answers strongly followed the inserted explanations, even after explicit label statements were removed. These findings show that combining DNA embeddings with predictive text can reduce reliance on DNA without consistently improving prediction over single-input baselines. For developers of genome reasoners, this makes it essential to test whether models use the supplied DNA, whether combining DNA with text improves predictive performance, and whether explanations are grounded in the supplied evidence.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d9faf17d12f641843a5abc118a2de5fae0954e1c52a293ffc78ad22f33c1f394",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76537-w",

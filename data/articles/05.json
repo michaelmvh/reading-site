@@ -4894,6 +4894,49 @@
       "curated_categories": []
     },
     {
+      "id": "05a85295ca3b5123a871565cda722ca8e2019dd527ce8620fbffb53945953bb2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770503v1",
+        "https://doi.org/10.64898/2026.12.01.770503",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.12.01.770503.source.xml"
+      ],
+      "title": "GPSW: a toolkit for Global Protein Stability profiling data analysis",
+      "link": "https://doi.org/10.64898/2026.12.01.770503",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770503v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wit",
+          "name": "Wit, N"
+        },
+        {
+          "key": "coates",
+          "name": "Coates, H. W"
+        },
+        {
+          "key": "timms",
+          "name": "Timms, R. T"
+        },
+        {
+          "key": "nathan",
+          "name": "Nathan, J. A"
+        }
+      ],
+      "abstract_text": "Motivation Dynamic regulation of the proteome is essential for cellular homeostasis, and its dysregulation underlies diverse human diseases. Global Protein Stability (GPS) profiling enables multiplexed, systems-level quantification of proteome turnover using fluorescent reporter libraries. However, no bioinformatic software exists for the analysis of this type of data. Results Here we describe GPSW, a dedicated Python package that implements the Snakemake workflow management system to deliver reproducible and scalable analysis of GPS profiling data. GPSW automatically generates extensive quality control metrics and essential summary statistics. In GPS libraries, each open reading frame (ORF) is represented by multiple reporter constructs carrying unique DNA barcodes, which act as independent measurements of the same protein. To minimise misclassification of differentially stable ORFs, GPSW optionally excludes barcodes whose reads are split between two separate sorting bins (\"twin peaks\"), which are unlikely to reflect a genuine biological effect. In a re-analysis of a published GPS profiling screen using the pan-Cullin-RING E3 ubiquitin ligase (CRL) inhibitor MLN4924, this filtering improved the concordance between barcodes associated with the same ORF. Availability and implementation GPSW is freely available for use via GitHub (https://github.com/niekwit/gps-orfeome) and Bioconda. Comprehensive documentation is found at https://gps-orfeome.readthedocs.io/. A permanent record of the code base is deposited at Zenodo (https://doi.org/10.5281/zenodo.15473715).",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "05a8bc02fb60adddcbd46bf1ed7247e4e9ddf8e18cf271f6e9e6e4ac81139b25",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76579-0",

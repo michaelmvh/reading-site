@@ -2894,6 +2894,37 @@
       "curated_categories": []
     },
     {
+      "id": "c76a88e74c7e7d4c5f3ba3ee352ddff093d323ce90c8688a9ded1e2807ee470a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.29.770068v1",
+        "https://doi.org/10.64898/2026.11.29.770068",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.29.770068.source.xml"
+      ],
+      "title": "Guiding a generative model of protein motion with enhanced-sampling methods",
+      "link": "https://doi.org/10.64898/2026.11.29.770068",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770068v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "shao",
+          "name": "Shao, Q"
+        }
+      ],
+      "abstract_text": "Partially unfolded states and folding intermediates are rarely reached by molecular dynamics starting from the native state, and enhanced sampling methods that push simulations over such barriers still require simulation time. Here the same ideas steer a generative model of protein motion, trained on molecular dynamics of many proteins, that proposes how a backbone moves over a time lag; no molecular dynamics is run. A flat-bottomed condition restraint on a collective variable requests a structural feature, and a history-dependent bias of the exploratory on--the fly probability-enhanced sampling (OPES) type pushes the search away from the structures already found. Every proposed structure is rebuilt to all atoms and minimized in implicit solvent under a restraint against stereocentre inversion: none of 803,971 kept structures in the 280 runs of the guidance-scheme and mode comparisons contain an inverted stereocentre, nor do the runs that request a feature, and the rebuilt peptide units of the domains are planar to within 0.15 degrees. From the native state of the FF domain, Fyn SH3 and the engrailed homeodomain, unguided generation reaches force-field minima with the topology of published folding intermediates, and in GB3 minima with a displaced helix or a cracked hairpin. Only the model reaches the undocked helix-1 arrangement of the engrailed homeodomain (4 of 5 runs); moves along soft vibrational or elastic-network modes of the same size, or two and three times larger, reach it in none. Once a run has reached the FF helix-4-loss class, the history-dependent bias raises the number of class members about 55-fold at 150 cycles and about 13-fold at 300; by the prespecified criterion, no scheme reached a protein class sooner or in more runs than unguided generation. When a feature is requested, 9 of 12 pre-specified conditions returned minima that still show it after unrestrained minimization, at 3.6-9.8 times the rate at which unguided generation yields qualifying structures; the gain held against new unguided runs in 9 of the 11 successful conditions, and component-removal runs place it on the condition restraint. The structures are strained local minima, and we do not estimate their populations.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c76bc10cdfb08bed2e4e40875adce99a40db44238d89a508ccdfe2f1f6372023",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75937-2",
@@ -2951,6 +2982,45 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "c76c1de42808e1e2f99687bf47d076f84d344052fdf06a9556847d439b58987c",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770550v1",
+        "https://doi.org/10.64898/2026.12.01.770550",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770550.source.xml"
+      ],
+      "title": "Slide-wide association studies using whole-slide images and a label-free tile vocabulary",
+      "link": "https://doi.org/10.64898/2026.12.01.770550",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770550v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hart",
+          "name": "Hart, S. N"
+        },
+        {
+          "key": "abbas",
+          "name": "Abbas, M"
+        },
+        {
+          "key": "tavolara",
+          "name": "Tavolara, T"
+        }
+      ],
+      "abstract_text": "Whole-slide images reflect many traits, yet finding the tissue behind each trait still means training a model for it. We introduce the slide-wide association study (SlideWAS), which gives every tissue pattern a name and a calibrated p-value, as genetics does for variants. Each tile is coded once, with no labels, as a 3-byte string whose share of a patient's tiles is tested against any trait with saddlepoint-estimated permutation p-values. Validity was established in The Cancer Genome Atlas breast cancer cohort, where 43 clinical and molecular variables gave 2,596 associations, with p-values accurate or conservative at the threshold. Associations kept their direction in unseen sites (92-98% in the 10 best-powered traits) and two independent cohorts (86%). Associated strings showed recognizable tissue and exposed site effects. Across 17,172 genes, 1,009 kept associations beyond proliferation and purity. Coded once, slide archives can be scanned for any trait, as genomes are.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -1988,6 +1988,73 @@
       "curated_categories": []
     },
     {
+      "id": "af52cf97821cab82f991109481399e44447247a2433b01b07145899aa9ce7a1e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.20.765743v1",
+        "https://doi.org/10.64898/2026.11.20.765743",
+        "https://www.biorxiv.org/content/early/2026/12/01/2026.11.20.765743.source.xml"
+      ],
+      "title": "Module-guided Method for Ranking of Candidate Pathway Genes in Mycobacterium tuberculosis",
+      "link": "https://doi.org/10.64898/2026.11.20.765743",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.20.765743v1.full.pdf",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "leus",
+          "name": "Leus, J"
+        },
+        {
+          "key": "mkassy",
+          "name": "Mkassy, F. I"
+        },
+        {
+          "key": "whag",
+          "name": "Whag, I"
+        },
+        {
+          "key": "aernout",
+          "name": "Aernout, G"
+        },
+        {
+          "key": "moris",
+          "name": "Moris, P"
+        },
+        {
+          "key": "volkenburg",
+          "name": "Volkenburg, D"
+        },
+        {
+          "key": "neven",
+          "name": "Neven, F"
+        },
+        {
+          "key": "rigouts",
+          "name": "Rigouts, L"
+        },
+        {
+          "key": "de jong",
+          "name": "de Jong, B. C"
+        },
+        {
+          "key": "tzfadia",
+          "name": "Tzfadia, O"
+        }
+      ],
+      "abstract_text": "Background: Tuberculosis (TB), caused by Mycobacterium tuberculosis (Mtb), remains a leading cause of infectious-disease mortality worldwide. Despite extensive genomic characterization, roughly a quarter of the Mtb genome is still annotated only as \"unknown function\" or \"hypothetical protein\", limiting understanding of the pathways that govern virulence, drug tolerance, and host adaptation. MORPH, a computational algorithm originally developed for gene prioritization in plant pathways, ranks candidate genes by their omics signature footprint similarity to a query pathway across co-expression modules. Objectives: To adapt and validate MORPH for Mtb transcriptomic data at scale, and to deliver it as a public web application (MORPH-MTB) supporting single-pathway, batch and user-uploaded-data analysis. Methods: Eighteen public and in-house Mtb RNA-seq datasets (462 samples in total, covering drug exposure, macrophage infection, mutant and lineage-comparison conditions) were normalized, filtered and clustered using three methods: k-means, Self-Organizing Map (SOM) and Ward's hierarchical clustering. MORPH performance was assessed by self-rank leave-one-out cross-validation (LOOCV), summarized as the area under the self-rank curve (AUSR), across 143 KEGG pathways and the ESX-1 to ESX-5 type VII secretion system loci, benchmarked against randomly sampled gene sets of matched size (5-698 genes, up to 1000 permutations per size). Results: MORPH-MTB consistently scored biologically defined pathways significantly above their size-matched random counterparts. Case studies on the ESX-1 to ESX-4 secretion systems yielded candidate genes with independent structural and homology support (BlastP, InterProScan, Foldseek, AlphaFold/SWISS-Model), including two candidates Rv3612c and Rv3613c for which subsequent independent evidence in the literature is consistent with the MORPH-based prediction. Conclusions: MORPH-MTB extends a validated plant guilt-by-association framework to a bacterial pathogen and packages it as an accessible, scalable web tool. It generates testable, evidence-ranked hypotheses for functional annotation of the Mtb genome, to be prioritised for experimental validation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "af531db7dd4b90c5ce9be71375c736c96feeeb4efe1ef28bdee96fe123bf8da2",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-68103-7",
@@ -3067,6 +3134,41 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "af878d845df9ce6113a46cc3a4ba46a8e3a9b00ef7d4d8abe4e36c63c1cd42bd",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.770426v1",
+        "https://doi.org/10.64898/2026.12.01.770426",
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770426.source.xml"
+      ],
+      "title": "A statistical framework for case-control T-cell receptor repertoire-wide association studies in HLA-related diseases: conditioning on HLA effects via TCR Occurrence Score",
+      "link": "https://doi.org/10.64898/2026.12.01.770426",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770426v1.full.pdf",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "nishino",
+          "name": "Nishino, T"
+        },
+        {
+          "key": "ishigaki",
+          "name": "Ishigaki, K"
+        }
+      ],
+      "abstract_text": "Motivation Polymorphisms in human leukocyte antigen (HLA) genes are a major confounding factor in T-cell receptor sequencing analysis. However, this confounding effect has not been systematically evaluated, and current adjustment methods rely on restricting analyses to specific HLA alleles. To date, no flexible statistical framework has been established that can effectively control for HLA confounding without sacrificing sample size or imposing explicit allele constraints. Results We demonstrated how uncontrolled HLA confounding leads to allele-driven false positives. To efficiently address this confounding, we introduce the TCR Occurrence Score (TOS), an integrative metric designed to represent the propensity of each clonotype to occur based on an individual's HLA profile. By incorporating TOS as a covariate (TOS-conditioned regression), our framework enables the identification of true disease-associated clonotypes while effectively controlling for HLA confounding. A key advantage of TOS is that it consolidates an individual's complex HLA background into a single variable. This eliminates the need for clonotype-specific HLA allele modeling and avoids model instability caused by incorporating multiple HLA alleles as covariates, enabling a unified, repertoire-wide association analysis across all available samples. Availability The code and tutorial of the proposed method are available on GitHub (https://github.com/takahiro-nishino/TOSC).",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

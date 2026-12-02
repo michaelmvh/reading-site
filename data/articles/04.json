@@ -1219,6 +1219,44 @@
       "curated_categories": []
     },
     {
+      "id": "04415951600f3bf5503ab3ced5fe5c831d7c30fe97a2974eb3b4edba5d0c0f91",
+      "identity_keys": [
+        "arxiv:2612.00998",
+        "https://doi.org/10.48550/arXiv.2612.00998"
+      ],
+      "title": "MRes-PIFM: Physics-Informed Flow Matching for Multi-Resolution Molecular Backmapping",
+      "link": "https://doi.org/10.48550/arXiv.2612.00998",
+      "pdf_url": "https://arxiv.org/pdf/2612.00998v1",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "yang yuling",
+          "name": "Yuling Yang"
+        },
+        {
+          "key": "wei xie",
+          "name": "Wei Xie"
+        },
+        {
+          "key": "paul whitford",
+          "name": "Paul C. Whitford"
+        }
+      ],
+      "abstract_text": "Molecular dynamics (MD) simulations often employ coarse-grained (CG) models to access larger spatial and temporal scales. However, recovering all-atom (AA) structures from CG representations, commonly referred to as backmapping, remains critical for accurate energetic, thermodynamic, and kinetic analyses. Existing generative backmapping methods struggle to simultaneously satisfy CG constraints, generalize across CG resolutions, and preserve physical realism. We introduce MRes-PIFM, a physics-informed, SE(3)-equivariant flow-matching framework for molecular backmapping that generates AA structures directly on the CG constraint manifold induced by a null-space decomposition of the CG mapping operator. By decoupling resolution-specific CG mappings from a shared full-space velocity field, MRes-PIFM rigorously enforces CG constraints throughout the generative process while naturally enabling transfer across diverse CG resolutions. We further derive manifold-conditioned probability densities and score functions that yield both supervised and unsupervised physics-informed learning objectives for aligning flow dynamics with molecular energetics. Experiments on fast-folding proteins and DNA-protein complexes demonstrate state-of-the-art backmapping performance. MRes-PIFM substantially reduces steric clashes, improves recovery of DNA base-pair geometries, and generates structures with enhanced geometric accuracy and physical plausibility relative to existing methods. Collectively, these results establish MRes-PIFM as a unified, physically grounded, and transferable framework for molecular backmapping across heterogeneous coarse-grained resolutions.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0443e8fbed0b01773aade66394cc66207b741c3f8963d4b49ea1d7aee7d78284",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-73097-x",
