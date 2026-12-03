@@ -5080,6 +5080,50 @@
       "curated_categories": []
     },
     {
+      "id": "7aba7d19bb4ea87388b53d940d022c1b8ca21fd46d7e5c0694c1591fbdebc8d6",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.03.729557v2",
+        "https://doi.org/10.64898/2026.06.03.729557",
+        "https://www.biorxiv.org/content/early/2026/06/06/2026.06.03.729557.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.06.03.729557.source.xml"
+      ],
+      "title": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning",
+      "link": "https://doi.org/10.64898/2026.06.03.729557",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.03.729557v2.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wang",
+          "name": "Wang, S"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, X"
+        },
+        {
+          "key": "peng",
+          "name": "Peng, Q"
+        },
+        {
+          "key": "li",
+          "name": "Li, T"
+        }
+      ],
+      "abstract_text": "Spatial transcriptomics datasets frequently suffer from spatial gaps and missing regions due to sectioning artifacts, tissue damage, and the high cost of sequencing that limits tissue coverage. We present STITCH, a scalable and robust generative framework for multidimensional virtual spatial transcriptomics reconstruction. STITCH models intrinsic spatial-transcriptomic patterns directly from individual tissue samples, enabling reconstruction without requiring external reference atlases or matched histological image priors. The framework adopts a decoupled architecture that separates spatial morphology restoration from transcriptomic generation. STITCH first compresses high-dimensional transcriptomic profiles into a low-dimensional latent representation through a spatial-aware graph autoencoder. For 3D cross-slice gaps, STITCH employs optimal transport-conditioned flow matching for spatial reconstruction, whereas 2D in-slice damage is repaired through an internal learning strategy. To generate the corresponding transcriptomic profiles, STITCH establishes a point-wise conditional flow matching model in the latent space. This module achieves linear computational complexity, enabling continuous 3D atlas reconstruction of over 11 million cells within 5 hours on a single commodity GPU. Extensive evaluations across diverse spatial transcriptomics platforms, spanning both single-cell and spot-level technologies, demonstrate that STITCH consistently preserves transcriptomic identities, spatial topologies, and anatomical continuity. STITCH provides a scalable and platform-compatible computational framework for reconstructing high-resolution continuous spatial transcriptomic atlases.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7ac3438e7a7be37e6d6f021517e1e2ccc32d9ed4a026073cb01efcdb3120bac5",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72702-3",
