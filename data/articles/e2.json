@@ -280,6 +280,40 @@
       "curated_categories": []
     },
     {
+      "id": "e218ed318fc4e1d5b4d21874923ddd26be5bb0c4c5195b409410c94213b0df6e",
+      "identity_keys": [
+        "arxiv:2612.04269",
+        "https://doi.org/10.48550/arXiv.2612.04269"
+      ],
+      "title": "A Compact Rooted-Tree ILP Formulation for the Balanced Minimum Evolution Problem",
+      "link": "https://doi.org/10.48550/arXiv.2612.04269",
+      "pdf_url": "https://arxiv.org/pdf/2612.04269v1",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "brandon leahy",
+          "name": "Brandon Leahy"
+        },
+        {
+          "key": "pavel skums",
+          "name": "Pavel Skums"
+        }
+      ],
+      "abstract_text": "Balanced Minimum Evolution (BME) is a distance-based criterion for phylogenetic tree reconstruction whose exact optimization is NP-hard and computationally challenging. We introduce an integer linear programming formulation based on a binary encoding of rooted phylogenetic trees. Each taxon is represented by a root-to-leaf binary path and an attachment depth, allowing distances between pairs of leaves to be expressed in terms of their depths and those of their most recent common ancestors. Although the constraints are defined for rooted trees, the objective function represents the BME objective value of the corresponding unrooted tree. The resulting model uses $\\mathcal{O}(n^2L)$ variables for a prescribed maximum depth $L$, where $n$ is the number of taxa, and therefore requires $\\mathcal{O}(n^2\\log n)$ variables when $L=\\mathcal{O}(\\log n)$. This improves upon a previous unrooted formulation requiring $\\mathcal{O}(n^3)$ variables regardless of tree depth. Computational experiments on noisy additive, Euclidean, and biological data show that the proposed formulation is competitive on smaller instances and provides increasingly strong solutions relative to the existing formulation as the number of taxa grows. These results support rooted binary encoding as a compact and effective framework for exact Balanced Minimum Evolution optimization.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "e219d0480f22957eee83ea2123d86cee17d599802d0fff010ad45d96312dba0e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-68087-4",

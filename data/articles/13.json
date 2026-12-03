@@ -5221,6 +5221,56 @@
       "curated_categories": []
     },
     {
+      "id": "13bf6c6c1f5306ec5ee02b4ecca8b3387c09417500ea9621a0f6686893cbf4ea",
+      "identity_keys": [
+        "arxiv:2609.29523",
+        "https://doi.org/10.48550/arXiv.2609.29523"
+      ],
+      "title": "Towards Trustworthy Biological Alignment in TabPFN-Probed Pathology Foundation Models",
+      "link": "https://doi.org/10.48550/arXiv.2609.29523",
+      "pdf_url": "https://arxiv.org/pdf/2609.29523",
+      "publication_date": "2026-09-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "bhattacharjee ushashi",
+          "name": "Ushashi Bhattacharjee"
+        },
+        {
+          "key": "alloy das",
+          "name": "Alloy Das"
+        },
+        {
+          "key": "hannan saria",
+          "name": "Saria Hannan"
+        },
+        {
+          "key": "roy tirtho",
+          "name": "Tirtho Roy"
+        },
+        {
+          "key": "howlader koushik",
+          "name": "Koushik Howlader"
+        },
+        {
+          "key": "sarkar soumik",
+          "name": "Soumik Sarkar"
+        }
+      ],
+      "abstract_text": "Histology and transcriptomics provide complementary views of tissue biology, capturing spatial morphology and molecular activity, respectively. Pathology foundation models (PFMs) learn rich morphological representations from H&E images, yet strong downstream performance alone does not establish whether these representations encode biologically meaningful and robust molecular information. We present a **training-free framework for auditing biological alignment in frozen PFMs** using spatially paired histology and transcriptomics from HEST-1k, evaluated on **240 samples spanning three organs**. Multiple frozen PFMs are used to extract H&E representations, while gene expression is aggregated into biologically interpretable pathway-level programs. We use TabPFN as a pretrained probe to quantify the extent to which these molecular programs can be decoded from frozen image representations without task-specific gradient updates. Beyond predictive performance, our audit examines whether pathway decodability generalizes across tissue sections, patient groups, and tissue types; whether representations exhibit section-level or other shortcut dependencies; and whether predictions remain stable under small image perturbations and context resampling. This multi-tissue evaluation distinguishes molecular programs that are consistently encoded from those that are tissue-specific, unstable, or shortcut-sensitive. Our framework therefore provides a systematic approach for assessing not only **what biological information pathology foundation models encode, but also how reliably that information persists under clinically relevant sources of variation**.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "13c50c6274368ce46342e706838aeeb172d551a02750725a4232092d61d78f9a",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76025-1",

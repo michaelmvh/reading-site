@@ -3453,6 +3453,80 @@
       "curated_categories": []
     },
     {
+      "id": "798e035651ffc05f0aa20583246a8e8cb9b9ad2969e248e44adf43b219d43040",
+      "identity_keys": [
+        "https://arxiv.org/abs/2612.02821",
+        "https://openalex.org/W7242345920"
+      ],
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "link": "https://arxiv.org/abs/2612.02821",
+      "pdf_url": "https://arxiv.org/pdf/2612.02821",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chen zijian",
+          "name": "Zijian Chen"
+        },
+        {
+          "key": "faria gonçalo",
+          "name": "Gonçalo Faria"
+        },
+        {
+          "key": "jingming zhuo",
+          "name": "Jingming Zhuo"
+        },
+        {
+          "key": "rulin shao",
+          "name": "Rulin Shao"
+        },
+        {
+          "key": "gupta shashank",
+          "name": "Shashank Gupta"
+        },
+        {
+          "key": "dongfu jiang",
+          "name": "Dongfu Jiang"
+        },
+        {
+          "key": "luke zettlemoyer",
+          "name": "Luke Zettlemoyer"
+        },
+        {
+          "key": "koh pang wei",
+          "name": "Pang Wei Koh"
+        },
+        {
+          "key": "noah smith",
+          "name": "Noah A. Smith"
+        },
+        {
+          "key": "brahman faeze",
+          "name": "Faeze Brahman"
+        },
+        {
+          "key": "dasigi pradeep",
+          "name": "Pradeep Dasigi"
+        },
+        {
+          "key": "akari asai",
+          "name": "Akari Asai"
+        }
+      ],
+      "abstract_text": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "79906c393be38ada602bcf1f079d77a301f11c3ae3cfa6ef23f11a0a9d261fb6",
       "identity_keys": [
         "https://doi.org/10.1038/s41587-026-03308-9",

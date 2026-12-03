@@ -5356,18 +5356,19 @@
       "id": "00bd18ad63e173de20e7b35b39ca90d3a767cf6715c303732e4e27515c15ad12",
       "identity_keys": [
         "biorxiv:10.64898/2026.06.09.731073v2",
+        "https://doi.org/10.1038/s41598-026-82792-0",
         "https://doi.org/10.64898/2026.06.09.731073",
         "https://openalex.org/W7164327173",
         "https://www.biorxiv.org/content/early/2026/06/11/2026.06.09.731073.source.xml",
         "https://www.biorxiv.org/content/early/2026/11/12/2026.06.09.731073.source.xml"
       ],
-      "title": "DeePEn-A Depth sensitive benchmark for Protein Engineering",
-      "link": "https://doi.org/10.64898/2026.06.09.731073",
-      "pdf_url": null,
-      "publication_date": "2026-06-11",
+      "title": "DeePEn: a depth sensitive benchmark for protein engineering",
+      "link": "https://doi.org/10.1038/s41598-026-82792-0",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-82792-0.pdf",
+      "publication_date": "2026-12-02",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Scientific Reports",
       "authors": [
         {
           "key": "robert schmirler",
@@ -5390,7 +5391,7 @@
           "name": "Burkhard Rost"
         }
       ],
-      "abstract_text": "Recent progress in modeling techniques and high-throughput screening has significantly enhanced the accessibility of protein engineering. Nevertheless, further progress gets hindered by the lack of robust benchmarks that capture the practical challenges for real-world protein engineering. Here, we introduced DeePEn, a De pth-s e nsitive benchmark for P rotein En gineering that quantifies model generalization to held-out variants at increasing mutational distance from the wild type. We defined distance as the number of simultaneous point mutations, i.e., single amino acid variants (SAVs), moving from wild-type to mutant (edit distance in computer science jargon). DeePEn retrospectively evaluates prediction and prioritization using experimentally labelled variants from deep mutational scanning (DMS) datasets; it does not benchmark prospective sequence generation or goal-directed optimization. Specifically selecting four DMS datasets with sufficient multi- mutation data points from ProteinGym, we assessed recent predictive models, including general and biophysics-informed protein Language Models (pLMs), and a non-transformer neural network. Our results highlight how the performance of all models deteriorates with increasing mutational distance and that no single metric sufficiently captures the diverse requirements of protein engineering. To overcome these shortcomings, DeePEn provides a readily available resource for multi-metric benchmarking that focuses on variant-effect prediction of variants distant from the wild type.",
+      "abstract_text": "Recent progress in modeling techniques and high-throughput screening has significantly enhanced the accessibility of protein engineering. Nevertheless, further progress gets hindered by the lack of robust benchmarks that capture the practical challenges for real-world protein engineering. Here, we introduced DeePEn, a De pth-s e nsitive benchmark for P rotein En gineering that quantifies model generalization to held-out variants at increasing mutational distance from the wild type. We defined distance as the number of simultaneous point mutations, i.e., single amino acid variants (SAVs), moving from wild-type to mutant (edit distance in computer science jargon). DeePEn retrospectively evaluates prediction and prioritization using experimentally labelled variants from deep mutational scanning (DMS) datasets; it does not benchmark prospective sequence generation or goal-directed optimization. Specifically selecting four DMS datasets with sufficient multi-mutation data points from ProteinGym, we assessed recent predictive models, including general and biophysics-informed protein Language Models (pLMs), and a non-transformer neural network. Our results highlight how the performance of all models deteriorates with increasing mutational distance and that no single metric sufficiently captures the diverse requirements of protein engineering. To overcome these shortcomings, DeePEn provides a readily available resource for multi-metric benchmarking that focuses on variant-effect prediction of variants distant from the wild type.",
       "discovery_sources": [
         {
           "kind": "open_alex",

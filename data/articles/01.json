@@ -76,6 +76,7 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.01.770703v1",
         "https://doi.org/10.64898/2026.12.01.770703",
+        "https://openalex.org/W7242267103",
         "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770703.source.xml"
       ],
       "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
@@ -129,6 +130,12 @@
       ],
       "abstract_text": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:bioinformatics",
@@ -2926,6 +2933,48 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "019611c41fde0be982446790a4a10827aa43826e46af418236fbdd5d4f68cd1c",
+      "identity_keys": [
+        "arxiv:2612.03627",
+        "https://doi.org/10.48550/arXiv.2612.03627"
+      ],
+      "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+      "link": "https://doi.org/10.48550/arXiv.2612.03627",
+      "pdf_url": "https://arxiv.org/pdf/2612.03627v1",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "he zhenyu",
+          "name": "Zhenyu He"
+        },
+        {
+          "key": "piao xihao",
+          "name": "Xihao Piao"
+        },
+        {
+          "key": "lingwei zhu",
+          "name": "Lingwei Zhu"
+        },
+        {
+          "key": "chen zheng",
+          "name": "Zheng Chen"
+        }
+      ],
+      "abstract_text": "Reliable agent-driven bioinformatics requires analytical choices that fit the scientific question and corrective actions that preserve the intended analysis. Overall task scores reveal little about where these decisions fail. Here we introduce VerioBench to assess workflow selection and failure recovery in 290 human-reviewed cases derived from 66 public Snakemake workflows. Decisions are tested in fixed contexts with reviewed answers withheld. Across five agent configurations, none identified the reviewed workflow in more than half of selection tasks, and most first-call errors placed it outside the top five. In recovery, one response in ten matched only the reviewed diagnosis or action. In a separate 121-task cohort run with Verio, 97 tasks completed their submitted targets and 92 met the whole-task criterion. Of 23 recorded non-passes, 18 occurred before target completion. Together, these evaluations distinguish decision failures from execution barriers and scoring-rule mismatches.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

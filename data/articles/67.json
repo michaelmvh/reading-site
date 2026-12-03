@@ -5222,6 +5222,44 @@
       "curated_categories": []
     },
     {
+      "id": "67b4d5eaccf1ec439230503fcc262d4b0369175240164ea333c4edafed3a4c27",
+      "identity_keys": [
+        "arxiv:2608.04046",
+        "https://doi.org/10.48550/arXiv.2608.04046"
+      ],
+      "title": "The Cost of Binarizing Survival Outcomes in Clinical Prognostic Modeling",
+      "link": "https://doi.org/10.48550/arXiv.2608.04046",
+      "pdf_url": "https://arxiv.org/pdf/2608.04046",
+      "publication_date": "2026-08-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "shashank yadav",
+          "name": "Shashank Yadav"
+        },
+        {
+          "key": "david routman",
+          "name": "David M. Routman"
+        },
+        {
+          "key": "andrew foong",
+          "name": "Andrew Y. K. Foong"
+        }
+      ],
+      "abstract_text": "Survival analysis is an established framework for analyzing time-to-event data, yet many clinical machine learning studies still binarize the outcome before model training. This practice excludes censored patients, collapses temporal information into a single threshold, and can affect which features are selected as prognostically relevant. We examine the cost of this binarization in the context of Bayesian network (BN) feature selection, using two recent publications as case studies: one that applies BN-based feature selection to a head-and-neck cancer cohort and a second surgical cohort study that, while not BN-based, likewise binarizes its survival endpoint. We replace the binary scoring function with the Cox partial log-likelihood for feature-to-outcome edges, a modification we call the Survival-Aware Bayesian network, and recover prognostic features that binarization misses. Our ablation experiment confirms that the improvement is driven by the time-to-event scoring formulation rather than by retaining more patients. The results generalize across five endpoint-cohort combinations in head-and-neck cancer and extend to three further cancer types (breast, colorectal, and kidney). We propose that clinical studies with survival outcomes should use time-to-event methods by default, as binarization discards the prognostic signal retained by survival analysis.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "67b59950762fc3150f5d3c7abb4b93d69ce64bf3bba2c5885807d25a0534f470",
       "identity_keys": [
         "https://doi.org/10.48550/arxiv.2608.20755",
