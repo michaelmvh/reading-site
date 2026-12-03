@@ -5685,23 +5685,23 @@
       ],
       "title": "Adaptive Representations for Real-World Enzyme Optimization",
       "link": "https://doi.org/10.64898/2026.11.26.768777",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.768777v1.full.pdf",
+      "pdf_url": null,
       "publication_date": "2026-11-27",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
       "authors": [
         {
-          "key": "thakur",
-          "name": "Thakur, S"
+          "key": "saumya thakur",
+          "name": "Saumya Thakur"
         },
         {
-          "key": "segura",
-          "name": "Segura, D. M"
+          "key": "david ming segura",
+          "name": "David Ming Segura"
         },
         {
-          "key": "schwaller",
-          "name": "Schwaller, P"
+          "key": "philippe schwaller",
+          "name": "Philippe Schwaller"
         }
       ],
       "abstract_text": "Protein fitness landscapes are highly rugged, giving rise to complex optimization landscapes. Bayesian optimization (BO) with Gaussian processes (GPs) is widely used in protein engineering for its sample efficiency and calibrated uncertainty estimates. Here, we study a joint fine-tuning framework of a protein language model (PLM) and a GP across enzyme fitness landscapes that span various distinct mutation regimes encountered in real-world engineering campaigns. Joint fine-tuning optimizes the PLM and GP parameters together in an uncertainty-calibrated manner, providing an adaptive representation that utilizes the information from previously acquired points in addition to the existing knowledge from pretraining. Across seven combinatorial enzyme landscapes, this approach yields a median relative improvement in top-5% coverage of 45% over one-hot encoding and 120% over mean-pooled static ESM-C embeddings. We further explore several new pooling strategies beyond standard mean pooling within the joint fine-tuning framework and show that mutation-site pooling, which localizes the representation to mutated residues, is the most consistent performer across all landscapes, outperforming both established baselines and alternative pooling schemes. Finally, we show that the finetuned approach makes more effective use of training-split information, yielding better coverage across test-split BO rounds. These results suggest that adapting the representation during a campaign, rather than fixing it in advance, is the better design choice for BO-guided enzyme engineering.",
