@@ -3221,6 +3221,61 @@
       "curated_categories": []
     },
     {
+      "id": "b8da5859dbfc658a66650a8998073464984f57906be88a7f91024b7fdaea3264",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.770953v1",
+        "https://doi.org/10.64898/2026.12.03.770953",
+        "https://www.biorxiv.org/content/early/2026/12/04/2026.12.03.770953.source.xml"
+      ],
+      "title": "Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening",
+      "link": "https://doi.org/10.64898/2026.12.03.770953",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1.full.pdf",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wen",
+          "name": "Wen, K"
+        },
+        {
+          "key": "bi",
+          "name": "Bi, S"
+        },
+        {
+          "key": "li",
+          "name": "Li, Y"
+        },
+        {
+          "key": "xu",
+          "name": "Xu, H"
+        },
+        {
+          "key": "wen",
+          "name": "Wen, Q"
+        },
+        {
+          "key": "yang",
+          "name": "Yang, Y"
+        },
+        {
+          "key": "ma",
+          "name": "Ma, D"
+        }
+      ],
+      "abstract_text": "All-atom co-folding models accurately predict protein-ligand structures; in particular, Boltz-2 combines structural modeling with quantitative binding affinity prediction, showing strong potential for structure-based drug discovery. However, recomputing deep Pairformer layers and multi-step diffusion for each candidate prevents screening large chemical libraries. In virtual screening, early Pairformer computation is largely redundant because receptor inputs remain constant across millions of ligands. Here, we present a training-free target-caching framework, TaiFoldHT, which reuses cached receptor representations in early layers while keeping terminal layers unfrozen to preserve induced-fit co-folding accuracy. Extending this design, TaiFoldHT-VS skips diffusion during affinity scoring to match uncached Boltz-2 across benchmarks at 9.8-fold speedup, while TaiFold-vinaHT handles large receptors under low memory. Deployed across 18 targets against 355 million ZINC22 compounds each, this framework bridges all-atom modeling and large-scale drug discovery.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b8dabb24acb4beebe42468a0798763f2496b41cb5a89f39f6b45852baf396a13",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65987-3",
