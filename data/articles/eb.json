@@ -2995,6 +2995,57 @@
       "curated_categories": []
     },
     {
+      "id": "eb69d718bbf8ff52e8f82d2e853f62754b895206a952945c4d5d4220d50cbf99",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.771076v1",
+        "https://doi.org/10.64898/2026.12.03.771076",
+        "https://www.biorxiv.org/content/early/2026/12/04/2026.12.03.771076.source.xml"
+      ],
+      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
+      "link": "https://doi.org/10.64898/2026.12.03.771076",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1.full.pdf",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhang",
+          "name": "Zhang, T"
+        },
+        {
+          "key": "li",
+          "name": "Li, Y"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, J"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, H"
+        },
+        {
+          "key": "sheng",
+          "name": "Sheng, X"
+        },
+        {
+          "key": "cai",
+          "name": "Cai, H"
+        }
+      ],
+      "abstract_text": "Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target holdout (Target-OOD) and their combination (Double-OOD) to determine what transfers from existing measurements and where additional measurements improve prediction. Across held-out study families, a source-scaled mean of measured same-target responses provided a strong baseline that learned models did not consistently outperform. In X-Atlas, finite-cell sampling accounted for an estimated 64% of measured response energy, and the unperturbed-cell features we tested did not reliably predict the response scale required in each query context. At 32 reference cells per target, distributing measurements across four donor contexts improved both response accuracy and target discrimination relative to concentrating them in one. In X-Atlas, profiling eight local anchor perturbations at 32 cells each in every query context recovered 78% of the gain over the donor mean attainable by fitting a single scale to the held-out responses. In Double-OOD, allocating 4,096 cells to local anchors yielded higher response accuracy but slightly lower target discrimination than profiling the evaluation targets in reference contexts. In Target-OOD, gains from prior-informed models were concentrated among targets with reproducible responses, and the model that performed best on the development panel did not outperform a zero-response baseline on 7,323 out-of-panel targets from the same K562 genome-wide screen. The value of additional measurements therefore depends on existing perturbation evidence and on whether the goal is response accuracy or target discrimination.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "eb6c7f668f62c88f78fa0514a462b37f7fbe23b7e536cb82b6c392f5937e621f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74217-3",

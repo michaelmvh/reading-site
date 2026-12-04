@@ -6740,6 +6740,44 @@
       "curated_categories": []
     },
     {
+      "id": "2dd8f9adaab69c8f9821ddc1a1b801ddce014cf355f767beb2339809032f80e7",
+      "identity_keys": [
+        "arxiv:2612.04736",
+        "https://doi.org/10.48550/arXiv.2612.04736"
+      ],
+      "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2612.04736",
+      "pdf_url": "https://arxiv.org/pdf/2612.04736v1",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "azizian sasan",
+          "name": "Sasan Azizian"
+        },
+        {
+          "key": "elham rastegari",
+          "name": "Elham Rastegari"
+        },
+        {
+          "key": "cui juan",
+          "name": "Juan Cui"
+        }
+      ],
+      "abstract_text": "Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. We present YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps. Dedicated encoders feed an attention-guided fusion module and a binary prediction head. The same three-branch architecture is first pretrained on RNA-RNA-binding protein examples and then adapted to a smaller miRNA-associated resource. This scoring formulation complements the candidate discovery and similarity analysis workflow of DeepMiRBP. On the inherited target benchmark, YMiRNet achieves accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879. Within-model ablations show absolute ROC-AUC differences of 0.009 for source pretraining, 0.015 for the full input set relative to sequence alone, and 0.004 for attention fusion relative to concatenation. These descriptive results support further investigation of transfer and complementary protein features under limited target supervision. We distinguish held-out-example classification from candidate discovery and identify the provenance, uncertainty, and entity-disjoint evaluations needed to assess broader biological use.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2ddce606468b18875d977b534c7d891f849bbc4ce035514d7664430c88ee60d6",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00635-4",

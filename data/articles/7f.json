@@ -1040,6 +1040,40 @@
       "curated_categories": []
     },
     {
+      "id": "7f266f7f6785d51831fbd6961f9329c481e103823e2f4b3bbfb2239f9a6cdb3f",
+      "identity_keys": [
+        "arxiv:2612.05830",
+        "https://doi.org/10.48550/arXiv.2612.05830"
+      ],
+      "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+      "link": "https://doi.org/10.48550/arXiv.2612.05830",
+      "pdf_url": "https://arxiv.org/pdf/2612.05830v1",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "keniel peart",
+          "name": "Keniel Peart"
+        },
+        {
+          "key": "grundy joanna",
+          "name": "Joanna Grundy"
+        }
+      ],
+      "abstract_text": "Gene-level attribution is widely used to interpret transcriptomic cancer classifiers, yet the biological relevance of attribution-derived gene sets is difficult to separate from the effects of expression abundance. We present Prediction-to-Pathway Tracing, a framework that evaluates gene-level explanations through functional enrichment, expression-based comparisons, model randomisation and feature perturbation. A convolution-and-attention classifier trained on all 60,660 annotated gene features of TCGA RNA-seq profiles reaches 93.1% test accuracy over 33 tumour types. Gradient x input recovers established tissue-of-origin markers such as KLK3, ALB, TG and SFTPB and gives 54 associations with MSigDB perturbation signatures at FDR < 0.05, compared with a mean of 14.9 for expression-matched random gene sets; plain saliency gives none. Mean-expression rankings and attributions of untrained networks, however, also yield significant, type-specific and tissue-concordant associations above the same null. Feature perturbation distinguishes the trained attribution rankings from these controls: replacing the ten highest-ranked genes per tumour type lowers the classification margin by 28.6 and 29.3 logits for gradient x input and integrated gradients, against 19.9 for an untrained network, 17.1 for mean expression and less than 1 for saliency and expression-matched random genes. Marker sets show limited agreement across model configurations and random initialisations (mean Jaccard indices 0.20 and 0.23). Functional enrichment alone is therefore insufficient to establish that an explanation reflects the classifier; biological interpretation should combine expression-aware controls with direct tests of model dependence, and the recovered signatures predominantly reflect tissue identity rather than malignancy-specific processes.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7f26968542b2efbc048f898358fd5cf67f1927fc96cb5339de9ba47625ca57dd",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70382-7",
@@ -8105,7 +8139,8 @@
       "id": "7ffd4b87d8cbd4d5d1c6c161e345e2b9456dea9503561691ce934a510ba259ba",
       "identity_keys": [
         "https://doi.org/10.48550/arxiv.2606.14756",
-        "https://openalex.org/W7164933645"
+        "https://openalex.org/W7164933645",
+        "https://research.aalto.fi/en/publications/610e5911-60f7-4d63-9e78-5d3340d27d87"
       ],
       "title": "Divide-and-Denoise: A Game-Theoretic Method for Fairly Composing Diffusion Models",
       "link": "https://doi.org/10.48550/arxiv.2606.14756",

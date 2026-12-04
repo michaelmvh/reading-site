@@ -1552,15 +1552,15 @@
       "authors": [
         {
           "key": "ling zinan",
-          "name": "Ling, Zinan"
+          "name": "Zinan Ling"
         },
         {
           "key": "shi yi",
           "name": "Yi Shi"
         },
         {
-          "key": "brett mckinney",
-          "name": "McKinney, Brett"
+          "key": "allen brett mckinney",
+          "name": "Brett Allen McKinney"
         },
         {
           "key": "da yan",
@@ -1572,7 +1572,7 @@
         },
         {
           "key": "bo hui",
-          "name": "Hui, Bo"
+          "name": "Bo Hui"
         }
       ],
       "abstract_text": "Generating novel and functional protein sequences is critical to a wide range of applications in biology. Recent advancements in conditional diffusion models have shown impressive empirical performance in protein generation tasks. However, reliable generations of protein remain an open research question in de novo protein design, especially when it comes to conditional diffusion models. Considering the biological function of a protein is determined by multi-level structures, we propose a novel multi-level conditional diffusion model that integrates both sequence-based and structure-based information for efficient end-to-end protein design guided by specified functions. By generating representations at different levels simultaneously, our framework can effectively model the inherent hierarchical relations between different levels, resulting in an informative and discriminative representation of the generated protein. We also propose a Protein-MMD, a new reliable evaluation metric, to evaluate the quality of generated protein with conditional diffusion models. Our new metric is able to capture both distributional and functional similarities between real and generated protein sequences while ensuring conditional consistency. We experiment with the benchmark datasets, and the results on conditional protein generation tasks demonstrate the efficacy of the proposed generation framework and evaluation metric.",
@@ -5770,6 +5770,40 @@
         }
       ],
       "abstract_text": "Insect smell and taste is primarily mediated through a chemoreceptor superfamily that includes three lineages of gustatory receptors—sugar, carbon dioxide, and bitter—and a distinct lineage of odorant receptors. Although sugar gustatory receptors can be traced back to ancestral crustaceans, the evolutionary origins of the remaining lineages have been unclear. Here, we resolve this history through homology-driven searches and phylogenetic analyses across insect and non-insect hexapod genomes. We uncover several previously unrecognized gustatory receptor clades, including a fifth insect chemoreceptor lineage that we term relict gustatory receptors, which expanded in the non-insect hexapod order Diplura but dwindled in extant insects. We also identify a gustatory receptor lineage in non-insect hexapods that is sister to insect odorant receptors, and which provides strong evidence that odorant receptors arose from within the sugar gustatory receptors. These findings clarify relationships among the insect gustatory and odorant receptor lineages and illuminate the origins and subsequent diversification of chemoreception across Hexapoda. Insect smell and taste are governed by vast arrays of chemoreceptors, but the evolutionary origins of these genes have remained murky. This study resolves their origin through a phylogeny that incorporates numerous previously undescribed chemoreceptor lineages in insects and their near relatives.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "3cdc58ae3a47cd5ab856fef99869fe0015f5078b6c5e35c57fc0321e29277ac2",
+      "identity_keys": [
+        "https://doi.org/10.7717/peerj.21923",
+        "https://openalex.org/W7242482852"
+      ],
+      "title": "GCN-AMP: integrating protein language models with graph convolution and self-attention for peptide functional activity prediction",
+      "link": "https://doi.org/10.7717/peerj.21923",
+      "pdf_url": "https://peerj.com/articles/21923.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "PeerJ",
+      "authors": [
+        {
+          "key": "guoning liang",
+          "name": "Guoning Liang"
+        },
+        {
+          "key": "liang meilian",
+          "name": "Meilian Liang"
+        }
+      ],
+      "abstract_text": "Background Accurate prediction of peptide functional activities, particularly for antimicrobial peptides (AMPs), is critical for combating antibiotic resistance and accelerating therapeutic discovery. While protein language models (pLMs) like evolutionary scale modeling 2 (ESM-2) have advanced sequence representation, existing deep-learning methods often fail to capture the complex residue-level interaction networks that govern peptide function, especially for short sequences lacking stable 3D structures. Objective This study aims to bridge the representational gap between evolutionary sequence semantics and functional activity by developing a novel graph-based deep learning framework. The goal is to more effectively model both local and long-range residue interactions for improved multi-functional activity prediction. Methods This study introduces graph convolutional network for antimicrobial peptide (GCN-AMP), a framework that represents each peptide as a fully connected graph, where nodes are amino acid residues initialized with refined ESM-2 embeddings. This graph is processed by a cascaded architecture: A graph convolutional network (GCN) first performs message passing to capture sequence-wide relational patterns; its output is then augmented with a residual connection that projects and adds back the original ESM-2 features, followed by layer normalization, thereby preserving residue-specific identities. A multi-head self-attention mechanism subsequently captures long-range dependencies and dynamically weighs functionally critical residue pairs. The model was trained and evaluated on the identification of AMPs based on convolutional neural networks (iAMPCN) benchmark dataset across five functional activities (antibacterial, antifungal, antiviral, anticancer, antihiv) using five-fold cross-validation and an independent external dataset. Rigorous comparisons were made against state-of-the-art baselines (iAMPCN, deep-AMPpred), and ablation studies were conducted to validate key design choices. Results GCN-AMP achieved superior performance, attaining the highest area under the receiver operating characteristic (ROC) curve (AUC) in four out of five functional categories. It achieved a notable relative AUC improvement of approximately 9.2% for antibacterial prediction (AUC: 0.8877) compared to the best baseline. Ablation studies confirmed the critical importance of the fully connected graph prior, the residual connection, and the synergistic combination of GCN and self-attention. Conclusions The GCN-AMP framework successfully integrates evolutionary semantics from pLMs with explicit graph-based relational reasoning, residual feature preservation, and attention-based filtering. By moving beyond a sequential paradigm to model peptides as relational graphs, it establishes a more powerful and interpretable paradigm for multi-functional antimicrobial peptide prediction. This work provides a robust computational foundation for the discovery and design of peptide therapeutics.",
       "discovery_sources": [
         {
           "kind": "open_alex",

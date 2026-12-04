@@ -3009,6 +3009,40 @@
       "curated_categories": []
     },
     {
+      "id": "0e752395d31581933a407ff97d9186f33f0478b04a99064dc49a1883d936e743",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.20825650",
+        "https://openalex.org/W7165795309"
+      ],
+      "title": "DRS-Analyzer: a Nextflow workflow integrating Oxford Nanopore direct RNA sequencing with transcriptome-guided proteomics",
+      "link": "https://doi.org/10.5281/zenodo.20825650",
+      "pdf_url": null,
+      "publication_date": "2026-06-24",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "li shengli",
+          "name": "Shengli Li"
+        },
+        {
+          "key": "yu zeng",
+          "name": "Yu Zeng"
+        }
+      ],
+      "abstract_text": "DRS-Analyzer: a Nextflow workflow integrating Oxford Nanopore direct RNA sequencing with transcriptome-guided proteomics This update collects the software and example-data improvements prepared for the mouseDRS second-round revision and reviewer reproducibility feedback. GitHub Actions runs 68 synthetic/mock tests covering QC helpers, FragPipe interfaces and RAM handling. All 68 passed on the release-target main commit. The optional FragPipe 23.1 interface supports single-run label-free DDA with explicit memory configuration and a workflow with MBR disabled. The ONT F1-1 example contains 12 matched FASTQ/FAST5 reads and a separate 1,500-read QC FASTQ. The two FASTQ read sets are disjoint. The independent M2brain DDA example contains an indexed mzML with 52 MS1 and 1,144 MS2 spectra, plus 57 full-length target-only UniProtKB/Swiss-Prot mouse sequences. A prior private server FragPipe search used the original DDA slice and reference and passed its functional smoke-test criteria. The released de-identified mzML passed format, indexed mzML XSD, exact peak-content and precursor checks, and real FragPipe headless dry-run. The de-identified version has not undergone another complete search. The GitHub tests use synthetic inputs and mock tools. One experiment provides IonQuant MS1 intensity reporting, and IonQuant skips MaxLFQ for a single experiment. MBR is disabled. Cross-sample MaxLFQ/MBR, full ONT modification analysis, FLAIR and SUPPA2 end-to-end scientific outputs are outside this CI coverage. The selected DDA example provides no full-database FDR, tdORF novelty or PD/FragPipe equivalence claim. F1-1 and M2brain are independent acquisitions. Licenses and attribution Software uses the repository MIT license. The four laboratory mouse-data files use CC BY 4.0, with attribution to Shengli Lab / mouseDRS project. The 57-record FASTA retains UniProt Consortium (SIB / EMBL-EBI / PIR) attribution under the UniProt CC BY 4.0 database-content terms. Its canonical sequences are unchanged, and the subset/header/line-format changes are documented. These data terms are specified per file in DATA_LICENSE and DDA provenance. Source identifiers and metadata were curated while retaining scientific signals, native scans and relative times. The authors accepted the residual association possible for holders of the original data. Release target commit is c902405824ee3f823e7081fc13253364b84bbaf1. This release updates v1.0.0. Version-specific Zenodo citation details should be verified after automated archival.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0e752e3541632bbdd2c2e24e5f389eafd5ff0ab673d9657ccf382f5d27773e55",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00426-x",
