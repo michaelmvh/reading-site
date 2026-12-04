@@ -5110,6 +5110,63 @@
       "curated_categories": []
     },
     {
+      "id": "37b1f966231295b532f8b8da28cd1fecbffa55107fc6901562eb94cfd302fb28",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.11.731601v3",
+        "https://doi.org/10.64898/2026.06.11.731601",
+        "https://www.biorxiv.org/content/early/2026/06/15/2026.06.11.731601.source.xml",
+        "https://www.biorxiv.org/content/early/2026/06/18/2026.06.11.731601.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.06.11.731601.source.xml"
+      ],
+      "title": "Dynamic Bayesian Network-Based Modeling of Multi-Fault Dysregulation and Therapeutic Intervention in Cancer Signaling Pathways",
+      "link": "https://doi.org/10.64898/2026.06.11.731601",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.11.731601v3.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chowdhury",
+          "name": "Chowdhury, T"
+        },
+        {
+          "key": "lodh",
+          "name": "Lodh, E"
+        },
+        {
+          "key": "majumder",
+          "name": "Majumder, S"
+        },
+        {
+          "key": "maitra",
+          "name": "Maitra, A"
+        },
+        {
+          "key": "agarwal",
+          "name": "Agarwal, A"
+        },
+        {
+          "key": "sur",
+          "name": "Sur, A"
+        },
+        {
+          "key": "sarkar",
+          "name": "Sarkar, S"
+        }
+      ],
+      "abstract_text": "Cancer-associated signaling pathways often exhibit abnormal activation under simultaneous dysregulation of multiple molecular components. This study presents a probabilistic temporal Dynamic Bayesian Network (DBN)-based framework for analyzing multi-fault behaviour and intervention response in Growth Factor (GF) and Mitogen-Activated Protein Kinase (MAPK) signaling pathways. Unlike deterministic Boolean propagation, the proposed model represents each pathway component through an activation probability and propagates these probabilities over discrete time steps using soft-logic update rules. One-, two-, three-, and four-fault scenarios were systematically evaluated under a common lowest-burden input vector. The resulting output probabilities were summarized using an encoded pathway-burden score, and known-drug combinations were ranked using efficiency scores relative to no-intervention baselines. Pareto analysis was further used to balance intervention efficiency against drug-vector burden, while a custom dual-target search was performed to identify computational intervention hypotheses beyond predefined drug targets. Results showed that encoded burden increased with fault order in both pathways, with MAPK producing a higher baseline burden than GF. Among known-drug vectors, U0126+LY294002+Temsirolimus consistently emerged as the strongest low-burden candidate, achieving efficiency close to the maximum six-drug vector. Custom dual-target analysis identified ERK1/2+RPS6KB1 in GF and Raf+MEK1 in MAPK as high-impact computational target pairs. Runtime benchmarking showed that batched vectorized NumPy execution substantially improved scalability for higher-order fault simulations. Overall, the framework provides an interpretable and scalable approach for probabilistic pathway-level fault analysis and intervention prioritization.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "37b8103751ad1b137fad99e05d9b9b4127f3cc3c085063d5dff972da6e625caa",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65248-3",
