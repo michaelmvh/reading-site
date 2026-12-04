@@ -4982,6 +4982,45 @@
       "curated_categories": []
     },
     {
+      "id": "6ce5f9a14b8790f1d0c28c4bcf76d74546e1703ad567e8d6e00d3bad55e0877f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770530v1",
+        "https://doi.org/10.64898/2026.12.02.770530",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770530.source.xml"
+      ],
+      "title": "A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways",
+      "link": "https://doi.org/10.64898/2026.12.02.770530",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770530v1.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ribeiro",
+          "name": "Ribeiro, C. M"
+        },
+        {
+          "key": "campos",
+          "name": "Campos, C. G. d. S"
+        },
+        {
+          "key": "reis",
+          "name": "Reis, M. d. S"
+        }
+      ],
+      "abstract_text": "Motivation: Biological processes are dynamic and time-resolved cellular profiling is essential for understanding changes in cell states, signaling pathways and regulatory mechanisms during differentiation, stimulus response, and disease progression. While time-series gene expression data provide rich insights into these dynamics, the scarcity of comprehensive protein-level perturbation data limits systems-level modeling. In particular, single-cell proteomic measurements are often destructive and constrained in depth and coverage, hindering temporal reconstruction and the availability of longitudinal ground-truth datasets for robust algorithm evaluation. Results: We introduce a reusable pipeline for generating synthetic single-cell proteomic (scProteomic) datasets from ODE-based biochemical models. The pipeline provides modular components for simulating signaling dynamics through numerical integration, enabling controlled variability across cell lines and treatments through randomized initial conditions and parameters. Using four ODE-based signaling models (EGFR, IL-6, Insulin, and MAPK), we generated benchmark datasets whose global statistical properties, including mean, standard deviation, coefficient of variation, skewness, and kurtosis, closely matched those of the DREAM experimental dataset, with low Kolmogorov-Smirnov statistics (generally [&le;] 0.2) and moderate Wasserstein distances (0.2-0.6). Evaluation was performed using Ridge regression and Random Forest models under static, temporal, and generalization settings, including unseen cell lines and treatment conditions. The synthetic datasets produced prediction tasks of comparable or greater difficulty than the DREAM dataset, with RMSE values ranging from 0.79 to 0.99 across models. Comparison against known ground-truth trajectories demonstrates the utility of the framework for simulating realistic scProteomic time series and systematically benchmarking modeling strategies. Availability and Implementation: The pipeline is freely available at https://github.com/cristiano-campos/scProteomics-GenerativeModel_app/releases/tag/v1.0.0. Contact: c184298@dac.unicamp.br, msreis@unicamp.br.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6cea3ddf06104219cf0c5de687e8c033bd7844a77b50dbcecc5973715f31dc9f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78479-9",

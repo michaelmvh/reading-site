@@ -4653,6 +4653,41 @@
       "curated_categories": []
     },
     {
+      "id": "d0e3e1034183300377f91c9f35f92dc5479d370d88cb4e5fbbe8bcb29a7ef7f3",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770745v1",
+        "https://doi.org/10.64898/2026.12.02.770745",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770745.source.xml"
+      ],
+      "title": "Habit, not knowledge: LLMs fall back on a protein's typical direction when recalling signed regulatory interactions",
+      "link": "https://doi.org/10.64898/2026.12.02.770745",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770745v1.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ahmad",
+          "name": "Ahmad, S. T"
+        },
+        {
+          "key": "khan",
+          "name": "Khan, F. F"
+        }
+      ],
+      "abstract_text": "Large language models (LLMs) are increasingly being used to interpret molecular interaction data, which assumes they have reliable knowledge of which proteins activate or inhibit others. Whether the interaction knowledge inside these models is reliable cannot be read from a single accuracy figure. Most proteins act in one direction on most partners, so a model can score well by predicting the direction a protein usually follows (its habit) without knowing specific relationships. We built SigHabitBench to separate knowledge from habit. For 108 human proteins with a clear habit, we took two similarly well-documented OmniPath interactions: one following the habit, one contradicting it. We asked LLMs whether each protein stimulates or inhibits each partner, allowing them to abstain from answering. Half the correct answers are \"stimulates\" and half \"inhibits\", so random guessing and always following the habit both score 50%. Across fourteen models from eight developers, accuracy was lower on habit-contradicting interactions, by a median 36.5 percentage points (95% CI 29.5-45.1). That is, when answering, models were usually right if the correct answer matched the protein's habit (63-90% correct) and often wrong if it did not (23-52% correct; no model significantly above chance). Abstention was similar in both cases, so the gap reflects wrong answers rather than caution. The gap survived answer-order reversal and stricter ground truth. Asked what each protein usually does, models named habits matching their errors. The results indicate LLM accuracy here largely reflects habit, not knowledge of individual interactions. LLMs are least reliable where a protein departs from its habit.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d0e5162ac0c60499ad5c197aaf4f687c429e3035c524f03eb17701dc534d861a",
       "identity_keys": [
         "https://doi.org/10.1021/acs.nanolett.5c05004",

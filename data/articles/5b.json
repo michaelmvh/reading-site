@@ -90,6 +90,101 @@
       "curated_categories": []
     },
     {
+      "id": "5b0a9fb05a42a922788826c907aa0093e3a015dccf5532331b5933a48dabacea",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770816v1",
+        "https://doi.org/10.64898/2026.12.02.770816",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770816.source.xml"
+      ],
+      "title": "Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization",
+      "link": "https://doi.org/10.64898/2026.12.02.770816",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770816v1.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lim",
+          "name": "Lim, P. L. J"
+        },
+        {
+          "key": "reddy",
+          "name": "Reddy, B. K"
+        },
+        {
+          "key": "mason",
+          "name": "Mason, J"
+        },
+        {
+          "key": "cowen rivers",
+          "name": "Cowen-Rivers, A. I"
+        },
+        {
+          "key": "buchfink",
+          "name": "Buchfink, B. J"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, P.-S"
+        },
+        {
+          "key": "koivuniemi",
+          "name": "Koivuniemi, A"
+        },
+        {
+          "key": "kolmogorov",
+          "name": "Kolmogorov, M"
+        },
+        {
+          "key": "laydon",
+          "name": "Laydon, A"
+        },
+        {
+          "key": "merritt",
+          "name": "Merritt, B"
+        },
+        {
+          "key": "pevzner",
+          "name": "Pevzner, P"
+        },
+        {
+          "key": "ta",
+          "name": "Ta, S"
+        },
+        {
+          "key": "thielen",
+          "name": "Thielen, P"
+        },
+        {
+          "key": "vu",
+          "name": "Vu, N"
+        },
+        {
+          "key": "wong",
+          "name": "Wong, L. H"
+        },
+        {
+          "key": "kohli",
+          "name": "Kohli, P"
+        },
+        {
+          "key": "ratcliff",
+          "name": "Ratcliff, J"
+        }
+      ],
+      "abstract_text": "Metagenomic next-generation sequencing (mNGS) enables threat-agnostic detection of known, divergent, and novel pathogens, yet its widespread adoption for clinical and public health surveillance is constrained in part by the computational cost and latency of bioinformatic analysis. Accelerating the heavily hand-tuned tools at the core of mNGS analysis pipelines has traditionally required scarce low-level systems expertise. Here, we use large language models embedded in agentic harnesses to accelerate three cornerstone tools used for pathogen surveillance: DIAMOND for translated sequence alignment, Flye for de novo long-read assembly, and minimap2 for nucleotide alignment. Output-invariant optimizations reduced DIAMOND wall-clock runtime on short-read datasets by a mean of 60.2% in --fast mode with byte-identical outputs, and reduced mean Flye wall-clock runtime by 11.2% with assembly quality indistinguishable from baseline run-to-run variation. Combined with three optimizations discovered through evolutionary search, DIAMOND long-read mean runtime decreased by up to 62.7% relative to the original implementation in --fast mode, while preserving concordant top alignments for a mean of 99.4% of reads. Additionally, evolutionary search discovered an adaptive anchor-pruning heuristic for minimap2 that reduced mean wall-clock runtime on held-out PacBio HiFi and ONT R10.4.1 metagenomic datasets by 9.6-15.6% and 5.4-9.3%, respectively, while preserving the primary mapping location of confidently mapped reads (99.5-99.6% for HiFi; 98.5-99.3% for ONT across index chunk sizes). All proposed code changes have been merged into their upstream repositories, making these contributions available to existing surveillance pipelines. We release our prompts, configurations, and guidelines for contributors and maintainers, and call on the community to pursue an order-of-magnitude reduction in the computational burden of mNGS-based pathogen surveillance.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5b0d5e8d66fdc5f397030d325288eadfd34e546b1b9a8fc2de02dc0cb98ba59e",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10770-7",

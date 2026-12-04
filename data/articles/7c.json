@@ -1330,37 +1330,37 @@
         "https://www.biorxiv.org/content/early/2026/12/01/2026.11.30.770270.source.xml",
         "https://www.biorxiv.org/content/early/2026/12/02/2026.11.30.770270.source.xml"
       ],
-      "title": "pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs",
+      "title": "AlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs",
       "link": "https://doi.org/10.64898/2026.11.30.770270",
-      "pdf_url": null,
-      "publication_date": "2026-12-01",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770270v2.full.pdf",
+      "publication_date": "2026-12-02",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "kumar nishant",
-          "name": "Nishant Kumar"
+          "key": "kumar",
+          "name": "Kumar, N"
         },
         {
-          "key": "kumar mehta naman",
-          "name": "Naman Kumar Mehta"
+          "key": "mehta",
+          "name": "Mehta, N. K"
         },
         {
-          "key": "kumar pankaj",
-          "name": "Pankaj Kumar"
+          "key": "kumar",
+          "name": "Kumar, P"
         },
         {
-          "key": "bajiya nisha",
-          "name": "Nisha Bajiya"
+          "key": "bajiya",
+          "name": "Bajiya, N"
         },
         {
-          "key": "anand rathore singh",
-          "name": "Anand Singh Rathore"
+          "key": "rathore",
+          "name": "Rathore, A. S"
         },
         {
-          "key": "gajendra raghava",
-          "name": "Gajendra P. S. Raghava"
+          "key": "raghava",
+          "name": "Raghava, G. P. S"
         }
       ],
       "abstract_text": "Despite their therapeutic potential, many peptide candidates fail during clinical development due to unforeseen immunogenicity and allergenicity, leading to substantial losses in time and resources. While several computational tools exist for predicting protein allergenicity, primarily within the context of food safety, there is a critical lack of methods optimized specifically for shorter peptide sequences. Here, we present a method specifically developed for predicting allergenicity of peptides. In this study, we introduce a specialized framework designed to address this gap. We curated a robust dataset comprising 3,694 experimentally validated allergenic peptides (predominantly IgE epitopes) and an equivalent number of non-allergenic peptides. Our preliminary benchmarks demonstrate that existing protein-centric methods underperform when applied on allergenic peptides. We employed state-of-the-art approaches, including machine learning, protein language models, and exploratory quantum support vector machines, along with similarity-based methods such as BLAST and motif discovery using MEME/MAST. The best-performing model, based on an Extra Trees classifier with SVC-L1 feature selection, achieved an AUROC of 0.81 and MCC of 0.44 on the independent validation dataset. To facilitate the scientific community, we have developed a web server and standalone software for prediction, design, and scanning of allergenic peptides. (https://webs.iiitd.edu.in/raghava/algpred3/).",
@@ -3351,6 +3351,73 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "7cab14b1882876914b11f11809c9425637369a42e0253159cb7fdcabf9d534c0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770961v1",
+        "https://doi.org/10.64898/2026.12.02.770961",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770961.source.xml"
+      ],
+      "title": "LAUGH-Claw: An Auditable LLM-Agent Workflow for High-Throughput D-Peptide Candidate Prioritization through a Stereochemistry-Aware Pseudo-Mirror Framework",
+      "link": "https://doi.org/10.64898/2026.12.02.770961",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770961v1.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhang",
+          "name": "Zhang, M"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Y"
+        },
+        {
+          "key": "shuai",
+          "name": "Shuai, J"
+        },
+        {
+          "key": "rong",
+          "name": "Rong, S"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, L"
+        },
+        {
+          "key": "xia",
+          "name": "Xia, W"
+        },
+        {
+          "key": "zhou",
+          "name": "Zhou, Y"
+        },
+        {
+          "key": "wu",
+          "name": "Wu, M"
+        },
+        {
+          "key": "zheng",
+          "name": "Zheng, Y"
+        },
+        {
+          "key": "shuai",
+          "name": "Shuai, J"
+        }
+      ],
+      "abstract_text": "Automated high-throughput prioritization of D-peptide candidates remains limited not only by sparse D-peptide training data, but also by the difficulty of coordinating incompatible computational representations across generative design, stereochemical conversion, ligand construction, affinity-oriented scoring, and quality control. Here, we present LAUGH-Claw, an auditable LLM-agent workflow for high-throughput D-peptide candidate prioritization through a stereochemistry-aware pseudo-mirror strategy without retraining foundation biomolecular models. The term high-throughput denotes automated batch processing of hundreds to thousands of computational hypotheses and does not imply superior computational efficiency. The LLM-agent functions as a workflow control layer rather than as an affinity predictor: it plans and coordinates target preparation, BoltzGen L-peptide precursor generation, sliding-window decomposition, RDKit stereochemical inversion, explicit D-peptide SMILES construction, Boltz2 affinity-oriented ranking, QC filtering, and ranked hypothesis export. BoltzGen, RDKit, and Boltz2 remain the domain-specific computational engines, while LAUGH-Claw contributes state tracking, artifact validation, rerunnable command templates, failure-aware filtering, and provenance records across the multi-stage pipeline. Across NDUFA9, NOTCH1, and the 2VSM Nipah virus attachment glycoprotein/ephrin-B2 interface, the workflow generated 1,007 raw D-peptide candidate records and retained 897 QC-filtered entries for target-dependent landscape analysis. NDUFA9 and NOTCH1 were treated as lead-peptide-referenced systems, whereas 2VSM was used as a viral protein-protein interaction benchmark. The resulting libraries showed target-dependent predicted nominal IC50 distributions, sequence-sensitive enrichment, interpretable physicochemical trends, ablation-based calibration behavior, and hypothesis-generating pocket poses. These outputs are reported as computational prioritization evidence, not as experimentally validated binding outcomes. The small retrospective benchmark using natural L-peptides provides limited support for within-target relative ranking but does not validate absolute affinity calibration or D-peptide potency. The demonstrated contribution of LAUGH-Claw is feedback-dependent workflow orchestration and provenance management, with automation, traceability, and rerunnable artifacts as workflow features; comparative superiority in speed, reliability, reproducibility, or cost over conventional workflow systems remains untested.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

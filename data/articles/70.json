@@ -4159,6 +4159,53 @@
       "curated_categories": []
     },
     {
+      "id": "7095ed9f1361c4dc8f7ee382e498ad106d546fb1b5d2f047b103f3468bd8fdb4",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770805v1",
+        "https://doi.org/10.64898/2026.12.02.770805",
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770805.source.xml"
+      ],
+      "title": "CytoTSeg: Efficient Segmentation for Single-Cell Imaging Cytometry via Teacher-Student Learning",
+      "link": "https://doi.org/10.64898/2026.12.02.770805",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770805v1.full.pdf",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "laghaee",
+          "name": "Laghaee, S"
+        },
+        {
+          "key": "das",
+          "name": "Das, S"
+        },
+        {
+          "key": "stavrakis",
+          "name": "Stavrakis, S"
+        },
+        {
+          "key": "demello",
+          "name": "deMello, A"
+        },
+        {
+          "key": "claassen",
+          "name": "Claassen, M"
+        }
+      ],
+      "abstract_text": "Accurate and efficient cell segmentation is a key requirement for large-scale image-based analysis of cellular populations. Segmentation accuracy directly affects image-derived measurements such as cell area and shape, as well as downstream phenotyping and classification, whereas segmentation efficiency determines whether these analyses can be performed in real time. Although large generalist deep-learning models can achieve strong segmentation performance, they are often far too computationally expensive for use in high-throughput (thousands of cells per second) workflows and are therefore commonly viewed as impractical for real-time deployment. Here, we present CytoTSeg, a teacher-student segmentation approach for generalist deep learning in real-time applications. CytoTSeg leverages a high-capacity teacher model to generate pseudo-labels for unlabeled cytometry images, with a lightweight U-Net student being trained to reproduce the teacher's segmentation behavior at a much lower computational cost. Such an approach allows the application of accurate, yet computationally demanding, segmentation models to real-time analytical problems since knowledge can be efficiently transferred to compact architectures. Across four public datasets spanning diverse cytometry modalities, acquisition settings, and disease contexts, the selected student models achieved segmentation quality that closely matched the teacher while containing only 1,284-9,672 trainable parameters, compared with 6.6 million parameters for the Cellpose Cyto2 teacher. Under identical GPU benchmarking conditions, the student models delivered more than three orders of magnitude faster inference and segmented 2,000 images in less than two seconds. Morphological features and downstream classification performance derived from student-generated masks remained closely aligned with teacher-based results. Furthermore, some smaller student models with reduced segmentation overlap still retained useful downstream classification performance, indicating that the required segmentation fidelity can depend on the downstream analytical task. Together, these results demonstrate that teacher-student distillation enables fast and scalable cell segmentation compatible with real-time cytometry workflows, with potential to support future on-the-fly morphological analysis, identification of abnormal cells, and downstream cell sorting.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "709c7db28008ca4abcd47606347c35611a065f658088a2c33e5f1013f697e5da",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-025-04120-2",
