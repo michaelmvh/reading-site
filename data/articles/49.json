@@ -1785,6 +1785,53 @@
       "curated_categories": []
     },
     {
+      "id": "49588a398d2938a02d4dca068cc06d35975988e4f3180632b8a2e5fefea840cf",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770713v1",
+        "https://doi.org/10.64898/2026.12.02.770713",
+        "https://www.biorxiv.org/content/early/2026/12/04/2026.12.02.770713.source.xml"
+      ],
+      "title": "ProtFunc: A Shared Sequence-Structure Backbone for Joint and Task-Specialized Protein Function Prediction",
+      "link": "https://doi.org/10.64898/2026.12.02.770713",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1.full.pdf",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "voss",
+          "name": "Voss, T"
+        },
+        {
+          "key": "stickel",
+          "name": "Stickel, T"
+        },
+        {
+          "key": "eisenhardt",
+          "name": "Eisenhardt, D"
+        },
+        {
+          "key": "buettner",
+          "name": "Buettner, F"
+        },
+        {
+          "key": "serra",
+          "name": "Serra, G"
+        }
+      ],
+      "abstract_text": "Protein function arises at several scales: catalytic residues drive enzymatic reactions, binding pockets determine which ligands a protein recognizes, and together they define its overall activity. Computational methods, however, largely treat these levels as separate problems, with dedicated tools for active- and binding-site detection, ligand identification, and Enzyme Commission (EC) classification. Answering a single functional question therefore requires chaining several models, each trained and evaluated in isolation. This is most limiting for ligand prediction, where classifiers are usually evaluated on known pockets, even though, in practice, the pocket must first be found. We introduce ProtFunc, a unified sequence-structure model that predicts active-site residues, binding-site residues, ligand classes, and third-level EC (EC3) classes from a shared protein representation. Predicted active- and binding-site states feed directly into the enzyme and ligand classifiers, so no annotated sites are needed at inference. Compared with specialists retrained on the same data split, ProtFunc reaches F1 scores of 0.870 for active sites (approximately 0.1% higher than MERA), 0.730 for binding sites (1.3% higher than CLAPE-SMB and 1.2% lower than MPBind), and 0.831 for EC3 (1.4% higher than CLEAN). Site specialists achieve higher average precision. In end-to-end ligand prediction across 29 classes, where pockets must first be located, ProtFunc reaches a micro-F1 of 0.739 versus 0.602 for the MPBind-ErePOC cascade, an approximately 23% relative improvement under the same pocket-matching and error-counting rules. These results show that ProtFunc can provide all four functional outputs in a single model while improving end-to-end ligand prediction over the evaluated cascade of specialized models. By connecting site localization directly with functional classification, ProtFunc integrates prediction across residue, pocket, and protein scales without requiring annotated sites at inference.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "495bd7184205e44896003967e00122136417fd37aeb4307b7464821b39ff82e1",
       "identity_keys": [
         "https://doi.org/10.48550/arxiv.2602.07120",

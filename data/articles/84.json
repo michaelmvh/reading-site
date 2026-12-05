@@ -4486,15 +4486,17 @@
       "id": "84d200f1e43db0e2cdd69a513c80ecefeb9ba8f4b268d25e9c525a855398a22c",
       "identity_keys": [
         "biorxiv:10.64898/2026.07.24.740598v3",
+        "biorxiv:10.64898/2026.07.24.740598v4",
         "https://doi.org/10.64898/2026.07.24.740598",
         "https://www.biorxiv.org/content/early/2026/07/26/2026.07.24.740598.source.xml",
         "https://www.biorxiv.org/content/early/2026/08/12/2026.07.24.740598.source.xml",
-        "https://www.biorxiv.org/content/early/2026/12/03/2026.07.24.740598.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.07.24.740598.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/04/2026.07.24.740598.source.xml"
       ],
       "title": "Reading driver-mutation expression programs learned from bulk tumors in single cells",
       "link": "https://doi.org/10.64898/2026.07.24.740598",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.24.740598v3.full.pdf",
-      "publication_date": "2026-12-03",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.24.740598v4.full.pdf",
+      "publication_date": "2026-12-04",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4512,7 +4514,7 @@
           "name": "Demir, E"
         }
       ],
-      "abstract_text": "Background: Single-cell RNA sequencing describes tumor cell states in detail but rarely reports the somatic mutations behind them. Bulk cohorts pair expression with genotype. We asked whether a mutation-associated expression program learned in bulk can be carried, unchanged, into single cells, and how far the available single-cell genotype calls allow such a program to be checked. Results: scOPE learns one linear program per driver from bulk tumors and scores cells with the frozen gene weights. Of 142 estimable driver models in seven cancers, 75 reached an out-of-fold AUROC of at least 0.70. In acute myeloid leukemia (AML), programs replicated across six cohorts (1,549 patients), held up against subtype, purity and co-mutation baselines, contained published driver gene sets, and were nearly orthogonal to a malignancy axis. In malignant cells of AML patients, the NPM1 program separated mutant from wild-type patients (AUROC 1.00, p = 0.002) and fell as leukemic cells cleared during treatment. Inside patients, the original model separated TP53-mutant from wild-type cells by DNA genotype (AUROC 0.81, 11 patients) and the SF3B1 program matched a supervised ceiling trained on the cells themselves. Elsewhere, within-patient tests were limited by the calls: in NPM1-mutant patients, cells called wild type scored like called mutant cells, as expected if the calls missed mutant alleles. Karyotype programs recovered translocations and tracked inferred chromosome 7 loss. Conclusions: Bulk-trained driver programs transfer to single cells for a subset of drivers and are measurable at the patient level. Per-cell tests are bounded by genotype calling, and the analyses here show where that bound applies.",
+      "abstract_text": "Background: Single-cell RNA sequencing describes tumor cell states in detail but rarely reports the somatic mutations behind them. Bulk cohorts pair expression with genotype. We asked whether a mutation-associated expression program learned in bulk can be carried, unchanged, into single cells, and how far the available single-cell genotype calls allow such a program to be checked. Results: scOPE learns one linear program per driver from bulk tumors and scores cells with the frozen gene weights. Of 142 estimable driver models in seven cancers, 75 reached an out-of-fold AUROC of at least 0.70. In acute myeloid leukemia (AML), programs replicated across six cohorts (1,549 patients), for most drivers added information beyond subtype, purity and co-mutation baselines, contained published driver gene sets, and were nearly orthogonal to a malignancy axis. In malignant cells of AML patients, the NPM1 program separated mutant from wild-type patients (AUROC 1.00, p = 0.002), did so again in an independent cohort (AUROC 1.00, p = 0.003), and fell as leukemic cells cleared during treatment. Inside patients, the original model separated TP53-mutant from wild-type cells by DNA genotype (AUROC 0.81, 11 patients) and the SF3B1 program came close to supervised models trained on the cells themselves. Elsewhere, within-patient tests were limited by the calls: in NPM1-mutant patients, cells called wild type scored like called mutant cells, as expected if the calls missed mutant alleles. Karyotype programs recovered translocations and tracked inferred chromosome 7 loss. Conclusions: Bulk-trained driver programs transfer to single cells for a subset of drivers and are measurable at the patient level. Per-cell tests are bounded by genotype calling, and the analyses here show where that bound applies.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
@@ -5305,8 +5307,8 @@
           "name": "Ashty S. Karim"
         },
         {
-          "key": "debora marks",
-          "name": "Debora S. Marks"
+          "key": "debora marks susan",
+          "name": "Debora Susan Marks"
         },
         {
           "key": "beckham gregg",
@@ -5888,7 +5890,7 @@
           "name": "Dali Xu"
         }
       ],
-      "abstract_text": "Highlights • StructGRPO closes the loop between sequence design and structure feedback. • An attention-enhanced hypergraph encoder captures higher-order geometry. • AlphaFold2 compares 3 design methods on the same 100 CATH test targets. • On proteins with 150 to 300 residues, the self-consistency TM-score reaches 0.863 with 0.443 diversity. • Published experimental designs enable the exploratory assessment of reward scores.",
+      "abstract_text": "Fixed-backbone protein sequence design aims to generate amino acid sequences that can fold into a target conformation, a key task in protein engineering, functional protein design, and drug development. Existing deep learning methods largely rely on natural-sequence supervision and optimize sequence recovery or conditional likelihood, which do not directly ensure structural self-consistency. Because one backbone may correspond to multiple foldable sequences, these objectives can be misaligned with the actual design goal. We propose StructGRPO, a reinforcement learning framework driven by structure-prediction feedback for fixed-backbone protein sequence design. An attention-enhanced hypergraph neural network models backbone geometry through spatial neighborhoods and contact relationships, capturing local structural constraints and long-range interactions. A ProteinMPNN-style policy network generates candidate sequences for refolding with ESMFold. Rewards based on target-structure similarity, spatial deviation, structural confidence, and hydrophobic-core plausibility guide policy fine-tuning through a task-adapted objective inspired by group relative policy optimization. This closed loop integrates sequence generation, structure prediction, and reward optimization, directly optimizing the predicted structural self-consistency of generated sequences with the target backbone. Computational experiments on the CATH 4.2 dataset show that StructGRPO achieves good predicted structural self-consistency while maintaining high candidate-sequence diversity. For proteins with 150 to 300 residues, StructGRPO achieved a self-consistency TM-score of 0.863, a self-consistency root-mean-square deviation of 1.364 Å, and a sequence diversity of 0.443. Ablation studies support the contributions of supervised pretraining, structure-feedback reinforcement learning, and multihead attention. Overall, StructGRPO balances sequence recovery, predicted structural self-consistency, and candidate diversity, offering a new closed-loop strategy for fixed-backbone protein sequence design.",
       "discovery_sources": [
         {
           "kind": "open_alex",
