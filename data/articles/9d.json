@@ -4618,6 +4618,37 @@
       "curated_categories": []
     },
     {
+      "id": "9dda304ec27ec222049812edca311dcb94aaf5ea055c71129065912f6e1c59c3",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.769846v1",
+        "https://doi.org/10.64898/2026.12.01.769846",
+        "https://www.biorxiv.org/content/early/2026/12/05/2026.12.01.769846.source.xml"
+      ],
+      "title": "HEIRLOOM: GPU accelerated reconstruction of single cell lineage trees from mitochondrial heteroplasmy",
+      "link": "https://doi.org/10.64898/2026.12.01.769846",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769846v1.full.pdf",
+      "publication_date": "2026-12-05",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "merelli",
+          "name": "Merelli, I"
+        }
+      ],
+      "abstract_text": "Summary: MitoDrift reconstructs single cell lineage trees from somatic mitochondrial DNA mutations with a Wright-Fisher hidden Markov tree. Its tree search and phylogenetic MCMC run on CPU and need tens of gigabytes of memory for a few thousand cells. HEIRLOOM is a GPU implementation of the same model. In compatibility mode it reproduces every step of MitoDrift. On a public dataset with lentiviral barcodes (1,362 cells) and on 12 simulated datasets of 1,000 to 16,000 cells, the starting tree, the fitted parameters (relative difference below 0.000005) and the final maximum likelihood tree are identical to those of MitoDrift. A full run is 2.2 to 5.5 times faster on one GPU than MitoDrift on 10 CPU cores (51 min instead of 4.7 h on 16,000 cells), and uses 0.8 to 8.6 GB of host memory instead of 11 to 137 GB. The speed can be spent on longer analyses. An MCMC ten times longer than the default of MitoDrift gives purer clades on the lentiviral barcodes than MitoDrift and than the published tree, and a deeper search by subtree pruning and regrafting with parallel tempering recovers true clades with higher precision on simulated data. Availability and implementation: HEIRLOOM is written in Python and CUDA. Source code and documentation are available at https://bioinfolita.itb.cnr.it/gitlab/custom/heirloom under the GPL-3.0 licence. The output includes a MitoDrift R object, so downstream MitoDrift functions run unchanged.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9ddb129018e2d60d93a56b9d6b0cea868cc11777a0730aa8567d0dca45072402",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66766-w",
