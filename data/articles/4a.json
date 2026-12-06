@@ -4006,6 +4006,41 @@
       "curated_categories": []
     },
     {
+      "id": "4aa4b45ed698068878261b1c3c766810992443cf83a9d59c1286b6baccf622aa",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.770868v1",
+        "https://doi.org/10.64898/2026.12.03.770868",
+        "https://www.biorxiv.org/content/early/2026/12/05/2026.12.03.770868.source.xml"
+      ],
+      "title": "scAI Scientist: A Verification-Gated AI Scientist for Autonomous Rare Cell State Discovery in Single-Cell Biology",
+      "link": "https://doi.org/10.64898/2026.12.03.770868",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770868v1.full.pdf",
+      "publication_date": "2026-12-05",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ravideshik",
+          "name": "Ravideshik, V. L"
+        },
+        {
+          "key": "kellis",
+          "name": "Kellis, M"
+        }
+      ],
+      "abstract_text": "Existing AI scientist systems reason from scientific literature to generate hypotheses, but lack the ability to ground their findings in primary biological data. We present scAI Scientist, the first data-native AI scientist for single-cell RNA-seq biology. Given a plain English research question, scAI Scientist autonomously retrieves disease-relevant single-cell data, identifies rare disease-enriched cell clusters through statistically rigorous detection, and enters an iterative hypothesis-oracle-verification loop that refines biological hypotheses until convergence. The core contribution is a verification-gated loop: hypotheses cannot advance without passing a multi-component verification score that combines literature novelty, cluster rarity, hypothesis specificity, and falsifiability. Tested across 20 disease contexts spanning oncology, autoimmune, neurodegenerative, fibrotic, and metabolic disease, the system analyzed 83 rare clusters and converged on 51 distinct findings (61.4%). The highest-scoring result overall (score 0.921) identifies a rare FOXJ1-driven motile-cilia-enriched NSCLC subpopulation with validated TF drivers FOXJ1 and RFX3 (both [&le;]5 papers in EGFR-TKI resistance context), which co-activate a Hedgehog-cilia signaling axis; the ciliary structural protein CFAP276 supports this axis mechanistically but is not itself a transcription factor. The axis converges on anti-apoptotic effectors. To test whether hypothesis reliability depends on the underlying LLM rather than the verification-gated architecture itself, we further compared three model backends (gpt-oss-20b, gpt-4o, and claude-opus-4.7) on identical inputs across the original six disease questions: TF-driver validity, checked against a curated human transcription factor reference set, ranged from 0% (gpt-4o) to 52.9% (claude-opus-4.7), with convergence rate showing no consistent relationship to either model scale or TF-driver accuracy. Unlike text-native systems such as Kosmos, which synthesize hypotheses from existing literature, scAI Scientist discovers hypotheses from transcriptomic patterns that have never appeared in any paper, grounding each claim in real gene expression evidence with an attached falsifiable experiment design.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4aa619ab3caefe8d04b4a4c2dd2253a58cd808710bdcc90e033ee270f93a5510",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77943-w",
