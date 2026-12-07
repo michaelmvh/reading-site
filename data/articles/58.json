@@ -2778,6 +2778,137 @@
       "curated_categories": []
     },
     {
+      "id": "587eaa8f2d4f56721c1b3adddc93358cd17d4545273ce6f39547236d336f2733",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770332v1",
+        "https://doi.org/10.64898/2026.12.02.770332",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.02.770332.source.xml"
+      ],
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "link": "https://doi.org/10.64898/2026.12.02.770332",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wang",
+          "name": "Wang, E"
+        },
+        {
+          "key": "mahmoudieh",
+          "name": "Mahmoudieh, P"
+        },
+        {
+          "key": "zhou",
+          "name": "Zhou, W"
+        },
+        {
+          "key": "zhu",
+          "name": "Zhu, D"
+        },
+        {
+          "key": "alber",
+          "name": "Alber, S"
+        },
+        {
+          "key": "galkin",
+          "name": "Galkin, M"
+        },
+        {
+          "key": "fesser",
+          "name": "Fesser, L"
+        },
+        {
+          "key": "cameron",
+          "name": "Cameron, G"
+        },
+        {
+          "key": "george",
+          "name": "George, J. M"
+        },
+        {
+          "key": "humayun",
+          "name": "Humayun, A"
+        },
+        {
+          "key": "steiner",
+          "name": "Steiner, D"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, J"
+        },
+        {
+          "key": "sahni",
+          "name": "Sahni, A"
+        },
+        {
+          "key": "kim",
+          "name": "Kim, S. I"
+        },
+        {
+          "key": "kelley",
+          "name": "Kelley, K"
+        },
+        {
+          "key": "mirrokni",
+          "name": "Mirrokni, V"
+        },
+        {
+          "key": "ghahramani",
+          "name": "Ghahramani, Z"
+        },
+        {
+          "key": "perozzi",
+          "name": "Perozzi, B"
+        },
+        {
+          "key": "june",
+          "name": "June, C. H"
+        },
+        {
+          "key": "arany",
+          "name": "Arany, Z"
+        },
+        {
+          "key": "kohli",
+          "name": "Kohli, P"
+        },
+        {
+          "key": "hassabis",
+          "name": "Hassabis, D"
+        },
+        {
+          "key": "hadsell",
+          "name": "Hadsell, R"
+        },
+        {
+          "key": "barral",
+          "name": "Barral, J"
+        },
+        {
+          "key": "baker",
+          "name": "Baker, D. J"
+        },
+        {
+          "key": "azizi",
+          "name": "Azizi, S"
+        }
+      ],
+      "abstract_text": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development. This remains a major challenge for biological foundation models, with many approaches failing to outperform empirical baselines such as cell population-level mean responses. Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations. CellGemma learns from more than 564 million single-cell profiles represented as 500 billion tokens and is fine-tuned on 10 datasets spanning 15,905 perturbations across 235 cell lines and 20 tissue lineages. By modeling residual deviations from population-average responses and representing genes as dedicated tokens, CellGemma focuses learning on context-specific variation beyond the shared response. Against eight competing methods across 32 held-out settings, it recovers 49% of the achievable biological signal on differential expression correlation, compared with 33% for a population-mean baseline and 31% for the best broad-coverage published model, making CellGemma the only broad-coverage method to surpass the population-mean baseline. Beyond benchmarking, we asked whether model-guided perturbations could increase cancer-cell antigen expression, sensitizing tumor cells to CAR T cells. In GPNMB-low or -negative thyroid carcinoma models, we performed virtual genome-wide gene knockdown and 15,000-compound screens to prioritize candidate modulators of GPNMB, a tumor-associated antigen. Prospective testing of perturbations absent from the training and evaluation data identified compounds that increased surface GPNMB expression and enhanced GPNMB CAR T cell killing, with effects varying across cell lines. These findings provide proof of concept for using foundation models to conduct virtual perturbation screens and prioritize experimentally testable hypotheses in cancer biology.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "587fc2d6a0ec26c3315a35d6525b7e257ebe6aeadf72b251673616e6c20e837f",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.30.770119v1",

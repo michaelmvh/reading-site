@@ -4603,6 +4603,41 @@
       "curated_categories": []
     },
     {
+      "id": "4e8c2d70d77eca4d04b40f5d69061c98c752a321f67f79b4556cb0b0c654bb0c",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.771172v1",
+        "https://doi.org/10.64898/2026.12.03.771172",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.771172.source.xml"
+      ],
+      "title": "Epistatic rescue does not generalise between regions of the same protein, and standard cross-validation hides it",
+      "link": "https://doi.org/10.64898/2026.12.03.771172",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771172v1.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "farahani gholijani",
+          "name": "Gholijani Farahani, R"
+        },
+        {
+          "key": "bastanfard",
+          "name": "Bastanfard, A"
+        }
+      ],
+      "abstract_text": "A mutation that cripples a protein can be rescued by a second substitution elsewhere in the sequence, and which substitutions rescue which backgrounds is a central question for both protein engineering and the study of compensatory evolution. We ask whether rescue measured in one part of a protein tells us anything about rescue in another part, using the His3 combinatorial deep mutational scan, in which twelve segments of a single enzyme were assayed as separate libraries, and the combinatorially complete folA landscape. Two biological results emerge. The first is that rescue information is strongly local. A candidate substitution's mean effect across other damaged backgrounds within the same segment predicts its effect on a held-out background far better than its effect on the wild type does, and this holds even when the training backgrounds share no mutation with the target ({Delta}{rho} = +0.230 {+/-} 0.029, t = +8.0), while across segments the same information is worth less than nothing. The second is that evolutionary coupling strength, the standard prior for where epistasis should live, does not predict where epistasis is found ({rho} = -0.039, p = 0.12, n = 1564 double mutants). Both results are invisible under the cross-validation design the field uses. Grouping held-out data by genetic background, which is the careful choice, leaves gradient boosting at {rho} = 0.556 {+/-} 0.012, while grouping by protein segment collapses the same model, features and metric to -0.040 {+/-} 0.010. The collapse appears for ridge regression, random forests and a neural network alike, is largest for the strongest learner, and survives every feature ablation we tried, so it is a property of the split rather than of any leaky column. It also reverses conclusions. Under background grouping the trained models appear to beat an untrained alignment score (0.380 {+/-} 0.012) by nearly half, and under segment grouping all of them lose to it. In folA, which is a single three-residue site with no region structure, measurement on the target background does pay, rising monotonically with assay budget to {rho} = 0.419 {+/-} 0.059 at twenty assays against an additive null of 0.192. We recommend region-held-out evaluation as the default whenever a landscape permits it.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4e8e46fa167ac099c8fea1b236b4df788193c85993078e3968b62b8734cf67ab",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10453-3",
