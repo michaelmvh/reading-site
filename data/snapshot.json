@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T00:03:36Z",
+  "generated_at": "2026-12-07T02:03:13Z",
   "generator_version": "0.1.7",
-  "freshness_policy": "required_discovery_refresh",
+  "freshness_policy": "bounded_stale_feed_fallback",
   "default_feed": "bioml",
   "feeds": [
     {
       "id": "bioml",
       "title": "Machine Learning & Synthetic Biology",
       "description": "Machine Learning & Synthetic Biology. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-07T00:00:32Z",
+      "collected_at": "2026-12-07T02:00:27Z",
       "article_ids": [
         "8315e5cadaf7f80410db102579eaf1d459735d1dbb9ba8d517e98f7ce51a23f2",
         "335904d2176c2b25ca6306338861707ed90a076781e0d6f713eaf0ccf001a892",
@@ -2366,7 +2366,7 @@
       "id": "nanopore-foundations",
       "title": "Nanopore Foundations & Signal Analysis",
       "description": "Nanopore Foundations & Signal Analysis. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-07T00:00:33Z",
+      "collected_at": "2026-12-07T02:00:27Z",
       "article_ids": [
         "8b85569145b8b3987a927dad17b524b50ed4026bfc6e00f7b982d84918db8b19",
         "01f28340f3fca0e132bebbab9dedee1eb2fdd5efbdd19babd1c8c8934b88731a",
@@ -2421,8 +2421,10 @@
       "id": "native-preprint-pilot",
       "title": "Native Preprint Pilot",
       "description": "Native Preprint Pilot. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-07T00:01:41Z",
+      "collected_at": "2026-12-07T02:01:21Z",
       "article_ids": [
+        "c0b6d48f0d13ce1ac638c2dbe70db4b8caea13110c7d0b3c3576f18f90e31001",
+        "2d7e571c5eec976fceed376117ecd2e9261c32e1e6fe92eec8a7b2458bdac8f4",
         "910d63487465da6b466f8740069bf08b365c3574e9927e16f0736163668c0ad6",
         "d27764ed5de29297faa2a466def956f849ba5aacc7724543b8412b2d4f7f0422",
         "c0bcd145ed625da4e85d3ada3c3919b8e700334d686a36b58b79139433d568d5",
@@ -2808,6 +2810,7 @@
         "276e3965cee76a9e1dff170a0c3c5568b19227df2d6fda094549718d08d1144b": [],
         "296fd96cb1ef3683d3603d1baa74000c01f3ffb8454b17ec3d2c1579c4ad3870": [],
         "2d7713752473c47a0ae9a26e1fa20bcc028988be7066b35fb57a711875e1e014": [],
+        "2d7e571c5eec976fceed376117ecd2e9261c32e1e6fe92eec8a7b2458bdac8f4": [],
         "2dd8f9adaab69c8f9821ddc1a1b801ddce014cf355f767beb2339809032f80e7": [],
         "2de11b5a9d929d70026fc6ee8348eda5eac3605071e15b4368d332dd7fc044a2": [],
         "2e39606b9c34585ab36293336aaad317a1a1a309c567b360311631225ddc0369": [],
@@ -2997,6 +3000,7 @@
         "be08d85a151a9f3a98398e126f8b7a377219f91d6a47bdcb1fe4c9e670b28c06": [],
         "be1387032da738a3ea5d327b07f195ee5afa99ef61fccc52966c7a74e51338df": [],
         "c0a7d11bbd9c1f317cfe6136a919e757de60d01783b04db6fa17f7c5e0a7a285": [],
+        "c0b6d48f0d13ce1ac638c2dbe70db4b8caea13110c7d0b3c3576f18f90e31001": [],
         "c0bcd145ed625da4e85d3ada3c3919b8e700334d686a36b58b79139433d568d5": [],
         "c1904b975f90851e8b18bb480a7361d9aca0bc5ac3867607854b6c6563d97e37": [],
         "c3edc319e79e8887bdae08c0a8271bc7cabd480956776069c82de366619d4359": [],
@@ -3100,7 +3104,7 @@
       "id": "protein-design",
       "title": "Protein Design & Biomolecular Models",
       "description": "Protein Design & Biomolecular Models. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-07T00:02:47Z",
+      "collected_at": "2026-12-07T02:02:17Z",
       "article_ids": [
         "a6f41546de6c6648da0bdc914f2d0031943b264ffb4d2e3b1d24bc01c988452c",
         "34957fd42ed9a962d90e36652b7bfdc71d892ba831cec50387b616332cf30a5a",
@@ -7711,7 +7715,7 @@
       "id": "protein-nanopores",
       "title": "Protein Nanopores & Protein Sequencing",
       "description": "Protein Nanopores & Protein Sequencing. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-07T00:03:35Z",
+      "collected_at": "2026-12-07T02:03:12Z",
       "article_ids": [
         "84e888737bd6547fc79d722021632de94e1cdfb5f19897c623a26fead73b88b6",
         "8e7a01095d199e3e1769086cdcb7776281af216226024412136a9b48e6d65262",
@@ -8599,7 +8603,7 @@
     },
     {
       "path": "articles/2d.json",
-      "sha256": "c42a4ccdfcb8658432c0cbbf3d2c3e4985fbadf88731ecaf1b2ce4f917434a5a",
+      "sha256": "cb4b5be1803632e42859aec3ce3f642bfa3e5ec0773d773ad1840453e9a18c90",
       "count": 100
     },
     {
@@ -9334,8 +9338,8 @@
     },
     {
       "path": "articles/c0.json",
-      "sha256": "9302f4394c27f89fc3911ff80d051081e8b434fb4d907a266d5386faab13b825",
-      "count": 93
+      "sha256": "612fb00df6770b0e5212975fb102e89f2eaab2701f91d52b70624beb6ecbbc81",
+      "count": 94
     },
     {
       "path": "articles/c1.json",
