@@ -639,6 +639,58 @@
       "curated_categories": []
     },
     {
+      "id": "f514e7dea41f317528ea10609e4b8309e9724428d1c9dd4440a3043556860e5d",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.11.03.686374v3",
+        "https://doi.org/10.1101/2025.11.03.686374",
+        "https://www.biorxiv.org/content/early/2025/11/05/2025.11.03.686374.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/06/2025.11.03.686374.source.xml"
+      ],
+      "title": "scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis",
+      "link": "https://doi.org/10.1101/2025.11.03.686374",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3.full.pdf",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "candelaria lopez",
+          "name": "Lopez Candelaria, R. J"
+        },
+        {
+          "key": "qian",
+          "name": "Qian, Y"
+        },
+        {
+          "key": "law",
+          "name": "Law, M"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, F"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        },
+        {
+          "key": "qiu",
+          "name": "Qiu, X"
+        }
+      ],
+      "abstract_text": "Background: Identifying temporally differentially expressed genes (TDEGs) from single-cell RNA sequencing (scRNA-seq) data is essential for characterizing dynamic cellular state transitions in biological processes. However, the sparse and noisy nature of scRNA-seq data presents statistical challenges for TDEG detection. Existing state-of-the-art methods are primarily based on generalized additive models (GAMs), which model each gene independently as a smooth function of pseudotime, without leveraging the variance-covariance structure shared among co-expressed genes along developmental trajectories, potentially reducing statistical power, increasing false discoveries, and limiting the identification and biological interpretation of transcriptional programs. Results: We present scFPC-DE, a trajectory-based differential expression analysis method based on functional data analysis (FDA). scFPC-DE models gene expression as a function of pseudotime in the L^{2} space and represents the covariance structure of these functions using eigenfunctions derived from functional principal component (FPC) analysis. The FPC basis is estimated from temporally variable genes, which capture major pseudotemporal expression patterns, and differential expression testing is used to identify TDEGs. This framework also provides a shared FPC coordinate system for genes and cells, allowing TDEGs and cell state progression to be examined in the same functional score space. In simulations, scFPC-DE achieved the highest mean ROC-AUC among the evaluated tests, with a favorable balance between type-I error control and power. When applied to scRNA-seq data of B cell populations, scFPC-DE identified compact sets of TDEGs that captured transcriptional changes across B cell developmental and memory-associated states. Gene set enrichment analyses using Enrichr-KG and GeneAgent supported their biological relevance, highlighting pathways in memory B cell differentiation and immune regulation. These analyses using scFPC-DE also identified genes associated with activated and double negative memory B cell states, including RHOB. In an independent olfactory stem cell differentiation dataset, scFPC-DE identified 82 of 86 reference neuronal markers. Notably, scFPC-DE achieved the highest marker-recovery AUC (0.946) among the evaluated methods while identifying a substantially selective set of DEGs. Conclusion: By incorporating the shared temporal covariance structure and latent functional components of gene expression trajectories, scFPC-DE improves the accuracy of TDEG detection and provides a biologically interpretable framework for investigating dynamic biological processes from single-cell transcriptomic data.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f517adf89d730d485e7d6345c1cea335fbef5bf3d51dcf0936e1e05f2159f803",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01865-2",
@@ -1789,7 +1841,7 @@
       ],
       "title": "Solid‐State Nanopore Characterization of Dendrimer‐Peptide Conjugates Across Defined Peptide Loadings",
       "link": "https://doi.org/10.1002/admi.70569",
-      "pdf_url": null,
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/admi.70569",
       "publication_date": "2026-06-15",
       "publication_date_precision": "unknown",
       "collection_date": null,

@@ -1674,6 +1674,36 @@
       "curated_categories": []
     },
     {
+      "id": "a145f1e0447ef2a09694be6be84f9e2af68fca6e9969bfe595866421a791f4f5",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.24905534",
+        "https://openalex.org/W7247338450"
+      ],
+      "title": "Throughput Inflation and Compositional Collapse in a Self-Consuming Autonomous Protein Design Loop: An Audit of 31,679 Pipeline Outputs",
+      "link": "https://doi.org/10.5281/zenodo.24905534",
+      "pdf_url": null,
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "chen shiqiang",
+          "name": "Shiqiang Chen"
+        }
+      ],
+      "abstract_text": "Automated protein-design pipelines increasingly replace human iteration with a self-consuming loop: a sequence designer samples from the structure of the previous round's top pick, a structure predictor scores it, and the loop advances only the selected candidate. We audit one such pipeline over 68 days of continuous operation on a fixed target (EGFR domain III), yielding 31,679 design entries across 4,824 batch runs and 7,079 per-scaffold evolution blocks. The audit reveals four systematic gaps between what the pipeline reports and what it delivers. (1) Throughput inflation: nominal output is 2.54x larger than the effective unique design count (median 2.5x, max 4x); 53% of per-scaffold evolution blocks record zero sequence change across all their generations, so 'advancing generations' is largely re-scoring, not exploration. (2) A ceiling effect invalidates the entry gate: 93.9% of entries have pLDDT >= 90. (3) pTM is confounded by sequence length: pTM correlates with length at r=+0.74; designs <60 aa average pTM=0.66 vs 0.82 for 80-90 aa, and the physical-validation pass rate tracks the same length gradient. (4) Compositional collapse: alanine is enriched 3x over natural proteins (24.6% vs 8.3%) while tryptophan (0.09x), phenylalanine (0.22x), histidine (0.25x) and methionine (0.27x) are near-depleted. We also recover the exact composite ranking metric, comp = 0.35*pLDDT + 0.30*sol + 0.35*(100*pTM), showing it correlates with solubility alone (r=0.84) and that the physical-validation step adds no signal beyond pTM and length. We release the full 31,679-entry dataset.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a146888b00b53eff943dc47045dd7eb4523a46fb6152a62278b117a6621d3ba7",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75671-9",

@@ -3099,6 +3099,40 @@
       "curated_categories": []
     },
     {
+      "id": "448bf226aa9eb8f80208e271b0781434729fa6b9f32048595f68b025d739dca0",
+      "identity_keys": [
+        "arxiv:2612.07777",
+        "https://doi.org/10.48550/arXiv.2612.07777"
+      ],
+      "title": "RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders",
+      "link": "https://doi.org/10.48550/arXiv.2612.07777",
+      "pdf_url": "https://arxiv.org/pdf/2612.07777",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "karroucha wissam",
+          "name": "Wissam Karroucha"
+        },
+        {
+          "key": "mallet vincent",
+          "name": "Vincent Mallet"
+        }
+      ],
+      "abstract_text": "Tokenizing protein structures, by reconciling atomic resolution and the efficiency of coarse-grained modeling, has led to notable successes in homology search, protein design and property prediction. Extending tokenization to RNA holds great potential to capture its structural richness despite data scarcity. Yet, existing approaches overlook two key features of RNA: the centrality of base pairs and dinucleotides as building blocks, and the prevalence of chemical modifications. We introduce RNAcoder, a modification-aware, all-atom RNA structure tokenizer. Unlike previous approaches, RNAcoder tokenizes dinucleotides and base pairs alongside single nucleotides, each through a strictly local autoencoder. Its learned tokens align with known Leontis-Westhof base-pair families{, which are never used as supervision, and compose chemical modifications additively, although trained only on flat residue labels}. Integrated into coarse-grained graphs to represent whole RNA structures, RNAcoder tokens improve performance on small-molecule binding site prediction, RNA-protein interface prediction, and ligand chemical class prediction. This tokenized representation can transfer to predicted structures, which we illustrate with an experiment on mRNA stability prediction.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "44937ffd1e2e16051e753a79f310edf6819b5f017634e518a0e03c291e37dc65",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01045-2",

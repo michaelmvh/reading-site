@@ -4914,6 +4914,68 @@
       "curated_categories": []
     },
     {
+      "id": "8dcc27115206874aa1ec78bb09c18afe8f37e6bf120bbabb23976e3dbe0da6cb",
+      "identity_keys": [
+        "arxiv:2612.07781",
+        "https://doi.org/10.48550/arXiv.2612.07781"
+      ],
+      "title": "Electron Density as an Inductive Bias for Molecular Representation Learning",
+      "link": "https://doi.org/10.48550/arXiv.2612.07781",
+      "pdf_url": "https://arxiv.org/pdf/2612.07781",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "baker ellis",
+          "name": "Ellis Baker"
+        },
+        {
+          "key": "peruri shriya",
+          "name": "Shriya Peruri"
+        },
+        {
+          "key": "somerset timothy",
+          "name": "Timothy Somerset"
+        },
+        {
+          "key": "hilbert in lam yuen",
+          "name": "Hilbert Yuen In Lam"
+        },
+        {
+          "key": "hanke josef",
+          "name": "Josef Hanke"
+        },
+        {
+          "key": "ojeda pujalte sebastian",
+          "name": "Sebastian Pujalte Ojeda"
+        },
+        {
+          "key": "brezinova michaela",
+          "name": "Michaela Brezinova"
+        },
+        {
+          "key": "shengyu zhang",
+          "name": "Shengyu Zhang"
+        },
+        {
+          "key": "michele vendruscolo",
+          "name": "Michele Vendruscolo"
+        }
+      ],
+      "abstract_text": "The choice of molecular representation introduces an inductive bias that can influence the ability of machine learning methods to predict molecular properties. Since the ground-state electron density is determined by the nuclei for a given electronic state, its explicit representation does not in principle provide additional information. However, representing this information in terms of the electron density may facilitate learning, particularly in the low-data regimes characteristic of drug discovery. Here we introduce ANNEE (Autoencoding Neural Network for Embedding Electron density), a Vision Transformer trained jointly to reconstruct electron densities calculated by density functional theory and to predict molecular properties from the resulting embeddings. These embeddings exhibit approximate rotational invariance and enable accurate prediction of quantum mechanical properties. Despite being trained exclusively on QM9 molecules, ANNEE transfers to a substantially larger and more diverse chemical space, predicting aqueous solubility on AqSolDB with a mean absolute error of 0.99, outperforming Morgan fingerprints (1.33) and approaching Uni-Mol2 (0.88). To remove the cost of electronic structure calculations at inference, we introduce GRANNEE (Graph-ANNEE), a graph neural network distilled to reproduce ANNEE embeddings directly from molecular graphs. Although distillation improves the prediction of selected quantum mechanical properties from molecular graphs, the resulting embeddings do not yet offer a systematic advantage over Morgan fingerprints or conventional graph representations in the prediction of ADMET properties. Our results indicate that electron density can provide a useful inductive bias for the prediction of quantum mechanical properties, and motivate further investigations into its use for the prediction of molecular properties relevant to drug discovery.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8dd4d256fbbcfec8b52cd7b87d83897d135bb6f8db9c2be77ae4ab4de890a979",
       "identity_keys": [
         "https://doi.org/10.64388/irev10i2-1722326",

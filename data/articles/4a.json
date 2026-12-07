@@ -3560,6 +3560,44 @@
       "curated_categories": []
     },
     {
+      "id": "4a9c15833dbb9a90656755148e945f723b75418df9aef2d771daf2c26105480a",
+      "identity_keys": [
+        "arxiv:2612.07070",
+        "https://doi.org/10.48550/arXiv.2612.07070"
+      ],
+      "title": "Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology",
+      "link": "https://doi.org/10.48550/arXiv.2612.07070",
+      "pdf_url": "https://arxiv.org/pdf/2612.07070",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "bai sun",
+          "name": "Bai Sun"
+        },
+        {
+          "key": "jingkun yu",
+          "name": "Jingkun Yu"
+        },
+        {
+          "key": "haoyang li",
+          "name": "Haoyang Li"
+        }
+      ],
+      "abstract_text": "Spatial transcriptomics (ST) provides profound insights into the tissue microenvironment by profiling gene expression with spatial context. Predicting ST from routine H&E-stained images offers a highly scalable and cost-effective alternative. However, current slide-based prediction models face critical bottlenecks: they predominantly rely on homogeneous graphs that capture local physical proximity only, failing to model the multi-faceted interactions within tissue microenvironments (e.g., morphologically similar but spatially distant regions). Furthermore, without explicit regularization to preserve gene co-expression dependencies, their predictions are susceptible to spatial noise, and the lack of predictive uncertainty quantification limits their reliability for clinical use.To address these challenges, we propose HeteroST, a unified heterogeneous graph framework for spatial omics prediction. HeteroST constructs a heterogeneous graph that integrates spatial adjacency with long-range morphological similarity, explicitly modeling structural and functional dependencies across the tissue. We further introduce Masked Gene Modeling (MGM) as a self-supervised regularizer that preserves spatial co-expression dependencies, and optimize a Gaussian likelihood objective, enabling accurate molecular predictions alongside interpretable aleatoric uncertainty maps. Extensive experiments show that HeteroST achieves state-of-the-art performance, outperforming the strongest competing methods by 12.8% and 5.3% in average PCC on the high resolution Visium HD and cell-level Xenium benchmarks, respectively (up to 18.8% on individual datasets), while also generalizing to spatial metabolomics and proteomics. The resulting uncertainty maps highlight chaotic biological microenvironments such as tumor edges, offering a practical confidence signal for downstream interpretation.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4a9c678acb28022456a1b49127d5a36561dafbff1932019f6fa6bd60639c144c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75038-0",

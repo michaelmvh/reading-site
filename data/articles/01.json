@@ -76,15 +76,17 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.01.770703v1",
         "biorxiv:10.64898/2026.12.01.770703v3",
+        "biorxiv:10.64898/2026.12.01.770703v4",
         "https://doi.org/10.64898/2026.12.01.770703",
         "https://openalex.org/W7242267103",
         "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770703.source.xml",
-        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.01.770703.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.01.770703.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.01.770703.source.xml"
       ],
       "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
       "link": "https://doi.org/10.64898/2026.12.01.770703",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v3.full.pdf",
-      "publication_date": "2026-12-03",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v4.full.pdf",
+      "publication_date": "2026-12-07",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5262,6 +5264,50 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "01f98a683ac4f0332041705d36d0295c31f7e793255cccbea8ceff15554f8697",
+      "identity_keys": [
+        "arxiv:2612.07896",
+        "https://doi.org/10.48550/arXiv.2612.07896"
+      ],
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "link": "https://doi.org/10.48550/arXiv.2612.07896",
+      "pdf_url": "https://arxiv.org/pdf/2612.07896",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "amartya hatua",
+          "name": "Amartya Hatua"
+        },
+        {
+          "key": "ashley babjac nicole",
+          "name": "Ashley Nicole Babjac"
+        },
+        {
+          "key": "adrienne hoarfrost",
+          "name": "Adrienne Hoarfrost"
+        }
+      ],
+      "abstract_text": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparable effect. These results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        },
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []
