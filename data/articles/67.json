@@ -3847,14 +3847,16 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.11.26.769521v1",
         "biorxiv:10.64898/2026.11.26.769521v2",
+        "biorxiv:10.64898/2026.11.26.769521v3",
         "https://doi.org/10.64898/2026.11.26.769521",
         "https://www.biorxiv.org/content/early/2026/11/27/2026.11.26.769521.source.xml",
-        "https://www.biorxiv.org/content/early/2026/12/04/2026.11.26.769521.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/04/2026.11.26.769521.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.11.26.769521.source.xml"
       ],
       "title": "Confident but misplaced: a model-free ruler for post-translational modification placement by AI structure predictors",
       "link": "https://doi.org/10.64898/2026.11.26.769521",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769521v2.full.pdf",
-      "publication_date": "2026-12-04",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769521v3.full.pdf",
+      "publication_date": "2026-12-07",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -3868,7 +3870,7 @@
           "name": "Razzokov, J"
         }
       ],
-      "abstract_text": "AI structure predictors accept post-translationally modified (PTM) residues, but whether they place the added atoms where crystallography finds them, and whether their confidence reveals when they do not, is unknown. A ruler built from experiment alone places the added atoms of oxidised cysteine and methionine at 0.32 [A] between independent crystals, 0.40 [A] for the closest pre-cut-off library rotamer and 2.52 [A] for a model-free guess. We predicted 173 hold-out PTM sites, released after every model's training cut-off, with RareFold, Boltz-2, Chai-1 and AlphaFold 3, with identical inputs and pre-set thresholds. On oxidised Cys/Met (up to 34 sites in 25 proteins), the three all-atom models place the matching distal atoms of neighbouring canonical side chains to 0.35-0.38 [A] but the added oxygens at 1.19-1.51 [A]; 29-41 % of placements are wrong by more than 2 [A], as sterically plausible rotamers unsupported by the electron density. A replication on 19 further proteins (2024-2025), specified before any prediction, reproduced this PTM-specific excess in all three models, AlphaFold 3 with a smaller error. RareFold misplaces ordinary side chains too. Residue confidence does not flag the failure: at pLDDT [&ge;] 90, 23-33 % of oxidation placements are catastrophic, against 7-14 % for matched canonical atoms. More seeds sample the correct rotamer, but the models' ranking does not select it. Methyl-lysine, from six proteins, shows the same gap, whereas for pyridoxal-lysine the models diverge in both sets (AlphaFold 3 0.60 [A], Boltz-2 5.21 [A]). High residue pLDDT therefore does not verify a modified side chain.",
+      "abstract_text": "AI structure predictors accept post-translationally modified residues. However, it is unknown whether they place the added atoms where crystallography finds them and whether their confidence reveals errors. We built a ruler from experiment alone that marks how closely independent crystals agree and how far off a model-free guess is. We evaluated four predictors on 173 modified sites released after their training cut-offs: the all-atom models Boltz-2, Chai-1 and AlphaFold 3, and RareFold, which treats modified residues as extra types. For oxidised cysteine and methionine, the three all-atom models placed the outer atoms of neighbouring unmodified side chains almost exactly. The added oxygens, in contrast, typically lay between crystal agreement and the guess. About one site in three had a wrong, sterically plausible rotamer, unsupported by the electron density at most sites. RareFold did worse than the guess, misplacing ordinary side chains too. Even at high residue confidence (pLDDT [&ge;] 90), about a quarter to a third of the all-atom oxidation placements were wrong by more than 2 [A]. More generated structures contained the correct rotamer more often, but the models' ranking did not select it. A replication set of 19 proteins, specified before any prediction, reproduced the excess error of the added atoms over neighbouring side chains in all three models, although AlphaFold 3 erred less. Methyl-lysine, from only six proteins, showed the same pattern, whereas for pyridoxal-lysine AlphaFold 3 stayed accurate and Boltz-2 failed in both sets. High pLDDT therefore does not verify a modified side chain.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

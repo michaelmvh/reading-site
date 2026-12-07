@@ -827,6 +827,54 @@
       "curated_categories": []
     },
     {
+      "id": "773e6901daf7d9b685d23d9380df9e3dcab1635938f90e4360cfee02c675aef9",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.04.04.647214v3",
+        "https://doi.org/10.1101/2025.04.04.647214",
+        "https://www.biorxiv.org/content/early/2026/09/16/2025.04.04.647214.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/07/2025.04.04.647214.source.xml"
+      ],
+      "title": "Menger_Curvature : a MDAKit implementation to decipher the dynamics, curvatures and flexibilities of polymeric backbones at the residue level",
+      "link": "https://doi.org/10.1101/2025.04.04.647214",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.04.04.647214v3.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "reboul",
+          "name": "Reboul, E"
+        },
+        {
+          "key": "marien",
+          "name": "Marien, J"
+        },
+        {
+          "key": "prevost",
+          "name": "Prevost, C"
+        },
+        {
+          "key": "taly",
+          "name": "Taly, A"
+        },
+        {
+          "key": "mora sacquin",
+          "name": "Sacquin-Mora, S"
+        }
+      ],
+      "abstract_text": "Due to their high conformational variability, characterizing the dynamics of flexible polymers such as IDRs and IDPs from molecular dynamics (MD) simulations is a significant challenge. A common mobility metric, Root-Mean-Square Fluctuations (RMSF) may be difficult to interpret for highly flexible systems, as defining a relevant reference structure is often not possible. We introduced a new flexibility metric to remedy this gap: the Local Flexibilities (LFs), derived from the Protein-backbone Menger Curvatures (PMCs). Here we present a numba accelerated implementation of the calculation of Menger Curvatures as a MDAKit from the widely-used MDAnalysis package. We benchmark the method against the RMSF and the Neq, and show that the PMCs are an order of magnitude faster to compute on a modern CPU chip. We applied all flexibility metrics to an I-tubulin monomer as an example, as tubulins are known to possess the entire range of proteins elements, from -helix and {beta}-sheets to a flexible loop and a disordered C-terminal tail (CTT). RMSF, LFs and Neq all succeed in identifying the flexible loops and the CTT, although the RMSF requires a system-specific alignment to do so. Finally, we expose different applications of PMCs, LCs and LFs ranging from mechanism characterization to NMR T2 predictions. We believe that Menger Curvatures will prove to be a valuable metric to study protein dynamics and polymers in general. The MDAKit package Menger_Curvature is readily available at https://github.com/EtienneReboul/menger_curvature",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "77403f121ab03d2e553c1c9dde0a3d0ac33686db343b3dc9311c97d3183a2a98",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70245-1",
