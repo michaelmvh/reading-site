@@ -4153,6 +4153,48 @@
       "curated_categories": []
     },
     {
+      "id": "4f9e7bbb8f9503b5dcc748a1b9637b95f2b978f10fab3abc76a3ad1b9cd1fa99",
+      "identity_keys": [
+        "arxiv:2612.10874",
+        "https://doi.org/10.48550/arXiv.2612.10874"
+      ],
+      "title": "The Billiard Shake-and-Bake Algorithm for Uniform Sampling on the Boundary of Convex Polytopes",
+      "link": "https://doi.org/10.48550/arXiv.2612.10874",
+      "pdf_url": "https://arxiv.org/pdf/2612.10874v1",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "iva janković",
+          "name": "Iva Janković"
+        },
+        {
+          "key": "apostolos chalkis",
+          "name": "Apostolos Chalkis"
+        },
+        {
+          "key": "elias tsigaridas",
+          "name": "Elias Tsigaridas"
+        },
+        {
+          "key": "fisikopoulos vissarion",
+          "name": "Vissarion Fisikopoulos"
+        }
+      ],
+      "abstract_text": "We present algorithmic and implementation advances for sampling uniformly from the boundary of a convex polytope. The problem is fundamental, with roots in optimization, where it was used to identify nonredundant constraints. It has recently found new applications in genome-scale metabolic modelling, where boundary points are flux states at which at least one reaction operates at a bound. These applications require polytopes of high dimension and complexity, which are beyond the reach of existing tools. The established method, Shake-and-Bake, moves along a single chord per step, so consecutive samples remain strongly correlated in high dimension. We introduce Billiard Shake-and-Bake (BSB), which replaces the single chord with a billiard trajectory that reflects off the facets a random number of times. We prove that BSB is reversible with respect to the uniform boundary measure and converges to it in total variation from every regular starting point. We provide efficient open-source implementations of BSB and of Shake-and-Bake. On 16 genome-scale metabolic models spanning dimensions 24 to 635, BSB reaches the target on every model in under 40 seconds of sampling time, while even our improved Shake-and-Bake reaches the same target on only 9 of 16 within one hour; where both succeed, BSB is 9.5-459x faster. This enables us to sample, to our knowledge for the first time, the boundaries of the human metabolic reconstructions Recon1, Recon2 and Recon3D (up to d = 4861).",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4fa1fb3e639523ad9ba1d1162e63c839e28edbd00a96ec5c96a5a31f866766a4",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75340-x",

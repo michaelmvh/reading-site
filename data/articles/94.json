@@ -6172,6 +6172,45 @@
       "curated_categories": []
     },
     {
+      "id": "94f8f900e2ac680d238e792d1939f4faede27e67d15ab4c1ca202c1a0be523eb",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.771213v1",
+        "https://doi.org/10.64898/2026.12.03.771213",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.771213.source.xml"
+      ],
+      "title": "MIXaTCR: Predicting TCR-Peptide Binding via Mutual Information-Weighted Cross-Attention",
+      "link": "https://doi.org/10.64898/2026.12.03.771213",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771213v1.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gupta",
+          "name": "Gupta, S"
+        },
+        {
+          "key": "gonzalez vera",
+          "name": "Vera Gonzalez, J"
+        },
+        {
+          "key": "paul",
+          "name": "Paul, S"
+        }
+      ],
+      "abstract_text": "Identification of the peptides that are recognized by a T-cell receptor (TCR) is critically important for cancer immunotherapy, vaccine design, and for understanding the adaptive immune response. The recognition interface is formed jointly by the CDR3 and CDR3{beta} loops of the receptor and by the peptide presented on the major histocompatibility complex. However, most of the existing sequence-based predictors utilize only the {beta} chain, and thereby discard a part of the recognition surface. Further, all the residue positions of a CDR3 loop do not contribute equally to the binding, which has not been explored previously in the design of attention-based architectures. Assigning weight to the residue positions prior to the computation of attention can play an important role in TCR-peptide binding prediction. In this study, a novel method is developed in which the paired CDR3, CDR3{beta} and peptide sequences are modelled jointly. Every residue is represented by a 26-dimensional vector that combines the one-hot identity of the residue along-with the five Atchley factors, and the position information is incorporated through rotary position embedding. Three parallel cross attention pathways are used to model the three interaction surfaces of the trimolecular complex, that is, -{beta} co-recognition, -peptide contact and {beta} -peptide contact. A weight is assigned to every residue position on the basis of the mutual information based maximum relevance-minimum significance (MRMS) criterion, in which the relevance of a position to the binding label and its significance with respect to the other positions are combined through a tunable parameter {sigma}w . To establish the efficiency of the proposed approach, it has been applied to three TCR-peptide binding data-sets, namely CROSSTCR, VDJdb and McPAS-TCR, under three tasks of increasing stringency, and is also compared with the other existing methods. An epitope-identity control is introduced in order to quantify the part of the performance that can be attained without using the receptor. A structure and molecular dynamics based validation of the attention weights is also performed, and the detailed analysis of the attention-derived residue pairs is reported.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "94faff6a05ae3c15adfef1bd62b87077d9b7509c0e494c3e98b2b5c5ce042ad7",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.17.767312v1",

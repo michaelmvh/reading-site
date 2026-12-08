@@ -465,6 +465,48 @@
       "curated_categories": []
     },
     {
+      "id": "2011d4c78e1978114e46c210d9ff78cf62229fba453d01d57465b6d3b7c969b0",
+      "identity_keys": [
+        "https://doi.org/10.1038/s42003-026-10807-7",
+        "https://openalex.org/W7247727572"
+      ],
+      "title": "Ensemble-conditioned inverse folding enables scalable and diverse protein binder design",
+      "link": "https://doi.org/10.1038/s42003-026-10807-7",
+      "pdf_url": "https://www.nature.com/articles/s42003-026-10807-7_reference.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Communications Biology",
+      "authors": [
+        {
+          "key": "andrejs tučs",
+          "name": "Andrejs Tučs"
+        },
+        {
+          "key": "wang",
+          "name": "L Wang"
+        },
+        {
+          "key": "takanori uzawa",
+          "name": "Takanori Uzawa"
+        },
+        {
+          "key": "koji tsuda",
+          "name": "Koji Tsuda"
+        }
+      ],
+      "abstract_text": "Inverse folding models such as ProteinMPNN enable efficient protein sequence design but typically operate on a single static backbone conformation, limiting exploration of sequence space. Conditioning inference on conformational ensembles can enhance sequence diversity; however, generating such ensembles using molecular dynamics (MD) remains a major computational bottleneck for scalable protein design. Here we introduce FlexMPNN, a framework that conditions ProteinMPNN inference on conformational ensembles generated using computationally efficient rigidity-theory-based constrained geometric simulations. We apply FlexMPNN to protein binder design targeting the epidermal growth factor receptor (EGFR) and human serum albumin (hSA). Relative to single-structure inference, FlexMPNN substantially increases sequence diversity and achieves levels comparable to those obtained with MD-conditioned design while reducing ensemble-generation cost by approximately 500-700-fold. Experimental testing of selected designs identified multiple binders for both targets, including variants with affinities comparable to wild-type binders and, in one case, exceptionally strong binding approaching the detection limits of the assay. Together, these results establish FlexMPNN as a scalable framework for ensemble-conditioned inverse folding that avoids the computational cost of MD-based sampling.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "20121d8d0bcaab593ac85e8b2464661a195f234eb540613e7680d79d1b3412cc",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75463-1",
@@ -3011,6 +3053,49 @@
         "1. Reviews",
         "1.5 Enzyme design"
       ]
+    },
+    {
+      "id": "2067427d4d0ec2b84cb390b48c5b45e85c1289359049d0f2a8fd4a88652e8f68",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.771102v1",
+        "https://doi.org/10.64898/2026.12.03.771102",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.771102.source.xml"
+      ],
+      "title": "Accessible deep learning models for cellular image analysis",
+      "link": "https://doi.org/10.64898/2026.12.03.771102",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771102v1.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "holtzen",
+          "name": "Holtzen, S"
+        },
+        {
+          "key": "iqbal",
+          "name": "Iqbal, A. R"
+        },
+        {
+          "key": "barnowski",
+          "name": "Barnowski, R"
+        },
+        {
+          "key": "valen van",
+          "name": "Van Valen, D. A"
+        }
+      ],
+      "abstract_text": "Deep learning models are now standard tools for cellular image analysis, but their utility depends on the software frameworks used to build and deploy them. We have developed a series of models - collectively called DeepCell - for key tasks in cellular image analysis, including cell segmentation (Mesmer), nuclear tracking and segmentation (Caliban), and spot detection (Polaris). These models were originally implemented in TensorFlow, which has since been supplanted by PyTorch as the dominant framework for deep learning research and deployment. Here, we present PyTorch implementations of these four models, each matching or exceeding the accuracy of its TensorFlow predecessor on the original test sets. All four models run without modification on CPUs, NVIDIA GPUs, and Apple Silicon. On Apple laptops, hardware acceleration with Metal Performance Shaders speeds up inference up to 11-fold over the laptop's CPU, removing the need for dedicated GPUs to run these models locally. Inference code and model weights are publicly available at https://github.com/vanvalenlab and https://huggingface.co/vanvalenlab.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
     },
     {
       "id": "20689a60a88c9ed927c8c0df1a146d062d59b5af58748c2143d46dfbaa28b63d",

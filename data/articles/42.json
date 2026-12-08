@@ -4818,6 +4818,53 @@
       "curated_categories": []
     },
     {
+      "id": "42a4c68806de45c9db9694fd2540479cf4826ddd9e0191771fc950e38226de38",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.07.771801v1",
+        "https://doi.org/10.64898/2026.12.07.771801",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.07.771801.source.xml"
+      ],
+      "title": "Trimming antigen space for T cell receptors through conditional peptide generation",
+      "link": "https://doi.org/10.64898/2026.12.07.771801",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771801v1.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "yang",
+          "name": "Yang, L"
+        },
+        {
+          "key": "singh",
+          "name": "Singh, V"
+        },
+        {
+          "key": "gokcek",
+          "name": "Gokcek, S. M"
+        },
+        {
+          "key": "akkaya",
+          "name": "Akkaya, B"
+        },
+        {
+          "key": "yilmaz",
+          "name": "Yilmaz, A"
+        }
+      ],
+      "abstract_text": "Identifying the natural peptide ligands recognized by a given T-cell receptor (TCR) in its restricting major histocompatibility complex (MHC) context remains a central obstacle in adaptive immunology, autoimmune target discovery, and cancer immunotherapy. Most computational predictors adopt a discriminative classification paradigm that lacks a mechanism to propose candidate ligands de novo across a combinatorially vast peptide space; conversely, unconstrained generative sampling conflates generic peptide frequency priors with genuine receptor specificity. Here we present TRIM, a two-stage TCR-conditioned generative model paired with a dual-channel inference framework. TRIM integrates an unconditional autoregressive decoder, a pretrained protein language model, and a bidirectional interaction bridge that captures inter-chain dependencies, while incorporating HLA-binding prediction during downstream candidate filtering. Functional validation of 26 TRIM-generated candidates carrying one to five substitutions using primary HLA-A*02:01 antigen-presenting cells and NY-ESO-1-specific 1G4-95:LY (c259) CD8+ Jurkat-MA responders confirmed cellular CD69 activation for 15 peptides, including 11 newly identified triple- and quadruple-substitution agonists. Moreover, continuous TRIM-L1 scores discriminated activating peptides above chance (AUROC 0.75, 95% CI 0.53 to 0.96, P = 0.036), outperforming TCR-conditioned baselines (EpitopeGen and evoTCR) in functional scoring. Finally, on the same-distribution split of a standardized TCR-epitope benchmark, pairing TRIM with a lightweight supervised head (L1) achieves a pooled AUPRC of 0.721 (rising to 0.733 with extended fold-specific training). These findings establish TRIM as a calibrated, experimentally grounded antigen discovery framework for trimming peptide space de novo.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "42a8cfb77c9d7b3d80233bb1ed534a8ff57a2b0ef87b16bd8127b064a350a0dc",
       "identity_keys": [
         "https://doi.org/10.1002/adfm.79165",

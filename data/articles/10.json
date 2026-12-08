@@ -2903,6 +2903,64 @@
       "curated_categories": []
     },
     {
+      "id": "109612fa52d7e8d9a20184aaa02b7243aea460dd965b1f8b19cd0acb1612becf",
+      "identity_keys": [
+        "arxiv:2511.17695",
+        "https://doi.org/10.48550/arXiv.2511.17695"
+      ],
+      "title": "SynCell: Contextualized Drug Synergy Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2511.17695",
+      "pdf_url": "https://arxiv.org/pdf/2511.17695",
+      "publication_date": "2025-11-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "keqin peng",
+          "name": "Keqin Peng"
+        },
+        {
+          "key": "kuancheng ye",
+          "name": "Kuancheng Ye"
+        },
+        {
+          "key": "hanzhe liang",
+          "name": "Hanzhe Liang"
+        },
+        {
+          "key": "rui wang",
+          "name": "Rui Wang"
+        },
+        {
+          "key": "gao shuai",
+          "name": "Shuai Gao"
+        },
+        {
+          "key": "ren wang",
+          "name": "Ren Wang"
+        },
+        {
+          "key": "can chen",
+          "name": "Can Chen"
+        },
+        {
+          "key": "jun wen",
+          "name": "Jun Wen"
+        }
+      ],
+      "abstract_text": "Synergistic drug combinations offer a promising strategy to enhance anticancer efficacy and overcome therapeutic resistance, yet existing computational approaches remain limited in capturing cell-specific drug interactions and identifying potential molecular mediators. Here we present SynCell, a context-aware framework that integrates multiscale biomedical knowledge with cellular molecular profiles to prioritize synergistic drug combinations and nominate candidate mediator proteins. By modeling drug interactions within cell-specific protein networks, SynCell connects pharmacological relationships with cellular states to predict synergy and generate hypotheses about its molecular basis. Across diverse cancer cell models, SynCell improved the prioritization of new drug pairings and supported prediction in cellular contexts with limited screening evidence, providing a basis for molecularly guided combination screening. SynCell provides context-specific synergy predictions, including previously unannotated candidate combinations, together with associated protein-level hypotheses to guide experimental prioritization and mechanistic investigation.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "109d5a36d02a9b99e8289923b55549721d74b6e3b5975f43b05b7b3f3183d53d",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00704-8",
@@ -3954,31 +4012,31 @@
       ],
       "title": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
       "link": "https://doi.org/10.64898/2026.12.01.769756",
-      "pdf_url": null,
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769756v1.full.pdf",
       "publication_date": "2026-12-03",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "faruk kolçak ömer",
-          "name": "Ömer Faruk Kolçak"
+          "key": "kolcak",
+          "name": "Kolcak, O. F"
         },
         {
-          "key": "ashley ben",
-          "name": "Ben Ashley"
+          "key": "ashley",
+          "name": "Ashley, B"
         },
         {
-          "key": "erol i̇smail",
-          "name": "İsmail Erol"
+          "key": "erol",
+          "name": "Erol, I"
         },
         {
-          "key": "cagri ibrahim kurt",
-          "name": "Ibrahim Cagri Kurt"
+          "key": "kurt",
+          "name": "Kurt, I. C"
         },
         {
-          "key": "kocyigit mustafa taha",
-          "name": "Mustafa Taha Kocyigit"
+          "key": "kocyigit",
+          "name": "Kocyigit, M. T"
         }
       ],
       "abstract_text": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.",

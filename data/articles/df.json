@@ -5227,13 +5227,15 @@
       "id": "dfc705b75d3cefca2fdbe79f2bceaeaab93095b7a73ad32249675f8344d77ca3",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.02.763749v1",
+        "biorxiv:10.64898/2026.11.02.763749v2",
         "https://doi.org/10.64898/2026.11.02.763749",
-        "https://www.biorxiv.org/content/early/2026/11/03/2026.11.02.763749.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/03/2026.11.02.763749.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.11.02.763749.source.xml"
       ],
       "title": "Resolving how genetic perturbations act through gene regulatory paths",
       "link": "https://doi.org/10.64898/2026.11.02.763749",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.02.763749v1.full.pdf",
-      "publication_date": "2026-11-03",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.02.763749v2.full.pdf",
+      "publication_date": "2026-12-08",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5247,7 +5249,7 @@
           "name": "Duren, Z"
         }
       ],
-      "abstract_text": "Perturb-seq measures transcriptional responses to thousands of genetic perturbations, but each gene's response mixes the contributions of many regulatory paths, so how a perturbation acts cannot be resolved from expression alone, however large the model. Here we present REGA-perturb, which supplies this missing information rather than adding model complexity: reference epigenomes define a scaffold of possible transcription factor (TF)-regulatory element-gene paths, and perturbation responses, pooled through shared latent programs, determine how each path is used, requiring only RNA measurements. Across three CRISPR interference screens totaling 2.4 million cells, REGA-perturb inferred TF-target relationships that agreed with ChIP-seq binding with a gain over random more than four times that of the best existing method, separated candidate direct from indirect targets, and predicted targets of TFs withheld from training. It also inferred perturbation-induced changes in TF activity not reflected in TF transcript levels, and resolved perturbation-specific regulatory rewiring in which opposing regulatory changes cancel at the expression level.",
+      "abstract_text": "Perturb-seq measures transcriptional responses to thousands of perturbations, but each gene's response mixes the contributions of many regulatory paths, so how a perturbation acts cannot be resolved from expression alone, however large the model. Here we present REGA-perturb, which supplies this missing information rather than model complexity: reference epigenomes define a scaffold of possible transcription factor (TF)-regulatory element-gene paths, and perturbation responses determine how each path is used. Across three CRISPR interference screens, REGA-perturb inferred TF-target relationships that agreed with ChIP-seq binding far better than existing methods, separated direct from indirect targets and inferred TF activity changes not reflected in TF transcripts. In 22 million primary human CD4+ T cells, rewiring masked by cancelling inputs at rest anticipated expression changes after stimulation, and strongly rewired genes, including those without expression changes, were enriched for autoimmune disease GWAS signals. Single-state differential expression thus misses regulatory effects that are latent yet disease-relevant.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

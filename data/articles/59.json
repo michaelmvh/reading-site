@@ -3287,6 +3287,60 @@
       "curated_categories": []
     },
     {
+      "id": "5972bc0cb4901a540c39b7193d4ca5c7d98dc7f18e752530fea8149b1facafbd",
+      "identity_keys": [
+        "arxiv:2612.11317",
+        "https://doi.org/10.48550/arXiv.2612.11317"
+      ],
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "link": "https://doi.org/10.48550/arXiv.2612.11317",
+      "pdf_url": "https://arxiv.org/pdf/2612.11317v1",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "wang yi",
+          "name": "Yi Wang"
+        },
+        {
+          "key": "xincheng zeng",
+          "name": "Xincheng Zeng"
+        },
+        {
+          "key": "sihao yuan",
+          "name": "Sihao Yuan"
+        },
+        {
+          "key": "li shimian",
+          "name": "Shimian Li"
+        },
+        {
+          "key": "tianyu zhao",
+          "name": "Tianyu Zhao"
+        },
+        {
+          "key": "han yilin",
+          "name": "Yilin Han"
+        },
+        {
+          "key": "ren zhixiang",
+          "name": "Zhixiang Ren"
+        }
+      ],
+      "abstract_text": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple sequence alignments) or from multi-lag conformations. Across five matched benchmarks (262 systems), LQ-Molecule achieves state-of-the-art overall performance in conformational distributions, temporal correlations and local geometry relative to leading trajectory, sampling and structure-prediction models. In a single-GPU benchmark spanning 22 models, LQ-Molecule achieves over 100-fold acceleration relative to explicit-solvent enhanced sampling. Generated ensembles also improve agreement with experimental observables over static structures. Beyond forward simulation, unified temporal conditioning enables collective-variable-free transition-pathway generation, sparse trajectory reconstruction and velocity-free retrodiction. Applications to cryptic pockets, transient intermediates, binding kinetics and mutation-dependent functional responses connect biomolecular dynamics with biological function.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5973c0992ac8cd11bb0dc8fe3cba7f1ed1c7f2c3acd2bd922bd5d56ee970d6f3",
       "identity_keys": [
         "biorxiv:10.64898/2026.05.04.722524v2",

@@ -2981,6 +2981,54 @@
       "curated_categories": []
     },
     {
+      "id": "f45ac494e0b8aa4386a5023464ebc1a6210297ca38427255ec2b44e83460e27a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.28.755155v2",
+        "https://doi.org/10.64898/2026.09.28.755155",
+        "https://www.biorxiv.org/content/early/2026/10/06/2026.09.28.755155.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.09.28.755155.source.xml"
+      ],
+      "title": "Forensic likelihood ratios for shotgun sequencing data from DNA mixtures",
+      "link": "https://doi.org/10.64898/2026.09.28.755155",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.28.755155v2.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "nielsen",
+          "name": "Nielsen, R"
+        },
+        {
+          "key": "willerslev",
+          "name": "Willerslev, E"
+        },
+        {
+          "key": "korneliussen",
+          "name": "Korneliussen, T. S"
+        },
+        {
+          "key": "ramsoe",
+          "name": "Ramsoe, A"
+        },
+        {
+          "key": "sikora",
+          "name": "Sikora, M"
+        }
+      ],
+      "abstract_text": "Shotgun sequencing of DNA mixtures has the potential to become an important tool in forensic genetics, particularly for degraded samples or complex mixtures. However, the analysis of shotgun-sequenced mixtures is challenged by several confounding factors, including sequencing errors, population structure, the potential presence of relatives, linkage, and linkage disequilibrium. Additionally, the statistical methods currently available for such data are limited. Here, we develop likelihood ratios that summarize the evidence for the presence of a suspect's DNA in a mixture, assuming genotypes of the suspect and the victim are available, while accounting for DNA from unknown contributors modeled either as general population contamination or as a single contaminating individual. We show that these likelihood ratios are not robust to model assumptions and can falsely support the presence of the suspect's DNA when the true contributor is even a distant relative. We therefore propose a combined evidence score, $\\Lambda$: the likelihood ratio minimized over contamination models, reported only when the evidence favors the suspect over a hypothesized sibling by at least a factor of C (default $C=10$) under at least one contamination model, and otherwise set to 1 (log $\\Lambda$ = 0). In simulations based on 1000 Genomes data, $\\Lambda$ retains nearly all power to detect true contributors at mixture proportions as low as 5\\% while eliminating the false positives produced by model mis-specification, population structure, and by untested relatives. The methods are implemented in the open-source program DNAMIXTURE, providing the forensic and population genetics community a resource for robustly identifying small individual contributions to a DNA mixture.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f45f98ef799e7cdd2fdd921c69d165eecb3e0cb947cfe8c293609b865956ba92",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70168-x",
@@ -3711,6 +3759,61 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "f482dfaa6983fe568431d390cf504ac2350ee7ca5e52cf654ae82fdb7ecae9d8",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.770215v1",
+        "https://doi.org/10.64898/2026.12.03.770215",
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.03.770215.source.xml"
+      ],
+      "title": "From Property Control to Family-Targeted Domain Recovery in Language-Model Protein Generation",
+      "link": "https://doi.org/10.64898/2026.12.03.770215",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770215v1.full.pdf",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bayat",
+          "name": "Bayat, S"
+        },
+        {
+          "key": "bayat",
+          "name": "Bayat, P"
+        },
+        {
+          "key": "bateni",
+          "name": "Bateni, F"
+        },
+        {
+          "key": "geraili",
+          "name": "Geraili, A"
+        },
+        {
+          "key": "nouredanesh",
+          "name": "Nouredanesh, M"
+        },
+        {
+          "key": "pardee",
+          "name": "Pardee, K"
+        },
+        {
+          "key": "anand",
+          "name": "Anand, C"
+        }
+      ],
+      "abstract_text": "Protein language models can generate plausible sequences, but reliable control over multiple user-specified properties remains limited. We present Aria, which tunes Llama-3.1-8B-Instruct on ~350k Swiss-Prot proteins described by a random subset of thirteen physicochemical, developability, structural, and functional descriptors written into the prompt, and evaluates adherence using the same functions that defined the six directly computable properties, supplemented by predictors of topology and domain identity. On cluster-separated evaluation proteins, Aria improves adherence across directly measurable properties, including length, hydrophobicity, cysteine count, transmembrane topology, and signal peptides. Prompt-mismatch controls show that these gains depend on the requested specification. Exact Pfam-domain recovery remains difficult and increases with family exposure. We next test whether natural-sequence-anchored direct preference optimization can improve weaker structural and functional axes. One optimization stage raises mean ESMFold pLDDT by 8.2 points in PF00416, ribosomal protein uS13. Across three additional optimized families, requested-domain recovery increases by 28.7-43.6 percentage points after three rounds, averaged across two training seeds, with corresponding increases in predicted structural similarity. Step-matched continued supervised training on the same preferred natural sequences produces comparable improvements, although differences in specification adherence vary across families. Applying the resulting family-specific adapters to six families not used for post-training does not consistently improve target-domain recovery over the supervised model. These results show that a general instruction-tuned model can acquire broad protein-property control without protein-specific pretraining, while family-targeted post-training provides substantial, but largely family-local, gains in domain recovery and predicted structural similarity.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

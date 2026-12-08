@@ -5802,6 +5802,68 @@
       "curated_categories": []
     },
     {
+      "id": "c0f49ccb2be14de350d3cdabf5d7190e10415c89d723b90a8a382741d53e0c36",
+      "identity_keys": [
+        "arxiv:2612.09021",
+        "https://doi.org/10.48550/arXiv.2612.09021"
+      ],
+      "title": "NORTH: a training-free Near-identical Object mask Recovery and Tracking Harness improves SAM3 precision on look-alike mice",
+      "link": "https://doi.org/10.48550/arXiv.2612.09021",
+      "pdf_url": "https://arxiv.org/pdf/2612.09021",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "artificial department intelligence kim of sunyul",
+          "name": "Sunyul Kim (Department of Artificial Intelligence"
+        },
+        {
+          "key": "engineering graduate of school",
+          "name": "Graduate School of Engineering"
+        },
+        {
+          "key": "university yonsei",
+          "name": "Yonsei University"
+        },
+        {
+          "key": "seoul",
+          "name": "Seoul"
+        },
+        {
+          "key": "korea south",
+          "name": "South Korea)"
+        },
+        {
+          "key": "bio department healthcare kim of sunwhi",
+          "name": "Sunwhi Kim (Department of Bio-Healthcare"
+        },
+        {
+          "key": "hwasung medi science university",
+          "name": "Hwasung Medi-Science University"
+        },
+        {
+          "key": "hwaseong",
+          "name": "Hwaseong"
+        },
+        {
+          "key": "korea south",
+          "name": "South Korea)"
+        }
+      ],
+      "abstract_text": "Segment Anything Model 3 (SAM3) segments and tracks objects from a text prompt, but near-identical mice, occlusion and glass-wall reflections can produce false objects and identity errors. NORTH (Near-identical Object mask Recovery and Tracking Harness) combines frozen SAM3 with a training-free vision harness. Given the number of mice, the harness controls prompts, re-runs SAM3 when needed, filters masks and keeps identity records. It also links outputs across overlapping video chunks. We evaluated eight two-minute windows per view from one side-view recording of three mice and one top-view recording of five mice. Dense ground truth was made from NORTH proposals through AI-assisted editing and nonblinded human review using tail marks. A false object is an output mask with IoU below 0.1 with every ground-truth mouse. In the side view, versus SAM3, false objects fell from 43.3% to 3.8% of output masks, and frames with a false object fell from 91.1% to 10.0%. Detection accuracy increased from 49.1 to 75.1 and identity precision from 40.5% to 75.5%. A frame is fully matched when every mouse is matched one-to-one at IoU >= 0.5 with no extra output (defined post hoc). Fully matched frames increased from 7.7% to 66.1%, and from 5.5% to 42.8% when identities also had to agree. All six improvements occurred in every side-view window and were significant in both Holm-adjusted paired t and Wilcoxon tests. The cost was more missed mouse-frames (4.0% to 13.0%). Against a per-frame known-count area cap, NORTH also had a lower false-object share (3.8% vs 10.4%; both tests significant). Identity continuity (AssA, identity recall, switches) did not detectably change. No top-view contrast was significant. The area cap alone reproduced most of the detection gain (DetA 72.5 vs 75.1, n.s.).",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c0f57ac86078f4b4a125f4dfb73aedcbf3d36a579a508a2968cd4163469c838e",
       "identity_keys": [
         "https://doi.org/10.1002/cjce.70395",
