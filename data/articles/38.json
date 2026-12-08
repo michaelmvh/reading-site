@@ -1992,18 +1992,18 @@
       ],
       "title": "LLM-Guided Search for Interpretable Filter Rules over Protein Design Signals",
       "link": "https://doi.org/10.64898/2026.05.05.723069",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.05.05.723069v3.full.pdf",
-      "publication_date": "2026-11-30",
+      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/05/19/2026.05.05.723069.full.pdf",
+      "publication_date": "2026-05-11",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
       "authors": [
         {
-          "key": "landajuela",
-          "name": "Landajuela, M"
+          "key": "landajuela mikel",
+          "name": "Mikel Landajuela"
         }
       ],
-      "abstract_text": "Design pipelines usually rank candidates with a single precomputed score. We ask whether a search guided by a large language model (LLM) can find a better deterministic, interpretable rule over the same signals, and what such a search actually buys. The hypothesis space is deliberately permissive: weighted means of normalized signals, products, constants, thresholded conditionals that nest into shallow decision structures, and gated corrections, all written as explicit expressions in which nothing is fitted while a rule runs. An LLM-based agent proposes one rule at a time, each with a stated mechanism and an exact parent, sees only discovery data, and records every outcome. Across eight datasets spanning antibody design, de novo binder screens, protease stability and variant effects, we record 20 proposals per dataset: 160 rules, 47 of which break a metric guard. Which family of rules wins depends on the task, but on seven of the eight tasks the best rule of every family lies inside the noise band of that task's best rule, so the choice of structure is usually not resolvable from the data. The decisive comparison is not with the single signal but with the rule a proposal modifies: only 12 of 160 proposals improve on their own parent by more than twice the standard error of their per-group differences. After discovery-only selection and one verification call per task, the frozen rules improve the holdout score on four tasks, by 0.0218 to 0.0953 average precision, keep the baseline on three, and lose 0.0781 ROC-AUC on the antibody task, where a conditional gain seen on discovery reversed on the held-out system. The productive output of the search is which complementary signals to combine; added structure rarely survives an honest comparison.",
+      "abstract_text": "Design pipelines usually rank candidates with a single precomputed score. We ask whether a search guided by a large language model (LLM) can find a better deterministic, interpretable rule over the same signals, and what such a search actually buys. The hypothesis space is deliberately permissive: weighted means of normalized signals, products, constants, thresholded conditionals that nest into shallow decision structures, and gated corrections, all written as explicit expressions in which nothing is fitted while a rule runs. An LLM-based agent proposes one rule at a time, each with a stated mechanism and an exact parent, sees only discovery data, and records every outcome. Across eight datasets spanning antibody design, de novo binder screens, protease stability and variant effects, we record 20 proposals per dataset: 160 rules, 47 of which break a metric guard. Which family of rules wins depends on the task, but on seven of the eight tasks the best rule of every family lies inside the noise band of that task’s best rule, so the choice of structure is usually not resolvable from the data. The decisive comparison is not with the single signal but with the rule a proposal modifies: only 12 of 160 proposals improve on their own parent by more than twice the standard error of their per-group differences. After discovery-only selection and one verification call per task, the frozen rules improve the holdout score on four tasks, by 0.0218 to 0.0953 average precision, keep the baseline on three, and lose 0.0781 ROC-AUC on the antibody task, where a conditional gain seen on discovery reversed on the held-out system. The productive output of the search is which complementary signals to combine; added structure rarely survives an honest comparison.",
       "discovery_sources": [
         {
           "kind": "open_alex",
