@@ -5062,6 +5062,37 @@
       "curated_categories": []
     },
     {
+      "id": "77f674647d6a774346feb298f8efde1f1eeb4c443c5861bd11d6657d96de0f4a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.06.771718v1",
+        "https://doi.org/10.64898/2026.12.06.771718",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.06.771718.source.xml"
+      ],
+      "title": "Benchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models",
+      "link": "https://doi.org/10.64898/2026.12.06.771718",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771718v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gomes rocha",
+          "name": "Rocha-Gomes, J"
+        }
+      ],
+      "abstract_text": "Large-scale \"virtual cell\" foundation models seek to forecast how human cells alter gene expression in response to drugs, genetic perturbations, and immune signals, offering a potential route to prioritize candidates before costly wet-lab screening. CellGemma (google/cellgemma-e4b; 8.45B total / 4.5B active parameters) exemplifies this approach, reporting substantial gains over statistical and graph baselines across 32 perturbation benchmarks (Normalized Recovery 0.489 versus 0.327 for Mean Shift) and nominating small molecules to sensitize thyroid cancer cells to chimeric antigen receptor (CAR) T-cell therapy. Here we present an integrated four-pillar forensic audit spanning CellGemma's published tables, 13 official expression-decoder checkpoints, 293,630 knowledge-graph (KG) interactions, 61-195 training cell lines, all 20 TISCH2 oncology cohorts, 2.84 million experimental differential expression tests, over 1,250 live 4-bit GPU evaluations, and primary human datasets (GSE162632, GSE96583, GSE346114, and Human Protein Atlas v24). First, across the 30-setting intersection of published ablations, non-architectural formulation asymmetry (providing split-specific average response priors plus 50:1 asymmetric overprediction shrinkage (alpha = 50) withheld from baselines) accounts for 79.39% (70.9% prior plus 8.5% shrinkage) of CellGemma's gain over direct multilayers, leaving 20.61% to the 4.5B backbone and KG text. Across 416 factorial models on 13 control-disjoint splits, residual conditioning explains 35.42% of within-split variance (p = 2.00e-49) versus 6.45% for architecture, while pre-filtering weak perturbations (W >= 3.0-4.2) inflates false-positive differentially expressed genes (FP-DEGs) 12.4x-52.66x on 1,151 truly inert perturbations (50.74 vs. 0.96 on a closed-form bilinear baseline, Rhaister+; live 4-bit CellGemma calls 50.38 vs. 30.62 inert FP-DEGs on K562 knockdowns and trails its own zero-LLM official prior at 0.3868 vs. 0.4021 Normalized Recovery). Second, 93.39% of prompt KG edges rely on PubMed text mining (49.0% have zero physical protein-interaction evidence, 54.63% clear cutoff only via text mining, and 11.08% use text mining alone), creating a 2.57-fold generalization cliff between well-studied hubs (r = 0.457) and understudied \"dark genome\" genes (r = 0.178). Reconstructing human single-protein ChEMBL v37 binding resolves CellGemma's drug-repurposing hits through dose-escalating promiscuity (9.58 targets at 0.05 uM to 55.67 at 10 uM), agonist-vs.-knockdown sign inversions, and sheddase stabilization, while ENCODE SCREEN v4 and AlphaGenome 1-Mb models (ROC-AUC = 0.8992) reveal a 6.99-fold nuclear chromatin barrier (cutting closed-locus false positives by 88.48%). Third, training exposure is 81.97%-86.12% European-ancestry cancer lines (0% AMR/SAS), 74.8% of clinical TISCH2 training cells pair tumors against adjacent lung or ex vivo infusion bags rather than longitudinal biopsies, and cross-split patient leakage affects 40.3% of held-out squamous-cell carcinoma cells, causing the shipped clinical prior to perform worse than assuming zero cellular change (W1 = 17.226 vs. 16.941); donor-baseline calibration (EquiCalib) restores clinical parity and lowers primary African-ancestry viral RMSE to 0.3423. Fourth, GPNMB-resistant TPC-1 cells highly co-express checkpoint and anti-apoptotic escape axes (PVR 116.8, BCL2L1 95.3, ADAM10 75.4, TIMP3 0.0 TPM), while healthy barrier myeloid cells and cardiomyocytes express substantial basal GPNMB (vital-organ hazard 2.072). These findings show why lightweight biological and statistical verification gates are essential before virtual-cell predictions guide laboratory or clinical decisions.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "77f6bc9351c57be432a76327ae6a601d9b1d73d90dd8a5df58b9d130d882d92d",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.20.768085v1",

@@ -416,6 +416,61 @@
       "curated_categories": []
     },
     {
+      "id": "2c14d7e2d50824a7555d4b42f3dc2173a0b77e53b6eaa3c9779fc9f8649c96db",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.07.771870v1",
+        "https://doi.org/10.64898/2026.12.07.771870",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.07.771870.source.xml"
+      ],
+      "title": "Prior, not prediction: what a cell-perturbation foundation model returns for cadmium",
+      "link": "https://doi.org/10.64898/2026.12.07.771870",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771870v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dong",
+          "name": "Dong, Y"
+        },
+        {
+          "key": "li",
+          "name": "Li, M"
+        },
+        {
+          "key": "yin",
+          "name": "Yin, M"
+        },
+        {
+          "key": "sun",
+          "name": "Sun, W"
+        },
+        {
+          "key": "cheng",
+          "name": "Cheng, C. Y"
+        },
+        {
+          "key": "xie",
+          "name": "Xie, C"
+        },
+        {
+          "key": "li",
+          "name": "Li, L"
+        }
+      ],
+      "abstract_text": "Cell-perturbation foundation models are proposed as new approach methodologies, yet are judged by one summary metric against one signature. We audited the chemical arm of CellGemma on cadmium, using an independent rat Sertoli-cell transcriptome as ground truth and a panel of a vehicle, unrelated compounds and an isostructural metal-chloride series. Most of what the model returned was not a response to the input: a median of 58% of every predicted down-regulated set, and 76% under a second decoder, belonged to a fixed group of 1,000 genes that the decoder predicts to fall whatever the input, against a chance level of 5.1%. The remainder was a coarse category that did not survive a change of decoder. Cadmium could not be separated from its vehicle or from two unrelated compounds, differences of 0.002 to 0.027 with fully nested intervals. It separated from the other metal chlorides under the first decoder, every cadmium run above every metal, but not under the second, where the permutation test fell to 0.055. Most runs fell below the required 100-gene overlap. The intervals are the central result: they span 0.21 to 0.26 at the standard budget, wider than every difference the design was built to test, and an eight-fold budget narrowed them only to 0.10 to 0.14 without improving accuracy. A model whose output is mostly its own prior, and whose apparent knowledge dissolves when the decoder changes, cannot be judged by one prediction against one reference.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2c16b60286165005559ce2e918507c4aa20e072c3ec3a4cddeaa841df51d326f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69382-4",

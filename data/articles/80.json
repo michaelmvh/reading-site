@@ -2501,13 +2501,15 @@
       "id": "807cdafef5ff22f4fcc15228424b83925b5efeb985a885efc176eaca5b23e534",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.04.771412v1",
+        "biorxiv:10.64898/2026.12.04.771412v2",
         "https://doi.org/10.64898/2026.12.04.771412",
-        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.04.771412.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/07/2026.12.04.771412.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.04.771412.source.xml"
       ],
       "title": "Accelerating training and inference across AlphaFold3-style models via kernel and pipeline optimization",
       "link": "https://doi.org/10.64898/2026.12.04.771412",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771412v1.full.pdf",
-      "publication_date": "2026-12-07",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771412v2.full.pdf",
+      "publication_date": "2026-12-09",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2521,7 +2523,7 @@
           "name": "Baek, M"
         }
       ],
-      "abstract_text": "The computational cost of biomolecular structure prediction limits the use of complementary predictors and repeated testing of model modifications. Here we introduce FoldJet, which integrates 11 AlphaFold3-style models and accelerates their shared operations through a reusable kernel library, FoldJet Engine. On an NVIDIA H100, median inference speed-ups across models ranged from 3.9x to 6.6x over compiled PyTorch and from 1.5x to 5.2x over Anthropic's optimized inference kits. Predictions using the default bf16 precision remained close to those from PyTorch. In Protenix v1 fine-tuning, FoldJet maintained similar losses over matched training steps while completing more than three times as many parameter updates within a comparable time budget. These gains make it more practical to evaluate larger pools of candidate structures and compare model modifications or training settings within a fixed GPU budget.",
+      "abstract_text": "The computational cost of biomolecular structure prediction limits the use of complementary predictors and repeated testing of model modifications. Here we introduce FoldJet Engine, a reusable library of custom forward and backward CUDA kernels tuned for four NVIDIA GPU architectures, together with FoldJet, a PyTorch framework pairing these kernels with pipeline optimizations across 11 AlphaFold3-style models. On an NVIDIA H100, median inference speed-ups across models ranged from 3.9x to 6.6x over compiled PyTorch and from 1.5x to 5.2x over Anthropic's inference kits, while AlphaFold3 training accelerated 3.1x over compiled cuEquivariance. Predictions using the default bf16 precision remained close to those from PyTorch. In Protenix v1 fine-tuning, FoldJet maintained similar losses over matched training steps while completing more than three times as many parameter updates within a comparable time budget. These gains make it more practical to evaluate larger pools of candidate structures and compare model modifications or training settings within a fixed GPU budget.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

@@ -1645,6 +1645,58 @@
       "curated_categories": []
     },
     {
+      "id": "5555c29be314f592701bb228f1e21a025f497b959f0099fcb510b3ae92904727",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.02.04.703716v2",
+        "https://doi.org/10.64898/2026.02.04.703716",
+        "https://www.biorxiv.org/content/early/2026/02/06/2026.02.04.703716.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.02.04.703716.source.xml"
+      ],
+      "title": "Effects of sequencing coverage and microbial community richness on antimicrobial resistance gene detection in simulated metagenomic datasets",
+      "link": "https://doi.org/10.64898/2026.02.04.703716",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.02.04.703716v2.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "tiwari",
+          "name": "Tiwari, S. K"
+        },
+        {
+          "key": "ponsero",
+          "name": "Ponsero, A. J"
+        },
+        {
+          "key": "talas",
+          "name": "Talas, J"
+        },
+        {
+          "key": "grimes",
+          "name": "Grimes, K. P"
+        },
+        {
+          "key": "haynes",
+          "name": "Haynes, S"
+        },
+        {
+          "key": "telatin",
+          "name": "Telatin, A"
+        }
+      ],
+      "abstract_text": "Accurate detection of antimicrobial resistance genes (ARGs) from metagenomic data is essential for understanding resistance dissemination within microbial communities, yet tool performance remains influenced by sequencing coverage, community composition, and dataset variability. In this study, we systematically benchmarked five widely used read-based ARG detection tools (ARGprofiler, KARGA, ARIBA, GROOT, and SRST2) on simulated metagenomes in which per-genome sequencing coverage and community richness were varied independently, on a single ARG spiked into an ARG-free background, and on communities with uneven per-genome coverage, comprising mock communities with coverage drawn from lognormal distribution coverage and communities modelled using species abundance from healthy human gut metagenomes. Sequencing coverage strongly affected detection, but in a tool-specific way: ARGprofiler's F1 score plateaued at approximately 10x coverage (mean F1 0.891 >=10x), ARIBA stabilised at about 20x, KARGA detected ARGs at the lowest coverages but its precision declined as coverage increased, and SRST2 had not reached its maximum recall at 100x. Increasing community richness at constant coverage had little effect on ARGprofiler, reduced ARIBA's recall and increased the recall of KARGA, SRST2 and GROOT. In the spike-in experiment, GROOT also reported related alleles of the spiked gene, whereas KARGA and SRST2 did not detect it at any coverage. In both sets of uneven communities, all tools detected only a small fraction of reference ARGs (median recall <=0.07), and the tools differed mainly in precision, which was highest for ARGprofiler (median 0.97 in mock communities). ARGprofiler, SRST2 and GROOT were the most computationally efficient, whereas KARGA required the most resources. These results show that sensitivity is strongly coverage dependent, whereas precision varies substantially among tools. Standardised benchmarking datasets reflecting real metagenomic complexity are needed for robust and comparable ARG surveillance.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "55570d6e094aadcc0ae5ca26025cf3977fc6fc75cd9fb0ddf834518005d003f9",
       "identity_keys": [
         "https://doi.org/10.1186/s12951-025-03817-w",
