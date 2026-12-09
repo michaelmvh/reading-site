@@ -1724,6 +1724,45 @@
       "curated_categories": []
     },
     {
+      "id": "f15efca878749cfb3d2beae5862d08fe0f747ba02a5dce7f602bcf0be29a5a8b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.07.772078v1",
+        "https://doi.org/10.64898/2026.12.07.772078",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.07.772078.source.xml"
+      ],
+      "title": "PlastBurstAlign: Parallel marker extraction and alignment across thousands of plastid genomes",
+      "link": "https://doi.org/10.64898/2026.12.07.772078",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772078v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hamitouche",
+          "name": "Hamitouche, T"
+        },
+        {
+          "key": "weber",
+          "name": "Weber, A"
+        },
+        {
+          "key": "gruenstaeudl",
+          "name": "Gruenstaeudl, M"
+        }
+      ],
+      "abstract_text": "Premise: Complete plastid genomes remain widely used in plant phylogenomics. However, existing tools for automated plastid marker extraction and alignment lack the parallelization and memory management needed to process thousands of plastomes efficiently. Methods: PlastBurstAlign is an open-source Python command-line tool that extracts, standardizes, and groups markers from complete plastomes for alignment. Its task parallelization strategy schedules concurrent alignments by estimated cost, assigns one or more threads per alignment, and limits memory use through selective disk reads, incremental output, and bounded task submission. We benchmarked its runtime, peak memory use, speedup, and efficiency at multiple thread budgets across five plastome datasets of varying sizes. Results: The parallelization strategy substantially reduced runtime for marker extraction and alignment, with diminishing returns at higher thread budgets. Sixteen threads was the highest tested setting to consistently shorten runs, which took 18.2 s to 20.7 min on a standard multicore workstation. Peak memory use varied by dataset and extraction mode and generally rose with thread count. Conclusions: PlastBurstAlign generates marker alignments for phylogenomic analysis from thousands of plastomes in minutes, enabling researchers to study plant evolution at a scale previously computationally prohibitive. It is freely available at https://github.com/michaelgruenstaeudl/PlastBurstAlign",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f1611ca90888ec5cb217b9c9e9c577c98acf239dd6e4b6f94d29d0cd915d9e1c",
       "identity_keys": [
         "https://doi.org/10.1038/s42003-026-10186-z",

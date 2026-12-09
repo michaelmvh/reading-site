@@ -4019,13 +4019,15 @@
       "id": "acaa9c457a1416e38cfb6c17247b9e9c5a7bea004e80b12acd391626ac6210d4",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.30.770266v1",
+        "biorxiv:10.64898/2026.11.30.770266v2",
         "https://doi.org/10.64898/2026.11.30.770266",
-        "https://www.biorxiv.org/content/early/2026/12/02/2026.11.30.770266.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.11.30.770266.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.11.30.770266.source.xml"
       ],
       "title": "Interpretable lead optimization by deterministic bidirectional traversal of the space between known actives",
       "link": "https://doi.org/10.64898/2026.11.30.770266",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770266v1.full.pdf",
-      "publication_date": "2026-12-02",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770266v2.full.pdf",
+      "publication_date": "2026-12-09",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4067,7 +4069,7 @@
           "name": "Ray, A"
         }
       ],
-      "abstract_text": "Lead optimisation explores the chemical space around and between compounds known to engage a target, yet existing generators sample this space without deriving from the actives or providing a route to obtainable compounds. Here we present AURORA, a rule-based, seeded bidirectional structural traversal for analogue exploration, that grows the core shared by two active ligands atom by atom, so that every intermediate is a connected substructure of one endpoint, and that queries a two stage index of about one billion purchasable compounds. On 162 G protein-coupled receptor and 486 PPAR gamma; agonist antagonist pairs, AURORA produced on average 211 and 314 intermediates per pair, each matched to purchasable compounds in about 4.4 s on one CPU thread. DrugCentral queries recovered 25 and 24 compounds. Two recovered compounds,prioritised by docking and molecular dynamics, were consistent with agonist-like (gepefrine) and antagonist like (guaiacol) activity in a preliminary cellular Delta opioid assay.",
+      "abstract_text": "The drug-like chemical space is vast, so lead optimisation works locally, in the neighbourhood of validated ligands and in the territory between them. A lead optimisation idea is only as useful as it is traceable and obtainable, yet methods that connect two known actives to return structures with no derivation and no route to a purchasable compound are of no use. Here we present AURORA, a rule based, seed reproducible traversal that grows the core shared by two active ligands atom by atom, so that every intermediate is a connected, traceable substructure of one active. Each intermediate queries a two stage index of about one billion purchasable compounds, returning analogues in about 4.4 s on one CPU thread, compared with an estimated 17 minutes for an exhaustive scan; for all 73,707 intermediates, this took about 90 hours instead of roughly 850 days. Across 162 GPCR and 486 PPAR{gamma} agonist antagonist pairs, AURORA generated 211 and 314 intermediates per pair, respectively, with no detectable shift in the predicted binding energy of known actives. DrugCentral queries recovered 25 and 24 known drugs; two fragments of a {delta}-opioid ligand in their source pair gave agonist-like and antagonist like responses in a preliminary cell assay. AURORA is freely available as a web tool at https://aurora.raylab.iiitd.edu.in/.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
