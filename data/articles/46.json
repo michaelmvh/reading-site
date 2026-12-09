@@ -1314,6 +1314,52 @@
       "curated_categories": []
     },
     {
+      "id": "46372361da1f7cd170006d298139b180b7108b65ea1ac4b55ed7236a8d8f2372",
+      "identity_keys": [
+        "arxiv:2612.12705",
+        "https://doi.org/10.48550/arXiv.2612.12705"
+      ],
+      "title": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
+      "link": "https://doi.org/10.48550/arXiv.2612.12705",
+      "pdf_url": "https://arxiv.org/pdf/2612.12705v1",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "defne ozguven",
+          "name": "Defne Ozguven"
+        },
+        {
+          "key": "carpentier mathilde",
+          "name": "Mathilde Carpentier"
+        },
+        {
+          "key": "gançarski phane st",
+          "name": "St{é}phane Gançarski"
+        },
+        {
+          "key": "bittner lucie",
+          "name": "Lucie Bittner"
+        },
+        {
+          "key": "hubert naacke",
+          "name": "Hubert Naacke"
+        }
+      ],
+      "abstract_text": "Identifying protein functions is essential for discovering new drug targets, understanding disease mechanisms, and explaining the biogeochemical roles of organisms in their environments. Since experimental characterisation cannot keep pace with sequencing, functions are mostly inferred by grouping similar proteins and transferring known functions to the unannotated members of each group. Standard pipelines build a sequence similarity network, a graph whose edges are weighted by pairwise sequence alignment scores, and partition it with the Markov Cluster algorithm (MCL); but alignment fails to detect distantly related proteins, leaving many of them without any functional label. Protein language models offer a complementary signal: across 89 million aligned pairs, 41.5% are close in embedding space despite low sequence similarity, while the converse is rare. Clustering embeddings alone, however, yields far less coherent groups. We propose to reweight the edges of the network before clustering, mixing the alignment score with the embedding similarity. A static variant applies a uniform coefficient; a dynamic variant adapts it per edge from statistics computed per species, damping the embedding contribution where embeddings mostly reflect the species of origin rather than function. On 7.4 million proteins from marine microalgae (dinoflagellates), reweighting raises the number of unannotated proteins that can receive a function by 28 to 43% with MCL, at a limited cost in functional homogeneity; the dynamic variant better preserves the original structure and makes the quality of the gain independent of the parameter setting. With the Leiden algorithm, reweighting yields the highest homogeneity observed. The approach applies whenever a sparse curated graph is enriched with a learned embedding space that encodes a confounding factor.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "463ac312a82a385c8828177fd8e8343e6e57f9af3493afa8e0f58780ab5ba607",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02215-y",

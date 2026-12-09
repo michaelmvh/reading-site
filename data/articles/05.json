@@ -4133,6 +4133,36 @@
       "curated_categories": []
     },
     {
+      "id": "057cb8507b2401508ecf09a02026d01bd96f3f39c552dcc69090ccf0b44dd9f9",
+      "identity_keys": [
+        "arxiv:2612.12688",
+        "https://doi.org/10.48550/arXiv.2612.12688"
+      ],
+      "title": "osim2mujoco: Validated Conversion of Lower-Limb Musculoskeletal Models from OpenSim to MuJoCo",
+      "link": "https://doi.org/10.48550/arXiv.2612.12688",
+      "pdf_url": "https://arxiv.org/pdf/2612.12688",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "sharif wafi",
+          "name": "Wafi Sharif"
+        }
+      ],
+      "abstract_text": "OpenSim is the standard platform for developing musculoskeletal models, and MuJoCo is a fast physics engine widely used in robotics and machine learning to simulate them. To simulate such models, OpenSim musculoskeletal models must first be converted to MuJoCo. These conversions are only useful if the converted model behaves like the original, but existing converters only check this partially. Therefore, we present osim2mujoco, which is an open-source converter for lower-limb musculoskeletal models. On top of effectively converting OpenSim models to MuJoCo models, osim2mujoco reports how far the MuJoCo model is from OpenSim for every conversion, and has a custom support report system to check if a model is able to convert to begin with. We validate osim2mujoco on three gait models by comparing kinematics, muscle paths, static muscle forces, and walking inverse dynamics with OpenSim and with the conversions of MyoConverter, an existing OpenSim-to-MuJoCo model converter, on the same models. We also test osim2mujoco on every model file distributed with OpenSim. We find that it ultimately matches OpenSim more closely than MyoConverter, converts more of OpenSim's models, and runs much faster than OpenSim. However, contact dynamics still remain an open issue.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "057ce58f03264ae9b1f085fd6ee6fa4e03956c4c3e12bd3c71f878844e4eebf9",
       "identity_keys": [
         "arxiv:2611.34959",
@@ -7681,7 +7711,7 @@
         "https://doi.org/10.24272/j.issn.2095-8137.2025.461",
         "https://openalex.org/W7137866391"
       ],
-      "title": "两栖动物 βγ-CAT 成孔蛋白系统在营养获取与代谢适应中的作用",
+      "title": "Amphibian βγ-CAT defines a pore-forming protein system for nutrient acquisition and metabolic flexibility",
       "link": "https://doi.org/10.24272/j.issn.2095-8137.2025.461",
       "pdf_url": "https://www.zoores.ac.cn/en/article/pdf/preview/10.24272/j.issn.2095-8137.2025.461.pdf",
       "publication_date": "2026-11-18",
@@ -7724,10 +7754,6 @@
         {
           "key": "中科院昆明动物研究所",
           "name": "中科院昆明动物研究所"
-        },
-        {
-          "key": "作者已故",
-          "name": "作者已故"
         }
       ],
       "abstract_text": "Selective exchange across the cell membrane is essential for cellular homeostasis and survival. In metazoans, nutrient uptake generally depends on membrane transporters and endolysosomal trafficking. βγ-CAT, an aerolysin-family pore-forming protein (PFP)-trefoil factor complex identified in the toad Bombina maxima, has been characterized as a novel regulator of nutrient acquisition. During nutrient deprivation, toad cells release βγ-CAT to capture and internalize extracellular proteins, thereby sustaining energy production and cell viability. During fasting, circulating βγ-CAT responds rapidly and promotes the transcellular transfer of albumin-bound fatty acids to meet the metabolic demands of tissue parenchymal cells. In osmoregulatory organs, βγ-CAT induces macropinocytosis and supports systemic water balance. The βγ-CAT system is tightly regulated at multiple stages by various endogenous factors, including AMP-activated protein kinase, IgG Fc-binding protein, a paralogous PFP, and ATP. Studies of βγ-CAT have revealed a previously unrecognized PFP-based system that drives vesicle-dependent cargo uptake and transcellular transport. Emerging evidence for related functions and regulatory mechanisms in other species suggests that PFP-mediated nutrient acquisition and metabolic adaptation may extend beyond B. maxima.",

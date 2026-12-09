@@ -4204,6 +4204,41 @@
       "curated_categories": []
     },
     {
+      "id": "44c3110c4241f7cee56cae6f8efbb87f9e7ba24cbc83ccff383082734b3850b1",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.06.771744v1",
+        "https://doi.org/10.64898/2026.12.06.771744",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.06.771744.source.xml"
+      ],
+      "title": "GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data",
+      "link": "https://doi.org/10.64898/2026.12.06.771744",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771744v1.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bhattacharjee",
+          "name": "Bhattacharjee, U"
+        },
+        {
+          "key": "roy",
+          "name": "Roy, T"
+        }
+      ],
+      "abstract_text": "Generative models trained on single-cell RNA sequencing (scRNA-seq) data are proposed as a way to share synthetic cells when the real measurements cannot be released. Whether such a release protects the cells used for training depends on what an adversary can access, and an audit that reports a single attack score hides that dependence. We present GenomeSafeBench, a membership-inference benchmark for synthetic scRNA-seq data. It trains four generator families, namely a generative adversarial network (GAN), a variational autoencoder (VAE), a diffusion model and an autoregressive Transformer, under four training mechanisms on 11 public datasets in 736 completed runs, and it attacks each trained generator with a model-access and a release-only membership-inference attack. Attacker access reverses the ranking of the generators. In the primary grid, the model-access attack finds the most leakage in the Transformer, with an area under the curve (AUC) of 0.710, and the least in the VAE (0.527), whereas the release-only attack finds the most in the VAE (0.535) and the least in the Transformer (0.504). The reversal between the VAE and the Transformer holds on each of the 11 datasets. Global gradient clipping without noise changes the worst-attack AUC by less than 0.005 on matched datasets and seeds. Differentially private stochastic gradient descent (DP-SGD) brings every attack to near chance, including at a noise level for which the privacy accountant reports an unbounded privacy loss, so these attacks cannot separate a formal guarantee from its absence. DP-SGD also lowers fidelity on highly variable genes and makes the synthetic cells easier to detect.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "44c6c1851597d2031a39f2efcecf1e00b5088e44355025bc4fb674d77000af49",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78238-w",

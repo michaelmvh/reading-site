@@ -4059,6 +4059,107 @@
       "curated_categories": []
     },
     {
+      "id": "6da018c5fb15719a11849ca0af588ece3c92033048e62527618fd6d346fa631d",
+      "identity_keys": [
+        "arxiv:2612.11823",
+        "https://doi.org/10.48550/arXiv.2612.11823"
+      ],
+      "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+      "link": "https://doi.org/10.48550/arXiv.2612.11823",
+      "pdf_url": "https://arxiv.org/pdf/2612.11823",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "illarionova svetlana",
+          "name": "Svetlana Illarionova"
+        },
+        {
+          "key": "anastasiia studenikina",
+          "name": "Anastasiia Studenikina"
+        },
+        {
+          "key": "mokhnenko sergey",
+          "name": "Sergey Mokhnenko"
+        },
+        {
+          "key": "aida akaeva",
+          "name": "Aida Akaeva"
+        },
+        {
+          "key": "alsahanova nadezhda",
+          "name": "Nadezhda Alsahanova"
+        },
+        {
+          "key": "grinevich vyacheslav",
+          "name": "Vyacheslav Grinevich"
+        },
+        {
+          "key": "hamoudi rifat",
+          "name": "Rifat Hamoudi"
+        },
+        {
+          "key": "maxim sharaev",
+          "name": "Maxim Sharaev"
+        }
+      ],
+      "abstract_text": "ER, PR, HER2, and Ki-67 are routinely assessed in breast cancer diagnosis. AI models can predict their status from H&E sections, but without showing the cellular morphology of the analyzed tissue. We assembled BC100-MultiSet, a single-center dataset of 100 patients that links 199,839 consensus-annotated nuclei in 1,000 H&E regions to six patient-level targets: ER, PR, HER2, Ki-67, nodal status, and luminal versus non-luminal subtype. We developed HoVer-NeXt-BCmtl, a multi-task extension of HoVer-NeXt that uses a shared encoder for patient-level classification, nuclear segmentation, and nuclear typing, with a flat or a structured classification head. Using four-fold patient-level cross-validation, we benchmarked it against 23 classification-only configurations, four segmentation pipelines, and three alternative multi-task models (CellViT++ MTL and BioGuide-equipped NuLite-H and nnU-Net). Multi-task models generated patient-level predictions alongside maps of individual nuclei and their cell types. Across all targets, the mean AUC was 78.0 for the flat HoVer-NeXt-BCmtl, 78.9 for nnU-Net + BioGuide, 75.7 for NuLite-H + BioGuide, 65.8 for CellViT++ MTL and 81.3 for the leading classification-only configuration. Adding classification lowered bPQ in HoVer-NeXt-BCmtl and CellViT++ MTL, but not with BioGuide. Activation maps of the flat HoVer-NeXt-BCmtl head concentrated on cells, whereas BioGuide maps were diffuse and not preferentially aligned with cells. On BC100-MultiSet, which pairs receptor labels with cell-level annotations, HoVer-NeXt-BCmtl predicted ER, PR, HER2, and subtype with AUC within the range of leading classification-only models while generating H&E-based nuclear instance maps of cellular morphology. The maps give pathologists the cellular context of the analyzed tissue.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "6da185999a8e90f0caf11226ff665752e01075e437b814d75d51a8fdb82a1f57",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.05.20.655067v4",
+        "https://doi.org/10.1101/2025.05.20.655067",
+        "https://www.biorxiv.org/content/early/2026/12/08/2025.05.20.655067.source.xml"
+      ],
+      "title": "Alternative cleavage initiates a non-canonical reverse transcription pathway for prime editing",
+      "link": "https://doi.org/10.1101/2025.05.20.655067",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.05.20.655067v4.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, P.-R"
+        },
+        {
+          "key": "yuan",
+          "name": "Yuan, X.-Z"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, S.-G"
+        },
+        {
+          "key": "xia",
+          "name": "Xia, P.-F"
+        }
+      ],
+      "abstract_text": "Cleavage-dependent CRISPR-Cas gene editing relies on RNA-guided DNA cleavage that drives cellular machinery to incorporate intended edits. Beyond the classic cleavage activity, CRISPR nucleases can also execute alternative cleavage on the displaced DNA strand. This feature, however, has not previously been repurposed for precision gene editing. Here, we report that the alternative RuvC cleavage activity of nCas9 (H840A) can initiate a non-canonical reverse transcription pathway and expand the design principle for prime editing. The expanded design principle enables editing upstream of a classic nick site by directly designing the edits in the RNA template that releases a unbound DNA for the alternative cleavage. We demonstrate the alternative-cleavage-driven non-canonical reverse transcription pathway in vitro, and characterize the hidden capacity of prime editing in a bacterial host Escherichia coli and in eukaryotic Saccharomyces cerevisiae. We identify competition between the canonical and non-canonical editing routes, which can be modulated by rationally designing RNA templates carrying the intended edits. We demonstrate that modulation of cellular physiology can also enhance the efficiency of editing through the non-canonical pathway, yet exerts limited influence on pathway competitions. Our findings establish a new dimension for engineering CRISPR-Cas systems by harnessing its intrinsic and non-host-specific alternative cleavage activity.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:synthetic_biology",
+          "label": "bioRxiv: Synthetic Biology",
+          "url": "https://www.biorxiv.org/collection/synthetic-biology"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6da35d0e1ec057a0f3b2a095dbab1d6f48049d42af782524c3fded1993e90534",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67473-2",

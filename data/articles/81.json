@@ -2171,6 +2171,41 @@
       "curated_categories": []
     },
     {
+      "id": "8161ea6ac1515a2a4788429d224bc51e3c4e01db2fa35457ffd91d323464e616",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.05.771571v1",
+        "https://doi.org/10.64898/2026.12.05.771571",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.05.771571.source.xml"
+      ],
+      "title": "Homology-aware benchmarking of protein language models for plant lectin classification reveals a receptor-kinase clade-absence effect",
+      "link": "https://doi.org/10.64898/2026.12.05.771571",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771571v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "noor",
+          "name": "Noor, D. H"
+        },
+        {
+          "key": "alam",
+          "name": "Alam, M. T"
+        }
+      ],
+      "abstract_text": "Protein language models (PLMs) are widely used to annotate protein families, but it is unclear whether they outperform sequence-homology tools on plant lectins when training and test proteins are separated by cluster. We built a benchmark of 411 plant lectins and 611 non-lectin decoys, cluster-disjoint at 30% sequence identity and 80% bidirectional coverage, and compared eight PLMs with homology, structure and composition baselines (paired cluster bootstrap, {+/-}0.02 Macro-F1 margin). On full-length sequences (749 held-out predictions, 348 proteins, 35 clusters), ESM-2 650M (Macro-F1 0.893) was equivalent to MMseqs2 1-NN (0.893) and train-only HMMER3 (0.894); iterative MMseqs2 had the highest train-only score (0.980), but its difference was statistically inconclusive. The near-equivalence reflected shared errors: all 46 unique proteins misclassified at least once by HMMER3 are L-type lectin receptor kinases from one cluster, which single-pass methods assigned to the GNA-like family because their kinase region resembles G-type receptor kinases in training. Classifying the lectin region alone raised ESM-2 650M accuracy on this cluster from 0.35 to 1.00. On 197 externally sourced L-type receptor-kinase clusters, removing L-type receptor kinases from training while keeping G-type ones lowered full-length accuracy to 0.20, 0.17 and 0.17 (ESM-2 650M, MMseqs2 1-NN, HMMER3). Lectin-region evaluation of the same clusters gave approximately 0.99 or higher, deleting the kinase region (no lectin label needed) gave 0.86 to 0.97, and adding one L-type receptor-kinase cluster to training raised ESM-2 650M accuracy to 0.75. Homology tools remain strong baselines for plant lectin annotation; the principal comparisons showed no PLM advantage.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8164987e3248948107750ebc5dff76d15f8a266d0c036e096a6057decc14f19e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66405-4",

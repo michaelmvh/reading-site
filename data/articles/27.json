@@ -693,6 +693,77 @@
       "curated_categories": []
     },
     {
+      "id": "27266ec0c7f9f5f0b1d6416fc40fe4338bd3d003524ca92f76ccf4b788a66111",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.07.772107v1",
+        "https://doi.org/10.64898/2026.12.07.772107",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.07.772107.source.xml"
+      ],
+      "title": "Annotation accuracy and differentiation order dissociate in fine-tuned single-cell foundation models",
+      "link": "https://doi.org/10.64898/2026.12.07.772107",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772107v1.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xu",
+          "name": "Xu, K"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, C"
+        },
+        {
+          "key": "li",
+          "name": "Li, F"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, X"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, X"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        },
+        {
+          "key": "pu",
+          "name": "Pu, T"
+        },
+        {
+          "key": "tang",
+          "name": "Tang, J"
+        },
+        {
+          "key": "cui",
+          "name": "Cui, H"
+        },
+        {
+          "key": "guo",
+          "name": "Guo, P"
+        },
+        {
+          "key": "dai",
+          "name": "Dai, Q"
+        }
+      ],
+      "abstract_text": "Clinical descriptions of tissue are ordinal, and single-cell studies of renewing epithelia now assign those stages by supervised fine-tuning of pretrained foundation models. Clinically, corneal grafts are judged by the stages the regenerated epithelium contains. Adapted models are selected by annotation accuracy, but whether adaptation preserves the order of the stages has not been measured on the same cells. Here we measured annotation accuracy and differentiation-order correlation on the same held-out cells in corneal epithelium, before and after fine-tuning, across Geneformer, scGPT-human and CellPLM, with donor-disjoint splits, three evaluation domains and repeated training. The two readouts separated in both directions. In Geneformer, macro-F1 rose from 0.442 to 0.649 while the differentiation-order correlation fell from 0.806 to -0.008. In CellPLM, a cross-entropy head and an ordinal head both reached a three-seed mean macro-F1 of 0.973, at differentiation-order correlations of -0.007 and 0.918. The loss was conditional, did not travel out of corpus, inverted into a gain in two epidermal controls, and depended on architecture and training budget. An ordinal objective with low-rank adaptation retained the gradient at a macro-F1 of 0.966 in the same-corpus test, although the ordinal head alone lost its advantage on a post-cutoff test. Accuracy therefore does not certify that an adapted representation preserves the order a differentiation analysis reads. The evaluation is released as a benchmark that tracks corpus exposure, so that both readouts can be reported on new datasets.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2726f6bfac85a845eb3decf3ed6c6342d4abe20cada7dfc04c173de9244e3053",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72269-z",
@@ -4067,6 +4138,57 @@
       "curated_categories": []
     },
     {
+      "id": "27a992205413fde96c8dbf247dfef0cc4f670c133e9f62d723ed34a70e19683e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.03.770563v1",
+        "https://doi.org/10.64898/2026.12.03.770563",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.03.770563.source.xml"
+      ],
+      "title": "Pinocchio: A Stateful Agentic System for Long-Horizon Autonomous Scientific Discovery",
+      "link": "https://doi.org/10.64898/2026.12.03.770563",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770563v1.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hong",
+          "name": "Hong, S"
+        },
+        {
+          "key": "cooper",
+          "name": "Cooper, G"
+        },
+        {
+          "key": "hills",
+          "name": "Hills, E"
+        },
+        {
+          "key": "oh",
+          "name": "Oh, I"
+        },
+        {
+          "key": "lai",
+          "name": "Lai, A. M"
+        },
+        {
+          "key": "abrams",
+          "name": "Abrams, Z"
+        }
+      ],
+      "abstract_text": "Objective: We developed Pinocchio, a stateful agent harness for long-horizon autonomous scientific research, to support complex, multistage investigations by preserving research state across model sessions and coordinating iterative scientific workflows. Materials and Methods: Pinocchio integrates an Orchestrator, reusable skills, a persistent Knowledge State, and an autonomous research loop. The Knowledge State stores provenance-linked research objects. Across iterations, the agent updates this state with analyses, artifacts, and critic feedback, which then conditions the next model session. We compared Pinocchio with Claude Code on three benchmarks: PaperBench, BixBench-Verified-50, and HeurekaBench. We also evaluated the analytical rigor of HeurekaBench responses. Results: Pinocchio performed better than the baseline on PaperBench, increasing mean scores from 0.4247 to 0.5638 with Claude Sonnet 4.5 and from 0.7033 to 0.8375 with GLM-5.2. Accuracy on BixBench-Verified-50 was improved from 78.0% to 86.0%. On HeurekaBench, Pinocchio reached a multiple-choice accuracy of 61.1% compared with 55.6% for Claude Code, scored 3.17 versus 3.48 on open-ended correctness and 4.68 versus 2.23 on analytical rigor. Discussion: Similar gains across backbones, concentrated in method implementation and experimental setup, suggest that a persistent research state helps agents coordinate interdependent research procedures. On HeurekaBench, rigor and case analyses showed that Pinocchio's lower correctness on open-ended questions stemmed mainly from conclusions that remained faithful to the data, and its analyses were statistically more rigorous. Conclusion: Pinocchio organizes long-horizon autonomous research around a persistent, provenance-aware scientific record, shifting agent execution from transcript-centric interaction toward stateful, iterative coordination. This design improved performance on scientific research tasks and provides a practical foundation for long-horizon scientific discovery.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "27aa68d33791ccd0f90fbcb8ab1e4f0d86fdebf954ffc33d916a03e2f1f6fe63",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-03153-5",
@@ -4753,10 +4875,11 @@
       "id": "27b618a1bf2ed5515512b96db6459bc7764271e5cbde3124c6ba987a5d637bc1",
       "identity_keys": [
         "https://arxiv.org/abs/2612.08313",
+        "https://doi.org/10.48550/arxiv.2612.08313",
         "https://openalex.org/W7247811485"
       ],
       "title": "Ensemble-IF: Ensemble-IF: Towards Protein Design for Target Conformational Populations",
-      "link": "https://arxiv.org/abs/2612.08313",
+      "link": "https://doi.org/10.48550/arxiv.2612.08313",
       "pdf_url": "https://arxiv.org/pdf/2612.08313",
       "publication_date": "2026-12-04",
       "publication_date_precision": "unknown",

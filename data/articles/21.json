@@ -1264,6 +1264,49 @@
       "curated_categories": []
     },
     {
+      "id": "2136dfbf14c535e2be8b63d813e6bedc1c33022f2286b4a80fd323ccd2b1ce1c",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.06.771687v1",
+        "https://doi.org/10.64898/2026.12.06.771687",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.06.771687.source.xml"
+      ],
+      "title": "ZOMBI2: simulating dependent evolution across species, genomes, sequences and traits",
+      "link": "https://doi.org/10.64898/2026.12.06.771687",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771687v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "davin",
+          "name": "Davin, A. A"
+        },
+        {
+          "key": "henderson",
+          "name": "Henderson, A"
+        },
+        {
+          "key": "swenson",
+          "name": "Swenson, K"
+        },
+        {
+          "key": "sunagawa",
+          "name": "Sunagawa, S"
+        }
+      ],
+      "abstract_text": "Genome content, phenotypes, and lineage diversification can influence one another, yet phylogenetic benchmarks commonly simulate them as separate processes. We developed ZOMBI2 to generate datasets in which these dependencies are specified explicitly. ZOMBI2 simulates species trees under birth death processes; genomes at different resolutions, with gene gains, losses and rearrangements; nucleotide and amino-acid sequences with substitutions, insertions, deletions and rate variation; and continuous or discrete traits. Users can make an evolutionary parameter depend on a trait, gene content or sequence composition. The controlling state is the driver, and the parameter it affects is the target. When the driver does not depend on the target, the driver is simulated first, and the target is then simulated conditionally on the driver's recorded history. When the driver and target influence each other, they are simulated jointly. We present three worked examples that use these interdependencies to examine habitat-dependent gene transfer, gene-dependent diversification, and feedback between habitat and gene loss. The examples illustrate how extinction, limited character variation, and the choice of observed character affect phylogenetic inference. Our Python library and command-line interface support seeded simulations and produce event histories, gene trees, and ancestral states for evaluating inference methods. ZOMBI2 is available under the MIT licence, with documentation and a gallery of executable examples available online.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "21376df3a64bec014f06f61cf7f8c88156c3955eb864500d532c35970481ab00",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02478-5",

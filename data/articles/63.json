@@ -4333,6 +4333,63 @@
       "curated_categories": []
     },
     {
+      "id": "63b264dfcbff9326222aa043351bc2164f9158c6809b46685c0605220af7f6cb",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.15.751932v3",
+        "https://doi.org/10.64898/2026.09.15.751932",
+        "https://www.biorxiv.org/content/early/2026/09/21/2026.09.15.751932.source.xml",
+        "https://www.biorxiv.org/content/early/2026/10/01/2026.09.15.751932.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.09.15.751932.source.xml"
+      ],
+      "title": "Unifying molecular and reaction representations via bond-electron pretraining with LARK",
+      "link": "https://doi.org/10.64898/2026.09.15.751932",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.15.751932v3.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "qiao",
+          "name": "Qiao, J"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, Y"
+        },
+        {
+          "key": "jin",
+          "name": "Jin, J"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, D"
+        },
+        {
+          "key": "zou",
+          "name": "Zou, Q"
+        },
+        {
+          "key": "su",
+          "name": "Su, R"
+        },
+        {
+          "key": "wei",
+          "name": "Wei, L"
+        }
+      ],
+      "abstract_text": "Molecular foundation models typically learn from static structures or ground-state quantum properties that miss transition-state bond lability, whereas reaction encoders require paired equations unavailable when screening isolated drug candidates. Here we introduce LARK, a conformer-free representation framework pretrained across over 600,000 leak-free chemical transformations. LARK couples one-sided, bidirectional bond-electron reorganization ({Delta}BE) supervision with three-dimensional geometric targets inside a role-aware hypergraph Transformer that gates unmapped catalyst, solvent and reagent context directly into atomic states while requiring only twodimensional molecular graphs at inference. Evaluated across 42 benchmarks spanning multicomponent synthesis and single-molecule pharmacology, LARK accurately predicts activation barriers and competing-site selectivity, sustains performance under severe label scarcity and requires more than 25-fold fewer high-throughput optimization batches than Gaussian-process baselines. Stripping away all reaction partners at inference ranks LARK first on MoleculeNet classification benchmarks and uncovers a Biochemical Reactivity Law across ADMET assays, selectively surpassing ground-state density functional theory pretraining on enzymatic metabolism and covalent-toxicity endpoints by localizing human clinical cytochrome P450 metabolic soft spots without site-level labels. Suppressing steep reactivity-cliff errors, aligning zero-shot with classical Hammett substituent electronics and uniting structure-validated COX-2 and CYP3A4 lead editing with bidirectional synthesis analysis establish chemical transformations as a unified physical-organic prior across catalysis and drug discovery.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "63b51af751429b79525b8def2cba743149bdd23979091e6a63ff876f43843beb",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72985-6",

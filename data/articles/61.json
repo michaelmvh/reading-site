@@ -806,6 +806,48 @@
       "curated_categories": []
     },
     {
+      "id": "61229bad24ff7687c1795056f836ee53f43b3dd3c50f8c4b7c18ab2f498d1244",
+      "identity_keys": [
+        "arxiv:2612.12176",
+        "https://doi.org/10.48550/arXiv.2612.12176"
+      ],
+      "title": "SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance",
+      "link": "https://doi.org/10.48550/arXiv.2612.12176",
+      "pdf_url": "https://arxiv.org/pdf/2612.12176v1",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hongxuan liu",
+          "name": "Hongxuan Liu"
+        },
+        {
+          "key": "manjrekar mrunali",
+          "name": "Mrunali Manjrekar"
+        },
+        {
+          "key": "runzhong wang",
+          "name": "Runzhong Wang"
+        },
+        {
+          "key": "coley connor",
+          "name": "Connor W. Coley"
+        }
+      ],
+      "abstract_text": "Synthetic data can reduce reliance on scarce experimental annotations but naively increasing its volume does not guarantee that it improves model performance. This is pronounced for structural elucidation from tandem mass spectra, where high-quality experimental annotation is limited and spectral simulators remain imperfect. We introduce SOUR, a framework for scaling synthetic supervision at training and/or test time by tailoring it to experimental evidence and accommodating imperfect simulations. We use forward simulation to select synthetic examples relevant to experimental spectra of interest and construct virtual refinement trajectories. In training, this supervision supports spectral encoder adaptation and teaches an autoregressive generator to interpret imperfect fingerprints and revise candidate structures. At test time, observed spectra guide query-specific adaptation, while comparisons with newly simulated spectra provide feedback for iterative correction. Our empirical study supports a general strategy for synthetic-data scaling whose benefits transfer across model architectures. On public benchmarks for mass spectrum-based structure elucidation, SOUR-full achieves state-of-the-art identification accuracy, substantially outperforming prior models. These results highlight a novel strategy for how imperfect forward simulation can find useful synthetic supervision around an unlabeled observation of interest to guide model adaptation and correction both at train and test time. SOUR code is publicly available at https://github.com/coleygroup/SOUR.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6123968a26814bd2c63f4d040e20f0ca57549e8fdebd9f2706ded2f81bea5d37",
       "identity_keys": [
         "https://doi.org/10.64898/2026.11.30.770269",
@@ -2020,6 +2062,44 @@
       "curated_categories": []
     },
     {
+      "id": "613fd99429cdc442f7e1980e1fb13da91324acec9b256e644637863fc0e228df",
+      "identity_keys": [
+        "arxiv:2612.12602",
+        "https://doi.org/10.48550/arXiv.2612.12602"
+      ],
+      "title": "Universal Information-Geometric Signatures of Approaching Bifurcations",
+      "link": "https://doi.org/10.48550/arXiv.2612.12602",
+      "pdf_url": "https://arxiv.org/pdf/2612.12602",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chang jiawen",
+          "name": "Jiawen Chang"
+        },
+        {
+          "key": "qianyuan tang",
+          "name": "Qianyuan Tang"
+        },
+        {
+          "key": "wang weikang",
+          "name": "Weikang Wang"
+        }
+      ],
+      "abstract_text": "Critical slowing down signals an approaching bifurcation but does not identify its type. We show that under slow linear driving and weak noise, the covariance Fisher-Rao speed scales inversely with the time to bifurcation, with a universal prefactor determined by the softening exponent and the observable critical dimension. Time-delay embedding recovers hidden critical directions, while the drift of the mean and its associated softening distinguish saddle-node bifurcations from other real-mode instabilities. These geometric signatures enable the identification of impending bifurcations from scalar time series without prior knowledge of the threshold time, as demonstrated in stochastic normal forms and conductance-based neuron models.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "613fdf3530d2c922743087ef403e0a2b0263bbf473bba14d76fa5c2d76c5c6a3",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64912-y",
@@ -2729,6 +2809,59 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "6158c4a87c4cd736cf7ea012dae201df9cf9ebf64be8727d95b0700e806388e9",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.03.11.711106v3",
+        "https://doi.org/10.64898/2026.03.11.711106",
+        "https://www.biorxiv.org/content/early/2026/03/14/2026.03.11.711106.source.xml",
+        "https://www.biorxiv.org/content/early/2026/10/08/2026.03.11.711106.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.03.11.711106.source.xml"
+      ],
+      "title": "PGRanker: Enhancing Phenotype Knowledge with Graph Learning for Mendelian Gene Prioritization",
+      "link": "https://doi.org/10.64898/2026.03.11.711106",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.03.11.711106v3.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "koeksal",
+          "name": "Koeksal, R"
+        },
+        {
+          "key": "fritz",
+          "name": "Fritz, A"
+        },
+        {
+          "key": "schmidts",
+          "name": "Schmidts, M"
+        },
+        {
+          "key": "kumar",
+          "name": "Kumar, A"
+        },
+        {
+          "key": "tran",
+          "name": "Tran, V. D"
+        },
+        {
+          "key": "backofen",
+          "name": "Backofen, R"
+        }
+      ],
+      "abstract_text": "Phenotype-driven causal gene prioritization depends on both the coverage of curated annotations and the quality of patient phenotype descriptions. Direct phenotype matching provides evidence for annotated genes, while gene networks can extend this evidence to functionally related candidates. Integrating these sources effectively, while maintaining performance under incomplete or imprecise phenotyping, remains an important challenge in Mendelian disease diagnosis. We present PGRanker, a phenotype-driven method that uses each patient's HPO terms to seed a gene interaction network with direct phenotype-gene evidence. A residual graph-attention model refines this evidence to rank 21,592 genes without variant data. Across 277 diagnosed cases, PGRanker outperformed Phen2Gene, CADA, and GADO at every reported recall cutoff. Compared with CADA, the strongest external comparator, PGRanker increased mean reciprocal rank by 35% (0.142 to 0.192) and ranked the causal gene first in 14% of cases versus 9%. It also improved on direct lookup using the same annotations, moving the median causal gene from rank 87 to 73. PGRanker achieved the highest area under the Recall@10 curve in all four phenotype degradation experiments. In a separate cohort of 21 sparsely phenotyped cases, Recall@100 reached 50.8%, compared with 33.3% for CADA.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

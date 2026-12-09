@@ -5023,6 +5023,60 @@
       "curated_categories": []
     },
     {
+      "id": "f0b13f4b1e14eda93761ff269b58116638b9b63afaeb15cb6c2e87b5dc2adf90",
+      "identity_keys": [
+        "arxiv:2612.12226",
+        "https://doi.org/10.48550/arXiv.2612.12226"
+      ],
+      "title": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
+      "link": "https://doi.org/10.48550/arXiv.2612.12226",
+      "pdf_url": "https://arxiv.org/pdf/2612.12226v1",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "christophe thomassin",
+          "name": "Christophe Thomassin"
+        },
+        {
+          "key": "cara comajoan marçal",
+          "name": "Marçal Comajoan Cara"
+        },
+        {
+          "key": "geleta margarita",
+          "name": "Margarita Geleta"
+        },
+        {
+          "key": "bonet david",
+          "name": "David Bonet"
+        },
+        {
+          "key": "benet oriol sabat",
+          "name": "Benet Oriol Sabat"
+        },
+        {
+          "key": "daniel mas montserrat",
+          "name": "Daniel Mas Montserrat"
+        },
+        {
+          "key": "alexander ioannidis",
+          "name": "Alexander G. Ioannidis"
+        }
+      ],
+      "abstract_text": "Precision medicine relies on integrating diverse patient data, including genetic variants, clinical phenotypes, and medical imaging, to inform personalized prevention, diagnosis, and treatment. However, learning general patient-level representations from these heterogeneous modalities remains challenging due to their high dimensionality and pervasive missingness. We propose Precision Medicine 1 (PM1), a multimodal foundation model that learns patient-level representations across genetic, clinical, and imaging data from 337,129 individuals in the UK Biobank, with a focus on ocular and systemic traits. To address high data dimensionality, PM1 adopts an intermediate fusion architecture with modality-specific encoders and a shared transformer backbone, where a pathway-based genotype encoder learns compact representations of genetic variation within selected biological pathways while preserving trait-relevant variation. In addition, a contrastive loss robust to modality missingness allows PM1 to learn patient-level representations despite less than 14% of UK Biobank participants having complete modality coverage. By partitioning modalities into interpretable tokens, PM1 enables interpretability methods to investigate known and potentially novel associations across genetic, clinical, and imaging features. Evaluated across downstream tasks, including phenotype prediction, conditional image generation, and attribution analyses, PM1 demonstrates the value of multimodal patient representations, improving predictive performance over unimodal baselines and competing methods despite heterogeneous and incomplete patient data.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f0c33c19119b7f3423c96e09f9c87e1213f822dd8e0d5e4d8e8b5c90df5c46f0",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65600-7",

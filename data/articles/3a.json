@@ -6238,6 +6238,69 @@
       "curated_categories": []
     },
     {
+      "id": "3acb048e8beb2433b2d3183fe44ecaedcde215cc23e704aadcd73dac5b1b6b94",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.772123v1",
+        "https://doi.org/10.64898/2026.12.08.772123",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.08.772123.source.xml"
+      ],
+      "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
+      "link": "https://doi.org/10.64898/2026.12.08.772123",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772123v1.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xu",
+          "name": "Xu, Y"
+        },
+        {
+          "key": "you",
+          "name": "You, Y"
+        },
+        {
+          "key": "you",
+          "name": "You, Y"
+        },
+        {
+          "key": "ren",
+          "name": "Ren, W"
+        },
+        {
+          "key": "lu",
+          "name": "Lu, S"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, X"
+        },
+        {
+          "key": "tian",
+          "name": "Tian, L"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, Y"
+        },
+        {
+          "key": "ritchie",
+          "name": "Ritchie, M. E"
+        }
+      ],
+      "abstract_text": "Spatially resolved transcriptomics has revolutionized the molecular profiling of intact tissues, yet accurate spatial domain identification remains a major analytical bottleneck. While numerous algorithms have emerged, previous benchmarking efforts typically evaluate pipeline components such as normalization, feature selection and clustering separately, using default parameters, which ignores the cumulative and interactive impacts of these methodological choices. Here, we present SpaBench, a comprehensive framework for sequencing-based spatial platforms (including 10X Visium, Visium HD, Slide-seq and Stereo-seq) that evaluates 400 analytical workflows using various metrics across 8 tissue types and 12 datasets with ground truth labeling. Based on 4,663 workflow results under default parameter settings, we observe that intrinsic sample characteristics have the largest effect on spatial annotation accuracy, followed by the choice of clustering algorithm, whereas the choice of normalization and feature selection methods has a minor effect on downstream results. Overall, we observe that workflows using stlearn and SpaGCN provide accurate outputs under default settings. Applying targeted hyperparameter optimization over 50,000 parameter trials, we show that results from 88.6% workflows can be improved across various tissues, with pipeline combinations involving SpatialPCA, SpatialLeiden and BANKSY showing the most substantial and consistent performance improvements. Supported by the interactive web application SpaBench Explorer, our findings provide researchers with practical guidelines for navigating technical trade-offs and optimizing workflow design in sequencing-based spatial transcriptomics analysis.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3ad447e777b248a4fb00720b85f3c6835c6c4156c06b3b96a99a8fb23f7f61c7",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76036-y",

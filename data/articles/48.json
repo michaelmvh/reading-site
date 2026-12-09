@@ -7246,6 +7246,37 @@
         }
       ],
       "curated_categories": []
+    },
+    {
+      "id": "48fecf20a20b06257b4965bbf81b83db490cfb31ed1cf6633b1a633a48a1923b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.04.771478v1",
+        "https://doi.org/10.64898/2026.12.04.771478",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.04.771478.source.xml"
+      ],
+      "title": "MAFwright: Processing of MAF genome alignments",
+      "link": "https://doi.org/10.64898/2026.12.04.771478",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771478v1.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "klapproth",
+          "name": "Klapproth, C"
+        }
+      ],
+      "abstract_text": "Motivation: The analysis of genome alignments in multiple alignment format (MAF) typically requires many repetitive processing steps, which research groups tend to repeatedly implement in in-house scripts. Besides the redundant effort, errors in the bookkeeping of coordinates and strands easily pass unnoticed, because a wrong coordinate still yields a well-formed file. Results: We present MAFwright, a command-line tool and Python library without external dependencies for the processing of MAF genome alignments. It extracts, filters, cuts, merges, deduplicates and converts alignment blocks in streaming pipelines, prepares alignments for comparative RNA structure screens, and builds one alignment per annotated feature. In addition, it checks any MAF file against the genome sequences it was built from and names the likely mistake, so that coordinate errors are found instead of propagated. We analyze the efficiency of the tool in comparison to contemporary alternatives. Availability: MAFwright is open source under the MIT license and available from GitHub:https://github.com/EeveelutionaryBiologist/MAFwright.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
     }
   ]
 }

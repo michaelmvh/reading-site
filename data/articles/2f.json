@@ -539,6 +539,56 @@
       "curated_categories": []
     },
     {
+      "id": "2f22a9da9a98af14ce6bda35a1bb592971240296cfd8081080760a3d98f1f78f",
+      "identity_keys": [
+        "arxiv:2610.23952",
+        "https://doi.org/10.48550/arXiv.2610.23952"
+      ],
+      "title": "DISCERN: Identifiable Disease Evidence for Generalizable Medical Multimodal Learning",
+      "link": "https://doi.org/10.48550/arXiv.2610.23952",
+      "pdf_url": "https://arxiv.org/pdf/2610.23952",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "xiaoguang zhu",
+          "name": "Xiaoguang Zhu"
+        },
+        {
+          "key": "jiang pengyi",
+          "name": "Pengyi Jiang"
+        },
+        {
+          "key": "guo juncen",
+          "name": "Juncen Guo"
+        },
+        {
+          "key": "jingyi wu",
+          "name": "Jingyi Wu"
+        },
+        {
+          "key": "lianlong sun",
+          "name": "Lianlong Sun"
+        },
+        {
+          "key": "liu yang",
+          "name": "Yang Liu"
+        }
+      ],
+      "abstract_text": "Multimodal clinical models can fail across cohorts because enrollment ties disease to background factors that shape every modality, so cross-modal agreement can reinforce selection-induced shortcuts. We model these data through a latent structural causal model in which a composite disease state drives, or rewires, physiological factors observed partially by the modalities and recorded endpoint. In common Gaussian coordinates with state-specific covariances shared across cohorts, we establish conditions for aligning latent states and recovering a minimal selection statistic from enrollment variation. Conditioning on this statistic yields identifiable disease evidence invariant to shifts within the identified selection family. When the state rewires physiology, this evidence can reside entirely in cross-modal interactions that single-modality posteriors and their late fusion discard. DISCERN jointly trains an information-lattice encoder, latent-state model and outcome head from source clinical observations and outcome supervision; the head combines conditional evidence with continuous physiology for recorded-endpoint prediction. Under reversed synthetic enrollment at fixed acquisition, DISCERN recovers states directly from raw views with AUROC 0.864 and 0.845 in additive and interaction regimes. Random conditioning reaches 0.050 and 0.353, respectively. In mortality prediction from eICU to MIMIC-IV and in reverse, DISCERN outperforms matched empirical risk minimization with AUROC gains of 0.030 and 0.032. Controlled clinical enrollment studies on recorded endpoints further isolate the contribution of the recovered selection statistic.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2f26b4753fd8c50b5574991f7f55de641ababb8ab3e5dfa9f6e98f4c8b623ddf",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64616-3",

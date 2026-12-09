@@ -847,6 +847,45 @@
       "curated_categories": []
     },
     {
+      "id": "65212fdd62a400591191188d011f1b5db412d72fc955eb748af48c3436d0d8ee",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.05.771607v1",
+        "https://doi.org/10.64898/2026.12.05.771607",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.05.771607.source.xml"
+      ],
+      "title": "Discovering functional networks from GWAS-derived genetic interactions",
+      "link": "https://doi.org/10.64898/2026.12.05.771607",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771607v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hajiaghabozorgi",
+          "name": "Hajiaghabozorgi, M"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, W"
+        },
+        {
+          "key": "myers",
+          "name": "Myers, C. L"
+        }
+      ],
+      "abstract_text": "Background: Genetic interactions can explain phenotypic variation in complex diseases but are largely overlooked in standard analyses of genome-wide association studies (GWAS). In model organisms, similarity of genetic interaction profiles has been widely used to identify functionally related genes, providing biological context for genotype-phenotype relationships. However, this principle has not been systematically applied to GWAS data. Results: We present GWAS2Func, a framework that constructs genetic interaction profile similarity networks from a single GWAS cohort, and integrates networks from multiple cohorts to enhance weak functional signals. Integration is performed using BIONIC, a semi-supervised graph attention network (GAT) that learns shared latent embeddings for SNPs while leveraging Gene Ontology (GO) annotations to propagate functional information. These embeddings enable prediction of SNP functional annotations and construction of integrated functional networks. When applied to a large Parkinson's disease (PD) cohort, as well as three independent PD cohorts with BIONIC-based integration, the resulting networks were enriched for PD-relevant biology. The trained GAT model also demonstrated strong performance in predicting SNP functional annotations, highlighting processes such as synaptic vesicle regulation and dopaminergic neurotransmission. Both single-cohort and integrated networks revealed shared modules enriched for mitochondrial and synaptic pathways, indicating consistent functional signals across datasets. Conclusions: GWAS2Func translates genetic interaction signals from GWAS into functionally informative networks, enabling discovery of trait-relevant functional modules and providing a framework for systematic SNP annotation. Because it operates on standard GWAS cohorts and integrates across studies, the approach is broadly applicable to diverse human diseases and complex traits.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "65224c5f6267030e27b486735717f4382b3da5145fdcf7c1ba30012785af9f6f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77557-2",
@@ -5718,7 +5757,7 @@
         },
         {
           "key": "ehsan nazarzadeh zare",
-          "name": "Ehsan Nazarzadeh Zare‬"
+          "name": "Ehsan Nazarzadeh Zare"
         },
         {
           "key": "jianliang shen",

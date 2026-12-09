@@ -1261,7 +1261,7 @@
       ],
       "title": "Direct Identification and Quantification of Peptide Biomarkers in 20% Human Serum Using a Solid-State Nanopore Platform and Machine Learning",
       "link": "https://doi.org/10.1021/jacs.6c17884",
-      "pdf_url": null,
+      "pdf_url": "https://hal.science/hal-05877327v1/file/Cai%20jacs%202026.pdf",
       "publication_date": "2026-10-28",
       "publication_date_precision": "unknown",
       "collection_date": null,
@@ -1615,6 +1615,61 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "a143666ca9df8424486e88eaffdeaa79eb5d40a51ba2ff0365c41a9d730ad589",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.04.771268v1",
+        "https://doi.org/10.64898/2026.12.04.771268",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.04.771268.source.xml"
+      ],
+      "title": "nf-core/oncoanalyser: a Nextflow pipeline for comprehensive cancer DNA and RNA analysis",
+      "link": "https://doi.org/10.64898/2026.12.04.771268",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771268v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "watts",
+          "name": "Watts, S. C"
+        },
+        {
+          "key": "nguyen",
+          "name": "Nguyen, L"
+        },
+        {
+          "key": "shale",
+          "name": "Shale, C"
+        },
+        {
+          "key": "hassaine",
+          "name": "Hassaine, R"
+        },
+        {
+          "key": "jones",
+          "name": "Jones, R"
+        },
+        {
+          "key": "priestley",
+          "name": "Priestley, P"
+        },
+        {
+          "key": "hofmann",
+          "name": "Hofmann, O"
+        }
+      ],
+      "abstract_text": "SummaryWe present oncoanalyser, an nf-core pipeline that implements and coordinates the Hartwig Medical Foundation WiGiTS toolkit, running its more than 20 tools as one comprehensive analysis of cancer DNA and RNA sequencing data. Users provide a samplesheet and choose an analysis mode, sequencing platform and reference genome, and oncoanalyser determines from the samplesheet whether the analysis is tumour-normal or tumour-only and whether it includes RNA, configures each tool accordingly and applies recommended defaults to all other parameters. Any setting can be overridden down to individual tool arguments. Each release pins every tool, container and reference file, so analyses with the same release use the same software and data. Analyses can start from pre-aligned data or earlier results, and each tasks commands, logs and software versions are recorded. We demonstrate oncoanalyser on the SEQC-II HCC1395 tumour-normal cell line pair, the dataset of its full-size release test. With default settings, a single run on the DNA and RNA FASTQ files from the cell lines completes every stage and produces the expected outputs.\n\nAvailability and implementationThe oncoanalyser pipeline is freely available under the MIT licence at https://github.com/nf-core/oncoanalyser, with documentation at https://nf-co.re/oncoanalyser.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []
@@ -4000,6 +4055,70 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "a1b7006876a6b1fd0b8781045e5ab11f8e271e662e89b1a33c53d7f047b9137f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.22.753533v2",
+        "https://doi.org/10.64898/2026.09.22.753533",
+        "https://www.biorxiv.org/content/early/2026/09/28/2026.09.22.753533.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.09.22.753533.source.xml"
+      ],
+      "title": "DS5: An Open-Source Framework for Standardized High-Throughput Drug Screening Data Storage, Analysis, and Drug Prioritization",
+      "link": "https://doi.org/10.64898/2026.09.22.753533",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.22.753533v2.full.pdf",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "yang",
+          "name": "Yang, H"
+        },
+        {
+          "key": "lubkowitz",
+          "name": "Lubkowitz, J"
+        },
+        {
+          "key": "marth",
+          "name": "Marth, G"
+        },
+        {
+          "key": "cheshier",
+          "name": "Cheshier, S"
+        },
+        {
+          "key": "yang",
+          "name": "Yang, C.-H"
+        },
+        {
+          "key": "welm",
+          "name": "Welm, A"
+        },
+        {
+          "key": "moos",
+          "name": "Moos, P"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, X"
+        },
+        {
+          "key": "qiao",
+          "name": "Qiao, Y"
+        }
+      ],
+      "abstract_text": "Functional drug screening is increasingly used in precision oncology across cell lines, patient-derived models and patient samples. Yet its analysis predominantly relies on ad hoc, spreadsheet-based workflows, limiting reproducibility and data exchange. Existing tools address isolated pieces of the workflow. We present DS5, an open-source Python framework and HDF5 based file format that unifies standardized storage, quality control, dose response analysis, cohort-level drug prioritization and automated reporting. DS5 imports data from different sources, enforces raw-data immutability, records the provenance of every result, supports user-defined metrics and scales from small clinical cohorts to large pharmacogenomic datasets. DS5 recovered published IC50 values from GDSC2 (Pearson r = 0.973) and Emax values from CTRPv2 (r = 0.970). Growth-rate metrics, added as a demonstration of custom-metric extension, reproduced the published values of a breast cancer patient-derived xenograft organoid (PDxO) dataset (r = 0.932). In two PDxO datasets, response metrics and their cohort z-scores were associated with in vivo response (ROC AUC 0.90 to 0.95 and 0.71 to 0.74). Finally, we demonstrate how DS5 is used in an ongoing pediatric brain cancer precision oncology initiative to select drug candidates for in vivo testing. DS5 provides a common basis for laboratories to analyze, compare and share functional drug screening data.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []
