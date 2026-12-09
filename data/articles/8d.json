@@ -5226,6 +5226,77 @@
       "curated_categories": []
     },
     {
+      "id": "8ddf393a65f27edd17fed77fed0522d38498da0840dfb22be4b0b4cd4e3b45bf",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.01.766586v1",
+        "https://doi.org/10.64898/2026.12.01.766586",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.01.766586.source.xml"
+      ],
+      "title": "SpaceMarkers 2: Tissue based cell-cell communication inference from spatial transcriptomic data",
+      "link": "https://doi.org/10.64898/2026.12.01.766586",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.766586v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "stapleton",
+          "name": "Stapleton, O"
+        },
+        {
+          "key": "lvovs",
+          "name": "Lvovs, D"
+        },
+        {
+          "key": "wetzel",
+          "name": "Wetzel, M"
+        },
+        {
+          "key": "favorov",
+          "name": "Favorov, A"
+        },
+        {
+          "key": "cancer demystifying pancreatic teamlab therapies",
+          "name": "Demystifying Pancreatic Cancer Therapies TeamLab,"
+        },
+        {
+          "key": "data science teamlab",
+          "name": "Data Science TeamLab,"
+        },
+        {
+          "key": "ochs",
+          "name": "Ochs, M"
+        },
+        {
+          "key": "wood",
+          "name": "Wood, L. D"
+        },
+        {
+          "key": "kagohara",
+          "name": "Kagohara, L. T"
+        },
+        {
+          "key": "fertig",
+          "name": "Fertig, E. J"
+        },
+        {
+          "key": "deshpande",
+          "name": "Deshpande, A"
+        }
+      ],
+      "abstract_text": "Spatially resolved transcriptomics (ST) enables measurement of gene expression within native tissue context, creating opportunities to infer cell-cell communication. However, most communication methods were developed for dissociated single-cell RNA-sequencing data and do not explicitly model spatial boundaries between cell types, limiting their ability to identify genes induced by proximity. SpaceMarkers, an R/Bioconductor package, was developed to address this limitation by distinguishing genes enriched at cellular interaction boundaries from non-interacting regions. In SpaceMarkers 2.0, we streamline this pipeline through the SpaceMarkersExperiment object, a new S4 class that modifies the Bioconductor SpatialExperiment architecture to execute SpaceMarkers functions, store and access results. In addition, we define the original transcriptome-wide interaction-region versus non-interaction-region differential analysis as undirected mode, designed for lower-resolution spot-based platforms such as Visium. For near-single-cell platforms, such as VisiumHD, SpaceMarkers 2.0 introduces directed mode, which assigns source and target roles to cell-type pairs by evaluating how gene expression in one cell type changes with proximity and presence of another. Directed mode can also incorporate ligand/receptor (LR) databases to identify signaling mechanisms. A multi-sample module enables comparison of interaction programs across conditions, such as tumor versus normal adjacent tissue. We demonstrate the capabilities of SpaceMarkers 2.0 using data from pancreatic ductal adenocarcinoma and colorectal cancer. The undirected workflow on a single Visium sample completed in ~12.4 minutes, and the directed LR workflow on a VisiumHD took ~7.4 minutes on a MacOS M3 laptop. Compared to other methods, SpaceMarkers explicitly delineates interaction boundaries, and interaction-specific gene programs, elucidating cellular communication within tissue context across ST platforms.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8de612535efc1412784919d045a4f93fb76afeb66c80be449e7f3e445a8bfbe0",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.22.761053v1",
