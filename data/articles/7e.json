@@ -2933,6 +2933,41 @@
       "curated_categories": []
     },
     {
+      "id": "7e4d8b45316d4bbf68eca40c9c6614b30771d8bf39d1d769c450044179e7615a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772473v1",
+        "https://doi.org/10.64898/2026.12.09.772473",
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.09.772473.source.xml"
+      ],
+      "title": "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors",
+      "link": "https://doi.org/10.64898/2026.12.09.772473",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772473v1.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hu",
+          "name": "Hu, Y"
+        },
+        {
+          "key": "liao",
+          "name": "Liao, C"
+        }
+      ],
+      "abstract_text": "MicroRNA (miRNA) target-site predictors are used to judge whether sequence variants in target sites weaken regulation, yet they are trained and evaluated only on whether a site is bound. We define the property this use relies on, site-level perturbation response, as an evaluation task distinct from binding-site and target-gene prediction. It comprises four capabilities: calling the direction of an edit's effect, ordering edits by effect size, responding to the part of the duplex that changed, and detecting whether an edit has an effect at all. Because perturbation data contain shortcuts, each primary metric is built so that a predictor-free reference scores 0.5. We benchmark seven predictors on three experimental resources: 1,895 curated wild-type-mutant pairs, 2,277 double mutants of a miR-17 site and 5,040 reporter site pairs. Conventional metrics mostly measured shortcuts; a seed-match lookup reached 0.950 concordance. After control, the capabilities dissociated, and no predictor was strong on all four. Classical tools led on noncanonical sites but could not rank substitutions at the same positions. Effect detection depended on the score scale: on raw probabilities the Manakov CNN missed real effects, but compared by rank it detected them as well as the other learned models. We release the benchmark with guidance for users and developers.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7e4f1629b169df8d7e3197fb1b88d2bf7658b804f236bf485efe0e5fa70e5264",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02713-z",
