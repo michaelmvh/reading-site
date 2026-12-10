@@ -5008,6 +5008,41 @@
       "curated_categories": []
     },
     {
+      "id": "bcadbff840b4b2377ab82569f26b54a83ce25df4b296e24bd118c522a36595f0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.07.771825v1",
+        "https://doi.org/10.64898/2026.12.07.771825",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.07.771825.source.xml"
+      ],
+      "title": "Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA",
+      "link": "https://doi.org/10.64898/2026.12.07.771825",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771825v1.full.pdf",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "amil",
+          "name": "Amil, M. A. S"
+        },
+        {
+          "key": "zelezniak",
+          "name": "Zelezniak, A"
+        }
+      ],
+      "abstract_text": "Natural selection jointly shapes bacterial genes and their cis-regulatory contexts. Context-aware regulatory-sequence design therefore requires more than generating species-typical DNA: upstream regions must encode valid positional grammar and, where relevant, be compatible with the target coding sequence. Because genomic language models are trained on complete genomes, one might expect them to capture these dependencies. We assess whether these models capture local, position-dependent promoter grammar and statistical associations between coding sequence (CDS) and its upstream region. In a comparative analysis of singleton orthologues, upstream similarity increased with CDS relatedness, whereas matched non-homologous controls showed little association. Motivated by this observation, we evaluate three tasks in E. coli and B. subtilis: promoter-element placement, CDS-conditioned upstream generation, and retrieval of the native upstream among decoys. Across five autoregressive models, promoter placement was comparable to shuffled controls. After fine-tuning Evo with a species token, generated sequences reflected the base composition of the requested species and included a Shine-Dalgarno signal. However, replacing, shuffling, or removing the CDS produced only small changes in the generated upstream. Lastly, in the retrieval task, no autoregressive model ranked the native upstream first in more than 7.5% of cases. By contrast, the contrastively trained C3P model reached 82.7% on E. coli, which was excluded from its training set. Under the evaluated settings, next-token models therefore capture broad composition more readily than motif identity, spacing, or gene-specific association, whereas a contrastively trained model can exploit the pairwise signal.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:synthetic_biology",
+          "label": "bioRxiv: Synthetic Biology",
+          "url": "https://www.biorxiv.org/collection/synthetic-biology"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "bcae8df28a70ecd29d5a1227519bced751364b450c59b5a656892686d0bca249",
       "identity_keys": [
         "https://doi.org/10.1038/s41589-026-02269-z",
