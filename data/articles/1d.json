@@ -2668,6 +2668,46 @@
       "curated_categories": []
     },
     {
+      "id": "1d412310ad734eedd5bd32c991a940f3031e1354114743f10f25f79ef9e09845",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.05.692676v2",
+        "https://doi.org/10.64898/2025.12.05.692676",
+        "https://www.biorxiv.org/content/early/2025/12/06/2025.12.05.692676.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/09/2025.12.05.692676.source.xml"
+      ],
+      "title": "XC-ID: rapid, de novo identification of the active X chromosome in single-cell RNA-seq",
+      "link": "https://doi.org/10.64898/2025.12.05.692676",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2025.12.05.692676v2.full.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "jiang",
+          "name": "Jiang, J. L. H"
+        },
+        {
+          "key": "french",
+          "name": "French, L"
+        },
+        {
+          "key": "gillis",
+          "name": "Gillis, J"
+        }
+      ],
+      "abstract_text": "In female mammals, one X chromosome is randomly silenced in each cell early in development, making tissues mosaics of maternal-X- and paternal-X-active cells. Resolving this mosaic using single-cell gene expression would enable within-individual analyses of allele-specific regulation in development and disease. However, existing approaches need pre-phased variants, species-specific inputs, or hours of computation per sample. We present XC-ID (X Chromosome inactivation IDentifier), which phases X-linked variants de novo by simulated annealing and calls each cell's active X with bootstrap-based confidence scores. Across human and mouse data from five droplet- and well-based platforms, XC-ID gave the best combined agreement and identification rate among five XCI-calling methods. A complete pipeline from FASTQs to XCI calls took under eight minutes per human sample and ran up to 100 times faster than other methods. Under eight simulated perturbations, it kept the highest combined agreement and identification rate, with an adjusted Rand index above 0.95 even after removing 95% of cells or reads and simulating 90% X-inactivation skew. XC-ID is also compatible with non-standard model organisms and is robust to reference bias, with nearly identical calls when reads from an interspecies mouse hybrid were aligned to either parent's genome. In a human Rett syndrome cortex, XC-ID separated mutant-X- from wild-type-X-active neurons. Mutant-X-active neurons showed elevated expression of oxidative-phosphorylation genes and were enriched in deeper cortical layers, while tissue morphogenesis pathways were upregulated in wild-type-X-active neurons. Applying XC-ID to measure X-inactivation skew in 1,099 samples from 23 tissues, we pinpointed the developmental timing of X inactivation to 6-7 founder cells. XC-ID is available as a Python package with both API and command-line support at https://github.com/jlhjiang/XC-ID.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "1d44823ccf063a16211385a60fbd4881c556ddf0b56578fdcebd89661af1fe49",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10585-6",

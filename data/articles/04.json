@@ -5875,6 +5875,44 @@
         }
       ],
       "curated_categories": []
+    },
+    {
+      "id": "04ffd3b73fec0278020281ad2890bd3259d4366ad32b7ab684f9493eb95aacc0",
+      "identity_keys": [
+        "arxiv:2612.14516",
+        "https://doi.org/10.48550/arXiv.2612.14516"
+      ],
+      "title": "CIDER: Progressive Cell-Conditioning for Drug Synergy Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2612.14516",
+      "pdf_url": "https://arxiv.org/pdf/2612.14516v1",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "jixuan peng",
+          "name": "Jixuan Peng"
+        },
+        {
+          "key": "tingfang wu",
+          "name": "Tingfang Wu"
+        },
+        {
+          "key": "cai weiran",
+          "name": "Weiran Cai"
+        }
+      ],
+      "abstract_text": "Drug synergy prediction aims to determine whether a drug pair produces synergistic effects in a specific cellular context. The task is challenging because the same drug pair may produce markedly different responses across cellular environments. Although recent methods use the target cell to adapt drug representations, drug-cell interactions, or cell-specific biological networks, cellular context is typically applied within a particular representation pathway. Less explored is how the same cellular condition can be preserved when independently encoded molecular features and relational evidence are brought into interaction. We propose CIDER, a framework that treats the target cell explicitly as a persistent conditioning variable across biological views. Intra-view cell conditioning reprograms drug features in each of the microscopic molecular and macroscopic KG-derived relational views. Cross-view cell conditioning then uses a cell-anchored summary from one view to condition the complementary view, enabling cell-mediated evidence exchange. Experiments on DrugCombDB and OncologyScreen show that CIDER consistently outperforms strong baselines in transductive and cold-start settings. Ablations further show that both view-specific cell conditioning and cell-mediated cross-view exchange contribute beyond late fusion of individually conditioned views. A literature-supported case study provides qualitative evidence for the biological plausibility of high-ranking unobserved candidates. Overall, the results highlight persistent cell conditioning of heterogeneous biological evidence as an effective strategy for robust drug synergy prediction.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
     }
   ]
 }

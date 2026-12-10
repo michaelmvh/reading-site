@@ -5477,35 +5477,42 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.06.771165v1",
         "https://doi.org/10.64898/2026.12.06.771165",
+        "https://openalex.org/W7249755986",
         "https://www.biorxiv.org/content/early/2026/12/09/2026.12.06.771165.source.xml"
       ],
       "title": "Efficient search brings accessible protein design to the laptop",
       "link": "https://doi.org/10.64898/2026.12.06.771165",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771165v1.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.06.771165.full.pdf",
       "publication_date": "2026-12-09",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
       "authors": [
         {
-          "key": "fryer",
-          "name": "Fryer, T. J"
+          "key": "fryer thomas",
+          "name": "Thomas Fryer"
         },
         {
-          "key": "kiesewetter",
-          "name": "Kiesewetter, L"
+          "key": "kiesewetter lena",
+          "name": "Lena Kiesewetter"
         },
         {
-          "key": "ovchinnikov",
-          "name": "Ovchinnikov, S"
+          "key": "ovchinnikov sergey",
+          "name": "Sergey Ovchinnikov"
         },
         {
-          "key": "collins",
-          "name": "Collins, J. J"
+          "key": "collins james",
+          "name": "James J. Collins"
         }
       ],
-      "abstract_text": "Designing proteins with new functions could transform biology, medicine and biotechnology, but the computational resources and technical expertise required remain barriers to widespread use. We sought to address both barriers by making protein design efficient enough to run on a laptop and, by focusing on M-series Macs, integrating these methods into a single application, iProteinStudio, with an intuitive graphical interface that requires no programming experience. We reasoned that existing state-of-the-art generative models could be used more efficiently by treating their outputs as starting points for further refinement. By iteratively redesigning sequences, predicting the resulting structures and advancing several of the highest-scoring candidates at each round (beam search), we substantially increased the throughput of protein design. Combining RFdiffusion4 (RFD4-Proteina) with ESMFold2-Full in this way increased design throughput per GPU-hour by a geometric mean of 7.4-fold over native RFD4 sampling across 4 protein targets, as assessed by both ESMFold2-Full and AlphaFold 3 (AF3). Our beam search also outperformed BindCraft2, BoltzGen and Proteina-Complexa by 24-457-fold in AF3-confirmed design throughput. Beam search also proved useful for challenging design problems, yielding 18 candidate minibinders against the TNF trimer that passed both predictors, whereas RFD4's native beam search and the three other pipelines yielded none. This efficiency enabled us to obtain 241 candidate PD-L1 binders per workflow hour on a MacBook Pro that passed both predictors, outperforming the AF3-confirmed native output of BindCraft2 and BoltzGen on NVIDIA RTX 5090 GPUs by 25.8- and 38.2-fold, respectively. We could even design 23 candidate nanobodies against -bungarotoxin on the laptop that passed both predictors, whereas native sampling, fixed-backbone redesign and iterative refinement yielded none. As our search relies solely on forward passes through pretrained models, the models and selection criteria can be readily exchanged to suit different design problems. We exploited this modularity to design candidate binders against flexible peptide tags, specific allergen epitopes and small molecules, and to investigate binding-site preorganisation. iProteinStudio combines efficient search, an integrated graphical interface and AI-assisted tools to support protein design on a laptop.",
+      "abstract_text": "Designing proteins with new functions could transform biology, medicine and biotechnology, but the computational resources and technical expertise required remain barriers to widespread use. We sought to address both barriers by making protein design efficient enough to run on a laptop and, by focusing on M-series Macs, integrating these methods into a single application, iProteinStudio, with an intuitive graphical interface that requires no programming experience. We reasoned that existing state-of-the-art generative models could be used more efficiently by treating their outputs as starting points for further refinement. By iteratively redesigning sequences, predicting the resulting structures and advancing several of the highest-scoring candidates at each round (beam search), we substantially increased the throughput of protein design. Combining RFdiffusion4 (RFD4-Proteina) with ESMFold2-Full in this way increased design throughput per GPU-hour by a geometric mean of 7.4-fold over native RFD4 sampling across 4 protein targets, as assessed by both ESMFold2-Full and AlphaFold 3 (AF3). Our beam search also outperformed BindCraft2, BoltzGen and Proteina-Complexa by 24–457-fold in AF3-confirmed design throughput. Beam search also proved useful for challenging design problems, yielding 18 candidate minibinders against the TNFα trimer that passed both predictors, whereas RFD4's native beam search and the three other pipelines yielded none. This efficiency enabled us to obtain 241 candidate PD-L1 binders per workflow hour on a MacBook Pro that passed both predictors, outperforming the AF3-confirmed native output of BindCraft2 and BoltzGen on NVIDIA RTX 5090 GPUs by 25.8- and 38.2-fold, respectively. We could even design 23 candidate nanobodies against α-bungarotoxin on the laptop that passed both predictors, whereas native sampling, fixed-backbone redesign and iterative refinement yielded none. As our search relies solely on forward passes through pretrained models, the models and selection criteria can be readily exchanged to suit different design problems. We exploited this modularity to design candidate binders against flexible peptide tags, specific allergen epitopes and small molecules, and to investigate binding-site preorganisation. iProteinStudio combines efficient search, an integrated graphical interface and AI-assisted tools to support protein design on a laptop.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:synthetic_biology",

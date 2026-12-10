@@ -3264,6 +3264,48 @@
       "curated_categories": []
     },
     {
+      "id": "7ca38eecd344c793a1e077e84a0cb5737d610a2b3149d48800c8e9250a2a4808",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.24985232",
+        "https://openalex.org/W7249998750"
+      ],
+      "title": "SOUR: Synthetic Training Data and Model Checkpoints for Small Molecule Structure Elucidation",
+      "link": "https://doi.org/10.5281/zenodo.24985232",
+      "pdf_url": null,
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "hongxuan liu",
+          "name": "Hongxuan Liu"
+        },
+        {
+          "key": "manjrekar mrunali",
+          "name": "Mrunali Manjrekar"
+        },
+        {
+          "key": "runzhong wang",
+          "name": "Runzhong Wang"
+        },
+        {
+          "key": "coley connor",
+          "name": "Connor W. Coley"
+        }
+      ],
+      "abstract_text": "SOUR predicts small-molecule structures from tandem mass spectra (MS/MS) given a molecular formula. This dataset accompanies “SOUR: Scaling Synthetic Data for Small Molecule Structure Elucidation via Train- and Test-Time Guidance” and contains Phase 1 synthetic spectra and model checkpoints for MassSpecGym (msg) and NPLIB1 (canopus). Synthetic spectra. For each benchmark, the *_sour_query.tar.gz archive contains simulated spectra of candidate molecules selected for their spectral similarity to experimental query spectra; *_sour_neighbors.tar.gz contains simulated spectra of structural neighbors of training molecules. MassSpecGym has 2,538,635 query-conditioned and 2,461,365 training-neighbor spectra. NPLIB1 has 7,654,065 and 5,551,565, respectively. Each archive extracts to data/sour/<dataset>/<set>/ and includes the source molecule and simulation conditions. Within each part listed in manifest.json, molecule.npy indexes the SMILES, InChIKey and formula in molecules.h5. The corresponding row of condition.npy indexes the adduct, instrument and collision energy in conditions.tsv. Encoder checkpoints. mist_<dataset>_sour_phase1.ckpt provides the spectrum-to-fingerprint encoder after adaptation with Phase 1 synthetic spectra. mist_<dataset>_sour.ckpt provides the final encoder after Phase 2 adaptation with pseudo-labeled experimental spectra. Use the final checkpoint for SOUR inference. The released Phase 2 encoders were initialized from the Phase 1 EMA checkpoints at step 80,000 for MassSpecGym and step 30,000 for NPLIB1. To regenerate the Phase 2 training targets from Phase 1 predictions and the retrieval results, see sour-pseudolabel and scripts/04_train_mist.sh in the code repository. Decoder checkpoints. sour_decoder_pretrained.tar.gz is shared across benchmarks. Each benchmark has a mid-trained decoder for generating candidates from a fingerprint and molecular formula (SOUR-base) and a post-trained decoder for revising candidates using spectral feedback (SOUR-full). Using the release. Extract the archives from the SOUR repository root and place the encoder files in checkpoints/. A full NPLIB1 prediction uses mist_canopus_sour.ckpt, the two canopus mid-trained and post-trained decoder archives, and the companion MIST files canopus_all.tar.gz, canopus_compact.tar.gz and glacier_canopus.ckpt. After installation and extraction, run sour-predict --config configs/sour/canopus/predict.yaml --mode full --output results/canopus_full.jsonl. For installation, training and prediction instructions, see https://github.com/coleygroup/SOUR. The processed spectra, compact benchmark data and GLACIER simulator checkpoints are available from the companion MIST release at https://doi.org/10.5281/zenodo.24964821.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7ca8c0aa839787ea792927cece864f49cfbde1eec0b788d7679ec1817ba5efc2",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00818-z",

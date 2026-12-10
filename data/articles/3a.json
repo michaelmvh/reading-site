@@ -5643,6 +5643,40 @@
       "curated_categories": []
     },
     {
+      "id": "3ab4572b7c7edcf3e15e9095597c1793d2edb4b96c6a5eda29bdcc554f9129a2",
+      "identity_keys": [
+        "arxiv:2612.14467",
+        "https://doi.org/10.48550/arXiv.2612.14467"
+      ],
+      "title": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
+      "link": "https://doi.org/10.48550/arXiv.2612.14467",
+      "pdf_url": "https://arxiv.org/pdf/2612.14467v1",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "wu yongxian",
+          "name": "Yongxian Wu"
+        },
+        {
+          "key": "junhao liu",
+          "name": "Junhao Liu"
+        }
+      ],
+      "abstract_text": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Learned models predict PB energies of single structures, but dynamics depends on energy differences between conformations and on forces. Agreement on single structures is not enough: models trained on them were not closer to PB than GB in conformational energy differences on any of 14 test peptides and proteins. DynaPB instead anchors a learned correction on GB and trains it on PB solutions for protein structures and GB-sampled conformations. On the same systems, none seen in training, it was closer to PB than each of 11 GB variants in conformational energy differences and forces, conserved energy in short simulations and, on a GPU, was a median of 417 times faster per evaluation than serial PB on one CPU core.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3ab7472f2a8ee50cef74933e06865dd4893ed651928d6fcdee0440ce2e926b46",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75908-7",

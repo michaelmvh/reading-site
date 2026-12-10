@@ -3020,6 +3020,88 @@
       "curated_categories": []
     },
     {
+      "id": "157b218c51e35f89746b377d1ccce6986c327ec5df6326395a08203cfa67c33e",
+      "identity_keys": [
+        "arxiv:2612.14017",
+        "https://doi.org/10.48550/arXiv.2612.14017"
+      ],
+      "title": "Conditional Walk-Jump Sampling: Predictor-Free Guidance for Antibody Design",
+      "link": "https://doi.org/10.48550/arXiv.2612.14017",
+      "pdf_url": "https://arxiv.org/pdf/2612.14017v1",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "joren taylor",
+          "name": "Taylor Joren"
+        },
+        {
+          "key": "robinson sarah",
+          "name": "Sarah A. Robinson"
+        },
+        {
+          "key": "homa mohammadipeyhani",
+          "name": "Homa MohammadiPeyhani"
+        },
+        {
+          "key": "mahajan pooja sai",
+          "name": "Sai Pooja Mahajan"
+        },
+        {
+          "key": "edith lee",
+          "name": "Edith Lee"
+        },
+        {
+          "key": "lillington stephen",
+          "name": "Stephen Lillington"
+        },
+        {
+          "key": "bei qixin",
+          "name": "Qixin Bei"
+        },
+        {
+          "key": "saeed saremi",
+          "name": "Saeed Saremi"
+        },
+        {
+          "key": "hyeon jae lee",
+          "name": "Jae Hyeon Lee"
+        },
+        {
+          "key": "bonneau richard",
+          "name": "Richard Bonneau"
+        },
+        {
+          "key": "hötzel isidro",
+          "name": "Isidro Hötzel"
+        },
+        {
+          "key": "gligorijević vladimir",
+          "name": "Vladimir Gligorijević"
+        },
+        {
+          "key": "kelow simon",
+          "name": "Simon Kelow"
+        },
+        {
+          "key": "frey nathan",
+          "name": "Nathan C. Frey"
+        }
+      ],
+      "abstract_text": "Controllable generation in discrete sequence spaces remains a significant challenge, particularly when navigating sparse, high-dimensional manifolds without the computational overhead of external classifiers. While continuous diffusion models successfully employ predictor-free guidance to steer generation, adapting this steering mechanism to discrete, non-autoregressive frameworks presents distinct modeling challenges. We introduce Conditional Walk-Jump Sampling (cWJS), a method that adapts predictor-free guidance to the discrete domain by incorporating context into both the Langevin \"walk\" and the denoising \"jump\" of discrete Walk-Jump Sampling. cWJS uses a joint conditional and unconditional score function, allowing it to steer the sampling trajectory toward user-specified contexts -- defined by categorical or numerical properties -- without relying on external predictors. We validate this approach on antibody design, conditioning on V-gene context classes and joint contexts defined by V-gene assignment, J-gene assignment, and CDR3 length. We demonstrate that cWJS can be trained on 86 million sequences and evaluate controllability on selected contexts from repertoires containing thousands of distinct context classes. Empirically, we find that in local data regimes, increasing the guidance weight $w$ can improve sample diversity and fidelity to the target class, with increases in nearest-training-sequence distance in selected experiments. When conditioned on SARS-CoV-2 binding-enriched V-gene pairs, cWJS generates more candidates within five sequence edits of known binders than when conditioned on binding-depleted pairs, demonstrating steerable exploration of discrete sequence landscapes.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "157bbada0fafe1fd2ca170a5c40100781252858f5bb3d8a90f9efda331f30271",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65484-7",

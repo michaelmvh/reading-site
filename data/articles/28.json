@@ -240,6 +240,88 @@
       "curated_categories": []
     },
     {
+      "id": "280c322b5bae3daa4f81bde0df340ab0bd4570b1154e7019f02020730470a51d",
+      "identity_keys": [
+        "https://doi.org/10.1038/s41592-026-03376-4",
+        "https://openalex.org/W4410930145"
+      ],
+      "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry",
+      "link": "https://doi.org/10.1038/s41592-026-03376-4",
+      "pdf_url": "https://www.nature.com/articles/s41592-026-03376-4.pdf",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Nature Methods",
+      "authors": [
+        {
+          "key": "runzhong wang",
+          "name": "Runzhong Wang"
+        },
+        {
+          "key": "manjrekar mrunali",
+          "name": "Mrunali Manjrekar"
+        },
+        {
+          "key": "babak mahjour",
+          "name": "Babak A. Mahjour"
+        },
+        {
+          "key": "julián pacheco ávila",
+          "name": "Julián Ávila-Pacheco"
+        },
+        {
+          "key": "joules provenzano",
+          "name": "Joules Provenzano"
+        },
+        {
+          "key": "erin reynolds",
+          "name": "Erin E. Reynolds"
+        },
+        {
+          "key": "lederbauer magdalena",
+          "name": "Magdalena Lederbauer"
+        },
+        {
+          "key": "eivgeni mashin",
+          "name": "Eivgeni Mashin"
+        },
+        {
+          "key": "goldman samuel",
+          "name": "Samuel Goldman"
+        },
+        {
+          "key": "mingxun wang",
+          "name": "Mingxun Wang"
+        },
+        {
+          "key": "jing ke weng",
+          "name": "Jing‐Ke Weng"
+        },
+        {
+          "key": "desirée plata",
+          "name": "Desirée L. Plata"
+        },
+        {
+          "key": "clary clish",
+          "name": "Clary B. Clish"
+        },
+        {
+          "key": "coley connor",
+          "name": "Connor W. Coley"
+        }
+      ],
+      "abstract_text": "Structural elucidation using untargeted tandem mass spectrometry is central to metabolomics, drug discovery and reaction screening, while distinguishing isobaric structures from their fragmentation patterns remains challenging. Here we present ICEBERG, a geometric deep learning model that simulates collision-induced dissociation to generate chemically plausible fragments and relative intensities with awareness of collision energies and polarities. By comparing predicted spectra against experimental tandem mass spectrometry spectra, ICEBERG ranks candidate structures and achieves state-of-the-art compound annotation accuracy, including 40% top-1 accuracy on the NIST’20 [M+H] + adduct subset and with 92% of correct structures appearing in the top-10 predictions in the same dataset. It achieves 42% top-1 and 81% top-10 accuracy on MassSpecGym, and higher retrieval accuracy than SIRIUS on the evaluated MSnLib benchmark. We further demonstrate ICEBERG in real-world studies, including prioritizing clinical biomarker candidates for depression and cardiovascular fitness, annotating an abiotic pesticide degradation product, disambiguating isobaric products in pooled reaction screening and mapping biosynthetic pathways in Withania somnifera. ICEBERG provides a deep learning framework for structure annotation from complex mixtures and supports molecular discovery across diverse scientific domains.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "280c331fdbc889a2ee480aae9f454bed7db1a633a4884f497d36d8608fa39bdc",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72727-8",
@@ -5589,7 +5671,7 @@
           "name": "Charlotte Mary Deane"
         }
       ],
-      "abstract_text": "Clean, curated antibody and antibody–antigen-complex structures from SAbDab2, specifically post-processed for ML applications, alongside standardised train/test-splits. The current release contains 16415 structures from 8992 PDB IDs, corresponding to 5556 unique antibodies (SAbDab2 IDs), composed as follows: antibody type with antigen no antigen total structures paired-chain (FV-like) 8618 (52.5%) 4223 (25.7%) 12841 (78.2%) single-domain heavy (VHH-like) 2156 (13.1%) 1271 (7.7%) 3427 (20.9%) single-domain light (VL-like) 37 (0.2%) 26 (0.2%) 63 (0.4%) VNAR 67 (0.4%) 17 (0.1%) 84 (0.5%) total structures 10878 (66.3%) 5537 (33.7%) 16415 (100.0%) Each structure file contains a single paired-chain or single-chain antibody, cropped to the variable region, alongside any antigen chains. Around 9.4% of structures bind antigens consisting of multiple polymer chains. We provide two distinct train/test splits of these structures, both based on sequence similarity. The ab-split (ab_split.csv) accounts for similarity between antibody sequences. To avoid data leakage via the antigen, use this only for antigen-agnostic tasks like prediction of antibody structure in solution. The ab-ag-split (abag_split.csv) additionally considers similarity between any protein, peptide, DNA and RNA antigen sequences. Use this for antigen-aware tasks like antibody–antigen complex modelling. These same splits are also available filtered down to just single-domain (VHH-like and VL-like) structures (ab_split_sd.csv and abag_split_sd.csv). Unless otherwise noted, splits are backward-compatible, allowing models trained on previously published versions of this dataset to be benchmarked on the most recent test split. If you want to split the data by date, you can do so yourself using the relevant columns, though we strongly advise against it. More details in the README.md accompanying this download. How to Cite If you use this data in your work, please cite the specific data release with its corresponding DOI (see right-hand \"Versions\" panel), alongside the SAbDab2 publication: ```bibtex author = { Capel, Henriette L and Vavourakis, Odysseas and Williams, Benjamin H and Taylor, Christopher R and Deane, Charlotte M }, title = {SAbDab2: the structural antibody database in the age of machine learning}, journal = {Nucleic Acids Research}, pages = {gkag1091}, year = {2026}, month = {10}, issn = {1362-4962}, doi = {10.1093/nar/gkag1091}, url = {https://doi.org/10.1093/nar/gkag1091}, eprint = {https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkag1091/72639853/gkag1091.pdf}, }```",
+      "abstract_text": "Clean, curated antibody and antibody–antigen-complex structures from SAbDab2, specifically post-processed for ML applications, alongside standardised train/test-splits. The current release contains 16415 structures from 8992 PDB IDs, corresponding to 5556 unique antibodies (SAbDab2 IDs), composed as follows: antibody type with antigen no antigen total structures paired-chain (FV-like) 8618 (52.5%) 4223 (25.7%) 12841 (78.2%) single-domain heavy (VHH-like) 2156 (13.1%) 1271 (7.7%) 3427 (20.9%) single-domain light (VL-like) 37 (0.2%) 26 (0.2%) 63 (0.4%) VNAR 67 (0.4%) 17 (0.1%) 84 (0.5%) total structures 10878 (66.3%) 5537 (33.7%) 16415 (100.0%) Each structure file contains a single paired-chain or single-chain antibody, cropped to the variable region, alongside any antigen chains. Around 9.4% of structures bind antigens consisting of multiple polymer chains. We provide two distinct train/test splits of these structures, both based on sequence similarity. The ab-split (ab_split.csv) accounts for similarity between antibody sequences. To avoid data leakage via the antigen, use this only for antigen-agnostic tasks like prediction of antibody structure in solution. The ab-ag-split (abag_split.csv) additionally considers similarity between any protein, peptide, DNA and RNA antigen sequences. Use this for antigen-aware tasks like antibody–antigen complex modelling. These same splits are also available filtered down to just single-domain (VHH-like and VL-like) structures (ab_split_sd.csv and abag_split_sd.csv). Unless otherwise noted, splits are backward-compatible, allowing models trained on previously published versions of this dataset to be benchmarked on the most recent test split. If you want to split the data by date, you can do so yourself using the relevant columns, though we strongly advise against it. More details in the README.md accompanying this download. How to Cite If you use this data in your work, please cite the specific data release with its corresponding DOI (see right-hand \"Versions\" panel), alongside the SAbDab2 publication: @article{sabdab2_paper, author = { Capel, Henriette L and Vavourakis, Odysseas and Williams, Benjamin H and Taylor, Christopher R and Deane, Charlotte M }, title = {{SAbDab2}: the structural antibody database in the age of machine learning}, journal = {Nucleic Acids Research}, pages = {gkag1091}, year = {2026}, month = {10}, issn = {1362-4962}, doi = {10.1093/nar/gkag1091}, url = {https://doi.org/10.1093/nar/gkag1091}, eprint = {https://academic.oup.com/nar/advance-article-pdf/doi/10.1093/nar/gkag1091/72639853/gkag1091.pdf}, },@misc{sabdab2_ml_dataset_v0.3.0, author = { Capel, Henriette L. and Vavourakis, Odysseas and Williams, Benjamin H. and Taylor, Christopher and Deane, Charlotte M. }, title = {{SAbDab2} Machine Learning Dataset}, year = {2026}, month = oct, publisher = {Zenodo}, note = {Version 0.3.0}, doi = {10.5281/zenodo.23343734}, url = {https://doi.org/10.5281/zenodo.23343734}}",
       "discovery_sources": [
         {
           "kind": "open_alex",

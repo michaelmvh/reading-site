@@ -314,6 +314,96 @@
       "curated_categories": []
     },
     {
+      "id": "9c15c89c695d593287c5565df0d14da8d437c26fddde0034b5955659c3503d62",
+      "identity_keys": [
+        "arxiv:2612.13994",
+        "https://doi.org/10.48550/arXiv.2612.13994"
+      ],
+      "title": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT",
+      "link": "https://doi.org/10.48550/arXiv.2612.13994",
+      "pdf_url": "https://arxiv.org/pdf/2612.13994v1",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "haoyue zhang",
+          "name": "Haoyue Zhang"
+        },
+        {
+          "key": "alesia quiroga vazquez",
+          "name": "Alesia Vazquez-Quiroga"
+        },
+        {
+          "key": "fahmida haque",
+          "name": "Fahmida Haque"
+        },
+        {
+          "key": "esther mena",
+          "name": "Esther Mena"
+        },
+        {
+          "key": "evrim turkbey",
+          "name": "Evrim B Turkbey"
+        },
+        {
+          "key": "carrasquillo jorge",
+          "name": "Jorge A. Carrasquillo"
+        },
+        {
+          "key": "lindenberg liza",
+          "name": "M. Liza Lindenberg"
+        },
+        {
+          "key": "charalampos floudas",
+          "name": "Charalampos S. Floudas"
+        },
+        {
+          "key": "kaplan rosandra",
+          "name": "Rosandra N. Kaplan"
+        },
+        {
+          "key": "elizabeth hill",
+          "name": "Elizabeth M. Hill"
+        },
+        {
+          "key": "karel pacak",
+          "name": "Karel Pacak"
+        },
+        {
+          "key": "pack svetlana",
+          "name": "Svetlana D. Pack"
+        },
+        {
+          "key": "frank lin",
+          "name": "Frank I. Lin"
+        },
+        {
+          "key": "choyke peter",
+          "name": "Peter L. Choyke"
+        },
+        {
+          "key": "baris turkbey",
+          "name": "Baris Turkbey"
+        },
+        {
+          "key": "harmon stephanie",
+          "name": "Stephanie Harmon"
+        }
+      ],
+      "abstract_text": "Whole-body PET/CT interpretation is laborious because lesions are spatially dispersed and radiotracer biodistribution is heterogeneous, motivating generalizable automated segmentation. We developed MM-PET-AI, a shared model for 18F-fluorodeoxyglucose (FDG), 68Ga-dodecanetetraacetic acid-tyrosine-3-octreotate (DOTATATE), and 18F/68Ga-labeled prostate-specific membrane antigen (PSMA) ligands. The framework combines asymmetric PET and CT transformer encoders, bidirectional context exchange, a PET-local convolutional branch, and a shared decoder. Joint supervision combines structure-aware lesion segmentation, CT-derived organ pseudo-labels, scan-level lesion presence, and radiotracer classification. Training from scratch is followed by small-lesion fine-tuning using component-based patch sampling and an auxiliary PET-local head. We used 2,814 whole-body PET/CT scans from public and institutional cohorts spanning 12 tumor types, with 1,832 training, 450 validation, and 532 test scans, and compared against four convolutional or transformer baselines and nnU-Net. MM-PET-AI achieved a mean Dice similarity coefficient (DSC) of 0.602 and intersection over union of 0.510, versus DSCs of 0.537 for nnU-Net and 0.514 for 3D U-Net. Scan-level sensitivity, specificity, precision, and F1-score were 89.0%, 74.2%, 91.3%, and 90.1%. Per-tracer DSCs were 0.655 for FDG (n=315), 0.598 for DOTATATE (n=28), and 0.514 for PSMA (n=189). Tracer classification achieved 91.0% accuracy, 84.5% balanced accuracy, and 86.0% macro-F1. External DSCs were 0.642 on DEEP-PSMA and 0.564 on QIN-Breast, versus 0.630 and 0.522 for nnU-Net. One shared model supports tumor quantification across tracers without supplied tracer labels or organ masks at inference. Trained weights and a one-command inference tool are available at https://github.com/NIH-MIP/MM-PET-AI.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9c197aab340ae7cbb09536f1f937597abf302b7e66800c5f4398c87f0bf690f3",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64887-w",
@@ -5045,7 +5135,7 @@
       "title": "Hla of Staphylococcus aureus suppresses TRAF6 K63-linked ubiquitination to promote intracellular persistence",
       "link": "https://doi.org/10.1016/j.gendis.2026.102501",
       "pdf_url": null,
-      "publication_date": "2026-09-01",
+      "publication_date": "2026-09-26",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "Genes & Diseases",
