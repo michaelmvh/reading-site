@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T22:02:37Z",
+  "generated_at": "2026-12-10T00:08:30Z",
   "generator_version": "0.1.7",
-  "freshness_policy": "required_discovery_refresh",
+  "freshness_policy": "bounded_stale_feed_fallback",
   "default_feed": "bioml",
   "feeds": [
     {
       "id": "bioml",
       "title": "Machine Learning & Synthetic Biology",
       "description": "Machine Learning & Synthetic Biology. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-09T22:00:33Z",
+      "collected_at": "2026-12-10T00:00:38Z",
       "article_ids": [
         "c8a7836fbc42a23946f1fc9726369ceb80f1f7251edb3fb2461d6cb15b89ae77",
         "20c5c435b632deff23e4146869ca5e971f1489bd30e6acdd8c9020fabc7cf45b",
@@ -601,10 +601,7 @@
         "187f4829a5153d0fea07685f9042b440aca655da86dd0d79e1ecda1facb2c7fc",
         "d96ddeaa4e723b76ef98dda5278ba747ec3d52f88221060b9a6d8f4322d88bb0",
         "a85ba7283ab6db157ad14cfe88d12b137d17572693f629f3cd82f14fafdb3788",
-        "6eb675c37b3d639704ff68909157de9a1d02c265bbe3b13c0463eb72e41d7636",
-        "7500a446ef2650272fdfcf15da4f4fd3fe81d205d6c19bc2b079304ea8735cfc",
-        "7f7da46298f372d2e7162a1311c1a5d88f05530e3a79024f76c9ad99ff51d050",
-        "19700125df15c2802c00061ff6ed1959fe54dc545d7f67673f6992690ca04707"
+        "6eb675c37b3d639704ff68909157de9a1d02c265bbe3b13c0463eb72e41d7636"
       ],
       "authors": [
         {
@@ -857,10 +854,6 @@
         ],
         "17d7f8dc31b636bef6729f21d5a988728d592fbf9cfca176a300e0283ff12ca8": [],
         "187f4829a5153d0fea07685f9042b440aca655da86dd0d79e1ecda1facb2c7fc": [],
-        "19700125df15c2802c00061ff6ed1959fe54dc545d7f67673f6992690ca04707": [
-          "baker david",
-          "dimaio frank"
-        ],
         "19a90403db7ca32dad4dde14d4c59da611c960b70f237249917da3f1f0a36c41": [],
         "19a91a755c24a6b1ff04c26223acdfeaa464d60a7ac75125865a5500deb9935b": [
           "ovchinnikov sergey"
@@ -1446,9 +1439,6 @@
         "746915723613640886326cdd690394500c116fd45f076a05d47dca5748df8867": [
           "brian hie"
         ],
-        "7500a446ef2650272fdfcf15da4f4fd3fe81d205d6c19bc2b079304ea8735cfc": [
-          "ovchinnikov sergey"
-        ],
         "75a14199a71542fc85045350c5f23b8439d8b0ace3b0a5de0a156fcde96313ec": [
           "chatterjee pranam"
         ],
@@ -1514,9 +1504,6 @@
         ],
         "7e079acf7160970900c95ec2075dd806e38dddaa62d81be471ceba81241e2c0c": [
           "baker david"
-        ],
-        "7f7da46298f372d2e7162a1311c1a5d88f05530e3a79024f76c9ad99ff51d050": [
-          "bronstein michael"
         ],
         "7f825bdc0f21bff3c0779013e5bbf7769f7f150712528095e5c1c1bd277c2260": [
           "koh pang wei"
@@ -2375,7 +2362,7 @@
       "id": "nanopore-foundations",
       "title": "Nanopore Foundations & Signal Analysis",
       "description": "Nanopore Foundations & Signal Analysis. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-09T22:00:34Z",
+      "collected_at": "2026-12-10T00:00:39Z",
       "article_ids": [
         "8b85569145b8b3987a927dad17b524b50ed4026bfc6e00f7b982d84918db8b19",
         "01f28340f3fca0e132bebbab9dedee1eb2fdd5efbdd19babd1c8c8934b88731a",
@@ -3171,7 +3158,7 @@
       "id": "protein-design",
       "title": "Protein Design & Biomolecular Models",
       "description": "Protein Design & Biomolecular Models. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-09T22:01:51Z",
+      "collected_at": "2026-12-10T00:05:50Z",
       "article_ids": [
         "9403b682d0eec64aecbf46d259ae70e8ef00fafaefb996ed227e7fec4bd93771",
         "848510585116a789b6fa2b5388847b0424de9621925872a447d1500e2100d9b0",
@@ -4543,10 +4530,7 @@
         "bff27b26ad5f5038329a555f6d4e12c94642b96561a303070a7a746ee75af2a9",
         "007c501178af1d400bd5f5344f9ef532fb3f6728a65b6b189902c2ba2d24afdc",
         "26093fd1c7bd14ec5fa0e211523a9ce409834a8d4745873e327a7a0d96ed2835",
-        "a50038d965eb8f82b3412696572a1d31f58143a6ea9a7a2a574971c27af95743",
-        "f1761ca287f1ec2ea54d5b13314155e959adf406161595f11dc7478f98f9c471",
-        "bd929effadb1421ec0e92333e080f1c309fb2f460874799728dd53b53585caf1",
-        "6ffd48e161845c6b20d43190f8d5bab8c313707b29830d88ab5d2d1c84bd4dbc"
+        "a50038d965eb8f82b3412696572a1d31f58143a6ea9a7a2a574971c27af95743"
       ],
       "authors": [
         {
@@ -5346,7 +5330,6 @@
         "6fcb4f6277a28ed76392a5fe914da77f77b2f69074fcce119dfae30d2a795814": [],
         "6fd3eab8b3c97f2a809c99ee8ab0db4ec2b9dc0efd567d1148ef4f51bc48428d": [],
         "6fde9837378b90428ab2926cb69d22cf79a6fb9b8eeadf6415f066753ea393e2": [],
-        "6ffd48e161845c6b20d43190f8d5bab8c313707b29830d88ab5d2d1c84bd4dbc": [],
         "707a16173af71fc2fec726d97035ae95e2c838dbf419d46cb4deed5db0911283": [],
         "70ae089e883921c74e7032cbf04e2e055bbc4b37b735adbb8f52757f5771e36e": [
           "baker david"
@@ -5830,7 +5813,6 @@
         "bce64fea8ac6d9f0da6a9dcd9992244668ee42a83b25901463008ac1d492b5e4": [],
         "bd0a917a34a8dad1e290ae060188a14c1118cfc5b75abd41db4513ed386e60d4": [],
         "bd57e096e217f7b1f8391628a0386554c36324cd6b229d920d7e03da52214157": [],
-        "bd929effadb1421ec0e92333e080f1c309fb2f460874799728dd53b53585caf1": [],
         "bdea80a4f03042377e2589a7a41ced937c3edc89774b7e1f656371b415b3722d": [],
         "be287081df6a140678c17fd75c974964de295bc6b379014f37cd28ff82ea8093": [
           "charlotte deane mary"
@@ -6107,7 +6089,6 @@
         "f08d3f3fad4f6d5a89c0a8f425cb0c108555d76ce16a50fbf7d374cfa5111385": [],
         "f0953177ab0b4d132fb3c06ce2faec68164a761ad6c685f883fea1bc860b3e74": [],
         "f120aaae829c0545ed8b5ec23c5293160f58d92bfd3c12793a3f03c020181cf5": [],
-        "f1761ca287f1ec2ea54d5b13314155e959adf406161595f11dc7478f98f9c471": [],
         "f19edec6485d7f98a743b2bb3801acdd3ec74f9eed6256b74dca73b80ef2635b": [],
         "f1d28617132b91a5da291dff608e1f357d6c4f99482b843412ad5f57ea4aa7f0": [],
         "f1e2266fdcc3efb0f8bb334eaea7f2d2ce6fa4b926ef58706088bf8533f2c184": [],
@@ -6225,7 +6206,7 @@
       "id": "protein-design-archive",
       "title": "Deep Learning for Protein Design",
       "description": "Deep Learning for Protein Design. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-09T22:02:05Z",
+      "collected_at": "2026-12-10T00:06:07Z",
       "article_ids": [
         "2d5d6bce1dcb80b1dd36d5069c40b2059d1bd67bb20fa03c6a8a34a64116656c",
         "f9bac27d2c173be6cfdc115c4a48564a0b154ea83f991ff786bd7841834d3dfa",
@@ -7812,7 +7793,7 @@
       "id": "protein-nanopores",
       "title": "Protein Nanopores & Protein Sequencing",
       "description": "Protein Nanopores & Protein Sequencing. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-09T22:02:36Z",
+      "collected_at": "2026-12-10T00:08:28Z",
       "article_ids": [
         "c8a7836fbc42a23946f1fc9726369ceb80f1f7251edb3fb2461d6cb15b89ae77",
         "84e888737bd6547fc79d722021632de94e1cdfb5f19897c623a26fead73b88b6",
@@ -8088,8 +8069,7 @@
         "9c25c4fca92ead1ee59feb1ca1dd0ab5b8e8a0725ca868d8da064f55470edcbe",
         "1082195b33de47d97df1fb9ec0a9954b7644056be0ddafec07a7e5f780a6e418",
         "6a2c3912a658f4fbc66a8cc17c59c9a634874dad4069a70cfca72da0f60f4986",
-        "f3dace712bc2f9e1fca018a5b5b65240c615166e7f1580a59497c0421b7fdf64",
-        "d0e5162ac0c60499ad5c197aaf4f687c429e3035c524f03eb17701dc534d861a"
+        "f3dace712bc2f9e1fca018a5b5b65240c615166e7f1580a59497c0421b7fdf64"
       ],
       "authors": [
         {
@@ -8407,7 +8387,6 @@
           "giovanni maglia"
         ],
         "d094b2ad612e7d55e951d1bee677fe28d01143ab10722ad4932c4a5e23a8ce20": [],
-        "d0e5162ac0c60499ad5c197aaf4f687c429e3035c524f03eb17701dc534d861a": [],
         "d2cc8ee885134bfb3cd41f42c23088820ae443f0b46fd49246fcf2eb774bd130": [],
         "d2f450c555aaacfcabc879f86ce706d94a99cb1f6f8b98034383b0bb809bcf31": [],
         "d34e23b3317dc52dd3f3112eb57c4b7944e4baf72dffb63dd6a8b7b2a71067b9": [],
@@ -8478,7 +8457,7 @@
     },
     {
       "path": "articles/01.json",
-      "sha256": "a15b1471ddd6eb8b935512cb037bb2a9910fe1336f3b9e54ac30e7871f664c0d",
+      "sha256": "35590b8feeb2cd5b99daff5dc0f1de58017082dca346acbf98f53b7b4a5ed1e8",
       "count": 87
     },
     {
@@ -8553,7 +8532,7 @@
     },
     {
       "path": "articles/10.json",
-      "sha256": "4ed58f349b7f400044249f8569d938571ab50f57d6048dba0c741341bf9fa1d2",
+      "sha256": "2a85654d6686d321df302bd4a0d0b2e9d6f86351b5075c93528bedde0fc0129b",
       "count": 82
     },
     {
@@ -8613,7 +8592,7 @@
     },
     {
       "path": "articles/1c.json",
-      "sha256": "0d4970499c0ad8a654fad22e18ec31cfc3762f05ca30f0ff676aa3de8c45d695",
+      "sha256": "c4759d9295c1205926497b8b0e09ce35145b9d27732d75b0f94f949abff0230c",
       "count": 106
     },
     {
@@ -9093,7 +9072,7 @@
     },
     {
       "path": "articles/7c.json",
-      "sha256": "9bfe1892d9cbe7d6f25fe7712022f3277805b2be141e815acf2286b5b157055b",
+      "sha256": "d2851cae112fb5ded0a301af093f3483bbd8742fc465c0cb48571b4521e3349e",
       "count": 83
     },
     {
@@ -9213,7 +9192,7 @@
     },
     {
       "path": "articles/94.json",
-      "sha256": "91ec019234d741a632d0e9386423083e4c644bcb18672c116fffc99ee97a5cdb",
+      "sha256": "93cb2339736e2e451ddbc6faf7293c0b379c0d2f3cfc3ca91c1386d2c759dae3",
       "count": 89
     },
     {
