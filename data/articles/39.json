@@ -5818,13 +5818,15 @@
       "id": "39db03443520ac27f6deb244589c4ed29cda5415f29ef70921c4355eff878eaf",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.05.771555v1",
+        "biorxiv:10.64898/2026.12.05.771555v2",
         "https://doi.org/10.64898/2026.12.05.771555",
-        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.05.771555.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.05.771555.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.05.771555.source.xml"
       ],
       "title": "Rank correlation conceals the numerical instability of gene lists reported by virtual-cell models",
       "link": "https://doi.org/10.64898/2026.12.05.771555",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771555v1.full.pdf",
-      "publication_date": "2026-12-08",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771555v2.full.pdf",
+      "publication_date": "2026-12-10",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5834,7 +5836,7 @@
           "name": "Lee, O. K"
         }
       ],
-      "abstract_text": "Benchmarks of virtual-cell models report correlations between predicted profiles, but users act on the genes a model names. Across a generative perturbation model, a second token-emitting model and a fitted linear predictor, changing numerical precision or batch size reorders the reported gene list while rank correlation stays high. Discrete token emission does not explain this: the second emitter is stable and the continuous predictor is not, its half-precision output collapsing to a few hundred values. Readout margin is directionally consistent but not a complete account. Half-precision inference fails outright for Gemma 4 models.",
+      "abstract_text": "Benchmarks of virtual-cell models report correlations between predicted and measured profiles, but users act on the genes a model names. For CellGemma, a generative perturbation model, changing numerical precision leaves rank correlation above 0.94 in every input cell while the named gene set changes, with Jaccard agreement near 0.30 on motor-neuron inputs and 0.52 on K562 inputs. A second token-emitting model is more stable, and a fitted linear baseline, far shallower in computation, is unaffected by precision or batch size. In both token emitters, wider selection margins accompany more stable lists. Half-precision inference fails outright for Gemma 4 models.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

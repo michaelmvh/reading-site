@@ -2730,6 +2730,41 @@
       "curated_categories": []
     },
     {
+      "id": "85929163c00b033020ec76014e871181fef64dec4563763c95ff0203246a823b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.772290v1",
+        "https://doi.org/10.64898/2026.12.08.772290",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.772290.source.xml"
+      ],
+      "title": "time-ordVAE: improved temporal ordering of cells from single-cell gene expression time course data",
+      "link": "https://doi.org/10.64898/2026.12.08.772290",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772290v1.full.pdf",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "morgans",
+          "name": "morgans, w"
+        },
+        {
+          "key": "rattray",
+          "name": "Rattray, M"
+        }
+      ],
+      "abstract_text": "Motivation:Temporal labels provide valuable supervision for cellular time inference from single-cell RNA-sequencing time courses. These labels are assigned at the sample rather than individual-cell level and may be noisy, coarse or overlapping. Existing supervised approaches either treat sampling times as categorical classes or as precise continuous targets, despite sampling labels being ordered but imperfect proxies for individual-cell biological time. Results: We present time-ordVAE, which combines ordinal temporal supervision with variational representation learning to bridge these classification and regression formulations and infer continuous cellular time. Across three large-scale datasets, time-ordVAE improves temporal inference across diverse data-splitting and temporal-labelling schemes. The method resolves temporal order within coarse and overlapping training labels and improves temporal-label classification under noisy supervision. In Drosophila, concordance with independently staged, higher-resolution bulk RNA-seq demonstrates cellular staging beyond the resolution of the training labels. These results support ordinal supervision as a principled framework for recovering continuous cellular time from imperfect sample-level temporal information. Availability: Python package and code to reproduce results are available at https://github.com/ManchesterBioinference/time_ordVAE.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8593291b72e752ea7544a3c0ae4635f217c9e006e30156b1c6e36af46fbd050d",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64833-w",
