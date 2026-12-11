@@ -1124,6 +1124,45 @@
       "curated_categories": []
     },
     {
+      "id": "88238c19dc0c07f6448932d6d8a0346c6c0771895aff52b994ee0d98440a7154",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.772298v1",
+        "https://doi.org/10.64898/2026.12.08.772298",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.772298.source.xml"
+      ],
+      "title": "Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics",
+      "link": "https://doi.org/10.64898/2026.12.08.772298",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772298v1.full.pdf",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zarate",
+          "name": "Zarate, N"
+        },
+        {
+          "key": "anderson",
+          "name": "Anderson, P. E"
+        },
+        {
+          "key": "davidson",
+          "name": "Davidson, J. M"
+        }
+      ],
+      "abstract_text": "A persistent challenge in biomarker discovery is the irreproducibility of molecular signatures, driven partly by modeling approaches that treat molecular features as independent variables while ignoring the networked nature of biological systems. We present an interpretable ensemble graph attention framework for biomarker discovery that models patient-specific molecular states as relational graphs, integrating transcriptomic data with protein interaction, pathway, and co-expression networks. By grounding learning in biological network structure, the approach constrains the hypothesis space to biologically meaningful relationships. Permutation equivariance ensures that learned gene importance scores reflect network position rather than arbitrary input ordering, providing a structural basis for auditability. To address uncertainty arising from stochastic training, attention-derived evidence is aggregated across an ensemble of independently trained models, using majority consensus to distinguish reproducible biological signals from model-specific variance. Applied to breast cancer molecular subtyping, the framework reveals that all 106 high-confidence biomarkers occupy terminal network positions rather than functioning as hubs themselves, with the majority connected to established oncogenic regulators. These terminal reporters are mechanistically coupled to upstream pathway activity through regulatory circuits, providing a biological explanation for their reproducibility across independent models. We further demonstrate that graph-derived knowledge can be transferred into a simple 105-gene linear classifier that retains strong classification performance using expression measurements alone, establishing a principled pathway from complex graph-based discovery to deployable clinical tools.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8824bf646126fd3068f9dd4805edf677a2b9de8803fb3b14ed1a478ccf4c7605",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68425-0",

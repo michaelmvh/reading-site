@@ -3026,6 +3026,73 @@
       "curated_categories": []
     },
     {
+      "id": "1c7d99045d601c3a0533b58554fb836a03a4b244bad271853cdc3fa903d0726d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.770922v1",
+        "https://doi.org/10.64898/2026.12.08.770922",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.770922.source.xml"
+      ],
+      "title": "Automated k-mer-Based Curation and Expansion of Viral Reference Databases for Clinical Metagenomic Classification",
+      "link": "https://doi.org/10.64898/2026.12.08.770922",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.770922v1.full.pdf",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lee",
+          "name": "Lee, S"
+        },
+        {
+          "key": "brien",
+          "name": "O'Brien, W"
+        },
+        {
+          "key": "agarwal",
+          "name": "Agarwal, V"
+        },
+        {
+          "key": "qiu",
+          "name": "Qiu, J. J"
+        },
+        {
+          "key": "abhyankar",
+          "name": "Abhyankar, V"
+        },
+        {
+          "key": "jakub",
+          "name": "Jakub, T"
+        },
+        {
+          "key": "toy",
+          "name": "Toy, T"
+        },
+        {
+          "key": "luo",
+          "name": "Luo, C"
+        },
+        {
+          "key": "arboleda",
+          "name": "Arboleda, V"
+        },
+        {
+          "key": "eskin",
+          "name": "Eskin, E"
+        }
+      ],
+      "abstract_text": "Clinical metagenomic sequencing can detect viral pathogens without a target-specific assay, but the k-mer classifiers that make it practical at scale rely on reference databases to match reads against. Diagnostic sensitivity therefore depends on how well that database represents the strains circulating in patients. Expanding the reference with large public archives, such as the NCBI Viral NT dataset, improves sensitivity, but it also introduces contaminated and misannotated sequences whose shared k-mers raise false-positive classifications and push reads up the taxonomic tree. We present Kascade, an automated framework for k-mer-based curation and expansion of viral reference databases. Kascade evaluates each candidate sequence against a curated baseline index and passes it through a cascade of filters and k-mer masks that preserve specificity on target pathogens and remove identifiable sources of contamination. On contrived and clinical respiratory samples, the Kascade database substantially increases sensitivity for viruses poorly represented in RefSeq, maintains resolution on well-represented targeted specimens, and keeps false positives in the same low range as alignment-based clinical pipelines. Because curation happens once at database construction, these gains require no change to the classification algorithm and no alignment at runtime. Following continuous integration practice in software engineering, every new version of the database is created without manual curation and must pass regression validation and release testing on read sets of known pathogen status before it is released. Kascade can be rerun routinely as new genomes are deposited, allowing the database to keep pace with circulating strains while preserving classification specificity.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "1c80d910684bb86ccbeabca76958ac087c679947efe7654cbeac57bab9f7d64e",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-025-03986-6",
