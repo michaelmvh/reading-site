@@ -2000,20 +2000,25 @@
     {
       "id": "f92b6114e6b7c9834385dfff044ef27ff42eb24d526d033d93f72c432a088546",
       "identity_keys": [
+        "https://doi.org/10.1093/protein/gzag037",
         "https://doi.org/10.64898/2026.02.24.707693",
         "https://openalex.org/W7131655096"
       ],
       "title": "Rapid sequence-based screening of structure-disrupting protein mutations",
-      "link": "https://doi.org/10.64898/2026.02.24.707693",
+      "link": "https://doi.org/10.1093/protein/gzag037",
       "pdf_url": null,
-      "publication_date": "2026-02-25",
+      "publication_date": "2026-12-10",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Protein Engineering Design and Selection",
       "authors": [
         {
           "key": "jaemin oh",
           "name": "Jaemin Oh"
+        },
+        {
+          "key": "raj roy",
+          "name": "Raj S Roy"
         },
         {
           "key": "qian xiaoning",
@@ -2024,7 +2029,7 @@
           "name": "Byung-Jun Yoon"
         }
       ],
-      "abstract_text": "Recent advances in AI-based protein structure prediction have dramatically reduced the cost of obtaining three-dimensional protein models and have become integral to modern protein engineering workflows. However, full structure prediction remains computationally prohibitive in high-throughput settings for mutation-based protein engineering, where thousands of candidate variants may need to be evaluated. In many such scenarios, the primary objective is not to resolve the complete structure of a candidate mutant, but rather to identify whether the introduced mutations are likely to induce substantial structural changes for rapid down-selection of candidates that conserve the wildtype structure. Protein language models (PLMs), trained solely on unlabeled natural protein sequence data, are known to encode rich structural information within their hidden representations. Motivated by this observation, we investigate a range of sequence-based ranking metrics derived from PLMs as efficient surrogates for structural deformation prediction. Through systematic evaluation across multiple proteins, mutation regimes, and structure-prediction backbones, we show that embedding distance—particularly the L 1 distance between representations—provides a robust and computationally efficient signal for identifying structure-disrupting mutations. Our results demonstrate that sequence-level screening can substantially reduce the need for expensive structure prediction while preserving sensitivity to large structural perturbations, thereby providing the means to significantly speed up mutation-based protein design.",
+      "abstract_text": "Recent advances in AI-based protein structure prediction have dramatically reduced the cost of obtaining three-dimensional protein models and have become integral to modern protein engineering workflows. However, full structure prediction remains computationally prohibitive in high-throughput settings for mutation-based protein engineering, where thousands of candidate variants may need to be evaluated. In many such scenarios, the primary objective is not to resolve the complete structure of a candidate mutant, but rather to identify whether the introduced mutations are likely to induce substantial structural changes for rapid down-selection of candidates that conserve the wildtype structure. Protein language models (PLMs), trained solely on unlabeled natural protein sequence data, are known to encode rich structural information within their hidden representations. Motivated by this observation, we investigate a range of sequence-based ranking metrics derived from PLMs as efficient surrogates for structural deformation prediction. Through systematic evaluation across multiple proteins, mutation regimes, and structure-prediction backbones, we show that embedding distance—particularly the $L^{1}$ distance between representations—provides a robust and computationally efficient signal for identifying structure-disrupting mutations. Our results demonstrate that sequence-level screening can substantially reduce the need for expensive structure prediction while preserving sensitivity to large structural perturbations, thereby providing the means to significantly speed up mutation-based protein design.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -7329,15 +7334,16 @@
         "https://doi.org/10.1145/3770855.3818825",
         "https://doi.org/10.48550/arxiv.2606.23830",
         "https://openalex.org/W7165784873",
-        "https://openalex.org/W7165972713"
+        "https://openalex.org/W7165972713",
+        "https://openalex.org/W7196937082"
       ],
-      "title": "Deciphering Fingerprints of 3D Molecular Surfaces for Accurate Epitope Prediction",
-      "link": "https://doi.org/10.48550/arxiv.2606.23830",
-      "pdf_url": "https://arxiv.org/pdf/2606.23830",
-      "publication_date": "2026-06-22",
+      "title": "Deciphering Fingerprints of 3D Molecular Surfaces For Accurate Epitope Prediction",
+      "link": "https://doi.org/10.1145/3770855.3818825",
+      "pdf_url": null,
+      "publication_date": "2026-08-08",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "arXiv",
+      "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
       "authors": [
         {
           "key": "fang wu",
@@ -7357,7 +7363,7 @@
         },
         {
           "key": "erran li",
-          "name": "Li Erran Li"
+          "name": "Erran Li"
         }
       ],
       "abstract_text": "Molecular surfaces encode the geometric and physicochemical patterns that determine antibody-antigen recognition, central to epitope prediction. However, existing methods rely on sequences or backbone structures and struggle to capture discontinuous, surface-driven epitopes. This study presents SurfBind, a surface-centric learning framework for epitope prediction that operates directly on molecular surface representations. SurfBind integrates geometric and physicochemical cues through a Transformer-based architecture with patch-level surface modeling, binder-aware cross-attention, and a hierarchical coarse-to-fine prediction paradigm. Experiments on challenging epitope identification benchmarks, including SAbDab and DB5.5, demonstrate that SurfBind achieves state-of-the-art performance and strong generalization across unseen antibodies and conformational states, highlighting the value of interaction-aware surface modeling for understanding the crucial mechanisms of protein-protein interactions.",

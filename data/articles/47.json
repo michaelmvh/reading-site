@@ -6040,6 +6040,84 @@
         }
       ],
       "curated_categories": []
+    },
+    {
+      "id": "47fd05bb83ffa86f0cf976df43f1604d0b8a40d9c8ec07faf038189822726c35",
+      "identity_keys": [
+        "https://doi.org/10.1080/19420862.2026.2769699",
+        "https://openalex.org/W7250261659"
+      ],
+      "title": "Predictive modeling of clinical immunogenicity in the early stages of drug development",
+      "link": "https://doi.org/10.1080/19420862.2026.2769699",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/19420862.2026.2769699?needAccess=true",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "mAbs",
+      "authors": [
+        {
+          "key": "gupta vipul",
+          "name": "Vipul Gupta"
+        },
+        {
+          "key": "richardson samuel",
+          "name": "Samuel Richardson"
+        },
+        {
+          "key": "joseph sebastian",
+          "name": "Sebastian Joseph"
+        },
+        {
+          "key": "isabelle sermadiras",
+          "name": "Isabelle Sermadiras"
+        },
+        {
+          "key": "dirk neumann",
+          "name": "Dirk Neumann"
+        },
+        {
+          "key": "piper sian",
+          "name": "Sian Piper"
+        },
+        {
+          "key": "amy heather",
+          "name": "Amy Heather"
+        },
+        {
+          "key": "christopher lloyd",
+          "name": "Christopher Lloyd"
+        },
+        {
+          "key": "betts catherine jean",
+          "name": "Catherine Jean Betts"
+        },
+        {
+          "key": "yuqian zhang",
+          "name": "Yuqian Zhang"
+        },
+        {
+          "key": "kubiak robert",
+          "name": "Robert J. Kubiak"
+        },
+        {
+          "key": "tang weifeng",
+          "name": "Weifeng Tang"
+        },
+        {
+          "key": "obrezanova olga",
+          "name": "Olga Obrezanova"
+        }
+      ],
+      "abstract_text": "Immunogenicity of biological therapeutics can reduce exposure, compromise efficacy, and increase safety risk. We assessed early-stage prediction of clinical immunogenicity using two complementary approaches: machine learning (ML) and quantitative systems pharmacology (QSP). For ML, we curated a dataset of 262 antibody therapeutics with reported clinical anti-drug antibody (ADA) incidence and engineered features spanning protein sequence descriptors, protein language model embeddings, predicted T-cell epitope content, product attributes, treatment regimens, and patient factors. Under cross-validation, performance was modest and did not improve with high-dimensional features or embeddings. The best model achieved 78% accuracy (53% precision), only slightly above a single-feature epitope content baseline, indicating that prediction was driven by epitope-related factors. In parallel, we developed a minimal QSP model of ADA formation and its pharmacokinetic (PK) consequences and compared it with an established multiscale model. The minimal model consistently overpredicted ADA incidence and exaggerated PK effects. When the multiscale model was applied to benralizumab and bococizumab, it also overpredicted ADA incidence, although calibration reduced this bias. Despite quantitative overprediction, the model preserved qualitative trends and relative ranking across doses and compounds. Overall, neither approach achieved high predictive accuracy for clinical ADA outcomes. However, epitope-based features provided decision-relevant signal, and QSP modeling was useful for retrospective analysis with potential to improve as data quality expands. Key limitations included heterogeneous ADA assays, aggregated trial data, and limited compound-specific immune parameters. These methods are therefore best viewed as decision-support tools for immunogenicity risk assessment and study design, rather than standalone predictors of clinical outcomes.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
     }
   ]
 }

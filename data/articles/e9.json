@@ -2968,16 +2968,18 @@
     {
       "id": "e9637a774f14433d0d3874e38a9e6469035ea5f66ade5deac5a36259011b2a1b",
       "identity_keys": [
+        "https://doi.org/10.1093/nsr/nwaf290",
         "https://doi.org/10.1101/2023.11.18.567666",
-        "https://openalex.org/W4388811481"
+        "https://openalex.org/W4388811481",
+        "https://openalex.org/W4412476052"
       ],
-      "title": "Diffusion in a quantized vector space generates non-idealized protein structures and predicts conformational distributions",
-      "link": "https://doi.org/10.1101/2023.11.18.567666",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2023/11/18/2023.11.18.567666.full.pdf",
-      "publication_date": "2023-11-18",
+      "title": "Designing flexible protein structures and sampling protein conformations with a unified model using vector quantization and diffusion",
+      "link": "https://doi.org/10.1093/nsr/nwaf290",
+      "pdf_url": "https://academic.oup.com/nsr/advance-article-pdf/doi/10.1093/nsr/nwaf290/63775577/nwaf290.pdf",
+      "publication_date": "2025-07-16",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "National Science Review",
       "authors": [
         {
           "key": "liu yufeng",
@@ -2988,11 +2990,15 @@
           "name": "Ling-Hui Chen"
         },
         {
+          "key": "chen quan",
+          "name": "Quan Chen"
+        },
+        {
           "key": "haiyan liu",
           "name": "Haiyan Liu"
         }
       ],
-      "abstract_text": "The power of diffusion probabilistic models (DDPMs) in protein design was recently demonstrated by methods that performs three-dimensional protein backbone denoising. However, these DDPMs tend to generate protein backbones of idealized secondary structures and short loops, lacking diverse, non-idealized local structural elements which are essential for the rich conformational dynamics of natural proteins. Moreover, the sampling power of DDPMs have not yet been utilized for predicting the conformational distributions of natural proteins of dynamic structures. Aiming at these two needs, we developed a model named PVQD (protein vector quantization and diffusion), which used an auto-encoder with vector quantization and a generative diffusion model in the latent space to jointly performing the challenging task of modeling complicated protein structures within an end-to-end framework. Our study demonstrated that in design PVQD generated designable protein structures containing non-idealized elements, while in single sequence-based structure prediction PVQD reproduced experimentally observed conformational variations for a set of natural proteins of dynamic structures.",
+      "abstract_text": "Conformational dynamics are often critical for protein functions. There is strong interest in deep learning models to predict the conformational distributions of proteins or design protein structures that can host rich conformational dynamics. Here we report PVQD (Protein Vector Quantization and Diffusion), a method using a vector-quantized auto-encoder to learn protein backbone latent representations and latent-space diffusion for backbone generation and for conformation sampling conditioned on native sequences. Comparisons show PVQD generates backbones with natural-like compositions of secondary structures, loop lengths, and domain sizes. In sampling conformations of natural proteins, PVQD better reproduces experimental structural variations in benchmark proteins than existing approaches. For K-Ras, KaiB, 4.1G CTD, and D-allose binding proteins, PVQD captures sequence-dependent effects on functional conformational dynamics. Thus, the latent space diffusion approach forms a valuable framework that can unify the prediction and design of protein structures with the capability of modeling conformational dynamics.",
       "discovery_sources": [
         {
           "kind": "curated_collection",

@@ -587,6 +587,8 @@
       "id": "d31c821eabb2c15d0b234723de0fddf838d839d1c3a814fdca9a53330ad9e7d5",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76760-5",
+        "https://doi.org/10.1101/2025.05.11.652819",
+        "https://openalex.org/W4410388528",
         "https://openalex.org/W7203818877"
       ],
       "title": "AI-enabled discovery and biochemical optimization of minibinders targeting cancer cell-surface proteins",
@@ -713,9 +715,18 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        },
+        {
+          "kind": "curated_collection",
+          "key": "peldom-protein-design",
+          "label": "Papers for Protein Design Using Deep Learning",
+          "url": "https://github.com/Peldom/papers_for_protein_design_using_DL"
         }
       ],
-      "curated_categories": []
+      "curated_categories": [
+        "6. Function to Structure",
+        "6.3 RoseTTAFold-based"
+      ]
     },
     {
       "id": "d31fc813bfdeb7b07a240ec54a10cf7da1d1df73da717a9b6596f1383c27e3d2",
@@ -5590,7 +5601,7 @@
         "https://doi.org/10.64898/2026.09.09.750355",
         "https://openalex.org/W7212324348"
       ],
-      "title": "Reframing enzyme function prediction as conditional generation",
+      "title": "Conditional generation for enzyme function",
       "link": "https://doi.org/10.64898/2026.09.09.750355",
       "pdf_url": null,
       "publication_date": "2026-09-11",
@@ -5635,19 +5646,19 @@
           "name": "Julia C. Reisenbauer"
         },
         {
-          "key": "bodén mikael",
-          "name": "Mikael Bodén"
-        },
-        {
           "key": "alexander tong",
           "name": "Alexander Tong"
+        },
+        {
+          "key": "bodén mikael",
+          "name": "Mikael Bodén"
         },
         {
           "key": "ariane mora",
           "name": "Ariane Mora"
         }
       ],
-      "abstract_text": "Enzymes frequently exhibit promiscuous activity beyond their native roles, providing starting-points for new functions. Finding these promiscuous enzymes, especially for non-native chemical transformations, is challenging but highly valuable, as they promise novel, sustainable solutions for chemistry and biotechnology. However, current machine learning methods are poorly suited to discovering unseen chemistry as they often frame function prediction as closed set classification or a retrieval task. Here, we present Fluxion, a generative deep learning framework that learns enzymatic catalysis by modeling dynamic electron flow trajectories across the enzyme’s catalytic residues. By combining both synthetic chemistry and biochemical datasets with protein language model representations, Fluxion generates multi-step electron-flow trajectories analogous to the arrow-pushing representations used to describe enzyme reaction mechanisms. Generation is conditioned on enzyme context, including the enzyme sequence, catalytic residues, substrates, and cofactors. We show that this conditioning allows Fluxion to learn enzyme-dependent regioselectivity across cytochrome P450 enzymes with different sequences shifting the predicted reaction sites for the same substrate. We then demonstrate that Fluxion’s embeddings are useful for downstream tasks, such as specificity prediction on two experimental datasets, with and without finetuning. Finally, we show that Fluxion has the potential to transfer synthetic chemical logic to biology; it can generate the observed non-native product from real-world non-native directed evolution screens. Our results establish a proof of concept that generative modeling through mechanistic representations of enzymes can shift enzyme function prediction beyond static database retrieval and closed set classification to function generation. This conceptual framework provides a stepping stone towards an in silico generative method to discover non-native biocatalysts.",
+      "abstract_text": "Engineering, designing and discovering enzymes requires predicting not only whether an enzyme accepts a given substrate, but also understanding which bonds are changed and how the enzyme sequence effects transformations. Current machine learning methods are unable to generalize to unseen chemistry. The current state-of-the-art tools frame function prediction as a closed set classification or as a retrieval task with static representations of chemical reactions excluding intermediate reaction mechanisms. Here, we present Fluxion, a generative deep learning framework that predicts enzymatic function by modeling electron flow trajectories conditioned on the enzyme sequence, catalytic residues, substrates, and cofactors. Given a reactant or intermediate, Fluxion can predict how bonds and non-bonding electrons rearrange during catalysis. On a new benchmark we constructed from the Mechanism and Catalytic Site Atlas, Fluxion's top-five accuracy for recovering individual steps in held-out mechanisms exceeded that of the only comparable method, EZFlow across both in, and out-of-distribution splits. Fluxion is able to predict the regioselective preference of both closely related and distally homologous cytochrome P450 enzymes. Finally, in directed evolution campaigns targeting native and new-to-nature reactions, Fluxion conditionally generates variant dependent product distributions. By using mechanistic representations of enzymatic catalysis, our results establish a conceptual framework for generative models for enzyme function, moving beyond static database retrieval and closed set classification.",
       "discovery_sources": [
         {
           "kind": "open_alex",

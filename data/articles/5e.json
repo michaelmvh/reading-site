@@ -1597,16 +1597,19 @@
       "id": "5e31f3a0f2108ce14dbf17bf934e84d012f9da0f80b70b9a732a1dd04ac18d3e",
       "identity_keys": [
         "https://arxiv.org/abs/2406.02610",
+        "https://doi.org/10.1093/bib/bbaf376",
+        "https://doi.org/10.21203/rs.3.rs-4990322/v1",
         "https://doi.org/10.48550/arxiv.2406.02610",
-        "https://openalex.org/W4399425604"
+        "https://openalex.org/W4399425604",
+        "https://openalex.org/W4416046652"
       ],
-      "title": "MoFormer: Multi-objective Antimicrobial Peptide Generation Based on Conditional Transformer Joint Multi-modal Fusion Descriptor",
-      "link": "https://doi.org/10.48550/arxiv.2406.02610",
-      "pdf_url": "https://arxiv.org/pdf/2406.02610",
-      "publication_date": "2024-06-03",
+      "title": "MOFormer: navigating the antimicrobial peptide design space with Pareto-based multi-objective transformer",
+      "link": "https://doi.org/10.1093/bib/bbaf376",
+      "pdf_url": "https://academic.oup.com/bib/article-pdf/26/6/bbaf376/65224823/bbaf376.pdf",
+      "publication_date": "2025-11-01",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "arXiv",
+      "venue": "Briefings in Bioinformatics",
       "authors": [
         {
           "key": "li wang",
@@ -1629,20 +1632,26 @@
           "name": "Xiucai Ye"
         },
         {
-          "key": "liu yiping",
-          "name": "Yiping Liu"
-        },
-        {
           "key": "sakurai tetsuya",
           "name": "Tetsuya Sakurai"
         },
         {
           "key": "xiangxiang zeng",
           "name": "Xiangxiang Zeng"
+        },
+        {
+          "key": "liu yiping",
+          "name": "Yiping Liu"
         }
       ],
-      "abstract_text": "Deep learning holds a big promise for optimizing existing peptides with more desirable properties, a critical step towards accelerating new drug discovery. Despite the recent emergence of several optimized Antimicrobial peptides(AMP) generation methods, multi-objective optimizations remain still quite challenging for the idealism-realism tradeoff. Here, we establish a multi-objective AMP synthesis pipeline (MoFormer) for the simultaneous optimization of multi-attributes of AMPs. MoFormer improves the desired attributes of AMP sequences in a highly structured latent space, guided by conditional constraints and fine-grained multi-descriptor. We show that MoFormer outperforms existing methods in the generation task of enhanced antimicrobial activity and minimal hemolysis. We also utilize a Pareto-based non-dominated sorting algorithm and proxies based on large model fine-tuning to hierarchically rank the candidates. We demonstrate substantial property improvement using MoFormer from two perspectives: (1) employing molecular simulations and scoring interactions among amino acids to decipher the structure and functionality of AMPs; (2) visualizing latent space to examine the qualities and distribution features, verifying an effective means to facilitate multi-objective optimization AMPs with design constraints",
+      "abstract_text": "Antimicrobial peptide (AMP) design through deep learning holds the potential to revolutionize antibiotic development. Despite recent progress in AMP generation, designing peptide antibiotics with multiple optimal properties remains a significant challenge. We present MOFormer, an advanced multi-objective AMP design pipeline capable of optimizing multiple AMP properties simultaneously. By leveraging a conditional Transformer, the model refines the AMP sequence-property landscape for efficient multi-objective generation. It also incorporates regularization techniques to maintain a highly structured space, enabling the sampling of precise and desirable candidates. Comparative analyses reveal that MOFormer achieves the optimal hypervolume in the multi-objective space, surpassing advanced methods in simultaneously maximizing antimicrobial activity (minimum inhibitory concentration) and minimizing hemolysis and toxicity, thereby yielding the most promising and desirable set of candidate peptides. When extended to a tri-objective scenario, MOFormer continues to exhibit remarkable optimization performance. Finally, we execute a hierarchical and rapid ranking of generated candidates based on Pareto fronts. We conducted a comprehensive validation of the physicochemical properties and target attributes of the candidates, while AlphaFold structure predictions revealed notably reliable predicted local distance difference test scores ranging from 70% to 87%. Our findings suggest that MOFormer holds potential to accelerate the discovery of efficacious peptide antibiotics by optimizing multi-objective trade-offs.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "curated_collection",
           "key": "peldom-protein-design",
@@ -3467,7 +3476,7 @@
         },
         {
           "key": "adam broerman",
-          "name": "Adam Broerman"
+          "name": "Adam J. Broerman"
         },
         {
           "key": "lichtenstein mauriz",
