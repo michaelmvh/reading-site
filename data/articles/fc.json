@@ -4298,6 +4298,49 @@
       "curated_categories": []
     },
     {
+      "id": "fcc6db16fbb808d4fdeb40ed64fd79b59c6a72901694633ddbde868427530386",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772736v1",
+        "https://doi.org/10.64898/2026.12.09.772736",
+        "https://www.biorxiv.org/content/early/2026/12/11/2026.12.09.772736.source.xml"
+      ],
+      "title": "RNAProfile-Q: an RNA foundation model for post-transcriptional regulation",
+      "link": "https://doi.org/10.64898/2026.12.09.772736",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772736v1.full.pdf",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ding",
+          "name": "Ding, K"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, L"
+        },
+        {
+          "key": "parker",
+          "name": "Parker, B"
+        },
+        {
+          "key": "wen",
+          "name": "Wen, J"
+        }
+      ],
+      "abstract_text": "RNA function emerges from the interplay between sequence and cellular context, yet experimental measurements of post-transcriptional regulation remain largely modelled in isolation. Here we present RNAProfile-Q, an RNA foundation model in which a shared encoder reads the RNA sequence and each experiment is a composable query of biological and assay-specific factors that conditions only the decoders. RNAProfile-Q predicts protein binding, structure, modification, polyadenylation, splicing and translation at nucleotide resolution. Our model outperforms specialist models for polyadenylation and N-methyladenosine modification while matching SpliceAI performance on splice-site prediction. Without variant-specific supervision, it ranks splice-disrupting variants across six genes (mean AUROC, 0.837 versus 0.530 before functional training), while retaining general-purpose RNA representations on BEACON. For withheld protein-cell combinations, the query composed for the correct cell predicts binding more accurately than the protein's query from its other cell line. This query-based framework enables learning across diverse post-transcriptional assays and extends RNA regulatory predictions beyond observed experimental contexts.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "fcc8b6d55feed0b1c068777d0c8538dede8b3edf2abf0f1790cf28f367e5d6ae",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69237-y",
