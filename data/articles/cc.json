@@ -2232,6 +2232,54 @@
       "curated_categories": []
     },
     {
+      "id": "cc73307975116d8eb35fcb24eaaf5a31c8667334052f19614ce3c83d0ecd98fe",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.08.16.745116v2",
+        "https://doi.org/10.64898/2026.08.16.745116",
+        "https://www.biorxiv.org/content/early/2026/08/21/2026.08.16.745116.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.08.16.745116.source.xml"
+      ],
+      "title": "AFilter: Improved Antibody Epitope Prediction by Machine Learning-Optimized Interface Energy Filtering of AlphaFold3-Predicted Complex",
+      "link": "https://doi.org/10.64898/2026.08.16.745116",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.16.745116v2.full.pdf",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "liu",
+          "name": "Liu, X"
+        },
+        {
+          "key": "gong",
+          "name": "Gong, P"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, C"
+        },
+        {
+          "key": "church",
+          "name": "Church, G"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Y. Y"
+        }
+      ],
+      "abstract_text": "AlphaFold3 (AF3) predicts protein-complex structures from sequence with near-experimental accuracy on many targets, substantially lowering the cost of mechanistic and therapeutic discovery. However, application to antibody epitope prediction is hampered by an approximately 63% failure rate. Comparing successful and failed AF3 predictions across antibody-antigen and nanobody-antigen complexes, we found that failed predictions share a distinctive energetic signature: distorted CDR-loop geometries and elevated van der Waals repulsion at the interface. Building upon these observations, we developed a machine learning-based interface energy filtering framework, designated AFilter, capable of eliminating over 90% of erroneous predictions while retaining approximately 90% of true positives on held-out validation data and 80-82% on an independent test set of complexes determined after the training-data cutoff. Because AFilter scores the structure itself rather than a predictor's confidence in its own sample, the criterion applies to coordinates of any origin: a variant of AFilter trained only on AF3 predictions, having never seen an experimental structure, accepted 93-95% of held-out crystal structures while rejecting roughly 78% of incorrectly docked AF3 poses, whereas AF3's ipTM accepted only 60% of those same crystal structures. On the validation set AFilter retained 97.1% of correctly docked nanobody-antigen and 92.5% of antibody-antigen conformations, against 69.8% and 63.1% for ipTM at its conventional 0.8 cutoff, at false positive rates of 1.4% and 7.5% versus 4.3% and 4.2%. In a like-for-like comparison restricted to AF3 predictions, with PDB entries held out of training, the two are of comparable discriminative power, so the advantage lies in recall and in portability across structure sources rather than in raw ranking. When applied to NeuroMab antibodies of unknown structure, AFilter prioritized high-confidence epitope predictions that AF3 sampling alone could not reliably surface. As a lightweight post-hoc filter (<5% computational overhead) that requires no re-docking, AFilter is directly compatible with existing AF3 prediction pipelines and, in principle, transferable to other diffusion-based complex predictors, providing a practical quality-assurance layer for antibody epitope mapping in early-stage drug discovery.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "cc74e352cc7a3f2e585d5f032c6fef27404a569010718fdc0e6075fd3ae2c95c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77422-2",

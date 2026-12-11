@@ -3024,6 +3024,44 @@
       "curated_categories": []
     },
     {
+      "id": "0d7c0cfd7fc11cb71cf8798f80d9416ba988b6d2c1c72c01aacd84e05989c723",
+      "identity_keys": [
+        "arxiv:2612.15808",
+        "https://doi.org/10.48550/arXiv.2612.15808"
+      ],
+      "title": "CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis",
+      "link": "https://doi.org/10.48550/arXiv.2612.15808",
+      "pdf_url": "https://arxiv.org/pdf/2612.15808v1",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "jingfeng pan",
+          "name": "Jingfeng Pan"
+        },
+        {
+          "key": "manuel schürch",
+          "name": "Manuel Schürch"
+        },
+        {
+          "key": "guan guoye",
+          "name": "Guoye Guan"
+        }
+      ],
+      "abstract_text": "Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenesis. Our framework, CellDev-LLM, serializes a short window of a cell's history (cell size, age and reporter-based gene expression assigned by cell identity) as text, optionally adds an image of the cell, extracts frozen embeddings from Gemma 3 4B and trains lightweight predictors on them. Using cell-resolved time-lapse data from one wild-type embryo and five cell-level train-test splits, we evaluated prediction of terminal fate, time to division and future measurements. Given the same measurements, CellDev-LLM performed comparably to the best conventional baselines: averaged over the five splits, its seven-class fate accuracy was 73.9% (baseline, 73.0%) and its mean absolute error for time to division was 5.50 time points (baseline, 5.55). Adding a segmented image raised fate accuracy to 79.3%. For both tasks, adding cell size and age to gene expression and lengthening the input window improved performance. Together, these tasks and matched baselines provide a benchmark for cell-level developmental prediction with multimodal large language models, in which text and images enter through a single input interface.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0d7da4cfc4ec45d36c4333b85d4fd2237a2d5fa72035d19c63be0c23dd67663c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66495-0",

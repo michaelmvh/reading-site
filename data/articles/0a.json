@@ -303,6 +303,40 @@
       "curated_categories": []
     },
     {
+      "id": "0a08476086e65201b4f7ef946867493923edd937531df2429ba7afaebd6a5e15",
+      "identity_keys": [
+        "arxiv:2612.16246",
+        "https://doi.org/10.48550/arXiv.2612.16246"
+      ],
+      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+      "link": "https://doi.org/10.48550/arXiv.2612.16246",
+      "pdf_url": "https://arxiv.org/pdf/2612.16246v1",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "el moctar mohamed sid sidi",
+          "name": "Sidi Mohamed Sid'El Moctar"
+        },
+        {
+          "key": "bouvrais hélène",
+          "name": "Hélène Bouvrais"
+        }
+      ],
+      "abstract_text": "Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of annotated data. Recent convolutional, Transformer-based, diffusion, and foundation-model approaches have improved segmentation performance, but often rely on larger models or computationally demanding inference procedures. Besides, most models are specialized for specific structures (e.g., blood vessels) limiting their generalization. We present DGCA-UNet, a lightweight encoder-decoder generalist network for 2D curvilinear structure segmentation. The model combines compact residual blocks with a decoder-guided coupled attention (DGCA) module on the skip connections. DGCA leverages decoder information to estimate spatial saliency, reuses this saliency to compute channel statistics, and employs an identity-preserving gate that leaves the skip pathway unchanged at initialization. This architecture preserves multi-scale spatial information and filters relevant information, while introducing only a small parameter overhead. We evaluate DGCA-UNet on retinal blood vessel, nerve fiber, coronary artery, and microtubule images, including noisy or low-contrast fluorescence microscopy images with limited data. Across these heterogeneous datasets, DGCA-UNet achieves competitive or leading segmentation performance with only 0.245 million parameters, requiring substantially fewer parameters and less computation than larger models. Our results demonstrate that a compact attention mechanism, which is decoder-guided and couples spatial and channel attention, can effectively improve skip-feature selection across different structures and imaging conditions, providing an efficient alternative for resource-constrained biomedical image segmentation.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0a0b8ef60ff9ef613083b4725940e4f386ff504f4a644fa1ea84d0803efd026d",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68288-5",

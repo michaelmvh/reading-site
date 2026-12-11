@@ -87,82 +87,82 @@
       ],
       "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
       "link": "https://doi.org/10.64898/2026.12.01.770703",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/02/2026.12.01.770703.full.pdf",
-      "publication_date": "2026-12-02",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v5.full.pdf",
+      "publication_date": "2026-12-08",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "han zhang",
-          "name": "Han Zhang"
+          "key": "zhang",
+          "name": "Zhang, H"
         },
         {
-          "key": "chen tang",
-          "name": "Chen Tang"
+          "key": "tang",
+          "name": "Tang, C"
         },
         {
-          "key": "aoran wang",
-          "name": "Aoran Wang"
+          "key": "wang",
+          "name": "Wang, A"
         },
         {
-          "key": "li mingxiao",
-          "name": "Mingxiao Li"
+          "key": "li",
+          "name": "Li, M"
         },
         {
-          "key": "jinouwen zhang",
-          "name": "Jinouwen Zhang"
+          "key": "zhang",
+          "name": "Zhang, J"
         },
         {
-          "key": "kong linghao",
-          "name": "Linghao Kong"
+          "key": "kong",
+          "name": "Kong, L"
         },
         {
-          "key": "encheng su",
-          "name": "Encheng Su"
+          "key": "su",
+          "name": "Su, E"
         },
         {
-          "key": "jianyu wu",
-          "name": "Jianyu Wu"
+          "key": "wu",
+          "name": "Wu, J"
         },
         {
-          "key": "li yulin",
-          "name": "Yulin Li"
+          "key": "li",
+          "name": "Li, Y"
         },
         {
-          "key": "yang zhenyu",
-          "name": "Zhenyu Yang"
+          "key": "yang",
+          "name": "Yang, Z"
         },
         {
-          "key": "jianyang zhang",
-          "name": "Jianyang Zhang"
+          "key": "zhang",
+          "name": "Zhang, J"
         },
         {
-          "key": "fu rong",
-          "name": "Rong Fu"
+          "key": "fu",
+          "name": "Fu, R"
         },
         {
-          "key": "hengjie li",
-          "name": "Hengjie Li"
+          "key": "li",
+          "name": "Li, H"
         },
         {
-          "key": "wang yizhou",
-          "name": "Yizhou Wang"
+          "key": "wang",
+          "name": "Wang, Y"
         },
         {
-          "key": "ouyang wanli",
-          "name": "Wanli Ouyang"
+          "key": "ouyang",
+          "name": "Ouyang, W"
         },
         {
-          "key": "shixiang tang",
-          "name": "Shixiang Tang"
+          "key": "tang",
+          "name": "Tang, S"
         },
         {
-          "key": "bai lei",
-          "name": "Lei Bai"
+          "key": "bai",
+          "name": "Bai, L"
         }
       ],
-      "abstract_text": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) † and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
+      "abstract_text": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
       "discovery_sources": [
         {
           "kind": "open_alex",

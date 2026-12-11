@@ -3386,6 +3386,45 @@
       "curated_categories": []
     },
     {
+      "id": "9b8003a32b3636d7763aa3763ef89365701acf768654f3c4e4c48137b60109ed",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772503v1",
+        "https://doi.org/10.64898/2026.12.09.772503",
+        "https://www.biorxiv.org/content/early/2026/12/11/2026.12.09.772503.source.xml"
+      ],
+      "title": "DuoSparse: Dual-agent-guided Sparse Multi-objective Optimization for Microbial Cell Factory Design",
+      "link": "https://doi.org/10.64898/2026.12.09.772503",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772503v1.full.pdf",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "liao",
+          "name": "Liao, W"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, L"
+        },
+        {
+          "key": "yan",
+          "name": "Yan, X"
+        }
+      ],
+      "abstract_text": "Microbial cell factories produce specialty chemicals and can supply organic acids for metal recovery from industrial residues. Selecting sparse edit combinations that balance product secretion, growth and substrate use is challenging because of the large combinatorial search space and context-dependent intervention effects. Here, we present DuoSparse, a large-scale sparse multi-objective evolutionary algorithm guided by biological priors for strain design. We configured two agents based on a large language model: the Analyst combines tool-assisted retrieval from literature, databases and the host model with task-specific reasoning, while the Reviewer checks source-linked claims and assigns gene importance and confidence ratings. Frozen before optimization, these priors direct search effort towards higher-priority genes while keeping all model-supported editable genes eligible. An adapted evaluation module maps complete edit combinations to enzyme-use constraints and predicts phenotypes using enzyme-constrained genome-scale metabolic models. For 2-phenylethanol production from glucose in Saccharomyces cerevisiae, DuoSparse improved convergence and coverage of predicted metabolic trade-offs relative to the nondominated sorting genetic algorithm II (NSGA-II) and numerically prescored sparse methods, with 69.4% fewer edited genes on average than NSGA-II. Shuffling gene priorities reduced trade-off coverage and increased mean edit count. For citrate production from glycerol in Yarrowia lipolytica, DuoSparse more consistently identified designs combining high predicted secretion with few edits than numerically prescored sparse methods. Overall, DuoSparse advances evidence-guided sparse strain design across production tasks and provides a computational foundation for developing glycerol-derived bioleachants for rare-earth recovery and circular resource use.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9b809c31a69e787558a308922c4eb1d3d7d6a3bbcbaaed8acebe59716c92d68d",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64793-1",
@@ -5702,6 +5741,58 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "9bf4253888cf7170e84e30911a05d2aa53bb5c6305f65a85dc7d39d2075c758f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.29.735243v2",
+        "https://doi.org/10.64898/2026.06.29.735243",
+        "https://www.biorxiv.org/content/early/2026/07/03/2026.06.29.735243.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.06.29.735243.source.xml"
+      ],
+      "title": "GLproxScape reconstructs spatial chromatin occupancy landscapes from tiled genomic locus proteomics",
+      "link": "https://doi.org/10.64898/2026.06.29.735243",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.29.735243v2.full.pdf",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ozcan",
+          "name": "Ozcan, S. C"
+        },
+        {
+          "key": "sergi",
+          "name": "Sergi, B"
+        },
+        {
+          "key": "yildirim",
+          "name": "Yildirim, B"
+        },
+        {
+          "key": "cagiral",
+          "name": "Cagiral, U"
+        },
+        {
+          "key": "gonen",
+          "name": "Gonen, M"
+        },
+        {
+          "key": "acilan ayhan",
+          "name": "ACILAN AYHAN, C"
+        }
+      ],
+      "abstract_text": "Background: Genomic locus proteomics combines proximity labeling with mass spectrometry to identify the proteins associated with user-defined genomic loci. However, per-region enrichment values from tiled guide designs are typically pooled before hit calling, which discards the spatial information carried by overlapping measurements. Results: We describe GLproxScape, an R package that treats per-region enrichments as indirect spatial measurements and uses a Gaussian labeling-kernel model to estimate continuous enrichment profiles along the targeted locus. Sequence-specific transcription factors are localized by motif- anchored, kernel-regression-based event calling with JASPAR, HOCOMOCO or CIS-BP position weight matrices, while chromatin regulators that lack defined DNA-binding motifs are assigned to broad enrichment zones, which can be compared across members of multi-subunit complexes. Applied to published genomic locus proteomics datasets at the human TERT, MYC, FOXP2, and FOXQ1 loci and the mouse Ripk3 locus, GLproxScape recovered known regulators with predicted positions independently supported by ChIP-Atlas peaks, identified candidate co-binding relationships, and reconstructed overlapping occupancy zones of chromatin complex members that pooled analyses do not localize. Systematic single-guide RNA (sgRNA) ablation showed that densely tiled designs improve event recovery and positional stability. Conclusions: GLproxScape converts tiled genomic locus proteomics data into spatially resolved, testable predictions of transcription factor binding events and chromatin regulator occupancy zones, and provides practical guidance on sgRNA tiling for future genomic locus proteomics studies.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -800,6 +800,45 @@
       "curated_categories": []
     },
     {
+      "id": "a91d6264a18ed575dbb43ffd4f224096253a76fcc7cd5459cb122b67d56cd7b4",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772584v1",
+        "https://doi.org/10.64898/2026.12.09.772584",
+        "https://www.biorxiv.org/content/early/2026/12/11/2026.12.09.772584.source.xml"
+      ],
+      "title": "DrugZip: A multimodal task-agnostic drug representation",
+      "link": "https://doi.org/10.64898/2026.12.09.772584",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772584v1.full.pdf",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "mahmoudi",
+          "name": "Mahmoudi, M. M"
+        },
+        {
+          "key": "brouwer",
+          "name": "Brouwer, N"
+        },
+        {
+          "key": "reinders",
+          "name": "Reinders, M"
+        }
+      ],
+      "abstract_text": "Small molecules are usually represented by their chemical structure, which overlooks their interactions in a broader biological context. The Chemical Checker (CC) addresses this by characterizing drugs across 25 bioactivity spaces, yielding a 3,200-dimensionsal profile per drug. We introduce DrugZip, a method for compressing these profiles into compact, task-agnostic embeddings, and compare it with variational and denoising autoencoders. DrugZip retains the stochastic encoder of a variational autoencoder but removes the KL regularization term. On 1.23 million compounds, we find that KL-regularized models suffer from latent space collapse, whereas both DrugZip and the denoising autoencoder (AE) learn non-collapsed representations. However, despite similar reconstruction quality, DrugZip preserves substantially more of the original bioactivity-space geometry, retaining 58% of each drugs 10 nearest neighbors compared with 19% for the denoising autoencoder. We evaluate the learned representations across drug synergy, sensitivity and transcriptional-response prediction. DrugZip achieves the highest mean AUC across three held-out-tissue synergy tiers, while other downstream evaluations show less consistent differences between representations. These findings demonstrate that avoiding collapse and achieving accurate reconstruction are not sufficient to assess drug embeddings and highlight the importance of evaluating their geometric properties alongside downstream predictive performance.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a91da0f9226545f73928738b0fec656479185f3eef00b249d265e9dc8235f37c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77594-x",

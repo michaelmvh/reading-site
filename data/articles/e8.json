@@ -2913,6 +2913,64 @@
       "curated_categories": []
     },
     {
+      "id": "e89c293701ad017fa33f53cb82cffab5b9ebe90eec43d7df04f69aa70d707d0a",
+      "identity_keys": [
+        "arxiv:2612.17267",
+        "https://doi.org/10.48550/arXiv.2612.17267"
+      ],
+      "title": "Massively Parallel Simulation of Peptide Interactions",
+      "link": "https://doi.org/10.48550/arXiv.2612.17267",
+      "pdf_url": "https://arxiv.org/pdf/2612.17267v1",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "charlie tan",
+          "name": "Charlie B. Tan"
+        },
+        {
+          "key": "ojeda pujalte sebastian",
+          "name": "Sebastian Pujalte Ojeda"
+        },
+        {
+          "key": "abrudan alex",
+          "name": "Alex Abrudan"
+        },
+        {
+          "key": "saifuddin syed",
+          "name": "Saifuddin Syed"
+        },
+        {
+          "key": "michele vendruscolo",
+          "name": "Michele Vendruscolo"
+        },
+        {
+          "key": "knowles tuomas",
+          "name": "Tuomas P. J. Knowles"
+        },
+        {
+          "key": "bronstein michael",
+          "name": "Michael M. Bronstein"
+        },
+        {
+          "key": "alexander tong",
+          "name": "Alexander Tong"
+        }
+      ],
+      "abstract_text": "Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited existing all-atom peptide datasets to short, isolated chains. Here we introduce Replix, an implementation of replica exchange molecular dynamics that enables concurrent simulation of many distinct molecular systems on graphics processing units. Using Replix, we generate ReplixDB, a dataset of 277,886 all-atom implicit-solvent simulations of 233,179 systems, including 127,340 dimers, at an estimated 93% lower cost than equivalent simulations with OpenMM / OpenMMTools. Chains range from 1 to 20 residues in length, with dimers covering all length pairings. The dataset spans naturally occurring sequences and sparsely populated regions of sequence space, and includes 28,344 point mutants. To probe sensitivity to the choice of force field, we simulate 19% of the systems with two force fields, finding substantial differences in predicted chain compaction and intermolecular association. Replix and ReplixDB are openly available and provide a basis for developing physics-based and machine-learning methods to predict peptide conformations and interactions from sequence.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "e89ee5cab739b2c8fd002ca4631a90e1d2a482891c3d3bc9d8323f63e6f2df25",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67835-w",

@@ -2111,6 +2111,48 @@
       "curated_categories": []
     },
     {
+      "id": "806a68458a4dedb5b7393dc214b33bdf4d56ff44e57a19d1f509c7bf38cef947",
+      "identity_keys": [
+        "arxiv:2606.14510",
+        "https://doi.org/10.48550/arXiv.2606.14510"
+      ],
+      "title": "PepALD: Macrocyclic Peptide Generation via Autoregressive Latent Diffusion",
+      "link": "https://doi.org/10.48550/arXiv.2606.14510",
+      "pdf_url": "https://arxiv.org/pdf/2606.14510",
+      "publication_date": "2026-06-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "junming zhang",
+          "name": "Junming Zhang"
+        },
+        {
+          "key": "siyu yi",
+          "name": "Siyu Yi"
+        },
+        {
+          "key": "ju wei",
+          "name": "Wei Ju"
+        },
+        {
+          "key": "gu zhonghui",
+          "name": "Zhonghui Gu"
+        }
+      ],
+      "abstract_text": "Macrocyclic peptides are promising therapeutic candidates for intracellular targets, but their design requires simultaneous control over non-natural monomer chemistry, ring topology, membrane permeability, and target binding. Existing SMILES- or HELM-string generative models either operate in long atom-level sequence spaces or treat monomers as symbolic tokens with limited chemical grounding. We introduce PepALD, an Autoregressive Latent Diffusion (ALD) generative framework for de novo macrocyclic peptide generation. The model represents HELM monomers with structured chemical embeddings, generates each residue through context-conditioned diffusion in chemically informed latent space, predicts R-group-aware ring closures during autoregressive generation, and aligns the denoiser to affinity rewards using winner-protected diffusion-adapted preference optimization. Extensive experiments show that PepALD consistently achieves superior generation quality over representative peptide generation baselines, with stronger validity, uniqueness, diversity, and novelty. In target-focused case studies, PepALD further improves the affinity-oriented objective under reward optimization while preserving permeability and solubility, supporting de novo macrocyclic peptide generation as well as downstream property-guided design.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "806b6286c7b30a23673fec27b2bbb2be85c18c58423f7c2538d0180ec35c71d3",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-71478-w",
