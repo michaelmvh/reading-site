@@ -3917,6 +3917,49 @@
       "curated_categories": []
     },
     {
+      "id": "72b9a0bc01ce26b0cade17cf133370136aea9c2e428916d25819e1d40c761d11",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.772400v1",
+        "https://doi.org/10.64898/2026.12.08.772400",
+        "https://www.biorxiv.org/content/early/2026/12/11/2026.12.08.772400.source.xml"
+      ],
+      "title": "Searching a Billion Molecules for a Dollar per Thousand Queries: BitBIRCH Clusters as a Similarity Search Index",
+      "link": "https://doi.org/10.64898/2026.12.08.772400",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772400v1.full.pdf",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lzicar",
+          "name": "Lzicar, M"
+        },
+        {
+          "key": "surendran",
+          "name": "Surendran, A. A"
+        },
+        {
+          "key": "pickering",
+          "name": "Pickering, I"
+        },
+        {
+          "key": "miranda quintana",
+          "name": "Miranda Quintana, R. A"
+        }
+      ],
+      "abstract_text": "Similarity searching is a fundamental task in cheminformatics, but the growing size of make-on-demand compound collections makes this an increasingly taxing problem. Just the storage of one billion 2048-bit fingerprints alone requires substantial memory, making exhaustive searches computationally expensive. Here, we present an approach that repurposes existing BitBIRCH clusters as an inverted-file index, leveraging the efficiency of a clustering algorithm proven to perform on multi-billion libraries. Clusters are split and merged into approximately sqrt{N} balanced search lists. Then, a routing procedure ranks these lists, restricting exact similarity comparisons only to the most promising candidates. The approach is implemented in the open-source bblean package, which provides three routing strategies. On a library of one billion Enamine REAL molecules, the default router achieved 95% nearest-neighbor recall while substantially reducing search time relative to exhaustive search, with the representative-scoring showing sublinear scaling across multiple datasets.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "72ba03308598a6a10f195f61c23177c54a9308dcf0d0f921531cbf2ccad6b796",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74044-6",

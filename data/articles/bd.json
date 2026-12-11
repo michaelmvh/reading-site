@@ -4259,6 +4259,61 @@
       "curated_categories": []
     },
     {
+      "id": "bdb4af99a1d02e82cb55d255860784879fc958778755e95b5ca42891e8aa0be2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.10.772846v1",
+        "https://doi.org/10.64898/2026.12.10.772846",
+        "https://www.biorxiv.org/content/early/2026/12/11/2026.12.10.772846.source.xml"
+      ],
+      "title": "FragSift: Learning from Quantum-Scored Fragments Enables Efficient Molecular Screening",
+      "link": "https://doi.org/10.64898/2026.12.10.772846",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772846v1.full.pdf",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "eyrilmez",
+          "name": "Eyrilmez, S. M"
+        },
+        {
+          "key": "kopko",
+          "name": "Kopko, J"
+        },
+        {
+          "key": "mazurenko",
+          "name": "Mazurenko, S"
+        },
+        {
+          "key": "sedlar",
+          "name": "Sedlar, J"
+        },
+        {
+          "key": "damborsky",
+          "name": "Damborsky, J"
+        },
+        {
+          "key": "sivic",
+          "name": "Sivic, J"
+        },
+        {
+          "key": "bednar",
+          "name": "Bednar, D"
+        }
+      ],
+      "abstract_text": "Screening large molecular libraries requires identifying promising compounds before applying expensive physical calculations. Machine-learning models can accelerate this selection, but often rely on limited experimental binding-affinity data. Here we dock and relax fragments containing at most 13 heavy atoms into each target's binding site. We train target-specific graph neural networks contrastively using semi-empirical quantum-mechanical (SQM) scores of favorable and unfavorable configurations. These models generalize to ranking larger, drug-sized molecules. Across six retrospective DEKOIS 2.0 targets, our FragSift model forwards 3% of each library to SQM rescoring, reducing this dominant computational cost 33-fold. Selecting the six highest-ranked candidates per target (36 in total) recovers 23 known active compounds, compared with 24 after full-library SQM rescoring. On its own, the learned model places an active among the top six for every target, including one where docking and molecular-mechanics scoring place none. Together, target-specific physical supervision and transfer across molecular size enable efficient screening without experimental binding-affinity labels.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "bdb621cd747fb23e0fc365b220abda798cf441797b900c31e743a7aa0ab31fe5",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-71969-w",
