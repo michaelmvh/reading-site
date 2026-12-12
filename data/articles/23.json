@@ -2726,7 +2726,7 @@
       ],
       "title": "Protein Inverse Folding From Structure Feedback",
       "link": "https://doi.org/10.52202/085713-0820",
-      "pdf_url": null,
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/22ed94fe31a4c9561a5cf7fb4d868523-Paper-Conference.pdf",
       "publication_date": "2025-01-01",
       "publication_date_precision": "unknown",
       "collection_date": null,
@@ -6222,16 +6222,17 @@
     {
       "id": "23dec327e74f68615a79cab252d5fb2707939445a6fe4ccd2d06802e5db3ca43",
       "identity_keys": [
+        "https://doi.org/10.1093/bioinformatics/btag923",
         "https://doi.org/10.48550/arxiv.2512.05794",
         "https://openalex.org/W4417143412"
       ],
       "title": "Mechanistic Interpretability of Antibody Language Models Using SAEs",
-      "link": "https://doi.org/10.48550/arxiv.2512.05794",
-      "pdf_url": "https://arxiv.org/pdf/2512.05794",
-      "publication_date": "2025-12-05",
+      "link": "https://doi.org/10.1093/bioinformatics/btag923",
+      "pdf_url": null,
+      "publication_date": "2026-12-11",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "arXiv",
+      "venue": "Bioinformatics",
       "authors": [
         {
           "key": "haque rebonto",
@@ -6255,14 +6256,14 @@
         },
         {
           "key": "anna beukenhorst",
-          "name": "Anna L. Beukenhorst"
+          "name": "Anna L Beukenhorst"
         },
         {
           "key": "charlotte deane mary",
           "name": "Charlotte Mary Deane"
         }
       ],
-      "abstract_text": "Sparse autoencoders (SAEs) are a mechanistic interpretability technique that have been used to provide insight into learned concepts within large protein language models. Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation. We show that TopK SAEs can reveal biologically meaningful latent features, but high feature-concept correlation does not guarantee causal control over generation. In contrast, Ordered SAEs impose a hierarchical structure that reliably identifies steerable features, but at the expense of more complex and less interpretable activation patterns. These findings advance the mechanistic interpretability of domain-specific protein language models and suggest that, while TopK SAEs suffice for mapping latent features to concepts, Ordered SAEs are preferable when precise generative steering is required.",
+      "abstract_text": "MOTIVATION: Sparse autoencoders (SAEs) are a mechanistic interpretability technique that has been used to provide insight into learned concepts within large protein language models. Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation. RESULTS: We show that TopK SAEs can reveal biologically meaningful latent features, but high feature-concept correlation does not guarantee control over generation. In a systematic benchmark performing steering toward six heavy J genes using three antibody language models, the latents most predictive of a gene steered generation toward it no more often than randomly chosen baseline latents. Latents selected instead by the amino acids their decoder vectors favour in the model's output did steer all three models toward the target J gene more often than baseline latents. These findings advance the mechanistic interpretability of domain-specific protein language models and suggest that, while SAE latents suffice for mapping latent features to concepts, steering generation is better served by selecting latents for their effect on the output than for their correlation with a concept. AVAILABILITY AND IMPLEMENTATION: The code is available at https://github.com/oxpig/plm-sae; an archived snapshot with datasets, SAE checkpoints, result tables and steered libraries is on Zenodo (https://doi.org/10.5281/zenodo.23769036). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
       "discovery_sources": [
         {
           "kind": "open_alex",
