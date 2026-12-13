@@ -2502,6 +2502,156 @@
       ]
     },
     {
+      "id": "8f6dd2a1a733c85490822143e67ab5060755218605ad1ee6080ba775b6f9ac74",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.10.772541v1",
+        "https://doi.org/10.64898/2026.12.10.772541",
+        "https://www.biorxiv.org/content/early/2026/12/12/2026.12.10.772541.source.xml"
+      ],
+      "title": "ViroCatch: sensitive enrichment of divergent human-infecting viruses via nanopore adaptive sampling",
+      "link": "https://doi.org/10.64898/2026.12.10.772541",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1.full.pdf",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "jaya",
+          "name": "Jaya, R"
+        },
+        {
+          "key": "jalali",
+          "name": "Jalali, T"
+        },
+        {
+          "key": "mohamed naim",
+          "name": "Mohamed Naim, A. N"
+        },
+        {
+          "key": "lim",
+          "name": "Lim, K. M"
+        },
+        {
+          "key": "gu",
+          "name": "Gu, Z"
+        },
+        {
+          "key": "suphavilai",
+          "name": "Suphavilai, C"
+        },
+        {
+          "key": "ki ko kwan",
+          "name": "Kwan Ki Ko, K"
+        },
+        {
+          "key": "ismail",
+          "name": "Ismail, M. H"
+        },
+        {
+          "key": "wong",
+          "name": "Wong, J"
+        },
+        {
+          "key": "da peres silva",
+          "name": "Peres da Silva, R"
+        },
+        {
+          "key": "nagarajan",
+          "name": "Nagarajan, N"
+        }
+      ],
+      "abstract_text": "Summary: Nanopore adaptive sampling can enrich target sequences during sequencing, but mapping-based approaches lose sensitivity for reads that diverge from indexed genomes and cannot detect viruses absent from the reference. ViroCatch combines minimap2 with a compact DNA convolutional neural network trained with outlier exposure to recover viral read chunks missed by mapping. On held-out human-infecting viruses, ViroCatch achieved higher normalized ANI-recall AUC than minimap2 and ReadBouncer across 200, 400, and 800 bp chunks, while rejecting more than 98% of unseen background organisms. In adaptive-sampling simulations using real nanopore wastewater data with 0.01% viral spike-in, ViroCatch achieved the highest median absolute enrichment factor (AEF) AUC and significantly outperformed both baselines in paired genome-level comparisons. In MinKNOW playback of wastewater experimentally spiked with Enterovirus and Rhinovirus, ViroCatch achieved higher AEF than minimap2 and ReadBouncer at 0.01% spike-in, by 37.9% and 54.3% for Enterovirus and by 25.7% and 49.4% for Rhinovirus, respectively. ViroCatch thus extends nanopore adaptive sampling to viruses absent from the reference index, adding selective enrichment as a software-only layer at no additional wet-lab cost. Availability and Implementation: ViroCatch is freely available under an open-source license at https://github.com/csb5/ViroCatch; the version reported here, together with documentation and the nanopore playback dataset of viruses spiked into wastewater, is archived at https://doi.org/10.5281/zenodo.25012239.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "8f6e42a21ba9187c24d2d374b2022f267b5e7a06dd9cf4bc4e2f043959dfd3d6",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772751v1",
+        "https://doi.org/10.64898/2026.12.09.772751",
+        "https://www.biorxiv.org/content/early/2026/12/12/2026.12.09.772751.source.xml"
+      ],
+      "title": "Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade",
+      "link": "https://doi.org/10.64898/2026.12.09.772751",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772751v1.full.pdf",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhang",
+          "name": "Zhang, Z"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, R"
+        },
+        {
+          "key": "xu",
+          "name": "Xu, W"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, J"
+        },
+        {
+          "key": "peng",
+          "name": "Peng, L"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        },
+        {
+          "key": "sun",
+          "name": "Sun, X"
+        },
+        {
+          "key": "kong",
+          "name": "Kong, D"
+        },
+        {
+          "key": "tan",
+          "name": "Tan, N"
+        },
+        {
+          "key": "tang",
+          "name": "Tang, Y"
+        },
+        {
+          "key": "gan",
+          "name": "Gan, X"
+        },
+        {
+          "key": "tang",
+          "name": "Tang, J"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Y"
+        }
+      ],
+      "abstract_text": "Immune checkpoint blockade has transformed cancer treatment, yet durable responses remain limited by tumor heterogeneity and immune variability. Herbal medicines hold potential to work as immune-modulating adjuncts, but their rational combination with PD-1/PD-L1 antibodies is hindered by the lack of computational representations that can place multi-component herbs and single drugs in a shared pharmacological space. Here, we develop HerbNetSpace, a knowledge-guided representation learning framework that integrates herb-target, drug-target, disease-gene, protein-protein interaction, and semantic similarity relationships into a unified herb-drug-disease embedding space. The drug combination prediction model based on HerbNetSpace representation outperforms existing biomedical models (such as Biolink, BioLORD, and SapBERT). Applied to PD-L1 blockade, the model prioritized Cuscuta chinensis as a potential combination with atezolizumab to improve the drug sensitivity. In a syngeneic lung cancer model, Cuscuta enhanced the antitumor effect of anti-PD-L1 therapy without direct cytotoxicity toward tumor cells. Single-cell virtual perturbation analysis linked this synergy to antigen-presentation-associated stromal remodeling, and flow cytometry confirmed increased tumor-infiltrating CD11b+ cells and CD8+ T cells. Additionally, retrospective real-world validation on 17,318 patients with cancer and 235,547 clinical records confirmed the clinical benefit and safety of the combination of atezolizumab and Cuscuta chinensis. These findings establish a generalizable framework for interpretable botanical drug discovery and provide a rational route for designing immune checkpoint combinations with botanical medicines.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8f722910c9b3f5dd19e551f22df63603d6f8911763adf6463adfe2fa18d442d3",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02638-7",
