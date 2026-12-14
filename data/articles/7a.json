@@ -4888,6 +4888,81 @@
       ]
     },
     {
+      "id": "7aae74668d35a3d7c0c6bf4beaacd2b6a64e18158d72114cc54f21dbd874b89b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.11.773396v1",
+        "https://doi.org/10.64898/2026.12.11.773396",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.11.773396.source.xml"
+      ],
+      "title": "Mouse estrous cycle classifier: a multiple-instance learning framework for vaginal cytology staging.",
+      "link": "https://doi.org/10.64898/2026.12.11.773396",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773396v1.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "erives gutierrez",
+          "name": "Gutierrez Erives, G"
+        },
+        {
+          "key": "phillips",
+          "name": "Phillips, S"
+        },
+        {
+          "key": "renwick",
+          "name": "Renwick, A. N"
+        },
+        {
+          "key": "wilson",
+          "name": "Wilson, C. L"
+        },
+        {
+          "key": "collins",
+          "name": "Collins, M. E"
+        },
+        {
+          "key": "lovell",
+          "name": "Lovell, T. N"
+        },
+        {
+          "key": "rosenberg",
+          "name": "Rosenberg, C. P"
+        },
+        {
+          "key": "strauss",
+          "name": "Strauss, E"
+        },
+        {
+          "key": "piet",
+          "name": "Piet, R"
+        },
+        {
+          "key": "nestor",
+          "name": "Nestor, C. C"
+        },
+        {
+          "key": "mccosh",
+          "name": "McCosh, R. B"
+        },
+        {
+          "key": "bobadilla",
+          "name": "Bobadilla, A.-C"
+        }
+      ],
+      "abstract_text": "Tracking the rodent estrous cycle by vaginal cytology is essential for interpreting hormone-sensitive findings in preclinical research. However, manual staging is labor-intensive and prone to inter-observer disagreement. Automated image classifiers can reduce this bottleneck, but existing whole-image models struggle when microscopes differ in magnification or when laboratories switch from multi-color histology dyes to rapid, single-color Methylene Blue smears. Here, we present a scalenormalized, tile-based deep learning framework that standardizes micrograph resolution in microns per pixel, isolates cellular regions automatically, and extracts morphological features using a pre-trained pathology vision model (UNI2-h). We curated a three-laboratory mouse Methylene Blue dataset (N = 4423 micrographs) alongside a mouse-only subset of the public polychromatic EstrousBank repository (N = 4926) and developed two multi-branch architectures (Hybrid Sigmoid and Positional TransMIL) that combine local detection of diagnostic cell types with overall slide cell proportions. In hold-out testing, our models achieved 89.0% accuracy (Macro F1 = 0.795) on EstrousBank and 78.5% accuracy (Macro F1 = 0.739) on Methylene Blue, outperforming convolutional benchmarks while restricting errors to biologically adjacent stages. Out-of-domain testing across staining protocols further demonstrated a substantial domain shift, highlighting the value of unified multi-stain training.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7ab13a82ccc878d440c0eb8112990299924b575e01017b772b1e2afbf7c87003",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67834-x",
