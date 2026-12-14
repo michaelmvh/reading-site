@@ -4429,6 +4429,41 @@
       "curated_categories": []
     },
     {
+      "id": "f6ca6b2b6f94b7f377a7e3f6b2ffc33ef63e5fb89a36a6aff80ee30ad60c3ddc",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.11.773152v1",
+        "https://doi.org/10.64898/2026.12.11.773152",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.11.773152.source.xml"
+      ],
+      "title": "Retention of pressure-induced chromatin accessibility does not exceed a matched-background null",
+      "link": "https://doi.org/10.64898/2026.12.11.773152",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773152v1.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhang",
+          "name": "Zhang, C"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, P"
+        }
+      ],
+      "abstract_text": "Background. Epigenetic therapeutic strategies for organ fibrosis often assume that pathogenic chromatin states are retained, or \"remembered\", after the inducing stimulus is removed. However, much of the supporting evidence compares stimulus-induced open chromatin regions directly against non-induced background regions. This contrast lacks a matched-background null model and fails to account for the measurement unreliability of ratio-type estimators under low sequencing coverage. Methods. We re-analysed paired single-cell ATAC-seq (scATAC-seq) and RNA-seq (scRNA-seq) profiles generated from the same non-cardiomyocyte suspension across four experimental conditions (Sham, transverse aortic constriction [TAC], TAC+JQ1, and TAC with JQ1 withdrawn; n=2 animals per condition) [1]. The reversal of TAC-induced chromatin opening was quantified using a per-peak ratio. We constructed a null model by matching non-induced peaks 3:1 to induced peaks based on GC content, peak width, and distance to the nearest transcription start site (TSS), followed by 1,000 within-stratum label permutations. A per-peak median and an aggregate ratio were evaluated in parallel as dual estimators. Furthermore, we estimated the signal-to-noise structure of the TAC-induced accessibility shift across biological replicates to determine whether individual per-peak estimates are statistically interpretable. Identical matching parameters, software implementations, and random seeds were applied to both endothelial cells and fibroblasts. Results. Among stable peaks, the between-replicate variance of the TAC-induced shift (0.196) exceeded its across-peak variance (0.034), yielding a negative reliability ratio (lambda < 0). Because individual per-peak reversal estimates were dominated by noise and thus uninterpretable, analyses were restricted to set-level statistics. In both endothelial cells and fibroblasts, retention of TAC-induced open peaks did not exceed the matched-background null in either the JQ1-treated or JQ1-withdrawn arms (effect sizes: -0.06 to -0.20; two-sided p=0.001-0.10), with the per-peak median and aggregate estimators showing concordant direction and magnitude. At the set level, aggregate retention was 0.54-0.55 for induced peaks compared with 0.90-0.94 for weakly moved peaks passing the evaluability filter (note that the latter is elevated by denominator filtering and applies solely to the filtered subset). On an absolute scale, the median JQ1-induced accessibility change was 0.63 log-counts per million (log-CPM) for induced peaks versus 0.20 for stable peaks; within stable peaks, TAC-arm and JQ1-arm shifts co-varied (rho = 0.47). Following nearest-neighbour matching on the denominator, reversal in the withdrawal arm was approximately 0.10 units shallower in fibroblasts than in endothelial cells. However, because the ratio estimator exhibited distinct denominator-dependence across cell types (depth slopes of +0.174 vs. +0.024), the biological interpretability of this residual cross-cell-type difference remains limited. Conclusions. Pressure-induced chromatin accessibility did not exhibit retention above a matched-background null model, indicating that persistence after drug withdrawal cannot be assumed as a general property of pressure-overloaded chromatin states. Reversal depth is governed primarily by initial induction strength rather than cell-type identity. Establishing a matched-background null model is a necessary prerequisite for substantiating claims of chromatin memory. Keywords: chromatin accessibility; matched null model; BET inhibition; cardiac fibrosis; single-cell ATAC-seq; measurement reliability",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f6ce185716e6f605d378959868d9e8d25ddae14108dd410ab5c09b5d3df7426a",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66042-x",

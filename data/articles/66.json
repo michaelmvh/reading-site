@@ -7037,6 +7037,41 @@
       "curated_categories": []
     },
     {
+      "id": "66e0876cdf50308b40c58d028881a0f5b49e74d851262363830e7dd699fea7d4",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.13.773661v1",
+        "https://doi.org/10.64898/2026.12.13.773661",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.13.773661.source.xml"
+      ],
+      "title": "IsoFuse: order-preserving isotonic recalibration of cell-cell communication scores in spatial transcriptomics",
+      "link": "https://doi.org/10.64898/2026.12.13.773661",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773661v1.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "li",
+          "name": "Li, H"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, Z"
+        }
+      ],
+      "abstract_text": "Background: Spatial transcriptomics supports the analysis of candidate cell-cell communication in pancreatic ductal adenocarcinoma, but accurate cell-type proportions do not necessarily yield better interaction rankings. Score adjustments can also reverse sender-receiver priorities within a ligand-receptor pair. We developed IsoFuse to integrate composition estimation and communication scoring with a recalibration step that preserves a specified within-pair ranking. Results: IsoFuse comprises a cell-type-specific deconvolution ensemble (IsoFuse-Comp), multi-tool communication scoring (IsoFuse-Comm), and tie-aware isotonic recalibration (IsoFuse-Cal). In an in-protocol evaluation of 30 simulated parent samples at two sequencing depths, IsoFuse-Comp reduced root-mean-square error from 0.0635 for stability-weighted non-negative least squares to 0.0596. Across the downstream workflow, mean overall average precision increased from 0.5054 for the uncalibrated fusion branch to 0.5933, and within-pair average precision increased from 0.6942 to 0.7432. The latter improvement was attained before final recalibration. IsoFuse-Cal then combined complementary scoring evidence without changing any within-pair order or exact tie. In semi-synthetic simulations derived from three external donors, it retained mean within-pair average precision at 0.0714 while recovering 15 of 108 positives in the top 5%, compared with 13 for the starting scores; mean overall average precision increased from 0.003298 to 0.003405. The unconstrained SpaCCI-Gated comparator recovered 23 positives, illustrating the distinction between unrestricted retrieval and order-preserving updates. Conclusions: IsoFuse unifies composition estimation, multi-tool communication scoring and order-preserving recalibration. It improves composition accuracy and communication ranking in the in-protocol benchmark and enables retrieval updates without changing the existing within-LR order in external semi-synthetic evaluation. The framework provides an explicit algorithmic constraint for integrating composition and communication evidence while retaining specified sender-receiver priorities.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "66e6c7a309de9a67905a93c0ff55694a0d8a5f8e655fca22baf1c8611e0dfb3f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67514-w",

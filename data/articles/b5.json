@@ -1784,6 +1784,41 @@
       "curated_categories": []
     },
     {
+      "id": "b53a95eabcc1e30db579ed0f28263fd09d45b8de819b6d734b113ea70a0c1a87",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.11.773294v1",
+        "https://doi.org/10.64898/2026.12.11.773294",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.11.773294.source.xml"
+      ],
+      "title": "Asking the Cell-Response Language Model CellGemma: Prompt Coverage, Specificity and Inference Cost",
+      "link": "https://doi.org/10.64898/2026.12.11.773294",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773294v1.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chai",
+          "name": "Chai, Z"
+        },
+        {
+          "key": "karniadakis",
+          "name": "Karniadakis, G. E"
+        }
+      ],
+      "abstract_text": "A single-gene disease is the simplest question one can put to a model that predicts how a cell responds to a perturbation: one gene is lost. CellGemma is a language model that answers such questions as text. Its prompt shows the cell as the names of its 1000 most expressed genes. We ask what the model can do when the disease gene is not among them. We take the 135 diagnostic-grade genes of three public clinical panels, for rare anaemias, haemoglobinopathies and lysosomal storage disorders. Every one of them can be asked about. In seven baseline profiles 84 of the 135 are never among the genes the prompt shows. We then asked 53 knockdowns on the K562 cell line, 23 of a gene that the prompt shows and 30 of a gene that it does not. A knockdown lowers its own gene. The model lists the knocked-down gene as lowered in most complete draws for 17 of the 23 shown genes and for 3 of the 30 others. For 21 of the knockdowns we also edited the name of the gene in the prompt's gene lists. With the name taken out the seven shown genes among them are still listed down in 38 of 55 complete draws against 42 of 59 before. Putting the name in for the other fourteen moves 16 of 123 to 23 of 111. What separates the two groups is how highly the cell expresses the gene, not whether its name stands in the prompt. GBA1, the gene of Gaucher disease, is not on the K562 gene list at all, and no answer can name it. For genes with a direction measured in Gaucher patients, the answers to the GBA1 knockdown match the measurement for 11 of 15 listed genes. The answers to seven other knockdowns match it for 56 of 78. On macrophages of the healthy liver, the cell in which the storage diseases act, 18 of 112 draws ended; on that profile the model runs to the token limit. The answers have a price. Time is linear in the tokens decoded, 44.95 ms per step on one H100, so one usable answer costs 106.6 s on the K562 profile and 410.5 s on the liver macrophage one. Every draw, the scorer and the timings are public.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b543b72a52b3b136673fb2b56cb1a771590507790791276d51fb49475084ec1b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72992-7",
