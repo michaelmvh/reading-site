@@ -1243,6 +1243,68 @@
       "curated_categories": []
     },
     {
+      "id": "6e408d02ccef18367ef601e63fbbcd6af6e5a4e715201e9f4b9f99baa7df2c62",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2610.19510",
+        "https://openalex.org/W7222053394"
+      ],
+      "title": "One Block Ahead: Promoting Sampler State in Diffusion Language Models",
+      "link": "https://doi.org/10.48550/arxiv.2610.19510",
+      "pdf_url": "https://arxiv.org/pdf/2610.19510",
+      "publication_date": "2026-10-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "shen yangyi",
+          "name": "Yangyi Shen"
+        },
+        {
+          "key": "jui ku pin",
+          "name": "Pin-Jui Ku"
+        },
+        {
+          "key": "nicolai oswald",
+          "name": "Nicolai Oswald"
+        },
+        {
+          "key": "jean lemercier marie",
+          "name": "Jean-Marie Lemercier"
+        },
+        {
+          "key": "fu yonggan",
+          "name": "Yonggan Fu"
+        },
+        {
+          "key": "ermon stefano",
+          "name": "Stefano Ermon"
+        },
+        {
+          "key": "jure leskovec",
+          "name": "Jure Leskovec"
+        },
+        {
+          "key": "boris ginsburg",
+          "name": "Boris Ginsburg"
+        },
+        {
+          "key": "ante jukić",
+          "name": "Ante Jukić"
+        }
+      ],
+      "abstract_text": "Block-diffusion language models denoise a whole block of token positions in parallel so each forward pass can emit many tokens. However, blocks are still denoised in strict sequence, a cost that within-block acceleration leaves untouched. Here, we investigate decoding blocks concurrently and propose One Block Ahead (OBA), a training-free decoding algorithm that denoises the next block alongside the current one. We demonstrate that for uniform-state diffusion LMs, where a block's denoising progress is not visible in its intermediate tokens, concurrent decoding is advantageous if the next block's tokens are promoted together with the corresponding sampler state, including the self-conditioning signal and the denoising time. We also derive a break-even criterion that relates the benefit of OBA to the relative cost of a paired-block forward pass. On DiffusionGemma, a state-of-the-art diffusion LM, OBA increases the tokens per forward pass by 42.3% (from 15.64 to 22.25) and the single-request denoising throughput by 16.3%, averaged over ten benchmarks, with a small accuracy regression.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6e40fe4f68456c16c816c6664d1524c836189d90486d668135c26fa0d79d3656",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69025-8",

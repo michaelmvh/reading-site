@@ -2787,6 +2787,41 @@
       "curated_categories": []
     },
     {
+      "id": "b8b525bafa29a31ca096a9edf2ed90cca0bd83120011a8238141fd7e14be20aa",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.772434v1",
+        "https://doi.org/10.64898/2026.12.08.772434",
+        "https://www.biorxiv.org/content/early/2026/12/13/2026.12.08.772434.source.xml"
+      ],
+      "title": "Inter-individual variation in gut microbiome obscures tumor-associated signal in colorectal cancer",
+      "link": "https://doi.org/10.64898/2026.12.08.772434",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772434v1.full.pdf",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bartholomew",
+          "name": "Bartholomew, A. L"
+        },
+        {
+          "key": "yooseph",
+          "name": "Yooseph, S"
+        }
+      ],
+      "abstract_text": "Colorectal cancer (CRC) is a leading cause of cancer-related deaths worldwide. There is growing evidence linking CRC to the gut microbiome. We present here a novel analysis of a previously published CRC gut microbiome study (NCBI Bioproject PRJNA743150). The 16S ribosomal RNA (rRNA) sequence dataset in this study was generated from biopsy samples collected from a cohort of 51 patients, 50 of whom contributed both a normal and a tumor tissue sample. Here, we were interested in whether we could predict tumor vs. normal states and also if we could predict CRC recurrence. Analysis of the 16S rRNA-based taxonomic profiles (after centered log-ratio transformation) revealed that paired normal and tumor profiles from the same individual had significantly higher cosine similarity (the dot product of L2-normalized profiles) compared to randomized pairings of normal and tumor profiles (0.72 vs. 0.46, p < 0.0001). This implies that microbiome samples group more closely based on source individual than tissue type. We then examined this inter-individual signal further by training random forest classifiers (RFC) to distinguish tumor from normal tissue on cross validated data grouped by patient such that patients normal and tumor sample was never split between the training and test sets. An RFC trained on individual sample profiles reached an area under the ROC curve (AUC) of 0.75, whereas an RFC trained on the within-patient difference between each patients tumor and normal profile reached an AUC of 0.91. Ordination of the within-patient differences showed a dominant shared axis of tumor-associated change that is not visible when samples are pooled. In contrast, neither design predicted CRC recurrence above chance. Our analysis shows that accounting for inter-individual variation increases prediction accuracy when distinguishing between normal and tumor states.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b8b81a1a51afeeb181a2e42693bd3a6b40fb25a8344fb744100cba4f34c73b52",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.17.766760v1",

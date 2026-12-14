@@ -374,6 +374,48 @@
       "curated_categories": []
     },
     {
+      "id": "b90fc2694b01f7234828742f1910ffba19e89648155383c75ebd53297cd1dfe1",
+      "identity_keys": [
+        "arxiv:2612.18360",
+        "https://doi.org/10.48550/arXiv.2612.18360"
+      ],
+      "title": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
+      "link": "https://doi.org/10.48550/arXiv.2612.18360",
+      "pdf_url": "https://arxiv.org/pdf/2612.18360v1",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "calhas david",
+          "name": "David Calhas"
+        },
+        {
+          "key": "calhas sara",
+          "name": "Sara Calhas"
+        },
+        {
+          "key": "petroula proitsi",
+          "name": "Petroula Proitsi"
+        },
+        {
+          "key": "aleksander sadikov",
+          "name": "Aleksander Sadikov"
+        }
+      ],
+      "abstract_text": "Amyloid (A$β$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. Recently developed network models reproduce this spreading, but do not predict when a patient will progress to dementia. We jointly model regional A$β$ and Tau dynamics, MRI-derived brain atrophy, and time to dementia using a graph-based ordinary differential equation framework initialised from baseline PET measurements. The model matches regional Cox baselines in ADNI and transfers to NACC without refitting, and its hazard recovers a Braak-like Tau and default-mode A$β$ topography. The anatomical graph is marginally better than random edge swaps, and patient-specific rates are equivalent to the population model. Overall, these results suggest that the risk of dementia is already encoded in the spatial pattern of pathology at the first scan, and that simulating its biology makes this risk interpretable, specifically identifying regional trajectories and risk maps, at no cost in predictive accuracy. Code is available at github.com/DCalhas/survival_graph_diffusion.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b916fc1ec59f18a3a47fa347f4bcd2191a4cc29a306a07480209da853bc481e8",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-025-03487-6",
@@ -2366,6 +2408,69 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "b96ebf79dc4255f7e0e440e8156885570b709cfd1c9af8bd48c84638faa2daf0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.12.773555v1",
+        "https://doi.org/10.64898/2026.12.12.773555",
+        "https://www.biorxiv.org/content/early/2026/12/13/2026.12.12.773555.source.xml"
+      ],
+      "title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
+      "link": "https://doi.org/10.64898/2026.12.12.773555",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773555v1.full.pdf",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "de ribeiro souza",
+          "name": "Ribeiro de Souza, B"
+        },
+        {
+          "key": "cardona gomez",
+          "name": "Gomez-Cardona, E"
+        },
+        {
+          "key": "nazri",
+          "name": "Nazri, J"
+        },
+        {
+          "key": "aletaha",
+          "name": "Aletaha, M"
+        },
+        {
+          "key": "ghaffari nazari",
+          "name": "Ghaffari-Nazari, H"
+        },
+        {
+          "key": "ghavami",
+          "name": "Ghavami, M"
+        },
+        {
+          "key": "lim",
+          "name": "Lim, C. J"
+        },
+        {
+          "key": "reid",
+          "name": "Reid, G. S. D"
+        },
+        {
+          "key": "lange",
+          "name": "Lange, P. F"
+        }
+      ],
+      "abstract_text": "Summary: Spatial omics studies measure regions of interest (ROIs), from compartments to single cells in a tissue. Visualizing these measurements back in their tissue context enables deeper interpretation. Available visualization solutions generally require programming, complex setup or lack functionality and do not generate publication-ready figures. ROI Protein Browser is a user-friendly, coding-free web application that overlays any ROI-based spatial data onto tissue images to generate fully customizable, high-quality figures. High-content data can be filtered by optional feature metadata (e.g., p-values, log2FC), with the same style maintained across multiple features for batch export. We applied ROI Protein Browser to visualize datasets generated using Deep Visual Proteomics, immunofluorescence-guided phosphoproteomics, and spot-level spatial transcriptomics. Availability and implementation: ROI Protein Browser is deployed and freely available at https://proteinbrowser.langelab.org. Source code (MIT license): https://github.com/LangeLab/roiprotbrowser.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -1673,6 +1673,65 @@
       "curated_categories": []
     },
     {
+      "id": "2c4917a30c1730409a6a1ce7374c1738df3f87285c58683b6030a3862bd96503",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.10.771662v1",
+        "https://doi.org/10.64898/2026.12.10.771662",
+        "https://www.biorxiv.org/content/early/2026/12/13/2026.12.10.771662.source.xml"
+      ],
+      "title": "MetaboDynamics: A Bayesian Approach to Quantifying the Plasticity of Longitudinal Metabolite Abundances",
+      "link": "https://doi.org/10.64898/2026.12.10.771662",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.771662v1.full.pdf",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "danielzik",
+          "name": "Danielzik, K"
+        },
+        {
+          "key": "xiang",
+          "name": "Xiang, K"
+        },
+        {
+          "key": "mukha",
+          "name": "Mukha, D"
+        },
+        {
+          "key": "kitanovski",
+          "name": "Kitanovski, S"
+        },
+        {
+          "key": "jendrossek",
+          "name": "Jendrossek, V"
+        },
+        {
+          "key": "shlomi",
+          "name": "Shlomi, T"
+        },
+        {
+          "key": "matschke",
+          "name": "Matschke, J"
+        },
+        {
+          "key": "hoffmann",
+          "name": "Hoffmann, D"
+        }
+      ],
+      "abstract_text": "Intracellular metabolome dynamics, while central to cellular adaptation, is difficult to analyze in high-throughput settings where repeated measurements from the same biological unit are unfeasible. Modern metabolomics enables profiling of metabolite abundance trajectories across conditions and time points, but standard methods of longitudinal analysis are designed for repeated measurements of the same unit and typically focus on shifts in mean abundances, not changes of trajectory shapes. This problem is relevant, e.g. in in vitro studies of cancer cells, where each time point requires independent biological replicates and the dynamic response may be driven by transient flux changes rather than sustained shifts in abundance. We introduce MetaboDynamics for the quantification of plasticity of metabolite abundance (PMA), a metric capturing the difference in trajectory shape between conditions. By jointly modelling metabolite abundances and cell counts in a hierarchical Bayesian framework, MetaboDynamics propagates uncertainty across all levels of inference, allowing uncertainty-aware estimation of PMA, which is particularly important if temporal sampling is sparse and the number of replicates small. MetaboDynamics supports uncertainty-aware clustering of metabolites with similar dynamics, probabilistic functional enrichment analysis, and cross-condition comparison of clusters based on both metabolite composition and dynamic similarity. We applied MetaboDynamics to a dataset of nine genetically diverse cancer cell lines exposed to 3 Gy ionizing radiation. While PMA varied substantially across cell lines and metabolic modules, we observed a consistent trend: higher plasticity in nucleotide metabolism was associated with faster resolution of radiation-induced yH2AX foci used here as a surrogate marker of DNA double-strand break (DSB) repair kinetics. This association was most pronounced in nucleotide metabolism, with no comparable consistent pattern observed in other metabolic modules, suggesting a biologically plausible link between dynamic adaptation of nucleotide abundances and the cellular capacity to respond to DNA damage. MetaboDynamics is implemented as R package, freely available on Bioconductor https://bioconductor.org/packages/MetaboDynamics.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2c508152dc177129e5acaaf117e7d5f8380d8d88c0db9365a4ca9a619f6ba843",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66819-0",

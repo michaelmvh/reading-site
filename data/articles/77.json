@@ -4455,6 +4455,92 @@
       "curated_categories": []
     },
     {
+      "id": "77e9918db872b7c348dfe515f612ca28e3c1f033622a309def27289ba2cc1d3c",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2611.23001",
+        "https://openalex.org/W7236092049"
+      ],
+      "title": "NVIDIA Kumo Tabular: Pushing the Accuracy-Efficiency Frontier for Tabular Prediction",
+      "link": "https://doi.org/10.48550/arxiv.2611.23001",
+      "pdf_url": "https://arxiv.org/pdf/2611.23001",
+      "publication_date": "2026-11-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "jingang qu",
+          "name": "Jingang Qu"
+        },
+        {
+          "key": "hudovernik valter",
+          "name": "Valter Hudovernik"
+        },
+        {
+          "key": "jurkovic martin",
+          "name": "Martin Jurkovic"
+        },
+        {
+          "key": "cedric lorenz",
+          "name": "Cedric Lorenz"
+        },
+        {
+          "key": "david holzmüller",
+          "name": "David Holzmüller"
+        },
+        {
+          "key": "federico lopez",
+          "name": "Federico Lopez"
+        },
+        {
+          "key": "dmitry gordeev",
+          "name": "Dmitry Gordeev"
+        },
+        {
+          "key": "akihiro nitta",
+          "name": "Akihiro Nitta"
+        },
+        {
+          "key": "bendias ramona",
+          "name": "Ramona Bendias"
+        },
+        {
+          "key": "ardrian wong",
+          "name": "Ardrian Wong"
+        },
+        {
+          "key": "jain vedaant",
+          "name": "Vedaant Jain"
+        },
+        {
+          "key": "kothapalli vignesh",
+          "name": "Vignesh Kothapalli"
+        },
+        {
+          "key": "gilberto junior titericz",
+          "name": "Gilberto Titericz Junior"
+        },
+        {
+          "key": "jure leskovec",
+          "name": "Jure Leskovec"
+        },
+        {
+          "key": "fey matthias",
+          "name": "Matthias Fey"
+        }
+      ],
+      "abstract_text": "We introduce Kumo Tabular, a family of open tabular foundation models for classification and regression, in three sizes: Kumo Tabular-S (27M parameters), Kumo Tabular-M (61M), and Kumo Tabular-L (214M). Pretrained only on artificial tables from the Kumo prior, they can make predictions on new tables without any training. In our approach, a table encoder compresses each row into an embedding, and an in-context learning transformer predicts the unlabeled rows from the labeled ones. Kumo Tabular introduces architectural innovations that improve both training stability and predictive performance, enabling the model to scale up to 150M cells on modern GPUs. Kumo Tabular-L ranks first on eight benchmarks: TabArena, TALENT, BeyondArena, ScoringBench, STRABLE, MulTaBench, RamanBench, and TabBench-Bio. These cover probabilistic regression, tables with over 1M rows or 100K columns, and tables with strings, text, or images. Accuracy improves with model size in all tested comparisons. All three sizes lie on the accuracy-speed frontiers of TabArena and BeyondArena. Kumo Tabular-L predicts faster than the runners-up, LimiX-2 on TabArena (36 times) and TabPFN-3.5 on BeyondArena (1.7 times). Weights and pretraining code are released under OpenMDW-1.1 and Apache 2.0, respectively.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "77ea5b4f810c62b7130cdd7224edf60373c0ef50cb67e20b694d0c0f897b2561",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.07.772129v1",

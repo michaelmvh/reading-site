@@ -1221,24 +1221,24 @@
         "https://openalex.org/W7248850185",
         "https://www.biorxiv.org/content/early/2026/12/07/2026.12.04.771313.source.xml"
       ],
-      "title": "Expanding protein language models beyond natural sequences improves single-sequence structure prediction",
+      "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
       "link": "https://doi.org/10.64898/2026.12.04.771313",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/07/2026.12.04.771313.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771313v1.full.pdf",
       "publication_date": "2026-12-07",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "min su yoon",
-          "name": "Min Su Yoon"
+          "key": "yoon",
+          "name": "Yoon, M. S"
         },
         {
-          "key": "baek minkyung",
-          "name": "Minkyung Baek"
+          "key": "baek",
+          "name": "Baek, M"
         }
       ],
-      "abstract_text": "Predicting a protein’s structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
+      "abstract_text": "Predicting a protein's structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -4595,6 +4595,40 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "1cbbb08b91b805d3e0b614c3226a7c4f5f7074c0ae792d1ae8b8644bd4dcc3cf",
+      "identity_keys": [
+        "arxiv:2612.17408",
+        "https://doi.org/10.48550/arXiv.2612.17408"
+      ],
+      "title": "Effects of infinite parameter limits on the structural identifiability of linear compartment models",
+      "link": "https://doi.org/10.48550/arXiv.2612.17408",
+      "pdf_url": "https://arxiv.org/pdf/2612.17408",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "haque jehan sabina",
+          "name": "Sabina Jehan Haque"
+        },
+        {
+          "key": "cristina eisenberg marisa",
+          "name": "Marisa Cristina Eisenberg"
+        }
+      ],
+      "abstract_text": "Structural identifiability answers the theoretical question of which parameter combinations of a mathematical model can be uniquely recovered from ideal, noise-free input-output data. However, in many biological applications, systems may operate in near-limiting conditions (e.g. slow-fast systems). Structural identifiability has been long studied on biological systems, such as those represented by linear compartment models, but the effects of singular parametric limits on a model's structural identifiability have received less attention. In this work, we investigate how structural identifiability of linear compartment models is affected under singular limits in which a single parameter is sent to infinity. Such limits induce a collapse of the underlying graph that resembles an edge contraction and results in a reduced model, potentially changing the identifiability of the system in the process. Here, we show that for linear compartmental models, the limit and the transfer function commute---namely that the transfer function of the original model converges to the transfer function of the collapsed model under the infinite limit of a single parameter. From this result, we can identify which parameter combinations survive the singular limit and characterize the resulting changes to model identifiability, particularly the degeneracies that result and lead to parameter insensitivity. We illustrate these results on several families of linear compartment models, including mammillary, catenary, and cyclic networks, and discuss connections to model reduction and the geometry of parameter space under asymptotic limits.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

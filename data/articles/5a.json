@@ -5057,6 +5057,64 @@
       "curated_categories": []
     },
     {
+      "id": "5abafc9d20e9e007aa70c75416a8de24111d9db2a2d047734dcf9722cd280ce3",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2610.17867",
+        "https://openalex.org/W7221756990"
+      ],
+      "title": "RT-J: Large-Scale Pretraining of Relational Transformers for Context-Efficient Predictions",
+      "link": "https://doi.org/10.48550/arxiv.2610.17867",
+      "pdf_url": "https://arxiv.org/pdf/2610.17867",
+      "publication_date": "2026-10-13",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ranjan rishabh",
+          "name": "Rishabh Ranjan"
+        },
+        {
+          "key": "kothapalli vignesh",
+          "name": "Vignesh Kothapalli"
+        },
+        {
+          "key": "agarwal harshvardhan",
+          "name": "Harshvardhan Agarwal"
+        },
+        {
+          "key": "charilaos kanatsoulis",
+          "name": "Charilaos I. Kanatsoulis"
+        },
+        {
+          "key": "roshan upendra",
+          "name": "Roshan Upendra"
+        },
+        {
+          "key": "palczewski tom",
+          "name": "Tom Palczewski"
+        },
+        {
+          "key": "carlos guestrin",
+          "name": "Carlos Guestrin"
+        },
+        {
+          "key": "jure leskovec",
+          "name": "Jure Leskovec"
+        }
+      ],
+      "abstract_text": "Foundation models for tables and relational databases are increasingly used for predictive tasks across various scientific and industrial domains. However, adapting existing models to unseen datasets requires tens of thousands of examples. Here we introduce RT-J, an 86M-parameter relational foundation model (RFM) that makes accurate predictions even with hundreds of in-context examples or fewer. To achieve this, we first assemble the Join, a large collection of 639 web-crawled databases with 6,023 LLM-generated forecasting tasks. We pretrain with long contexts of up to 8,192 database cells, using in-context examples from a novel lightweight random-walk retriever. Finally, we leverage context tuning and ensembling to scale up test-time compute. On in-context regression tasks from RelBench, RT-J requires 10x fewer examples on average to match strong feature engineering pipelines with LLM-agent or RDBLearn featurizers and TabICLv2 or LightGBM predictors. Overall, our work pushes the frontier for context-efficient predictions on relational data and highlights the importance of real-world semantics, context engineering and large-scale pretraining for RFMs.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5abd4c3bff65e860098cdd3e575d2b7f2cef65ea10f3e83e75eb2c058864a74c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72907-6",

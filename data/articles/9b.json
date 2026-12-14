@@ -2502,69 +2502,78 @@
     {
       "id": "9b62e8c67433ef043524c66a3afe72e98e824ccf28a917fb0e64d943d1469e8f",
       "identity_keys": [
+        "biorxiv:10.64898/2026.06.11.731521v2",
         "https://doi.org/10.64898/2026.06.11.731521",
-        "https://openalex.org/W7164484916"
+        "https://openalex.org/W7164484916",
+        "https://www.biorxiv.org/content/early/2026/06/11/2026.06.11.731521.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/13/2026.06.11.731521.source.xml"
       ],
-      "title": "Viability of engineered AAVs via protein language models",
+      "title": "Guiding AAV capsid library design without new viability data",
       "link": "https://doi.org/10.64898/2026.06.11.731521",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/11/2026.06.11.731521.full.pdf",
-      "publication_date": "2026-06-11",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.11.731521v2.full.pdf",
+      "publication_date": "2026-12-13",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "desrosiers mélissa",
-          "name": "Mélissa Desrosiers"
+          "key": "desrosiers",
+          "name": "Desrosiers, M"
         },
         {
-          "key": "ocari tommaso",
-          "name": "Tommaso Ocari"
+          "key": "ocari",
+          "name": "Ocari, T"
         },
         {
-          "key": "jeanne trinquier",
-          "name": "Jeanne Trinquier"
+          "key": "trinquier",
+          "name": "Trinquier, J"
         },
         {
-          "key": "emilia zin",
-          "name": "Emilia A. Zin"
+          "key": "zin",
+          "name": "Zin, E. A"
         },
         {
-          "key": "meter timothé van",
-          "name": "Timothé Van Meter"
+          "key": "meter van",
+          "name": "Van Meter, T"
         },
         {
-          "key": "delmas maelle",
-          "name": "Maelle Delmas"
+          "key": "delmas",
+          "name": "Delmas, M"
         },
         {
-          "key": "muge tekinsoy",
-          "name": "Muge Tekinsoy"
+          "key": "tekinsoy",
+          "name": "Tekinsoy, M"
         },
         {
-          "key": "arthur planul",
-          "name": "Arthur Planul"
+          "key": "planul",
+          "name": "Planul, A"
         },
         {
-          "key": "nemoto takahiro",
-          "name": "Takahiro Nemoto"
+          "key": "nemoto",
+          "name": "Nemoto, T"
         },
         {
-          "key": "dalkara deniz",
-          "name": "Deniz Dalkara"
+          "key": "dalkara",
+          "name": "Dalkara, D"
         },
         {
-          "key": "ferrari ulisse",
-          "name": "Ulisse Ferrari"
+          "key": "ferrari",
+          "name": "Ferrari, U"
         }
       ],
-      "abstract_text": "Capsid engineering has greatly improved the performance of recombinant AAV vectors used for gene therapy. One commonly used strategy is the insertion of a short, 7-mer, peptide into surface-exposed loops to modify receptor interactions and enhance cell entry. While effective in receptor retargeting and improved transduction, these insertions might destabilize the capsid protein, hinder assembly, and thus limit production. While previous attempts have used deep mutational scanning and AI to predict which insertions are viable, there is lack in understanding the structural consequences of these peptide insertions at the amino-acid level. Here we combined experiments, deep sequencing and large protein language models to gain insight on the impact of 7-mer insertions on the VR-VIII region. We first characterize the biochemical properties of viable insertions, thus identifying which residues are well tolerated, and which should instead be avoided. We then focus on the nearby context of those insertions, by studying the effect of the linkers, either for highly diverse libraries or for individual variants known for their efficiency. Next, we study the broader context, by extending our analysis to the whole capsid sequence, and identifying regions that can tolerate insertions without long-ranged structural deformations that could affect capsid functionality. We conclude with a cross-serotype comparison and a viability analysis of tens of previously engineered variants. Our work showcases how AI can uncover structure–function rules governing the success of engineered AAV capsids.",
+      "abstract_text": "Peptide insertion can redirect adeno-associated virus (AAV) vectors toward new tissues and clinical applications, but the modified capsid must remain viable: able to fold, assemble, and stay stable. Previous studies have used experimental viability data to guide library design, but generating these data requires substantial time and resources. Here, we ask whether AI models trained on natural sequences can predict capsid viability without ad hoc experimental data. Drawing on AAV2 and AAV5 insertion libraries we produced, along with published datasets, we tested whether protein language models can predict capsid viability. Without training on AAV viability data, the model identified viable variants and mapped permissive insertion sites across the capsid protein. Additional training on experimental viability data further improved performance, and the predictions generalized across serotypes without retraining, enabling library design for serotypes lacking experimental data. We further show that the model can be used to optimize linker choice, both for large diverse libraries and for individual variants. Finally, combining a viral production experiment with our predictions revealed that known efficient variants span a broad range of viabilities, identifying a sweet spot in library design. Together, these results demonstrate that a language model trained on natural protein sequences can inform AAV library design without task-specific experiments.",
       "discovery_sources": [
         {
           "kind": "open_alex",
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        },
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

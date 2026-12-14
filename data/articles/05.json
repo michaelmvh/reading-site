@@ -1158,6 +1158,52 @@
       "curated_categories": []
     },
     {
+      "id": "052a212738b4c9ba0f60f7aaff809c315ec58c8bfc1e06b7e6f44d7cd33ca917",
+      "identity_keys": [
+        "arxiv:2612.18528",
+        "https://doi.org/10.48550/arXiv.2612.18528"
+      ],
+      "title": "Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings",
+      "link": "https://doi.org/10.48550/arXiv.2612.18528",
+      "pdf_url": "https://arxiv.org/pdf/2612.18528v1",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "islam md saiful sajol",
+          "name": "Md Saiful Islam Sajol"
+        },
+        {
+          "key": "magesh rajasekaran",
+          "name": "Magesh Rajasekaran"
+        },
+        {
+          "key": "mukhopadhyay supratik",
+          "name": "Supratik Mukhopadhyay"
+        },
+        {
+          "key": "alvin chris",
+          "name": "Chris Alvin"
+        },
+        {
+          "key": "prasanta subudhi",
+          "name": "Prasanta K. Subudhi"
+        }
+      ],
+      "abstract_text": "We address the binary classification problem of predicting drought-responsive gene regulation direction (up- vs. down-regulated) in rice from 1,000 bp promoter sequences and biological context metadata. We use 44,502 samples from the RiceMetaSys database consisting of 13 rice varieties, 8 tissue types, and 6 developmental stages. We engineer an 85-dimensional feature vector combining counts of 54 known cis-regulatory motifs, four compositional sequence statistics, and one-hot-encoded biological context. We propose GatedFusion, a bidirectional LSTM with a learned sigmoid gate that dynamically weights motif representations against biological context embeddings, and evaluate it against six baseline architectures. A custom HierarchicalFocalLoss addresses simultaneous class and condition imbalance arising from the highly skewed variety distribution. GatedFusion achieves the best Matthews Correlation Coefficient (MCC = 0.4213), ROC-AUC = 0.7815 and PR-AUC = 0.8029, with Precision (0.7335) on the held-out test set. A top-k variety selection analysis identifies all 13 varieties as the optimal training configuration (AUC = 0.7958). A controlled context-sensitivity experiment on 551 test promoters appearing under multiple biological contexts confirms that HybridLSTM adjusts its predictions correctly when biological context genuinely changes the regulation direction ($Δ= +31$ percentage points between correct-flip and spurious-flip rates). Source code is available at: https://github.com/MdSaifulIslamSajol/Drought-Responsive-Rice-Gene-Regulation-Prediction",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "052cacf69650d2744c4749cb32d95343353bd39bf8aaf91f13ecd5ceccc0606d",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01071-0",

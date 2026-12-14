@@ -754,6 +754,45 @@
       "curated_categories": []
     },
     {
+      "id": "ca2fc0e02f5d4910f3102242d75fd85a9a97922290e0c62070cc1ed3a4f17c5b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.10.773108v1",
+        "https://doi.org/10.64898/2026.12.10.773108",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.10.773108.source.xml"
+      ],
+      "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
+      "link": "https://doi.org/10.64898/2026.12.10.773108",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lee",
+          "name": "Lee, S"
+        },
+        {
+          "key": "han",
+          "name": "Han, S"
+        },
+        {
+          "key": "kim",
+          "name": "Kim, K"
+        }
+      ],
+      "abstract_text": "Spatial proteomics foundation models such as KRONOS learn from image patches and obtain single-cell embeddings only after training. We present CentiGraph, a self-supervised model in which cells are tokens and each training example is a cell-centred subgraph of a spatial 8-nearest-neighbour graph. Tokens combine per-sample standardised intensities over a shared 199-marker vocabulary with measurement indicators, relative geometry and frozen image features. The evaluated embedding comes from a masked-reconstruction encoder that predicts the hidden markers from the cell and its 1-hop neighbours; a DINO objective aligning 1-hop and 4-hop graph views is trained jointly on the shared backbone. We pretrain on 204,021,172 cells from 18 fluorescence sources without imaging mass cytometry (IMC) and apply the model without fitting to 9 held-out spora-bench cohorts (182,842 test cells; 8 IMC). CentiGraph reaches a biological conservation score of 0.4585, against 0.4230 for measured marker intensities and 0.3362 for KRONOS. Training-free controls that append or average the markers of the same 8 neighbours do not reproduce this margin (at most 0.4158). In a linear cell-type probe with patient-grouped cross-validation, CentiGraph has the highest mean macro F1 (0.6006, against 0.5764 for the markers and 0.5760 for KRONOS) but is best in only 5 of 9 cohorts. The markers score higher on scGraph (0.8542 vs 0.8113).",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ca3432cf3dedbaedf1f5360c42250cdb524813c5867e78bd18bd740994c45228",
       "identity_keys": [
         "https://arxiv.org/abs/2412.17780",

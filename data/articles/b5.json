@@ -2258,6 +2258,46 @@
       "curated_categories": []
     },
     {
+      "id": "b557e45764fcff191f1c522570261cfbffc577d0930b9bd7a1f2270caa03a79a",
+      "identity_keys": [
+        "arxiv:2612.17958",
+        "https://doi.org/10.48550/arXiv.2612.17958"
+      ],
+      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+      "link": "https://doi.org/10.48550/arXiv.2612.17958",
+      "pdf_url": "https://arxiv.org/pdf/2612.17958v1",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ajay mnv penmatsa",
+          "name": "Ajay MNV Penmatsa"
+        },
+        {
+          "key": "kaushal neerav",
+          "name": "Neerav Kaushal"
+        }
+      ],
+      "abstract_text": "Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder molecular generator pretrained on Sequential Attachment-based Fragment Embedding (SAFE) strings using whole chemical fragments as the masking unit of a denoising objective. Across 75 models spanning 25 corruption settings, we show that unconditional generation depends critically on exposing the model to fully masked encoder inputs during training: without this exposure, raw Frechet ChemNet Distance (FCD) is 15- to 84-fold worse. Under a shared evaluation protocol, FragBART reproduces 61% fewer training molecules and yields 21% more genuinely novel molecules than a SAFE decoder-only model trained on identical data, with no detectable difference in raw FCD after correction for multiple comparisons. However, direct reconstruction experiments reveal that the fragment-level objective does not produce strong fragment-level competence. Withheld fragments are recovered only 5-19% of the time, approximately twice a cross-molecule permutation baseline, while complete molecules are almost never reconstructed and validity increases as more of the input is masked. These results indicate that fragment-masked denoising primarily learns a prior over whole molecules rather than a reliable fragment-infilling capability. More broadly, they show that a chemically meaningful denoising objective does not necessarily produce the chemically meaningful capability it appears to train.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        },
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b55999dfdb999e0c101048b8f94d8dd9f0a64e13e57d1a41558cf79106e1311f",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.20.760329v1",

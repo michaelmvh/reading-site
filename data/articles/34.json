@@ -492,6 +492,49 @@
       "curated_categories": []
     },
     {
+      "id": "341e8b3e1ead0116ee18facefb2ea5f50f0a3b9a81dcb8b9451e9df882d5a8ed",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.08.772441v1",
+        "https://doi.org/10.64898/2026.12.08.772441",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.08.772441.source.xml"
+      ],
+      "title": "From Confounded Screens to Cell Dynamics: Causal Correction for Plate Effects Assisted Auditable Evaluation of Stochastic Drug-Response Predictors",
+      "link": "https://doi.org/10.64898/2026.12.08.772441",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772441v1.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "chen, w"
+        },
+        {
+          "key": "li",
+          "name": "Li, H"
+        },
+        {
+          "key": "li",
+          "name": "Li, F"
+        },
+        {
+          "key": "li",
+          "name": "Li, W"
+        }
+      ],
+      "abstract_text": "AI models that predict how single cells respond to drugs are increasingly trained and benchmarked on massive pooled perturbation screens such as Tahoe-100M. There, each drug dose sits on essentially one plate, so plate and drug effects are confounded, and common evaluation practices can make a model appear more capable than it is. We present a framework for trustworthy single-cell drug-response prediction that addresses both problems. First, we identify and then denoise the plate effect with an approximate causal correction: each plate's DMSO wells serve as a negative-control outcome and the median of its other drug wells as an instrument, so two-stage least squares estimates how far the plate's shift reaches drug wells rather than assuming full transfer, as naive subtraction does; we also measure the instrument's drug-signal leak. A reliability-weighted filter then shrinks the noisy control reading. Second, we model drug response as stochastic cell-population dynamics: rather than predicting a single average profile, the model evolves each cell line's control-cell population into a predicted treated-cell distribution, combining prior drug knowledge with learned, state-dependent dynamics. In a pre-registered test on unseen plates, the correction outperforms both no correction and standard subtraction. On held-out Tahoe data, the dynamics model leads a drug-mean baseline, CPA, scGen and State on some of the metrics we compared. On drugs never seen during training, the predicted cell distributions improve on matched baselines that use the same drug information without modelling dynamics. A suite of audits, including sealed test sets, permutation controls and leakage checks, separates genuine predictive skill from evaluation artifacts, offering a blueprint for auditable AI in in-silico drug screening.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3420d077329a91871868f06cda82ef24c5acea3072ac6eddefcbda04557057f2",
       "identity_keys": [
         "arxiv:2611.05055",
