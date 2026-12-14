@@ -3590,6 +3590,62 @@
       "curated_categories": []
     },
     {
+      "id": "428d27ad7f37e906f853cf60e266df625daaad0926b81e3da4ce632d1aa16646",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.23.733936v2",
+        "https://doi.org/10.64898/2026.06.23.733936",
+        "https://www.biorxiv.org/content/early/2026/06/29/2026.06.23.733936.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.06.23.733936.source.xml"
+      ],
+      "title": "Context-dependent correlation reversals in transcriptomic network inference across bulk and single-cell data",
+      "link": "https://doi.org/10.64898/2026.06.23.733936",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.23.733936v2.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "asiaee",
+          "name": "Asiaee, A"
+        },
+        {
+          "key": "bombina",
+          "name": "Bombina, P"
+        },
+        {
+          "key": "mcgee",
+          "name": "McGee, R. L"
+        },
+        {
+          "key": "reed",
+          "name": "Reed, J"
+        },
+        {
+          "key": "abrams",
+          "name": "Abrams, Z. B"
+        },
+        {
+          "key": "abruzzo",
+          "name": "Abruzzo, L. V"
+        },
+        {
+          "key": "coombes",
+          "name": "Coombes, K. R"
+        }
+      ],
+      "abstract_text": "Background. Correlation is a standard input to co-expression analysis and a common proxy in miRNA-target inference. Both rely on an implicit assumption: a Pearson coefficient pooled across heterogeneous samples, whether tissues, cancer types, or cell types, estimates one biologically meaningful quantity. Simpson's paradox makes this assumption fragile in principle, since between-group mean shifts can dominate or reverse within-group associations. How often this happens in real transcriptomic data has not been quantified. Results. For each feature pair, we compared the pooled correlation across all samples (r_global) with the within-context correlations computed separately inside each cancer cohort, tissue, or cell type, focusing on pairs with |r_global| [&ge;] 0.2 and a non-tied majority of within-context correlation signs. Across 8,890 TCGA samples from 31 cancer cohorts (one million high-variance miRNA-mRNA pairs), 13.3% of these pairs had a pooled correlation whose sign opposed the majority of within-cohort correlations (14.9% when restricted to primary tumors). Within-cohort correlations also varied substantially from one cancer type to another (median across-cohort heterogeneity I2 = 0.86), and only 0.9% of 692,770 experimentally validated miRTarBase target pairs were negatively correlated in every cohort. Evaluated by the same criterion across bulk normal tissues and single-cell modalities, the pooled correlation opposed the majority of within-context correlations for 6.2% of mRNA-mRNA pairs across GTEx tissues, 10.7% of gene pairs across PBMC cell types, and 22.4% of CITE-seq protein-RNA pairs across multimodal cell clusters. Within breast cancer alone, this reversal rate depended on how subtypes were defined (5.7% across molecular PAM50 subtypes versus 0.4% across clinical IHC receptor groups), and in a controlled PBMC comparison holding cells and gene pairs fixed, subdividing T cells into finer transcriptomic subtypes left the reversal rate unchanged. Conclusions. A single pooled correlation coefficient can have the opposite sign from its within-context correlations at rates that are not negligible. Correlations should be reported with their context: the within-context distribution, a heterogeneity statistic, and a diagnostic that separates between-context mean shifts from within-context association. We provide a small R interface that computes these summaries.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "429106e9b90284f0381f0b0456b0c66f4fc1e4640a3695d7fc658747accc6166",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76052-y",
