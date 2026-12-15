@@ -8097,6 +8097,64 @@
         }
       ],
       "curated_categories": []
+    },
+    {
+      "id": "15fd825d45d870bc4b2cd753cf74d72c3b54c42933f77239497a758007002c3e",
+      "identity_keys": [
+        "arxiv:2612.19175",
+        "https://doi.org/10.48550/arXiv.2612.19175"
+      ],
+      "title": "KBMAC: Knowledge Boundary-Grounded Multi-Agent Collaboration for Medical Report Generation",
+      "link": "https://doi.org/10.48550/arXiv.2612.19175",
+      "pdf_url": "https://arxiv.org/pdf/2612.19175",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chen guanyu",
+          "name": "Guanyu Chen"
+        },
+        {
+          "key": "kaiyan wang",
+          "name": "Kaiyan Wang"
+        },
+        {
+          "key": "jingchi liao",
+          "name": "Jingchi Liao"
+        },
+        {
+          "key": "jiayu qian",
+          "name": "Jiayu Qian"
+        },
+        {
+          "key": "huarui liu",
+          "name": "Huarui Liu"
+        },
+        {
+          "key": "xu yang",
+          "name": "Yang Xu"
+        },
+        {
+          "key": "li qiankun",
+          "name": "Qiankun Li"
+        },
+        {
+          "key": "xianjun yang",
+          "name": "Xianjun Yang"
+        }
+      ],
+      "abstract_text": "Medical report generation (MRG) is a clinically important task that requires accurate interpretation of imaging findings, appropriate assessment of diagnostic uncertainty, and reliable guidance for patient management. Recent Medical Large Vision-Language Models (Med-LVLMs) have advanced automated reporting by integrating visual perception with powerful language generation. However, limited visual grounding and reliance on linguistic priors may lead to overinterpretation of imaging findings and unsupported diagnoses beyond the modality's capabilities. Existing hallucination mitigation methods improve generation quality and clinical grounding but often lack explicit diagnostic boundary constraints and systematic clinical verification. To address these challenges, we propose KBMAC, a modality-specific knowledge boundary-guided multi-agent framework that emulates clinical reporting workflows. First, we introduce Modality-Specific Knowledge Boundary Rules to characterize finding assessability, descriptive granularity, and diagnostic support strength, constraining unsupported clinical inferences. Second, we develop a Clinically Inspired Multi-Agent Reporting and Consultation mechanism that integrates specialist interpretation, evidence consultation, logical and boundary verification, and iterative refinement through multi-expert consultation. Experiments on IU-Xray and MIMIC-CXR demonstrate that KBMAC achieves the best overall performance among evaluated methods on both datasets. Notably, on IU-Xray, our method achieves METEOR and RadGraph F1 scores of 36.30 and 26.43, surpassing the strongest baselines by 3.87 and 4.60 points, respectively.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
     }
   ]
 }

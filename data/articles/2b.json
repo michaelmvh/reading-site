@@ -1756,6 +1756,44 @@
       "curated_categories": []
     },
     {
+      "id": "2b38146f6cffd5bcafde9d62a67f050226abec0205ad598280253c369160be07",
+      "identity_keys": [
+        "arxiv:2612.21127",
+        "https://doi.org/10.48550/arXiv.2612.21127"
+      ],
+      "title": "vkdispatch: Cross-Platform GPU Code Generation and Fused FFTs in Python",
+      "link": "https://doi.org/10.48550/arXiv.2612.21127",
+      "pdf_url": "https://arxiv.org/pdf/2612.21127v1",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "sandhaus shahar",
+          "name": "Shahar Sandhaus"
+        },
+        {
+          "key": "holger müller",
+          "name": "Holger Müller"
+        },
+        {
+          "key": "petar petrov",
+          "name": "Petar N. Petrov"
+        }
+      ],
+      "abstract_text": "Writing custom, high-performance graphics processing unit (GPU) kernels in Python typically forces a trade-off between embedding separate-source device code and relying on heavyweight compiler stacks with opaque intermediate representations. We present vkdispatch, an open-source Python library that combines lightweight source-code generation with an asynchronous C++ Vulkan execution engine, alongside CUDA and OpenCL backends, for cross-platform GPU computing. Rather than lowering Python through a complex compiler pipeline, vkdispatch traces Python execution at runtime to emit readable OpenGL Shading Language, CUDA, or OpenCL kernels with a transparent, near-direct mapping to the generated device code. This staging model turns ordinary Python into a meta-programming language for kernel specialization and fusion. Using this capability, we build a fast Fourier transform (FFT) engine that fuses custom spectral operations and strided or sparse memory mappings directly into the transform stages. Across benchmarks on NVIDIA and Apple GPUs, vkdispatch achieves throughput comparable to cuFFT, VkFFT, and our cuFFTDx-based kernels on contiguous transforms, while achieving higher throughput in several large strided and padded 2D convolution workloads, including when targeting the CUDA backend. Finally, we apply vkdispatch to develop tm2d, a cryo-electron microscopy 2D template-matching package that pairs fused FFT cross-correlations with custom projection and reduction kernels across workstation and laptop GPUs.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2b384c874fc2203be528432bb691a3f17538c61f25ea0e86781943a7b42a0652",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01081-y",

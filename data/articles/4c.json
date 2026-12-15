@@ -4312,6 +4312,64 @@
       "curated_categories": []
     },
     {
+      "id": "4cacae6d29e6730336adf2578dce20d380a0b3f5a62fe2952ba239a5ecc50f6e",
+      "identity_keys": [
+        "arxiv:2612.19138",
+        "https://doi.org/10.48550/arXiv.2612.19138"
+      ],
+      "title": "Same Glass, Different Risk: Scanner Shift Destabilises Foundation-Model Survival Risk Groups",
+      "link": "https://doi.org/10.48550/arXiv.2612.19138",
+      "pdf_url": "https://arxiv.org/pdf/2612.19138",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "manandhar sandeep",
+          "name": "Sandeep Manandhar"
+        },
+        {
+          "key": "ajay rajaraman subramanian",
+          "name": "Ajay Rajaraman Subramanian"
+        },
+        {
+          "key": "julia liu",
+          "name": "Julia Liu"
+        },
+        {
+          "key": "putcha vaishnavi",
+          "name": "Vaishnavi Putcha"
+        },
+        {
+          "key": "john jun",
+          "name": "John S. Jun"
+        },
+        {
+          "key": "pathak tilak",
+          "name": "Tilak Pathak"
+        },
+        {
+          "key": "corredor german",
+          "name": "German Corredor"
+        },
+        {
+          "key": "anant madabhushi",
+          "name": "Anant Madabhushi"
+        }
+      ],
+      "abstract_text": "A patient's prognostic risk group should not depend on which scanner digitised their slide. Scanner robustness of pathology foundation models (FMs) is gauged by discrimination or scanner predictability, not by whether a patient's risk group changes. We study HPV-associated oropharyngeal cancer slides digitised on three scanners (n=303) and an external cohort scanned on two (n=243). Agreement is Cohen's $\\kappa$ between a patient's risk groups on two scans of the same slide, at a cutoff fixed on the training scanner. Across thirteen FMs, rescanning silently moves patients across the cutoff, dropping agreement to chance for some FMs with attention-based pooling ($\\kappa$=0.00), while the median C-index changes by at most 0.01. An outcome-free, tile-level nearest-neighbour score of scanner bias separates stable from unstable FMs before survival training ($\\rho$=-0.83). We fine-tune FMs with low-rank adaptation on TCGA slides under simulated scanner and stain variation, without paired scans or scanner labels. With attention-based pooling, agreement rises for three of five FMs ($\\kappa$ from 0.26-0.35 to 0.74-0.80) with small median changes in discrimination. A concept-erasure baseline (LEACE) also raises agreement but needs scanner-labelled data. In the external validation cohort, the adapted Midnight-12k (Verista) raises its five-model ensemble's agreement from 0.41 to 0.83 (0.61-0.84 across training scanners) without retraining or re-thresholding, and its risk groups separate survival (unadjusted) in all six settings. An outcome-free indeterminate band around the cutoff flags 22-25% of patients, capturing about two-thirds (internal) and 71% (external) of risk-group changes. Risk-group stability can be measured and improved without outcome data, and should be reported alongside discrimination.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4cb094e8b3b1998503e3cdd6e2a67940abf2e38c91344f4ad882b2f9198962a4",
       "identity_keys": [
         "https://doi.org/10.64898/2026.03.09.710508",

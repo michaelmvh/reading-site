@@ -5144,14 +5144,16 @@
       "id": "49f8553596d00097598acbe540f12fa334636c0b6205179affd4c3c93844a6bf",
       "identity_keys": [
         "biorxiv:10.64898/2026.09.14.728753v2",
+        "biorxiv:10.64898/2026.09.14.728753v3",
         "https://doi.org/10.64898/2026.09.14.728753",
         "https://www.biorxiv.org/content/early/2026/09/20/2026.09.14.728753.source.xml",
-        "https://www.biorxiv.org/content/early/2026/11/19/2026.09.14.728753.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/19/2026.09.14.728753.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.09.14.728753.source.xml"
       ],
-      "title": "Large language models and network medicine to identify drug combinations for estrogen receptor-positive breast cancer: a computational study",
+      "title": "Lit2Net: a panel of large language models turns noisy literature extraction into evidence networks for combinatorial drug repurposing",
       "link": "https://doi.org/10.64898/2026.09.14.728753",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.14.728753v2.full.pdf",
-      "publication_date": "2026-11-19",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.14.728753v3.full.pdf",
+      "publication_date": "2026-12-14",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5169,7 +5171,7 @@
           "name": "Rocha, L. M"
         }
       ],
-      "abstract_text": "Drug repurposing can accelerate therapy discovery for ER+ breast cancer, but combination selection remains difficult. We developed an LLM-driven network medicine framework that extracts drug--target relationships from 595,122 PubMed abstracts, builds a cross-model consensus network, overlays it onto the KEGG estrogen signaling pathway, and enumerates complementary drug pairs. Candidate combinations are ranked by ComboRank, which aggregates pathway coverage, LLM consensus, RAG validation, cross-method agreement, and ClinicalTrials.gov precedent. The framework identified 166 significant pairs at FDR <= 0.05, including 31 with clinical-trial precedent, with 393 shared drug--target pairs across extraction strategies and 11 exact pairs additionally supported by the pathway overlay.",
+      "abstract_text": "We present Lit2Net, a large language model (LLM)-driven framework that turns the literature into testable drug combinations, applied to estrogen receptor-positive breast cancer. Six open-weight LLMs read 587,256 PubMed abstracts; the reported links formed a broad consensus network of 760,743 drug-target edges, with names validated against ChEBI and HGNC and links validated against expert labels (DrugProt), a curated knowledge graph (PrimeKG) and model agreement. On DrugProt, consensus links outperformed each of its six models (zero-shot F1 0.203 vs 0.185), and their precision rose with agreement from 24.3% to 41.6%. On PrimeKG, the share of links already curated rose from 6.2% at two models to 25.9% at six, against 2.76% expected at random. On the KEGG estrogen signaling pathway, 1,556,791 drug pairs acted on complementary branches, of which 1,548,914 (99.5%) were absent from DrugCombDB. Four pre-specified criteria (agreement of all six models, curated support in PrimeKG, FDA approval of both drugs, and complementary branches on the remaining links) kept 891 of these pairs (0.06%) as testable. Of these testable pairs, 814 (91%) were new combinations absent from DrugCombDB.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

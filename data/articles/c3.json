@@ -443,6 +443,51 @@
       "curated_categories": []
     },
     {
+      "id": "c315710a9f474aafaef30cae2daf0466209b507bc81e4cbf424e96ae02e70603",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.27.754816v3",
+        "https://doi.org/10.64898/2026.09.27.754816",
+        "https://www.biorxiv.org/content/early/2026/10/07/2026.09.27.754816.source.xml",
+        "https://www.biorxiv.org/content/early/2026/10/10/2026.09.27.754816.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.09.27.754816.source.xml"
+      ],
+      "title": "Beyond Chemical Novelty: Predicting GPCR Ligand Activity with Protein Language Models and Graph Neural Networks",
+      "link": "https://doi.org/10.64898/2026.09.27.754816",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.27.754816v3.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "de",
+          "name": "De, M"
+        },
+        {
+          "key": "lodh",
+          "name": "Lodh, E"
+        },
+        {
+          "key": "majumder",
+          "name": "Majumder, S"
+        },
+        {
+          "key": "chowdhury",
+          "name": "Chowdhury, T"
+        }
+      ],
+      "abstract_text": "Predicting ligand activity across G protein-coupled receptors (GPCRs) requires models that capture both molecular structure and receptor-specific information while remaining robust to chemical and target-domain shifts. We developed a multimodal graph neural network that combines explicit ligand molecular graphs with frozen protein language model representations of GPCR sequences and jointly predicts quantitative pActivity and binary activity. The model was trained on 271,739 curated ligand-GPCR pairs spanning 183,694 ligands and 216 human GPCRs and evaluated using random, Bemis-Murcko scaffold, and strict cold-ligand partitions. With ESM-2 650M receptor embeddings, the selected model achieved mean absolute errors of 0.513 {+/-} 0.006, 0.540 {+/-} 0.006, and 0.641 {+/-} 0.005 pActivity units under random, cold-ligand, and scaffold evaluation, respectively, substantially outperforming a protein-aware fixed-feature multilayer perceptron and consistently improving quantitative prediction over a matched GINE reference. Removing receptor embeddings markedly degraded both regression and classification, whereas differences among ESM-2 35M, ESM-2 650M, and ProtT5 were comparatively small. Independent evaluation on 6,319 ChEMBL 37/BindingDB pairs revealed a substantial external domain shift, with mean absolute error increasing to approximately 0.94-0.95 despite chemically stringent internal validation. Nevertheless, receptor-specific information remained highly informative in a DRD2-DRD3 selectivity analysis: the cold-ligand ensemble achieved R^2 = 0.853, Spearman {rho} = 0.916, and ROC-AUC = 0.966 for strong DRD3 selectivity, whereas the receptor-independent ablation approached chance-level discrimination. These results establish protein-language-model-conditioned molecular graph learning as a scalable strategy for GPCR bioactivity prediction while identifying chemotype novelty, external-domain transfer, and richer ligand-receptor interaction representations as key remaining challenges.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c317a249037bea94042ee907d955bb2dac6972b3026c30dae53691ad3b6547cb",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01945-3",
@@ -2374,6 +2419,52 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "c3780a8e7bdcba7352a3158541ac044b9a187091e52fb6d168e7cf68c640dd4f",
+      "identity_keys": [
+        "arxiv:2605.11598",
+        "https://doi.org/10.48550/arXiv.2605.11598"
+      ],
+      "title": "EpiCastBench: A Unified Benchmark for Multivariate Epidemic Forecasting",
+      "link": "https://doi.org/10.48550/arXiv.2605.11598",
+      "pdf_url": "https://arxiv.org/pdf/2605.11598",
+      "publication_date": "2026-05-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "madhurima panja",
+          "name": "Madhurima Panja"
+        },
+        {
+          "key": "agostino danny",
+          "name": "Danny D'Agostino"
+        },
+        {
+          "key": "huitao li",
+          "name": "Huitao Li"
+        },
+        {
+          "key": "chakraborty tanujit",
+          "name": "Tanujit Chakraborty"
+        },
+        {
+          "key": "liu nan",
+          "name": "Nan Liu"
+        }
+      ],
+      "abstract_text": "Reliable epidemic forecasting is essential for public health decision-making, yet systematic comparisons of forecasting methods remain challenging due to the limited availability of standardized benchmarks spanning diverse infectious diseases, geographical settings, and epidemic dynamics. To address this gap, we introduce EpiCastBench, a comprehensive benchmark comprising 40 publicly available multivariate epidemic incidence datasets covering eight infectious diseases. EpiCastBench establishes standardized preprocessing and evaluation protocols across short-, medium-, and long-term forecasting horizons and supports three complementary forecasting tasks: (i) temporal point forecasting, comparing 20 statistical, machine learning, deep learning, and pretrained foundation models; (ii) temporal probabilistic forecasting, evaluating 13 approaches in terms of distributional accuracy, calibration, and prediction interval quality; and (iii) spatiotemporal forecasting, comparing five statistical and graph-based spatial models with temporal approaches on geographically referenced datasets. Using complementary evaluation metrics and statistical comparisons, we investigate the relative effectiveness of forecasting methods across diverse epidemic settings. Our findings reveal that pretrained models generally achieve favourable aggregate performance in temporal forecasting, although their relative advantages depend on the evaluation metric and forecasting horizon. The probabilistic evaluation further reveals that strong distributional performance does not necessarily imply well-calibrated prediction intervals, while the spatiotemporal benchmarking indicates that explicit modelling of spatial dependencies does not consistently outperform the leading temporal models.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

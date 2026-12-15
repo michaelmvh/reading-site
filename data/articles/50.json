@@ -4022,6 +4022,53 @@
       "curated_categories": []
     },
     {
+      "id": "509c3d28dc0bbd85bdc5fc1134137b257aa64a8554ef01d135411f640289ca92",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.04.23.649790v2",
+        "https://doi.org/10.1101/2025.04.23.649790",
+        "https://www.biorxiv.org/content/early/2026/12/14/2025.04.23.649790.source.xml"
+      ],
+      "title": "Schema-guided Cypher generation with language models for biological knowledge graphs",
+      "link": "https://doi.org/10.1101/2025.04.23.649790",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.04.23.649790v2.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "adusumilli",
+          "name": "Adusumilli, L"
+        },
+        {
+          "key": "soleymani",
+          "name": "Soleymani, S"
+        },
+        {
+          "key": "gravel",
+          "name": "Gravel, N. M"
+        },
+        {
+          "key": "kochut",
+          "name": "Kochut, K"
+        },
+        {
+          "key": "kannan",
+          "name": "Kannan, N"
+        }
+      ],
+      "abstract_text": "Biological knowledge graphs connect information about proteins, pathways, and diseases. Querying them typically requires knowing the graph structure and the Cypher query language. We present Prompt2Cypher, which translates natural-language questions into Cypher without further model training. One prompt selects relevant node labels. A second generates queries using associated properties, relationships, descriptions, and graph-specific instructions. We compared Prompt2Cypher with single-prompt generation using the full schema across four language models and 30 curated questions each for the Protein Kinase Ontology (ProKinO) and our newly constructed Ion Channel Knowledge Graph (ICKG). We measured F1 from the overlap between generated and reference query results. The two hosted frontier models scored between 0.823 and 0.915 with task splitting. Direct generation matched or exceeded those scores. Task splitting improved F1 for both smaller, locally deployable models. On ICKG, GPT-OSS-20B achieved the highest F1 (0.909, up from 0.192), and Qwen2.5-Coder-14B improved from 0.177 to 0.709. On ProKinO, their scores rose from 0.100 to 0.400 and from 0.186 to 0.300, respectively. With Prompt2Cypher, both recovered nearly all reference relationship types on ICKG and fewer than half on ProKinO. Providing reference schema elements raised ProKinO F1 further, suggesting that schema selection contributed to the remaining retrieval errors.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "509fadd8d405e931fbdee8e98da279f734fdfc937971b5fa1e57c2ab670a84e5",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69328-w",

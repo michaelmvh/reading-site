@@ -5327,6 +5327,56 @@
       "curated_categories": []
     },
     {
+      "id": "57e7f62d3643423e71bf60580e4432493f2f2ccfe75cd25583261c7ad4d88d90",
+      "identity_keys": [
+        "arxiv:2612.20243",
+        "https://doi.org/10.48550/arXiv.2612.20243"
+      ],
+      "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+      "link": "https://doi.org/10.48550/arXiv.2612.20243",
+      "pdf_url": "https://arxiv.org/pdf/2612.20243",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "bisbjerg greg",
+          "name": "Greg Bisbjerg"
+        },
+        {
+          "key": "dominello lauren",
+          "name": "Lauren Dominello"
+        },
+        {
+          "key": "li patrick",
+          "name": "Patrick Li"
+        },
+        {
+          "key": "douglas mcdonough",
+          "name": "Douglas McDonough"
+        },
+        {
+          "key": "qian steven",
+          "name": "Steven Qian"
+        },
+        {
+          "key": "alhassan yasin",
+          "name": "Alhassan S. Yasin"
+        }
+      ],
+      "abstract_text": "Intraoperative ultrasound (ioUS) is an inexpensive, real-time alternative to intraoperative MRI for guiding glioma resection, but its images are noisy, contain artifacts, and offer low contrast between healthy and tumorous tissue, which makes automated tumor delineation challenging. Prior work on the Brain Tumor Intraoperative Ultrasound (BraTioUS) dataset has shown that deep learning can segment gliomas in ioUS, reaching a median Dice similarity coefficient (DSC) of 0.90 with nnU-Net. In this study we evaluate three state-of-the-art architectures, YOLO26, nnU-Net, and MedSAM2, on BraTioUS under a patient-level split and investigate model chaining, in which YOLO26 first localizes each tumor with a bounding box that is then used either to prompt MedSAM2 or to crop the input to nnU-Net. Chaining raised the mean DSC of MedSAM2 from 0.572 to 0.908, and its median DSC of 0.939 is 0.039 above the published baseline. A five-fold nnU-Net ensemble reached a median DSC of 0.959 on full images and 0.933 when chained with YOLO26, and nnU-Net trained on cropped images reached its best epoch at epoch 77 instead of 930. The assembled YOLO26, nnU-Net pipeline segments a full image in 1.054 s on average, with YOLO26 and nnU-Net inference taking only 0.051 s and 0.067 s respectively, indicating that model chaining is a viable route to real-time glioma segmentation from ioUS alone.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "57e85b15c7bfdac34d110d76a7f62ff3da87f334eeaad3ff38ddc9d31314a416",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67137-1",

@@ -1305,7 +1305,7 @@
       "publication_date": "2026-05-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "Journal of genetics and genomics/Journal of Genetics and Genomics",
+      "venue": "Journal of Genetics and Genomics",
       "authors": [
         {
           "key": "kewei xu",
@@ -3068,6 +3068,120 @@
         "1. Reviews",
         "1.1 De novo protein design"
       ]
+    },
+    {
+      "id": "849119b4c7b37f7f9fac27df4f8eecfdf1ccc1df5607c9b319340e7fe8e16874",
+      "identity_keys": [
+        "arxiv:2612.21346",
+        "https://doi.org/10.48550/arXiv.2612.21346"
+      ],
+      "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+      "link": "https://doi.org/10.48550/arXiv.2612.21346",
+      "pdf_url": "https://arxiv.org/pdf/2612.21346v1",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "tan yang",
+          "name": "Yang Tan"
+        },
+        {
+          "key": "gangyu sun",
+          "name": "Gangyu Sun"
+        },
+        {
+          "key": "fan jiang",
+          "name": "Fan Jiang"
+        },
+        {
+          "key": "dongxin ye",
+          "name": "Dongxin Ye"
+        },
+        {
+          "key": "jiajun yu",
+          "name": "Jiajun Yu"
+        },
+        {
+          "key": "jin su",
+          "name": "Jin Su"
+        },
+        {
+          "key": "juncheng qian",
+          "name": "Juncheng Qian"
+        },
+        {
+          "key": "yukun zhang",
+          "name": "Yukun Zhang"
+        },
+        {
+          "key": "zhang zhixing",
+          "name": "Zhixing Zhang"
+        },
+        {
+          "key": "bozitao zhong",
+          "name": "Bozitao Zhong"
+        },
+        {
+          "key": "qijia tian",
+          "name": "Qijia Tian"
+        },
+        {
+          "key": "huang zijie",
+          "name": "Zijie Huang"
+        },
+        {
+          "key": "fang wu",
+          "name": "Fang Wu"
+        },
+        {
+          "key": "bai lei",
+          "name": "Lei Bai"
+        },
+        {
+          "key": "huang weiran",
+          "name": "Weiran Huang"
+        },
+        {
+          "key": "fu tianfan",
+          "name": "Tianfan Fu"
+        },
+        {
+          "key": "kang yu",
+          "name": "Yu Kang"
+        },
+        {
+          "key": "tianlei ying",
+          "name": "Tianlei Ying"
+        },
+        {
+          "key": "li stan",
+          "name": "Stan Z. Li"
+        },
+        {
+          "key": "hong liang",
+          "name": "Liang Hong"
+        },
+        {
+          "key": "dong nanqing",
+          "name": "Nanqing Dong"
+        },
+        {
+          "key": "yu yuanxi",
+          "name": "Yuanxi Yu"
+        }
+      ],
+      "abstract_text": "Antibody discovery outpaces lab testing, making computational screening essential. To test whether general-purpose large language models (LLMs) can predict antibody-antigen binding from sequence alone, BaGround benchmarks 12 frontier LLMs against protein folding models (PFMs) across 136 targets spanning patents, literature retests, and blinded screens. On patent tasks, 11 LLMs performed near chance or abstained, while Claude Fable 5.2 outperformed all six PFMs in binder-decoy pairs (91.9% versus 69.8% for IntelliFold v2) and 1-in-50 selection (42.1% versus 29.5% for Protenix-v2). Affinity ranking across 496 measured KD pairs was weak for both classes (top Spearman's rho = 0.078 for LLMs; 0.057 for PFMs). However, Fable 5.2 named all 45 antigens across prompts and still favored patent antibodies on wrong antigens; its epitope hit rate barely beat random (60.0% versus 54.8%), and masking predicted contacts retained 90.6% of its original-antigen advantage. Lab retests confirmed only 46 of 123 published single-domain designs: default-positive LLMs matched up to 86.2% of published claims but fell to 32.0% on retest, whereas conservative models scored higher mainly by rejecting nonbinders. In blinded screens of 221 IL-7Ralpha candidates (nine binders), every PFM outperformed all LLMs in precision-recall area under the curve, while the best LLM yielded at most 0.54 expected binders in ten picks; on 105 PD-L1 nonbinders, majority LLM voting called an average of 71.7 positive. Thus, recognizing familiar sequences did not translate into interface localization or prospective binder recovery. Turning LLMs into reliable screening tools will require coupling them with structural models or training on 3D interface contacts, negative-inclusive binding data, and wrong-antigen contrastive tasks.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
     },
     {
       "id": "849189614e003beb8b6db7569c4d7cd10f33cba7a33c6000d6ff8bcb91612b86",

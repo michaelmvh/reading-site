@@ -1672,6 +1672,76 @@
       "curated_categories": []
     },
     {
+      "id": "303afb81c831fe7a039b50da8219457c519b092971b482febc932d20383370ab",
+      "identity_keys": [
+        "arxiv:2612.22237",
+        "https://doi.org/10.48550/arXiv.2612.22237"
+      ],
+      "title": "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization",
+      "link": "https://doi.org/10.48550/arXiv.2612.22237",
+      "pdf_url": "https://arxiv.org/pdf/2612.22237v1",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "xinwu ye",
+          "name": "Xinwu Ye"
+        },
+        {
+          "key": "cheng ziyang",
+          "name": "Ziyang Cheng"
+        },
+        {
+          "key": "guo yuqi",
+          "name": "Yuqi Guo"
+        },
+        {
+          "key": "fan zhang",
+          "name": "Fan Zhang"
+        },
+        {
+          "key": "feng jielin",
+          "name": "Jielin Feng"
+        },
+        {
+          "key": "hao li",
+          "name": "Hao Li"
+        },
+        {
+          "key": "lu yijingxiu",
+          "name": "Yijingxiu Lu"
+        },
+        {
+          "key": "gao ziqi",
+          "name": "Ziqi Gao"
+        },
+        {
+          "key": "li yu",
+          "name": "Yu Li"
+        },
+        {
+          "key": "cao he",
+          "name": "He Cao"
+        },
+        {
+          "key": "gao shenghua",
+          "name": "Shenghua Gao"
+        }
+      ],
+      "abstract_text": "Artificial intelligence (AI) has enabled major scientific discoveries across disciplines, driven by billion-parameter domain models and high-throughput inference pipelines. However, existing acceleration efforts focus mainly on non-neural stages, such as homology search, or on model approximations that alter the learned computation and risk accuracy trade-offs. Model-intrinsic GPU kernel optimization offers an AI-native, accuracy-preserving route to faster scientific computing, but has received limited systematic study. Using life-science AI as a representative entry point, we introduce VitaKernels, a two-level GPU kernel benchmark derived from 54 curated models across six biological domains, comprising 72 source-faithful Level-2 module tasks (53 families) and 36 Level-1 atomic operations (33 families) evaluated in an isolated harness against community implementations. Across 864 evaluations of eight open-source kernel-design agents on NVIDIA H100 GPUs, every task is accelerated by at least one agent, with a median best speedup of 6.27x (up to 58.30x) at Level 2 and 1.63x (up to 17.75x) at Level 1. Gains persist against torch.compile (median best Level-2 speedup of 4.42x with CUDA Graphs), emerge under modest budgets (3.85x mean effective Level-2 speedup within 0.5M tokens per task), and lower peak GPU memory on 54.3% of passing Level-2 evaluations. Agents exhibit strong complementarity (six of eight produce the fastest kernel on at least one Level-2 task) and a clear efficiency-versus-ceiling trade-off under matched token budgets. Yet substantial headroom remains relative to H100 Speed-of-Light limits (median 50.9x away across Level 2), concentrated in geometric, tensor-interaction, and graph modules, where 240 search trajectories surface 16 recurring failure patterns guiding next-generation kernel agents. Code and benchmark: https://github.com/xinwuye/VitaKernels.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "303deeed18a90f77c5296b609db275575d76492fd3a81ffff007c707f0472437",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65290-1",
@@ -2189,7 +2259,7 @@
       ],
       "title": "Machine Learning-Guided Design of Peptide-Targeted CRISPR Vectors for Tissue-Specific Non-Coding RNA Knockdown",
       "link": "https://doi.org/10.3390/ijms272210322",
-      "pdf_url": null,
+      "pdf_url": "https://www.mdpi.com/1422-0067/27/22/10322/pdf",
       "publication_date": "2026-11-17",
       "publication_date_precision": "unknown",
       "collection_date": null,

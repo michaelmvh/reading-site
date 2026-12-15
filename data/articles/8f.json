@@ -2774,6 +2774,54 @@
       "curated_categories": []
     },
     {
+      "id": "8f7b0c2c9b8cd249e80c2929fc66b15976c45355038709747aa645c3b1acb470",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.01.26.701686v2",
+        "https://doi.org/10.64898/2026.01.26.701686",
+        "https://www.biorxiv.org/content/early/2026/01/29/2026.01.26.701686.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.01.26.701686.source.xml"
+      ],
+      "title": "scTREND: An annotation-free single-cell time-resolved and condition-dependent hazard model",
+      "link": "https://doi.org/10.64898/2026.01.26.701686",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.01.26.701686v2.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "yuki",
+          "name": "Yuki, S"
+        },
+        {
+          "key": "mizukoshi",
+          "name": "Mizukoshi, C"
+        },
+        {
+          "key": "hayashi",
+          "name": "Hayashi, S"
+        },
+        {
+          "key": "abe",
+          "name": "Abe, K"
+        },
+        {
+          "key": "shimamura",
+          "name": "Shimamura, T"
+        }
+      ],
+      "abstract_text": "Prognosis in cancer and other complex diseases is shaped by heterogeneous cell states and clinical or genetic contexts whose effects change over time. Yet many cell composition-based survival analyses rely on predefined cell types or assume time-invariant coefficients shared across patients, and cohorts pairing single-cell transcriptomes with outcomes are limited, obscuring within-type heterogeneity, time-varying risk, and condition-specific effects. We developed scTREND, an annotation-free, time-resolved, condition-dependent hazard model that learns single-cell embeddings, deconvolves bulk or spatial samples without labels, and fits a conditional piecewise-constant hazard model to estimate cell-level hazard coefficients across discrete time bins and conditions. It enables cell-level risk attribution without prior cell-type annotations, dynamic risk modeling over time, and risk assessment conditioned on genetic or clinical characteristics. In simulations, scTREND recovered time- and condition-dependent coefficient patterns at both cell-type and within-cell-type levels, achieved higher predictive performance than an existing method in most settings, and retained predictive performance under reference downsampling.Its application to melanoma revealed melanocytic differentiation-related malignant-cell states whose prognostic associations varied with DNAH5 mutation status and linked temporal changes in DNAH5-associated macrophage coefficients to immune-response-related transcriptional features.In COVID-19, the model identified differences in the prognostic associations of B-cell and monocyte abundance between creatinine groups and linked contrasting changes among monocyte states to inflammatory and defense-related transcriptional features.In clear cell renal cell carcinoma, scTREND highlighted proliferating T-cell states, including proliferating CD8$^+$ T cells, whose enrichment was more positively associated with predicted hazard under the BAP1-mutant condition and mapped differences in projected hazard between BAP1 conditions across a tumor--kidney interface. scTREND is applicable to diverse diseases and data modalities, including bulk RNA-seq and spatial transcriptomics, and provides a framework for linking single-cell states to clinical outcomes in a time- and condition-dependent manner. The method is implemented in Python (GitHub: \\url{https://github.com/R301Carbine/scTREND}).",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8f7b1e791f365c71777a6204dc2f706ac25d8eb3cb5912fec45570763c5d2834",
       "identity_keys": [
         "biorxiv:10.64898/2026.05.16.725138v2",

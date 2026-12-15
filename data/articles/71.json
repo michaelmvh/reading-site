@@ -92,6 +92,64 @@
       "curated_categories": []
     },
     {
+      "id": "710213bda1ca6ec35750d2995ad6cb2a0aaa9ec6f12e20016b6ef529af473b57",
+      "identity_keys": [
+        "arxiv:2505.19014",
+        "https://doi.org/10.48550/arXiv.2505.19014"
+      ],
+      "title": "ECBind: Discrete Electron-Density Tokens for Protein-Ligand Binding Affinity",
+      "link": "https://doi.org/10.48550/arXiv.2505.19014",
+      "pdf_url": "https://arxiv.org/pdf/2505.19014",
+      "publication_date": "2025-05-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "liu yunfan",
+          "name": "Yunfan Liu"
+        },
+        {
+          "key": "jia xu",
+          "name": "Jia Xu"
+        },
+        {
+          "key": "cheng zheng",
+          "name": "Zheng Cheng"
+        },
+        {
+          "key": "gao zhifeng",
+          "name": "Zhifeng Gao"
+        },
+        {
+          "key": "zang zelin",
+          "name": "Zelin Zang"
+        },
+        {
+          "key": "haitao lin",
+          "name": "Haitao Lin"
+        },
+        {
+          "key": "qirong yang",
+          "name": "Qirong Yang"
+        },
+        {
+          "key": "li stan",
+          "name": "Stan Z. Li"
+        }
+      ],
+      "abstract_text": "The affinity and specificity of protein-molecule binding directly impact functional outcomes, uncovering the mechanisms underlying biological regulation and signal transduction. Most deep-learning-based prediction approaches focus on atom or fragment structures. However, quantum chemical properties, such as electronic structures, are the key to unveiling interaction patterns but remain largely underexplored. To bridge this gap, we propose ECBind, a method for tokenizing electron cloud signals into quantized embeddings, enabling their integration into downstream tasks such as binding affinity prediction. By incorporating electron densities, ECBind helps uncover binding modes that cannot be fully represented by atom-level models. Specifically, to remove the redundancy inherent in electron cloud signals, a structure-aware transformer and hierarchical codebooks encode 3D binding sites enriched with electron structures into tokens. These tokenized codes are then used for specific tasks with labels. To extend its applicability to a wider range of scenarios, we utilize knowledge distillation to develop an electron-cloud-agnostic prediction model. Experimentally, ECBind improves per-structure Pearson and Spearman correlations by 6.42% and 15.58% over the strongest of ten geometric baselines using an identical protocol on the MISATO dataset.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "71028efb61d464ada6cc4449f4b6c092d0550b5b3c1b2f6ccc236c2d3787bd23",
       "identity_keys": [
         "https://doi.org/10.25582/data.2024-02.3023432/3727528",

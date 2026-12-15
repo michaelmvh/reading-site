@@ -3078,13 +3078,15 @@
       "id": "a496dd494fe3faf222f09a4ae8fd7816156e2b26b0fc3a900985f1e894f839ad",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.06.771668v1",
+        "biorxiv:10.64898/2026.12.06.771668v2",
         "https://doi.org/10.64898/2026.12.06.771668",
-        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.06.771668.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.06.771668.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.12.06.771668.source.xml"
       ],
-      "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
+      "title": "Mechanistic out-of-distribution audit of static-prior anchoring and post-hoc calibration in CellGemma",
       "link": "https://doi.org/10.64898/2026.12.06.771668",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1.full.pdf",
-      "publication_date": "2026-12-08",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771668v2.full.pdf",
+      "publication_date": "2026-12-14",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -3100,9 +3102,17 @@
         {
           "key": "dang dinh",
           "name": "Dang Dinh, P. D"
+        },
+        {
+          "key": "dang nguyen",
+          "name": "Nguyen Dang, L. C"
+        },
+        {
+          "key": "pham",
+          "name": "Pham, C. P"
         }
       ],
-      "abstract_text": "Single-cell foundation models built on large language model backbones have been proposed to predict transcriptional responses to perturbations, yet their out-of-distribution (OOD) reliability remains largely untested. Here we present a preregistered OOD audit of Google DeepMind's two-stage CellGemma system (google/cellgemma-e4b plus domain-matched ExpressionDecoders) across five independent human single-cell cohorts totaling 225,517 cells and 63 evaluation units, spanning CRISPRi iPSCs (KOLF2.1J), pancreatic cancer cells (GSE292402), paired pre/post-chemotherapy ovarian cancer (GSE165897), paired pre/post anti-PD-1 colorectal cancer (GSE205506), and healthy organs (Tabula Sapiens). Official Stage-2 ExpressionDecoders substantially improved CellGemma over Stage-1 residual tokens (+0.0422 Spearman r, +53.51 percentage points Top-100 direction accuracy, FDR < 0.001), yet two-stage CellGemma still trailed in-domain Population Mean-Shift (-0.1435), Geneformer (-0.1435), and LightGBM (-0.0595, all FDR < 0.0001), and inverted correlation on anti-PD-1 colorectal tumors (-0.0422). Internal audits revealed low stochastic self-consistency (mean Jaccard = 0.1121), invariant residual norms on ineffective perturbations (L2 = 2.0088 versus 2.0196 on clean perturbations), Stage-1 collapse upon gene-label permutation (-0.0310, FDR < 0.0001), and 75.00% to 84.18% Top-50 overlap with vital-organ high-expression genes. A zero-leakage three-tier post-hoc calibration pipeline lowered prediction error (-0.0005 MSE, FDR < 0.0001), shrank null hallucination by 81.5% (L2 = 0.3722), and reduced Top-50 vital-organ overlap by 76.65 percentage points (FDR < 0.0001).",
+      "abstract_text": "Single-cell foundation models aim to predict transcriptional perturbation responses, yet their out-of-distribution (OOD) reliability remains untested. We report a preregistered OOD audit of Google DeepMind's two-stage CellGemma (google/cellgemma-e4b plus ExpressionDecoders) across five human cohorts (225,517 cells, 63 units): CRISPRi iPSCs (KOLF2.1J), pancreatic cancer cells (GSE292402), ovarian cancer (GSE165897), colorectal cancer (GSE205506), and Tabula Sapiens organs. Stage-2 decoders improved over Stage-1 tokens (+0.0392 Spearman r, +50.95 percentage points Top-100 direction accuracy, FDR = 0.0009), yet CellGemma trailed Population Mean-Shift (-0.1435) and Ensembl-mapped Geneformer (-0.1540, both FDR < 0.0001) and inverted anti-PD-1 colorectal tumors (-0.0422). Internal audits revealed low self-consistency (Jaccard = 0.1121), null hallucination (L2 = 2.0088 versus 2.0196), and gene-permutation collapse (-0.0310). Uncertainty-gated calibration lowered MSE (-0.0005), shrank null hallucination by 78.4% (L2 = 0.4347), and triggered zero-norm abstention on 6 of 8 unstable colorectal tumors, whereas static gene-list attenuation did not generalize to held-out vital-organ genes (+17.99 percentage points, FDR < 0.0001).",
       "discovery_sources": [
         {
           "kind": "biorxiv",

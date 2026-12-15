@@ -3025,6 +3025,56 @@
       "curated_categories": []
     },
     {
+      "id": "039e241c2a23ba8180a56975d4ae0c4af0c77f7dcc19ae17480dd2153f32d1d2",
+      "identity_keys": [
+        "arxiv:2608.30337",
+        "https://doi.org/10.48550/arXiv.2608.30337"
+      ],
+      "title": "In-Context Learning with Tabular Foundation Models and Problem Transformations for Multilabel Antimicrobial Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2608.30337",
+      "pdf_url": "https://arxiv.org/pdf/2608.30337",
+      "publication_date": "2026-08-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "anuj pal",
+          "name": "Anuj Pal"
+        },
+        {
+          "key": "kumar raunak",
+          "name": "Raunak Kumar"
+        },
+        {
+          "key": "dhruvi solanki",
+          "name": "Dhruvi Solanki"
+        },
+        {
+          "key": "pareek parikshit",
+          "name": "Parikshit Pareek"
+        },
+        {
+          "key": "juhi singh",
+          "name": "Juhi Singh"
+        },
+        {
+          "key": "jitin singla",
+          "name": "Jitin Singla"
+        }
+      ],
+      "abstract_text": "Antimicrobial peptides (AMPs) often act against multiple pathogen classes, making multi-label activity prediction a more realistic screening target than binary antimicrobial classification. The ESCAPE benchmark formalizes this setting, but leading approaches typically rely on multimodal, structure-conditioned deep models that are costly to train and tune. We show that a simple, sequence-only pipeline can match and surpass these methods by combining 330 interpretable sequence descriptors with TabPFN, a tabular foundation model that performs in-context prediction in a single forward pass without gradient-based training or hyperparameter search. On ESCAPE (82,359 peptides; five labels), a label-powerset TabPFN model achieves mAP-5=77.8, improving on the previously best reported 72.1%. A probabilistic classifier chain is the first method to match or exceed the best published average precision on each of the five labels simultaneously. The gains persist under the prior state-of-the-art single-fold training protocol, indicating they are not a training-set-size artefact, and are largest for remote homologues (+11.2 points below 30% sequence identity). Ablations further show that predicted structure is unnecessary at inference and that performance is not driven by any single descriptor family: ten global physicochemical scalars recover 91% of full-feature performance. Finally, explicitly modelling label dependence yields targeted benefits for scarce activities and supports ranking which activity to assay next from partial positive evidence.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "03a62f272537cacda230f2cb0262b36cbd76ca70909a848f3f108dfb04950bbd",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64893-y",

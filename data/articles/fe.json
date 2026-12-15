@@ -1444,6 +1444,50 @@
       "curated_categories": []
     },
     {
+      "id": "fe3ab71c78870c8a4d762da5f6f34315f592a2efc43b10b6ba7c7f9bf833c8bc",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.12.751160v2",
+        "https://doi.org/10.64898/2026.09.12.751160",
+        "https://www.biorxiv.org/content/early/2026/09/18/2026.09.12.751160.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/14/2026.09.12.751160.source.xml"
+      ],
+      "title": "One-dimensional CNNs for Near-Infrared Prediction of Protein and Moisture in Cereal Grains: The Effects of Architecture and Input Preparation",
+      "link": "https://doi.org/10.64898/2026.09.12.751160",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.12.751160v2.full.pdf",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "deng",
+          "name": "Deng, G"
+        },
+        {
+          "key": "chi",
+          "name": "Chi, W"
+        },
+        {
+          "key": "yu",
+          "name": "Yu, P"
+        },
+        {
+          "key": "wu",
+          "name": "WU, F"
+        }
+      ],
+      "abstract_text": "Near-infrared (NIR) spectroscopy is widely used for the rapid, non-destructive determination of constituents such as protein and moisture in cereal grains, but model comparisons in this field are often confounded by differences in the inputs received by each model. We benchmark a compact one-dimensional CNN derived by one-factor-at-a-time ablation (CNN-Baseline) and a randomly searched CNN (CNN-RS) against PLSR, SVR, XGBoost on six cereal-grain datasets (n=500-5046) under three input conditions: raw spectra, optimal preprocessing, and preprocessing plus wavelength selection. A single-filter with a kernel size of 11 of convolution and batch normalization proved sufficient. Given a unified raw input, CNN-RS was most accurate on five of the six datasets, while CNN-Baseline came within 0.003-0.017 in test R2 on the four larger datasets. PLSR led only on the smallest protein dataset (XDS, n=500) and was the most stable model. Preprocessing had almost no effect on CNN accuracy on the four larger datasets, but improved accuracy by 0.034-0.047 (CNN-Baseline) and 0.017-0.055 (CNN-RS) on the two smallest, and brought the networks to their optimum in a median of 49% fewer epochs. Therefore, replacing explicit preprocessing with learned filters was only justified when sufficient training data were available. Once each model received its own preprocessing and wavelength subset, SVR became most accurate on four of six datasets and XGBoost rose from the weakest model to within 0.01-0.03 of the best model on four of the six datasets, suggesting that the principal advantage of CNNs lied in robustness to raw input data rather than in attainable accuracy. Overall, model selection for NIR calibration of cereal grains depends more on sample size and the input preparation than on network architecture.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "fe3da9eede039e024a678194d33ea4998a16a6c6301ed4ab48cfd466e4af171e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78527-4",

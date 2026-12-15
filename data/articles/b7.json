@@ -3449,6 +3449,44 @@
       "curated_categories": []
     },
     {
+      "id": "b7a14a4b3869d3de3472d717e14a5e79059c5065e4a6ad301f115f0b3cb9c508",
+      "identity_keys": [
+        "arxiv:2612.19160",
+        "https://doi.org/10.48550/arXiv.2612.19160"
+      ],
+      "title": "Cross-Marker Correlation Improves Masked Autoencoding of Multiplexed Images",
+      "link": "https://doi.org/10.48550/arXiv.2612.19160",
+      "pdf_url": "https://arxiv.org/pdf/2612.19160",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "adriano martinelli",
+          "name": "Adriano Martinelli"
+        },
+        {
+          "key": "de julio kruithof marianna",
+          "name": "Marianna Kruithof-de Julio"
+        },
+        {
+          "key": "marianna rapsomaniki",
+          "name": "Marianna Rapsomaniki"
+        }
+      ],
+      "abstract_text": "Masked autoencoders (MAEs) are increasingly applied to multiplexed tissue images, although their standard reconstruction objective was developed for natural images and does not explicitly account for the distinct statistical and biological properties of multiplexed tissue images. To address this gap, we augment MAE pretraining with an auxiliary loss for predicting whole-tile cross-marker correlations from partially masked imaging mass cytometry images and examine signal-conditional reconstruction loss weighting. We evaluate frozen representations in lung (Cords) and breast (Danenberg) cancer cohorts using tile-level cell-type abundance regression and patient-level clinical classification. Using common downstream readouts, we compare our models against vanilla MAEs, channel statistics, untrained encoders and VirTues, a foundation model for spatial proteomics. To distinguish objective effects from model capacity, we vary encoder and decoder capacity independently, evaluating four configurations. Correlation supervision improves five-fold mean scores at every matched capacity across all six endpoints. Furthermore, the smallest correlation-supervised MAE exceeds every evaluated vanilla configuration in mean score across all six endpoints, and VirTues on five of six. Simple image statistics remain competitive, with channel correlations achieving higher mean scores than the default vanilla MAE and VirTues on several endpoints. Signal-conditional weighting improves vanilla MAE abundance prediction on Cords but provides no additional benefit alongside correlation supervision. Increasing encoder capacity improves abundance prediction, whereas decoder scaling yields smaller gains on average. These results show that adapting the training objective provides larger and more consistent gains than increasing model capacity, while highlighting the importance of statistical and untrained controls.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b7a8fb876391451cf5e912717a345e881e96ca8171f823133066d47968440140",
       "identity_keys": [
         "https://doi.org/10.64898/2026.08.28.746739",
