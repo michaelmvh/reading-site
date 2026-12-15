@@ -2032,6 +2032,49 @@
       "curated_categories": []
     },
     {
+      "id": "095d3687196e73183e1bb236f4304c5a31a25759923a24f63c1efdedd2ab6697",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.13.773541v1",
+        "https://doi.org/10.64898/2026.12.13.773541",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.13.773541.source.xml"
+      ],
+      "title": "ScaleST: Predicting Spatial Gene Expression at and Beyond Spot Resolution from Histology",
+      "link": "https://doi.org/10.64898/2026.12.13.773541",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773541v1.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "he",
+          "name": "He, X"
+        },
+        {
+          "key": "li",
+          "name": "Li, S"
+        },
+        {
+          "key": "qiu",
+          "name": "Qiu, Y"
+        },
+        {
+          "key": "zhu",
+          "name": "Zhu, Z"
+        }
+      ],
+      "abstract_text": "Spatial transcriptomics offers a molecular view of tissue heterogeneity, but its cost and spatial sampling constrain widespread use. Predicting gene expression directly from routine histology offers a promising alternative, yet producing accurate spot-level estimates and finer-resolution maps remains challenging when only spot-level measurements are available for training. Here, we present ScaleST, a unified framework for spot-level and super-resolution spatial gene expression prediction from hematoxylin and eosin (H&E) images. ScaleST integrates fine-grained morphology with surrounding tissue architecture through attention over an expanded neighborhood, producing contextualized representations that are decoded into gene expression maps on an 8 um grid. The model learns these maps under spot-level supervision by matching predictions averaged within each measured spot to observed expression. Task-specific postprocessing then promotes spatial consistency in spot predictions and suppresses background expression in super-resolution maps. For spot-level prediction, ScaleST improved mean Pearson correlation coefficients (PCCs) by 14.4-16.2% relative to the strongest baseline in each cohort, across three breast cancer and cutaneous squamous cell carcinoma cohorts comprising 35 patients and 116 tissue sections. For super-resolution prediction, ScaleST recovered fine-resolution expression patterns in both in-sample reconstruction and out-of-sample prediction, achieving a mean PCC of 0.375 and structural similarity index (SSIM) of 0.496 in the latter setting, compared with 0.351 and 0.226 for iStar, respectively. Predicted expression maps further supported spatial-domain identification, cell-type composition inference and cell-type annotation, achieving 60.7% cell type annotation agreement compared with 47.3% for iStar in the in-sample setting. Together, these results highlight ScaleST as a framework for spatial gene expression prediction and fine-resolution molecular characterization of tissue architecture from routine histology.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "095d798cf4433d405b826ad6c5ee1856cd858ef7a41bdca27b91b4f225b7e6b0",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74157-y",

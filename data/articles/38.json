@@ -2,6 +2,69 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "38025f62292e925ad5b849a0ae410d0db73744697e9b9abccbbc1c418c09632a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.14.773747v1",
+        "https://doi.org/10.64898/2026.12.14.773747",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.14.773747.source.xml"
+      ],
+      "title": "Calibrated Drug - Target Interaction Prediction via Frozen Chemical and Protein Foundation Models",
+      "link": "https://doi.org/10.64898/2026.12.14.773747",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773747v1.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "getahun",
+          "name": "Getahun, A. J"
+        },
+        {
+          "key": "amangeldy",
+          "name": "Amangeldy, B"
+        },
+        {
+          "key": "baigarayeva",
+          "name": "Baigarayeva, Z"
+        },
+        {
+          "key": "tasmurzayev",
+          "name": "Tasmurzayev, N"
+        },
+        {
+          "key": "boltaboyeva",
+          "name": "Boltaboyeva, A"
+        },
+        {
+          "key": "chang",
+          "name": "Chang, E"
+        },
+        {
+          "key": "maeda nishino",
+          "name": "Maeda-Nishino, N"
+        },
+        {
+          "key": "seepold",
+          "name": "Seepold, R"
+        },
+        {
+          "key": "imanbek",
+          "name": "Imanbek, B"
+        }
+      ],
+      "abstract_text": "Computational prediction of drug - target interactions is now routine in early discovery, but the scores these models produce are reported as rankings rather than as probabilities, and their reliability as probabilities is almost never measured. This matters because a screening decision commits reagents and assay time against a predicted confidence, not against a rank. Here we propose AEGIS-DTI, which pairs two frozen foundation encoders, ChemBERTa for the drug SMILES string and ESM-2 for the protein sequence, with a supervised fusion head and a probability calibrator selected on validation data alone. On the BioSNAP benchmark it reaches a test AUROC of 0.924 under random pairing and retains 0.882 and 0.856 when no test drug, or no test protein, appears in the training set. The uncalibrated fusion backbone exceeds both baselines across all three protocols. Confidence degrades far faster than accuracy as the task becomes prospective: AUROC falls by 7.3% between the easiest and the hardest protocol while expected calibration error rises by 62%. Validation-only calibration removes 82%, 55% and 43% of that error while changing AUROC by less than 0.002. An explicit token-to-residue late-interaction variant, tested under the identical protocol, was outperformed by pooled fusion on every split.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "38027c49c0a079e2fc24ba0a7a9a47d859f7f335d8e715890d2ae337deed3e0a",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00739-x",

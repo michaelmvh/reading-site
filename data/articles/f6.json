@@ -631,6 +631,41 @@
       "curated_categories": []
     },
     {
+      "id": "f63bd98fbb1e43ee2c073ebcf5947f14d6f2f10ce1ead4bf40bb7870568db636",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.13.773717v1",
+        "https://doi.org/10.64898/2026.12.13.773717",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.13.773717.source.xml"
+      ],
+      "title": "RNA Zoo: a collection of AI models for RNA function prediction",
+      "link": "https://doi.org/10.64898/2026.12.13.773717",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773717v1.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "malekos",
+          "name": "Malekos, E"
+        },
+        {
+          "key": "carpenter",
+          "name": "Carpenter, S"
+        }
+      ],
+      "abstract_text": "Task-specific RNA deep learning models predict translation, structure, splicing, and chemical modification of RNA from sequence, and RNA foundation models produce information-rich embeddings that can be used as features for many prediction tasks. Each model depends on its own environment, input format, weights, and license, making them hard to run, compare, or check. Here we present RNA Zoo, a Nextflow pipeline that packages 23 RNA deep learning models, 13 task-specific models and 10 foundation models, and allows running them from one interface in tailored containers on CPU or GPU. We used this framework to compare models for similar tasks and to interrogate what foundation-model embeddings encode. We found that for five of nine models, GC content and 3-mer frequencies predicted most of the variance of the embeddings. We explored the use of embeddings as inputs for predictive tasks and found that the best frozen embeddings with a linear head separated coding from noncoding transcripts better than an established coding-potential tool when length and GC content were matched. We also found that small classifier heads with embedding inputs predicted benchmark modification sites better than matched one-hot models and a dedicated supervised model. RNA Zoo makes applying, testing, and benchmarking these models straightforward, and containerization makes this work portable and easy to expand.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f63c4c55cb0e1cebcb37d798c130564c7951fbd8f9832444632c3055f5fa2c9a",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66596-w",
