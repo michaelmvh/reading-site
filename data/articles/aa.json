@@ -236,13 +236,15 @@
       "id": "aa04067072025334863c9d3f848c64d2271caa59fa22f65c907dcb4a51d913e8",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.01.770148v1",
+        "biorxiv:10.64898/2026.12.01.770148v2",
         "https://doi.org/10.64898/2026.12.01.770148",
-        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770148.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/02/2026.12.01.770148.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.01.770148.source.xml"
       ],
-      "title": "Zero-burial background calibration improves zero-shot protein stability prediction across modeling paradigms",
+      "title": "Zero-Burial Background Calibration for Protein Stability Prediction Across Modeling Paradigms",
       "link": "https://doi.org/10.64898/2026.12.01.770148",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770148v1.full.pdf",
-      "publication_date": "2026-12-02",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770148v2.full.pdf",
+      "publication_date": "2026-12-15",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -260,7 +262,7 @@
           "name": "Huo, Y.-X"
         }
       ],
-      "abstract_text": "Self-supervised protein models learn from natural proteins, embedding a shared amino-acid background prior in their zero-shot scores. When applied to rank thermodynamic folding stability ({Delta}{Delta}G), this prior manifests across sequence, evolutionary, and structure-based paradigms as a systematic amino-acid bias. To isolate it without stability labels, we extrapolate residue log-frequencies in folded structures along non-local contact density to the zero-burial limit, minimizing structural-compatibility contributions to approximate a fixed non-structural background prior. Subtracting this prior without tuning consistently improves stability ranking across high-throughput proteolysis and independent thermodynamic benchmarks, especially for multi-point variants, while degrading stability-calibrated supervised models and non-stability phenotypes at solvent-exposed sites. Experimental mutational preferences confirm opposing surface selection between stability and phenotypes such as binding and expression, showing that this prior acts as bias in folding stability yet carries genuine signal for surface functions.",
+      "abstract_text": "Self-supervised protein models trained on natural sequences or structures are widely used to predict mutational effects on protein folding stability. However, amino acid frequencies in natural proteins are shaped not only by folding stability but also by solubility, metabolic cost, and functional interactions. These models inherit natural amino acid preferences and therefore systematically favor or penalize specific amino acids when predicting stability. To estimate this background contribution without stability labels, we construct a statistical reference state by extrapolating residue log-frequencies in folded proteins to the zero-burial limit as a function of non-local contact density. Without parameter tuning, zero-burial calibration increases the mean Spearman correlation across eight self-supervised models from 0.575 to 0.666 on MegaScale. The improvements extend to two external benchmarks, with zero-burial calibration outperforming alternative label-free reference states across all three benchmarks. The estimated background prior also closely matches the average amino acid compositional shifts observed in supervised stability models. By contrast, removing this background prior reduces predictive performance for binding and expression at solvent-exposed sites. These findings clarify the role of natural amino acid preferences across prediction tasks and provide a practical approach to improving folding stability prediction with self-supervised protein models.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
