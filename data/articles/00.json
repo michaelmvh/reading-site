@@ -6242,6 +6242,46 @@
       "curated_categories": []
     },
     {
+      "id": "00dcf41bbbc1327da0a0a0bf387c7623af0fbf8a5249cb83ebc3b897568bf89b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.07.02.736020v2",
+        "https://doi.org/10.64898/2026.07.02.736020",
+        "https://www.biorxiv.org/content/early/2026/07/07/2026.07.02.736020.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.07.02.736020.source.xml"
+      ],
+      "title": "netPCF: Geometry-Aware Pair Correlation Functions for Spatial Biology",
+      "link": "https://doi.org/10.64898/2026.07.02.736020",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.02.736020v2.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "moore",
+          "name": "Moore, J. W"
+        },
+        {
+          "key": "bull",
+          "name": "Bull, J. A"
+        },
+        {
+          "key": "byrne",
+          "name": "Byrne, H. M"
+        }
+      ],
+      "abstract_text": "Spatial organisation across multiple length scales is a defining feature of biological systems, shaping cellular interactions, tissue function, disease progression and therapeutic response. The pair correlation function (PCF) is widely used to quantify such scale-dependent spatial organisation. However, its standard Euclidean formulation is poorly suited to irregular, curved or otherwise constrained domains, where extrinsic Euclidean distances can distort the spatial relationships of interest. This challenge is particularly relevant in spatial biology, where the underlying domain geometry often needs to be inferred directly from observed spatial data. Here, we introduce netPCF, a geometry-aware extension of the PCF that uses spatial networks to quantify spatial correlations based on distances along the intrinsic geometry of biological domains, rather than distances through the ambient space. The framework incorporates a flexible geometric normalisation that accounts for spatial domains reconstructed from observed data, using complete spatial randomness as an interpretable reference model. To support practical application, we adapt a bootstrap procedure to spatial networks to quantify variability in correlation estimates and establish spatial resolution criteria for reliable correlation estimation on networks. We also adapt established marked-PCF approaches using feature kernels for categorical and continuous attributes, enabling analysis of cell identities, marker intensities, gene expression and other quantitative features. All methods are implemented in the open-source Python package spacenet. Synthetic studies show that netPCF recovers classical Euclidean behaviour on sufficiently resolved networks and is robust to common factors of imaging noise. Applied to three-dimensional imaging mass cytometry data from HER2+ breast carcinoma, netPCF distinguishes proximity explained by tissue architecture from endothelial and immune cell organisation beyond that geometry. In reconstructed surfaces of developing murine embryos, netPCF identifies stage-specific differences in the Wnt1-Wnt6 relationship, with short-range co-localisation at E9.5 and spatial exclusion at E11.5, consistent with ectodermal boundary refinement and not detected by prior voxel-wise analysis. Together, these results establish netPCF as a statistically grounded and practical framework for quantifying multiscale spatial organisation on complex biological domains.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "00df309a0aa2f719edb2e28fb7b01f333833a23449c59aca31688704f7d16df2",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64818-9",
