@@ -4798,6 +4798,49 @@
       "curated_categories": []
     },
     {
+      "id": "2ea45e04e06734eb8a49a03f4eea7f2ad10bdc5d51953bfc7018e0e328d459d4",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.15.774151v1",
+        "https://doi.org/10.64898/2026.12.15.774151",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.15.774151.source.xml"
+      ],
+      "title": "Pooling and layer choice in protein language models: a case study on homology",
+      "link": "https://doi.org/10.64898/2026.12.15.774151",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774151v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "breton",
+          "name": "Breton, H"
+        },
+        {
+          "key": "szafranski",
+          "name": "Szafranski, M"
+        },
+        {
+          "key": "gautreau",
+          "name": "Gautreau, G"
+        },
+        {
+          "key": "ambroise",
+          "name": "Ambroise, C"
+        }
+      ],
+      "abstract_text": "Protein language models represent a protein sequence as an ordered set of vectors, one per amino acid. To compare proteins, these sets are often aggregated into a single vector, which is easier to use but may discard useful information. We compare aggregation methods that progressively retain more information: a pooled vector, a few representative vectors, an unordered distribution of the embeddings, and the complete set compared by alignment (dynamic time warping, DTW). We evaluated these methods using the last layer of ESM-2, ProtT5 and ESM C 600M, which is the usual choice, and each of the other layers, on three datasets: the separation of universal single-copy genes from 23 bacterial genomes into families, homology search on SCOPe40, and the correlation with structural and sequence similarity on four proteomes. Using the last layer, only DTW comes close to structural tools: with ProtT5, it reaches a mean sensitivity of 0.48 on SCOPe40, where Foldseek obtains 0.50, while pooled vectors reach at most 0.23. An intermediate layer greatly improves every aggregation method: the sensitivity of average pooling is multiplied by 2.1 to 12.1. DTW remains the best method and reaches the level of Foldseek (0.53 with ProtT5). On the three datasets, changing the aggregation method or the layer improves the results and combining both improves them further. Changing the layer costs nothing, whereas DTW needs about 6 000 times more operations than pooling. The layer therefore matters as much as the aggregation method, and should be chosen and reported with the same care.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2ea5679101bfba0a0a230762dadf09a475d83d627bd084c0579c1e3ebef446f2",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75846-4",
