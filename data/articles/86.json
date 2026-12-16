@@ -3048,13 +3048,15 @@
       "id": "868fd35af69f116092b06235461d6016272f2616e585aa5b397baaee0231a150",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.04.763508v1",
+        "biorxiv:10.64898/2026.11.04.763508v2",
         "https://doi.org/10.64898/2026.11.04.763508",
-        "https://www.biorxiv.org/content/early/2026/11/06/2026.11.04.763508.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/06/2026.11.04.763508.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.11.04.763508.source.xml"
       ],
       "title": "Contrastive Learning Improves Generalization on M2OR Olfactory Binding Dataset",
       "link": "https://doi.org/10.64898/2026.11.04.763508",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.04.763508v1.full.pdf",
-      "publication_date": "2026-11-06",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.04.763508v2.full.pdf",
+      "publication_date": "2026-12-16",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -3972,6 +3974,45 @@
         }
       ],
       "abstract_text": "Viral sequences have been detected in colorectal cancer, but their cellular and anatomical distribution remains poorly resolved. We aimed to establish a cell-type-resolved map of viral reference-associated RNA signals across colorectal cancer, tumour-adjacent normal tissue, and healthy colon. We repurposed human-unmapped reads from single-cell RNA sequencing libraries generated in ten publicly available studies. We retained cell-barcode and unique molecular identifier information, removed duplicate molecules, and aligned reads to a curated human-associated viral reference using three aligners. Viral signals were analysed across cell types, tissue conditions, and colorectal segments. We used participant-grouped repeated cross-validation to evaluate tissue-condition classification and screened an independent paired colorectal cancer proteomics cohort for compatible peptide matches. The study included 547 libraries from 112 participants, including 49 with matched colorectal cancer and tumour-adjacent normal samples, and approximately 415,000 cells spanning ten major cell populations. Viral reference-associated RNA signals differed across epithelial, immune, stromal, and vascular compartments, tissue conditions, and anatomical regions of the colon. Of 318 independent healthy-reference viral-load comparisons, seven involving six virus-cell-type groups remained significant after Benjamini-Hochberg correction, including plasma-cell HHV-7 and HHV-6B and mast-cell HCV-2. Cell-type-resolved viral features distinguished colorectal cancer, tumour-adjacent normal tissue, and healthy colon in participant-grouped validation; random forest achieved a macro-AUC of 0.957 (SD 0.028), with HERV-K113 as the leading quantitative feature. An independent proteomic screen identified peptide matches compatible with 20 candidate viral groups. We established a cell-type-resolved map of viral reference-associated RNA signals across colorectal tissue conditions and anatomical regions. By identifying candidate viral signals in epithelial and immune compartments, this map provides a basis for investigating virus-host pathways involved in tumour biology, immune regulation, and antigen-presentation states, and could help prioritise future combination strategies pairing virus-directed or virus-mimetic approaches with standard treatment or immune checkpoint blockade.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "86b154cf5c7d834f32d0ddcdefc71d24350f5b035e017c2228ab3d0e8c6dd0bc",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.15.774124v1",
+        "https://doi.org/10.64898/2026.12.15.774124",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.15.774124.source.xml"
+      ],
+      "title": "MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines",
+      "link": "https://doi.org/10.64898/2026.12.15.774124",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774124v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "akotenou",
+          "name": "AKOTENOU, G"
+        },
+        {
+          "key": "lamrabi",
+          "name": "Lamrabi, Y"
+        },
+        {
+          "key": "allali el",
+          "name": "El Allali, A"
+        }
+      ],
+      "abstract_text": "Background: Metagenomic analysis requires specialized knowledge to select tools, configure parameters, coordinate computational workflows, and interpret biological results. Large language model agents offer a means of translating natural-language research objectives into executable analyses. We investigated whether metagenomics-specific instruction tuning can support this process when combined with structured execution and validation. Results: We developed MetaGen-Inst, a curated dataset of 45,156 instruction-response records and used it to create MetaLM, an 8-billion-parameter language model adapted from Apertus. Using MetaLM as the reasoning engine, we developed MetaLM-Agent, a framework integrating workflow planning, tool use, output inspection, iterative error correction, and reproducible cohort-scale execution. On an independent 240-question metagenomics benchmark, MetaLM achieved a ROUGE-L score of 0.2398 and a BERTScore of 0.8690, compared with 0.1291 and 0.8246 for untuned Apertus. Multi-judge evaluation yielded an average score of 3.57/5, exceeding the evaluated general-purpose 8-billion-parameter baselines. We assessed end-to-end performance through independent reanalysis of three published studies. Across five gut-metagenome cohorts comprising 184 samples, MetaLMAgent recovered the reported direction and significance classification of case-control resistome associations. In genome-resolved analyses of five anammox enrichment cultures, three independent runs each recovered all 14 published metagenome-assembled genomes at 99% average nucleotide identity and reproduced the published abundance ranking and key nitrogen-metabolism gene patterns. In long-read analyses of 50 stool libraries from 25 individuals, three independent runs each recovered all 12 reported resistance-gene variants, with genomic localization matching the published assignments for 11 variants. Exploratory comparisons across nine model-prompt configurations held the agent framework constant while varying the reasoning model and prompt detail. With detailed analytical instructions, MetaLM, untuned Apertus, and a frontier model each reproduced the anammox study. With objective-only prompts, MetaLM reproduced the principal findings of both the anammox and long-read studies. Conclusions: MetaLM-Agent translates natural-language objectives into executed metagenomic workflows across short-read profiling, genome reconstruction, and long-read resistance analysis. These results support domain-specialized language models as components of agentic metagenomic analysis. The openly available instruction dataset, model adapters, and execution framework provide resources for reproducible analysis and further methodological development.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

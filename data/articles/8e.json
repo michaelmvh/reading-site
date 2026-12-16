@@ -5043,6 +5043,45 @@
       "curated_categories": []
     },
     {
+      "id": "8e9339a166cf97371d1f748d087274082ec78891ba08f31c6d88c6d236812505",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.15.773794v1",
+        "https://doi.org/10.64898/2026.12.15.773794",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.15.773794.source.xml"
+      ],
+      "title": "NetComplex: estimating protein complex expression across transcriptomic and proteomic data",
+      "link": "https://doi.org/10.64898/2026.12.15.773794",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773794v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, Z"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Z"
+        },
+        {
+          "key": "frishman",
+          "name": "Frishman, D"
+        }
+      ],
+      "abstract_text": "Background: Protein complexes are fundamental functional units of cellular processes, yet their expression remains challenging to estimate from transcriptomic data. Existing gene-set scoring methods treat complexes as unordered gene lists and overlook the protein-protein interaction (PPI) topology among complex members. Methods: We developed NetComplex, a sample-specific protein-complex scoring framework that rank-normalizes gene expression within each sample, propagates the signal over a reference PPI network using random walk with restart, and summarizes propagated scores across complex members. We benchmarked NetComplex against eight scoring methods (and two single-cell methods) in seven analyses, using ten CPTAC cohorts with matched RNA and protein profiles (1,023 samples), TCGA data from 14 cancer types (5,735 samples), 76 survival cohorts (15,142 samples), and two interferon-stimulation single-cell datasets (76,036 cells). Results: NetComplex showed the highest concordance with matched proteomic sample structure and outperformed comparators in cohort-level paired comparisons. This advantage was retained across the STRING, BioGRID, and HuRI networks, Complex Portal annotations, and most complex-size strata. Ablation analyses indicated that both generic smoothing and PPI topology contributed to the gain. NetComplex also achieved the highest tumor-normal discrimination and separated interferon-stimulated from control cells for stimulus-responsive complexes. In multi-omics analyses, rank-fusion and multilayer extensions yielded nominally stronger survival separation than single-omic scores. Conclusions: By integrating PPI topology, NetComplex generates sample-specific protein-complex scores that are more concordant with matched proteomic sample structure than those of conventional gene-set methods and can be applied to bulk, single-cell, and multi-omics data.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8e983859df55f555bcd1351175e9553a301e6b64ea3f23bde73811ec798b1ede",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76698-8",

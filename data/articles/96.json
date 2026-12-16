@@ -642,6 +642,43 @@
       "curated_categories": []
     },
     {
+      "id": "961131dae56b40a3b128e6fc1b974ed8580eaed1d61d7f3c4f1c37edf4e36b07",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.08.13.744681v3",
+        "https://doi.org/10.64898/2026.08.13.744681",
+        "https://www.biorxiv.org/content/early/2026/08/21/2026.08.13.744681.source.xml",
+        "https://www.biorxiv.org/content/early/2026/08/23/2026.08.13.744681.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.08.13.744681.source.xml"
+      ],
+      "title": "RapidMACS: a faster, streaming MACS2/3-identical narrow peak caller",
+      "link": "https://doi.org/10.64898/2026.08.13.744681",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744681v3.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hung",
+          "name": "Hung, L.-H"
+        },
+        {
+          "key": "yeung",
+          "name": "Yeung, K. Y"
+        }
+      ],
+      "abstract_text": "Motivation: MACS3 is a comprehensive peak-calling toolkit whose subcommands span single- and paired-end data, narrow and broad peaks, and signal-track utilities. Narrow peak calling is a foundational step in many ATAC-seq and multiomic pipelines, which may call peaks many times per analysis. Results: RapidMACS implements the narrow-peak calling of MACS3 (callpeak) by streaming coordinate-sorted input: fragment files, paired-end BAM (BAMPE), BEDPE, and single-end BED or BAM. Each file is read once, in pieces that are divided among the threads, and is never loaded into memory as a whole. At 24 threads RapidMACS is 12 to 33 times faster than MACS3 v3.1.0 on BEDPE input, 16 to 23 times faster on single-end BED and 1.7 to 3.7 times faster on BAM and fragment files, and MACS3 needs 4.0 to 7.6 times as much memory; on one thread RapidMACS is 1.2 to 4.1 times faster. ArchR, Signac and SCENIC+ run MACS2 by default, and MACS3 v3.0.3 writes the same peaks as MACS2 v2.2.9.1. Both of these programs run on one thread: RapidMACS at 24 threads is 101 to 462 times faster than v3.0.3 and 65 to 179 times faster than MACS2. More importantly, the output is byte-identical: by default to that of MACS2, and with the option --macs3 to that of MACS3 v3.1.0. ArchR and the ENCODE ATAC-seq pipeline both run MACS2 with its option --call-summits, which reports a summit for every subpeak. On their commands, MACS3 v3.1.0 agrees on only 69% and 88% of the MACS2 summits, whereas RapidMACS writes identical summits. Availability and implementation: RapidMACS (MIT license) is at https://github.com/morphic-bio/rapidmacs, as a standalone executable (rapidmacs) and a linkable C++ library; results are from v1.3.0, with every program run in one container (Supplementary Section S2). Containers for x86-64 and arm64 are on Docker Hub as biodepot/rapidmacs.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9619a5e5b11cf0fb48ece2845eecfbeb70ffab443bd02cfb0085c22fa36657df",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66669-w",
