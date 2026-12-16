@@ -844,7 +844,7 @@
       ],
       "title": "Physics-Based and Data-Driven Prediction of Protein pKa Values: From Electrostatics to Enzyme Design",
       "link": "https://doi.org/10.34133/csbj.0329",
-      "pdf_url": null,
+      "pdf_url": "https://spj.science.org/doi/pdf/10.34133/csbj.0329?download=true",
       "publication_date": "2026-12-13",
       "publication_date_precision": "unknown",
       "collection_date": null,
@@ -5977,6 +5977,68 @@
       "curated_categories": []
     },
     {
+      "id": "36bcb9603b216ad06adf2a94f971fef5e7afeb2cedf9054b42f52a7a092c58fc",
+      "identity_keys": [
+        "https://arxiv.org/abs/2612.23698",
+        "https://openalex.org/W7252495840"
+      ],
+      "title": "R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design",
+      "link": "https://arxiv.org/abs/2612.23698",
+      "pdf_url": "https://arxiv.org/pdf/2612.23698",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "qiaochu xing",
+          "name": "Qiaochu Xing"
+        },
+        {
+          "key": "feng hanqi",
+          "name": "Hanqi Feng"
+        },
+        {
+          "key": "peng qiu",
+          "name": "Peng Qiu"
+        },
+        {
+          "key": "chenhao zhang",
+          "name": "Chenhao Zhang"
+        },
+        {
+          "key": "fan you",
+          "name": "You Fan"
+        },
+        {
+          "key": "chen xianyang",
+          "name": "Xianyang Chen"
+        },
+        {
+          "key": "li mutian",
+          "name": "Mutian Li"
+        },
+        {
+          "key": "junqian zhao",
+          "name": "Junqian Zhao"
+        },
+        {
+          "key": "barnabás póczos",
+          "name": "Barnabás Póczos"
+        }
+      ],
+      "abstract_text": "Reaction-to-enzyme design requires translating reaction knowledge into coordinated protein sequence and all-atom structure. We introduce R2E, a reaction-grounded co-design framework whose flow-matching model, R2E-Flow, jointly generates sequence, backbone, and side chains under explicit catalytic specifications. Agent-RAG compiles reaction mechanisms, three-dimensional intermediates, and retrieved evidence into catalytic roles, functional-atom contacts, geometric windows, and provenance. R2E-Flow encodes these requirements as structured conditioning and is trained with direct functional-atom supervision through a frozen all-atom decoder. R2E checks, refines, and ranks candidates using the same contacts, each traceable to its supporting evidence. With the generator held fixed, scrambling atom-role assignments disrupts the intended general-base contact. Under matched sampling, independent refolding of the generated sequences shows a decrease in median histidine Ca-RMSD from 1.30 to 0.76 Angstrom after adaptation. In the chloramphenicol acetyltransferase (CAT) case, test-time refinement raises joint catalytic-contact satisfaction from 16% to 84%, measured after restraint release. Across CAT and AadA, the same framework identifies and corrects geometric deviations in opposite directions using specifications constructed without the target structures.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "36bd53f23e998643981238c7b399a58f7fd124ec75b3428662a19b600104ac51",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-73669-x",
@@ -6508,6 +6570,56 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "36ceefc3d06ff03483e10f2c932027c003125d1adfa7697426c0138299909952",
+      "identity_keys": [
+        "arxiv:2612.23259",
+        "https://doi.org/10.48550/arXiv.2612.23259"
+      ],
+      "title": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
+      "link": "https://doi.org/10.48550/arXiv.2612.23259",
+      "pdf_url": "https://arxiv.org/pdf/2612.23259v1",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "musiał sebastian",
+          "name": "Sebastian Musiał"
+        },
+        {
+          "key": "michał szymocha",
+          "name": "Michał Szymocha"
+        },
+        {
+          "key": "matthias zeppelzauer",
+          "name": "Matthias Zeppelzauer"
+        },
+        {
+          "key": "bartosz zieliński",
+          "name": "Bartosz Zieliński"
+        },
+        {
+          "key": "danel tomasz",
+          "name": "Tomasz Danel"
+        },
+        {
+          "key": "dawid rymarczyk",
+          "name": "Dawid Rymarczyk"
+        }
+      ],
+      "abstract_text": "Retrieving molecules from Cell Painting images, and images from molecules, is becoming a standard tool for linking chemistry to cell biology. But a match alone says little: to understand a mechanism or improve a drug candidate, scientists need to know which chemical group causes which cellular change. Current retrieval models cannot answer this, nor let scientists steer the search toward the effect they care about. To make this possible, we introduce BRUSH, which represents molecules and cells in a shared space of interpretable concepts. Each concept has two faces: on the molecular side, it is expressed by chemical fragments, and on the image side, by prototypical cells in a single fluorescence channel. Every retrieval can therefore be traced to the fragments, concepts, and individual cells behind it. Moreover, a scientist can steer the retrieval by removing a fragment from the query molecule or excluding the cells that carry a concept from the query well, and directly observe how the ranking changes. BRUSH outperforms black-box retrieval models while using a fraction of their parameters. On a synthetic screen with predefined causes, it recovers the true fragment, cellular change, and affected cells. Molecule-phenotype retrieval can thus be both accurate and interpretable, making it a practical tool for mechanism discovery and drug design. The code and dataset are available at https://github.com/gmum/BRUSH.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

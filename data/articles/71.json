@@ -674,6 +674,53 @@
       "curated_categories": []
     },
     {
+      "id": "710e2ffa6c1be46b7c8481799fc3bdfaea0ee19fe7f491de98133454e0ded9fe",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.14.773876v1",
+        "https://doi.org/10.64898/2026.12.14.773876",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.14.773876.source.xml"
+      ],
+      "title": "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles",
+      "link": "https://doi.org/10.64898/2026.12.14.773876",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773876v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "fragoso sanchez",
+          "name": "Sanchez Fragoso, J. S"
+        },
+        {
+          "key": "beracochea",
+          "name": "Beracochea, M"
+        },
+        {
+          "key": "camicia",
+          "name": "Camicia, A"
+        },
+        {
+          "key": "richardson",
+          "name": "Richardson, L. J"
+        },
+        {
+          "key": "finn",
+          "name": "Finn, R. D"
+        }
+      ],
+      "abstract_text": "Accurate biome annotation is essential to discover, integrate, and reuse metagenomic datasets, yet this metadata often remains incomplete or inconsistent in public repositories. Tools that infer biomes from microbial composition alone can be misled, because distinct environments may host similar communities. We present Trapiche, a framework that predicts biome lineages by combining taxonomic profiles with free text from study and sample descriptions. A language model fine-tuned on metagenomic study descriptions provides high-level biome predictions, which guide a neural network trained on Comm2Vec, our vector representation of microbial communities, to resolve more specific biomes. On an independent benchmark of 4,459 samples from 87 studies, Trapiche achieved an F1 score of 0.80, compared with 0.54 using taxonomy alone and 0.45 for the composition-based classifier EXPERT. Applied to MGnify studies annotated only at the broadest ecosystem level, Trapiche assigned refined biome labels to 21,990 samples, 79.1% of them with a confident score, with the largest gain for human skin. Trapiche uses the GOLD ecosystem classification and is open source. By combining study context with community composition, Trapiche supports more detailed and consistent biome annotation in public metagenomic resources.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7110ced8d9a943438991e30d1fecb16ae8ea5c02720a8c8da71530c389bf56e3",
       "identity_keys": [
         "https://doi.org/10.1101/2024.07.31.606098",

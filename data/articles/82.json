@@ -7814,6 +7814,52 @@
       "curated_categories": []
     },
     {
+      "id": "82f8a5e422d24c29857714921b9f495f74ba079ff93fdbd8d8fea75c69950f85",
+      "identity_keys": [
+        "https://arxiv.org/abs/2612.23719",
+        "https://openalex.org/W7252496082"
+      ],
+      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+      "link": "https://arxiv.org/abs/2612.23719",
+      "pdf_url": "https://arxiv.org/pdf/2612.23719",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "junseok lee",
+          "name": "Junseok Lee"
+        },
+        {
+          "key": "oh yunhak",
+          "name": "Yunhak Oh"
+        },
+        {
+          "key": "lee namkyeong",
+          "name": "Namkyeong Lee"
+        },
+        {
+          "key": "hyunchul kim",
+          "name": "Hyunchul Kim"
+        },
+        {
+          "key": "chanyoung park",
+          "name": "Chanyoung Park"
+        }
+      ],
+      "abstract_text": "Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (RAbD) benchmark, demonstrating substantial improvements in Binding-lDDT and DockQ, reductions in I-RMSD, and transfer of the resulting tokens to downstream antibody modeling.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "82ffb759fc02be6b9bd08256a238c376db1f7a5e12085cb5ae2bae58f2ec3a61",
       "identity_keys": [
         "https://doi.org/10.1021/jacs.6c01018",

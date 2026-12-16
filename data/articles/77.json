@@ -386,6 +386,60 @@
       "curated_categories": []
     },
     {
+      "id": "771e97ddcfe15c9cfc79e96b2bed923925246d99d0d746b35e1da6a62aee3a69",
+      "identity_keys": [
+        "arxiv:2612.23696",
+        "https://doi.org/10.48550/arXiv.2612.23696"
+      ],
+      "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
+      "link": "https://doi.org/10.48550/arXiv.2612.23696",
+      "pdf_url": "https://arxiv.org/pdf/2612.23696v1",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "geonhee ryu",
+          "name": "Geonhee Ryu"
+        },
+        {
+          "key": "hyunmin lee",
+          "name": "Hyunmin Lee"
+        },
+        {
+          "key": "funato hiromasa",
+          "name": "Hiromasa Funato"
+        },
+        {
+          "key": "masashi yanagisawa",
+          "name": "Masashi Yanagisawa"
+        },
+        {
+          "key": "kim staci",
+          "name": "Staci J. Kim"
+        },
+        {
+          "key": "hong hyukpyo",
+          "name": "Hyukpyo Hong"
+        },
+        {
+          "key": "dae kim wook",
+          "name": "Dae Wook Kim"
+        }
+      ],
+      "abstract_text": "Biophysical systems often evolve under unknown time-varying influences. Learning such non-autonomous dynamics from limited and sparsely sampled observations is particularly challenging, as it requires not only reconstructing nonlinear state dynamics but also resolving how the dynamics themselves change over time. To address this challenge, we combine Koopman theory, which represents nonlinear dynamics as linear evolution in a function space, with hierarchical representation learning. The proposed method, Koopman Identification of Non-autonomous Dynamics (KIND), linearizes and then autonomizes the dynamics across state, Koopman, and latent spaces. This hierarchy yields interpretable low-dimensional representations of non-autonomous dynamics and reconstructs continuous trajectories from a single initial condition. This continuous reconstruction works even over time horizons beyond the training window, as KIND learns the underlying governing dynamics rather than merely interpolating between discrete measurements. We demonstrate the effectiveness of KIND on nonlinear and chaotic systems, including a non-autonomous Lorenz attractor, where it consistently achieves lower reconstruction errors than baseline methods. Finally, we apply KIND to mouse electroencephalography recordings across sleep-state transitions. KIND reveals pronounced non-autonomy during non-rapid eye movement (NREM)-to-REM transitions, which may serve as a macroscopic marker of the progressive shift in cortical activity toward occipital regions. This pattern is consistent across two independent cohorts, supporting its robustness to batch-related variability. Together, our work highlights the potential of combining the flexibility of deep learning with the physical interpretability of Koopman embeddings to characterize non-autonomous dynamics.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7729b58f926cb3193698eb29723a68f0b0469b9018b28ff0435adfd258d0755f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77519-8",
@@ -985,16 +1039,17 @@
     {
       "id": "7746263a9645ce27e4190d996c211d8e452264d5494180b923f50d46b072a976",
       "identity_keys": [
+        "https://doi.org/10.1038/s41592-026-03410-5",
         "https://doi.org/10.1101/2024.11.29.625425",
         "https://openalex.org/W4404942814"
       ],
-      "title": "Mixture of Experts Enable Efficient and Effective Protein Understanding and Design",
-      "link": "https://doi.org/10.1101/2024.11.29.625425",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2024/12/03/2024.11.29.625425.full.pdf",
-      "publication_date": "2024-12-03",
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
+      "link": "https://doi.org/10.1038/s41592-026-03410-5",
+      "pdf_url": "https://www.nature.com/articles/s41592-026-03410-5.pdf",
+      "publication_date": "2026-12-15",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Nature Methods",
       "authors": [
         {
           "key": "ning sun",
@@ -1011,6 +1066,10 @@
         {
           "key": "mahbub sazan",
           "name": "Sazan Mahbub"
+        },
+        {
+          "key": "li pan",
+          "name": "Pan Li"
         },
         {
           "key": "dian li",
@@ -1037,7 +1096,7 @@
           "name": "Eric Poe Xing"
         }
       ],
-      "abstract_text": "Proteins play a fundamental role in life. Understanding the language of proteins offers significant potential for gaining mechanistic insights into biological systems and introduces new avenues for treating diseases, enhancing agriculture, and safeguarding the environment. While large protein language models (PLMs) like ESM2-15B and xTrimoPGLM-100B have achieved remarkable performance in diverse protein understanding and design tasks, these models, being dense transformer models, pose challenges due to their computational inefficiency during training and deployment. In this work, we introduce AIDO.Protein, a pretrained module for protein representation in an AI-driven Digital Organism [1]. AIDO.Protein is also the first mixture-of-experts (MoE) model in the protein domain, with model size scales to 16 billion parameters. Leveraging a sparse MoE architecture with 8 experts within each transformer block and selectively activating 2 experts for each input token, our model is significantly more efficient in training and inference. Through pre-training on 1.2 trillion amino acids collected from UniRef90 and ColabfoldDB, our model achieves state-of-the-art results across most tasks in the xTrimoPGLM benchmark. Furthermore, on over 280 ProteinGym Deep Mutational Scanning (DMS) assays, our model achieves nearly 99% of the overall performance of the best MSA-based model and significantly outperforms the previously reported state-of-the-art models that do not utilize MSA. We also adapted this model for structure-conditioned protein sequence generation tasks and achieved new SOTA in this domain. These results indicate that AIDO.Protein can serve as a strong foundation model for protein understanding and design. Models and codes are available through ModelGenerator in https://github.com/genbio-ai/AIDO and on Hugging Face.",
+      "abstract_text": "Protein language models trained on natural protein sequences have recently become powerful tools for protein understanding and design. Such models improve as they scale, yet their ‘dense’ architecture, which activates all parameters for every token, makes further scaling incur prohibitive cost and loss of interpretability. To address these limitations, we introduce ProteinMoE, a sparse-expert protein language model based on a mixture-of-experts architecture and efficiently scaled to 16 billion parameters. Pretrained on 1.2 trillion amino acids from diverse biological lineages, it only uses 28% of its parameters per amino acid, reducing computation by 67.7% and running up to three times faster than dense models of the same size. ProteinMoE delivers state-of-the-art performance across over 2,800 tasks, including mutation effect prediction, protein property prediction and de novo sequence design. Expert-level activations also reveal coherent, hierarchical specialization, from biochemical motifs to protein family and structural signals, providing intrinsic interpretability without post hoc analysis.",
       "discovery_sources": [
         {
           "kind": "curated_collection",

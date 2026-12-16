@@ -780,6 +780,53 @@
       "curated_categories": []
     },
     {
+      "id": "5a2552f7653ef6a05a436f06b45ebe767550d152399e66a8d7c9f0ac4c82983d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.13.773759v1",
+        "https://doi.org/10.64898/2026.12.13.773759",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.13.773759.source.xml"
+      ],
+      "title": "PertRake: Calibrated Poisson raking enables efficient single-cell perturbation prediction",
+      "link": "https://doi.org/10.64898/2026.12.13.773759",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773759v1.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "jiang",
+          "name": "Jiang, X"
+        },
+        {
+          "key": "shen",
+          "name": "Shen, Y"
+        },
+        {
+          "key": "cao",
+          "name": "Cao, G"
+        },
+        {
+          "key": "feng",
+          "name": "Feng, C"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, M"
+        }
+      ],
+      "abstract_text": "Predicting how individual cells respond to chemical perturbations is essential for studying drug mechanisms and untested contexts. Because single-cell sequencing is destructive, treated and control profiles are unpaired, sparse, and noisy, so single networks modeling population shifts and cell distributions simultaneously often trail simple baselines or distort count variance. Yet most chemical exposures remodel gene expression atop existing control co-expression, while population aggregation sharply reduces undersampling noise. Here we present PertRake, which decouples prediction through an explicit population target: a neural anchor predicts treated gene proportions, while a variational autoencoder maps matched control cells onto smooth positive baselines. Calibrated Poisson iterative proportional fitting with empirical library size sampling then adjusts these cells to the target proportions, preserving native co-expression and droplet overdispersion. Across 13,630 Tahoe-100M test conditions covering unseen combinations, cell lines, drugs, and doubly unseen pairs, PertRake ranks first on all four tasks with a compact architecture and fast inference, surpassing larger and slower deep baselines. Even pairing linear ridge regression with Poisson raking outperforms every tested deep baseline, underscoring the strength of calibrated raking. PertRake also recovers single-cell heterogeneity, cell cycle shifts, and pathway differences across cell lines, and generalizes on external datasets.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5a28b15e0c51c04256f653c862eac954f24136fafdadf480c1beaa25bf4c4425",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65635-w",

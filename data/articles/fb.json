@@ -375,28 +375,28 @@
         "https://openalex.org/W7250714884",
         "https://www.biorxiv.org/content/early/2026/12/09/2026.12.05.771604.source.xml"
       ],
-      "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid–protein complexes",
+      "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid-protein complexes",
       "link": "https://doi.org/10.64898/2026.12.05.771604",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.12.05.771604.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771604v1.full.pdf",
       "publication_date": "2026-12-09",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "li yang yen",
-          "name": "Li‐Yen Yang"
+          "key": "yang",
+          "name": "Yang, L.-Y"
         },
         {
-          "key": "luo yunan",
-          "name": "Yunan Luo"
+          "key": "luo",
+          "name": "Luo, Y"
         },
         {
-          "key": "andrew mcshan",
-          "name": "Andrew C. McShan"
+          "key": "mcshan",
+          "name": "McShan, A. C"
         }
       ],
-      "abstract_text": "Lipids can bind to well-defined protein pockets to form non-annular lipid–protein complexes that regulate immune recognition, lipid transport, cell signaling, metabolism, and other biological processes. However, existing general-purpose docking and co-folding methods often struggle to accurately predict lipid binding poses while maintaining physical plausibility. To address this challenge, we introduce LipidBoltz, an open-source co-folding model that adapts Boltz-1 through fine-tuning on 1,839 curated experimental non-annular lipid–protein complexes, incorporating protein-based rigid alignment and an enhanced diffusion loss that emphasizes lipid coordinate accuracy and lipid–protein interfacial geometry. On a benchmark of 54 held-out lipid–protein complexes, LipidBoltz achieves higher mean lipid-pose success rates than pretrained Boltz-1 and AlphaFold 3 (60% versus 44% and 50% at a 3 Å RMSD threshold, respectively). LipidBoltz also achieves higher mean PoseBusters-valid success rates at a 3 Å RMSD threshold (54% versus 40% and 33%, respectively) while preserving high protein-structure prediction accuracy (LDDT 0.91, TM-score 0.96). These improvements extend to lipid–protein complexes with low similarity to the training data, although generalization to structurally distant complexes remains challenging. By improving the accuracy and physical plausibility of predicted lipid binding poses, LipidBoltz provides a foundation for investigating lipid–protein binding modes at the atomic level and generating experimentally testable hypotheses in lipid biology.",
+      "abstract_text": "Lipids can bind to well-defined protein pockets to form non-annular lipid--protein complexes that regulate immune recognition, lipid transport, cell signaling, metabolism, and other biological processes. However, existing general- purpose docking and co-folding methods often struggle to accurately predict lipid binding poses while maintaining physical plausibility. To address this challenge, we introduce LipidBoltz, an open-source co-folding model that adapts Boltz-1 through fine-tuning on 1,839 curated experimental non-annular lipid--protein complexes, incorporating protein-based rigid alignment and an enhanced diffusion loss that emphasizes lipid coordinate accuracy and lipid--protein interfacial geometry. On a benchmark of 54 held-out lipid--protein complexes, LipidBoltz achieves higher mean lipid-pose success rates than pretrained Boltz-1 and AlphaFold 3 (60% versus 44% and 50% at a 3 [A] RMSD threshold, respectively). LipidBoltz also achieves higher mean PoseBusters-valid success rates at a 3 [A] RMSD threshold (54% versus 40% and 33%, respectively) while preserving high protein structure prediction accuracy (LDDT 0.91, TM-score 0.96). These improvements extend to lipid--protein complexes with low similarity to the training data, although generalization to structurally distant complexes remains challenging. By improving the accuracy and physical plausibility of predicted lipid binding poses, LipidBoltz provides a foundation for investigating lipid--protein binding modes at the atomic level and generating experimentally testable hypotheses in lipid biology.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -547,6 +547,37 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "fb175e4237edcc2e97c62557b642ccbd0e3c3eb19de86bd479d424f27bf843b0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.10.06.756997v2",
+        "https://doi.org/10.64898/2026.10.06.756997",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.10.06.756997.source.xml"
+      ],
+      "title": "SynBioCrow: provenance-preserving integration of complementary retrosynthesis engines for biosynthetic pathway design",
+      "link": "https://doi.org/10.64898/2026.10.06.756997",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.06.756997v2.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "heiman",
+          "name": "Heiman, T. J"
+        }
+      ],
+      "abstract_text": "Motivation: Retrobiosynthesis tools use different reaction rules, search strategies and biochemical priors, so each can recover transformations missed by others. Integrating their outputs could broaden pathway coverage, but ensembling can also worsen ranking. Results: SynBioCrow runs independent retrosynthesis engines, normalizes predictions into a provenance-preserving reaction graph, and separates route generation from biochemical evidence, sequence design and bounded learning. On the frozen 65-path Galaxy-SynBioCAD literature benchmark used for SynBioCrow 2.3, connectivity-level partial recovery was 19/65 for the ensemble, 13/65 for RetroBioCat2, 9/65 for RetroPath and 0/65 for DORAnet; the ensemble preserved two exact RetroPath routes but worsened their ranks. SynBioCrow 2.4 subsequently repaired structured-reaction parsing and target-connected Candidate generation and prospectively locked two new external targets, 1,3-propanediol and 1,4-butanediol, before pathway truth was examined. RetroBioCat2 produced 3 and 2 backend-internal SOLVED search outcomes, respectively, whereas DORAnet produced none; however, neither backend recovered any predeclared explicit literature intermediate by exact structure. The negative prospective result was frozen without post-reveal tuning. Production ranking in 2.4 is therefore NONE and the release remains Candidate-stage; validated complete-pathway recovery is not claimed. Availability: SynBioCrow 2.4.0 is archived at DOI 10.5281/zenodo.23173173 with source code and frozen supporting evidence.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:synthetic_biology",
+          "label": "bioRxiv: Synthetic Biology",
+          "url": "https://www.biorxiv.org/collection/synthetic-biology"
         }
       ],
       "curated_categories": []

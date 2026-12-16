@@ -6939,6 +6939,52 @@
       "curated_categories": []
     },
     {
+      "id": "8ee2da539b3f77f4eb7401c1f096d3c551826da4d3a8332506cbd2025de0f829",
+      "identity_keys": [
+        "arxiv:2612.23929",
+        "https://doi.org/10.48550/arXiv.2612.23929"
+      ],
+      "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2612.23929",
+      "pdf_url": "https://arxiv.org/pdf/2612.23929v1",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "lu yijingxiu",
+          "name": "Yijingxiu Lu"
+        },
+        {
+          "key": "li yin",
+          "name": "Yin Li"
+        },
+        {
+          "key": "wuyu yang",
+          "name": "Wuyu Yang"
+        },
+        {
+          "key": "chen xinyu",
+          "name": "Xinyu Chen"
+        },
+        {
+          "key": "tianyuan wang",
+          "name": "Tianyuan Wang"
+        }
+      ],
+      "abstract_text": "Predicting antibody-antigen interfaces directly from sequence is challenging because residue-residue contacts are sparse, the interface depends on the specific antibody-antigen pair, and predictions must remain consistent between residue-pair contacts and residue-level binding sites. We present EPIC, a geometry-aware multi-task framework for predicting antibody-antigen contacts, paratopes, and epitopes from sequence inputs. EPIC combines pretrained protein language model representations with sequence-derived geometry obtained from predicted monomer structures, without requiring experimentally determined structures at inference time. Its geometry-aware interleaved interaction block integrates dense sequence self-attention with geometry-aware self-attention over local distance, direction, and relative-orientation features, and uses contact-gated cross-attention to enable information exchange conditioned on the specific antibody-antigen pair. A low-rank pair decoder models residue-pair interactions, while pairwise contact supervision and antibody- and antigen-side marginal supervision jointly constrain a shared representation of the interface. Task-specific readouts produce contact, paratope, and epitope predictions. We evaluate EPIC on SAbDab2, with additional evaluation on AsEP to assess out-of-distribution generalization. EPIC achieves the best contact AUROC and recall, matches a dedicated sequence-only predictor in paratope AUROC, and trails methods using experimental structures in epitope ranking. These results show that interleaving pretrained sequence representations with predicted geometric priors enables a unified framework for jointly predicting epitopes, paratopes, and residue--residue contacts from antibody--antigen sequences.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8ee989f39eb4d09335ce226d75bdebc637121ef6b15880703af377addf945de2",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.22.768438v1",

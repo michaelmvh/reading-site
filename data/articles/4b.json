@@ -2635,6 +2635,45 @@
       "curated_categories": []
     },
     {
+      "id": "4b7bf7aa59c97bfd981c304b2edbc5ebcd152e01a1247b248f9b4ddb8e253978",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.14.773953v1",
+        "https://doi.org/10.64898/2026.12.14.773953",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.14.773953.source.xml"
+      ],
+      "title": "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
+      "link": "https://doi.org/10.64898/2026.12.14.773953",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773953v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chu",
+          "name": "Chu, V"
+        },
+        {
+          "key": "secrier",
+          "name": "Secrier, M"
+        },
+        {
+          "key": "pan",
+          "name": "Pan, S"
+        }
+      ],
+      "abstract_text": "Large language models (LLMs) show promise for automated single-cell RNA sequencing annotation, but their performance in cancer datasets and dependence on upstream computational workflows remain poorly characterised. We benchmarked five LLM agents across 73 datasets spanning 14 tumour types, evaluating end-to-end agents that perform their own clustering (BioMaster, Biomni) alongside cluster-conditioned agents that require pre-computed partitions (CASSIA, CellTypeAgent, mLLMCelltype). Under autonomous or standardised naive-clustering conditions, mean annotation accuracy ranged from 0.275 (BioMaster) to 0.514 (Biomni). Inspecting how the end-to-end agents approached clustering revealed that both performed clustering in a single pass, with no inspection or parameter-adjustment step, in contrast to the iterative inspect-and-refine loop that expert bioinformaticians use. To assess the contribution of clustering quality, we repeated the evaluation using ground-truth-derived cell partitions. This improved performance substantially, with positive paired gain in 61 of 73 datasets. Biomni improved from 0.514 to 0.652, while CellTypeAgent showed the largest absolute gain, from 0.288 to 0.555. These findings demonstrate that upstream clustering quality substantially constrains the performance of LLM-based annotation systems. Improving agent workflows to support iterative clustering assessment and refinement may therefore be as important as improving the underlying language models for reliable automated cancer cell annotation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4b7c2836af6232a39dd99109c272520e034d88de9bcb43841a7ea24dbe67ceb0",
       "identity_keys": [
         "https://doi.org/10.64898/2026.11.29.770019",

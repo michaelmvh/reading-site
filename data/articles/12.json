@@ -4557,13 +4557,15 @@
       "id": "129699876277d2e0d16d26c87778346c138ade9e3de9270d974257a8440dd267",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.08.771391v1",
+        "biorxiv:10.64898/2026.12.08.771391v2",
         "https://doi.org/10.64898/2026.12.08.771391",
-        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.771391.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/10/2026.12.08.771391.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.08.771391.source.xml"
       ],
       "title": "EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation",
       "link": "https://doi.org/10.64898/2026.12.08.771391",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771391v1.full.pdf",
-      "publication_date": "2026-12-10",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771391v2.full.pdf",
+      "publication_date": "2026-12-16",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4577,11 +4579,15 @@
           "name": "Tarr, P. E"
         },
         {
+          "key": "nemeth",
+          "name": "Nemeth, J"
+        },
+        {
           "key": "fellay",
           "name": "Fellay, J"
         }
       ],
-      "abstract_text": "More than 50 epigenetic ageing clocks have been published, each derived from a unique but overlapping set of CpGs. Studies of ageing interventions and clinical outcomes increasingly apply several clocks at once and rely on their agreement, yet each clock is independently sensitive to technical noise such as missing data. Thus, clocks can disagree for technical rather than biological reasons. Here we present EpiHydra, a deep-learning framework that estimates multiple epigenetic clocks from a single shared backbone. EpiHydra adapts the MethylGPT methylation foundation model for ageing using low-rank adaptation, then trains a lightweight head for each clock. We show that this unified model accurately reproduces the Horvath, Hannum and PhenoAge clocks ($r \\geq 0.94$) and its performance degrades more slowly than the original linear and principal-component clocks under increasing CpG missingness. In an independent, non-public cohort from the Swiss HIV Cohort Study, EpiHydra reproduces the published decrease in epigenetic age acceleration upon successful treatment. Further, EpiHydra - Horvath detects this decrease more strongly than the original Horvath clock (P $<$ 0.001 versus P = 0.03), showing an improved agreement with the other clocks. EpiHydra is therefore a unified, robust and scalable framework for multi-clock epigenetic age estimation.",
+      "abstract_text": "More than 50 epigenetic ageing clocks have been published, each derived from a unique but overlapping set of CpGs. Studies of ageing interventions and clinical outcomes typically apply several clocks and rely on their agreement, yet each clock is independently sensitive to technical noise such as missing data. Thus, clocks can disagree for technical rather than biological reasons. Here we present EpiHydra, a deep-learning framework that simultaneously estimates multiple epigenetic clocks from a single shared backbone. EpiHydra adapts the MethylGPT foundation model for ageing using low-rank adaptation, then trains a lightweight head for each clock. We show that this single ageing-adapted representation can reconstruct five established clocks (r [&ge;] 0.94 for four of five). We further show it improves agreement between clocks while preserving the phenotypic associations that distinguish them. In an independent, non-public cohort from the Swiss HIV Cohort Study, EpiHydra reproduces the published per-clock decrease in epigenetic age acceleration upon successful HIV treatment and the increase associated with smoking. EpiHydra also degrades more slowly than the original linear and principal-component clocks as CpG missingness increases, while matching principal-component clocks in reliability across technical replicates. EpiHydra is therefore a unified, robust and scalable framework for multi-clock epigenetic age estimation.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

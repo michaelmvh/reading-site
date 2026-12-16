@@ -3177,6 +3177,76 @@
       "curated_categories": []
     },
     {
+      "id": "2e87bdf722d016140e8ee204e1adccf3153fa8545ac0f30e6357a6e02e9b33e1",
+      "identity_keys": [
+        "arxiv:2612.23455",
+        "https://doi.org/10.48550/arXiv.2612.23455"
+      ],
+      "title": "Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count",
+      "link": "https://doi.org/10.48550/arXiv.2612.23455",
+      "pdf_url": "https://arxiv.org/pdf/2612.23455v1",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "andrew baumgartner",
+          "name": "Andrew Baumgartner"
+        },
+        {
+          "key": "jared roach",
+          "name": "Jared C. Roach"
+        },
+        {
+          "key": "alexandra ralevski",
+          "name": "Alexandra Ralevski"
+        },
+        {
+          "key": "molani sevda",
+          "name": "Sevda Molani"
+        },
+        {
+          "key": "qi wei",
+          "name": "Qi Wei"
+        },
+        {
+          "key": "odia trust",
+          "name": "Trust Odia"
+        },
+        {
+          "key": "noa rappaport",
+          "name": "Noa Rappaport"
+        },
+        {
+          "key": "lance pflieger",
+          "name": "Lance Pflieger"
+        },
+        {
+          "key": "hood leroy",
+          "name": "Leroy Hood"
+        },
+        {
+          "key": "hornoch peter tarczy",
+          "name": "Peter Tarczy-Hornoch"
+        },
+        {
+          "key": "hadlock jennifer",
+          "name": "Jennifer Hadlock"
+        }
+      ],
+      "abstract_text": "Estimating the count or prevalence of a discrete class is a fundamental problem across science, medicine, policy, and industry. Applications include quantifying cancerous cells in a tissue, planning for screening outreach in population of patients at high risk for undiagnosed chronic disease, and risk-enriched sampling for defects on an assembly line. Existing quantifier algorithms, such as adjusted probabilistic classify and count (APCC) and its variance-optimized form (APCCv), estimate only a single population-level prevalence. Applying that global prevalence to a specific stratum forces every subgroup to share the population average, undermining the real-world use of these algorithms for risk stratification. We introduce generalized adjusted probabilistic classify and count (GAPCC). GAPCC partitions the classifier score space into bins, estimates a local prevalence in each bin, and assigns a per-item adjusted probability to every item in each bin. By anchoring its total sum to the highly optimized estimate from APCCv, GAPCC preserves global accuracy while enabling count estimation and confidence intervals on arbitrary score-defined subsets. Most count estimation methods return a single point estimate, but real-world decisions frequently require additional information. In experiments testing prior-probability shift on simulated and real data, GAPCC reduces root mean squared error on targeted subsets by up to 15-fold compared to other algorithms. Confidence intervals developed from decomposing uncertainty into calibration, global-prevalence, and statistical noise achieve near-nominal coverage for moderate-to-large subsets. Compatible with any binary probabilistic classifier, GAPCC provides a framework for count and uncertainty estimation under prior-probability shift while retaining binned calibration statistics that can be reweighted to handle covariate shift.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2e8940fc8863dfa48ee2c03d400f67c4343bcad53e31350e9f7fefe2aba4002b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78559-w",

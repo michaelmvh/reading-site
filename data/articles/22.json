@@ -190,6 +190,54 @@
       "curated_categories": []
     },
     {
+      "id": "22116c7ae5a76ad6aa67c2a47f27bd63ed0cdd71c99f081f36c6acb56b368128",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.10.24.683878v2",
+        "https://doi.org/10.1101/2025.10.24.683878",
+        "https://www.biorxiv.org/content/early/2025/10/24/2025.10.24.683878.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/16/2025.10.24.683878.source.xml"
+      ],
+      "title": "NetFlow: a framework for topological representations of high-dimensional biomedical data",
+      "link": "https://doi.org/10.1101/2025.10.24.683878",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.10.24.683878v2.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "elkin",
+          "name": "Elkin, R"
+        },
+        {
+          "key": "oh",
+          "name": "Oh, J. H"
+        },
+        {
+          "key": "simhal",
+          "name": "Simhal, A. K"
+        },
+        {
+          "key": "norton",
+          "name": "Norton, L"
+        },
+        {
+          "key": "deasy",
+          "name": "Deasy, J. O"
+        }
+      ],
+      "abstract_text": "Motivation: High-dimensional and multi-modal biomedical datasets often contain continua and complex patterns that are not well captured or are visually obscured by clustering and two-dimensional embeddings, limiting inference of biologically relevant sample relationships from their data profiles. Visually interpretable representations of sample organization that reflect ordered variation and local similarity are essential for meaningful data exploration. Results: We present NetFlow, a computational framework for constructing an unbiased graph representation of sample relational structure combining information-driven pseudo-organization with similarity networks. NetFlow is modular, supports small-n and multi-modal data, and provides interactive visualization. Across four diverse uni- and multi-modal cancer datasets, NetFlow reveals clinically relevant subtypes, identifies potential biomarkers, and retains relational structure that current approaches can lose. Altogether, NetFlow provides interpretable graph representations of sample organization for supporting precision oncology, hypothesis generation, and general high-dimensional data analysis that is extendable to federated AI systems. Availability and implementation: Source code is publicly available at https://github.com/areElkin/netflow, with documentation at https://areElkin.github.io/netflow, and archived at https://doi.org/10.5281/zenodo.21496897.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "22120a7b28550a7dfc19901040da8105b2a4aa35d77d48702109615e720d6954",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00355-9",
@@ -867,6 +915,41 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "222358ef34d0b528bfa6bc31fe1cffee79bc0979a28d17e81927bb9c8a272f3e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772726v1",
+        "https://doi.org/10.64898/2026.12.09.772726",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.09.772726.source.xml"
+      ],
+      "title": "FastSD: A wraparound sparse dynamic programming approach for centromere monomeric decomposition",
+      "link": "https://doi.org/10.64898/2026.12.09.772726",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772726v1.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "thota",
+          "name": "Thota, I"
+        },
+        {
+          "key": "chaisson",
+          "name": "Chaisson, M"
+        }
+      ],
+      "abstract_text": "Centromeric DNA has long been among the most challenging regions of the genome to analyze. Despite the sequence of these regions being important to mitosis and meiosis, centromeres tend to be highly repetitive and mutate rapidly, making de novo assembly and sequence level analyses difficult. Recent developments in long-read sequencing data and assembly algorithms fully resolve these centromeric sequences, but analysis of variation remains a hurdle. The complexity of centromeric variation may be simplified by first annotating the repeat decomposition: the order and segmentation of monomer sequences that form a centromeric sequence with respect to a canonical monomer library. The fidelity of the repeat decomposition to the original sequence is governed by the size of the monomer library. While original methods such as StringDecomposer were written to find decomposition using libraries with fewer than 100 monomers, the runtime scales by the total size of the library and centromeric sequence, leading to prohibitive runtimes for large monomer libraries. Here, we address two computational challenges for high-fidelity centromere decomposition. We first developed a clustering approach to define representative monomer sets of increasing resolution from 200 to 10,000 monomers that may be used to annotate the monomer decomposition of additional centromeres. We then made FastSD, a decomposition approach using sparse wraparound dynamic programming to perform rapid centromeric repeat decomposition at scale. FastSD scales with the number of k-mer matches, and runs up to 736 times faster than comparable tools on the same input while maintaining similar accuracy. The refined monomer annotations are useful to reveal domain structure not readily visible in sequence-based self similarity plots. We used FastSD to annotate 49 centromeric sequences from diverse genomes to identify population stratification, finding that 89% of monomers are significantly enriched in at least one continental population. As the number of telomere-to-telomere genomes increases, we anticipate FastSD to be a critical tool for rapid and accurate analysis of centromeric variation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -3622,6 +3622,45 @@
       "curated_categories": []
     },
     {
+      "id": "7f8bd2fea23a2f7c138f9ead8c5b03fa281e995160972eb84ea1fb065ad182a5",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.09.772578v1",
+        "https://doi.org/10.64898/2026.12.09.772578",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.09.772578.source.xml"
+      ],
+      "title": "Atom-level attribution of protein mutation scores for folding and binding",
+      "link": "https://doi.org/10.64898/2026.12.09.772578",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772578v1.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "shantong",
+          "name": "Shantong, H"
+        },
+        {
+          "key": "zhenya",
+          "name": "Zhenya, C"
+        },
+        {
+          "key": "huo",
+          "name": "huo, y"
+        }
+      ],
+      "abstract_text": "Predicting how amino acid substitutions change folding or binding free energy helps identify protein variants with greater stability or higher affinity. A central challenge is learning how substitutions alter local atomic interactions. We developed NecTo to address this challenge by recovering masked amino acid identities from protein structures. For each candidate amino acid, the model learns a site self-energy and a contribution from each visible heavy atom within 10 angstroms. On a fixed wild-type structure, local and cross-partner score differences rank folding and binding effects, respectively. Across common cohorts evaluated by 15 methods per task, NecTo achieved the highest weighted Spearman correlation for folding (0.667) and the highest binding point estimate (0.431). Matched controls supported chemical selectivity in side-chain-to-backbone hydrogen bonds and T-shaped aromatic contacts. A local web interface ranks mutations and maps individual atomic contributions to the mutation score onto the reference structure to guide experimental variant selection.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7f8c48b4ee966feae3679cdd8fe1e033663ab0ac93406f6b7e692d22aafca481",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.16.759689v1",
@@ -7267,6 +7306,52 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "7fe94b7bf71d519164ea5af75ca67461a2da2dd6e40d7bac34bfa2d7e3fd8b3f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.05.20.726698v4",
+        "https://doi.org/10.64898/2026.05.20.726698",
+        "https://www.biorxiv.org/content/early/2026/05/23/2026.05.20.726698.source.xml",
+        "https://www.biorxiv.org/content/early/2026/05/28/2026.05.20.726698.source.xml",
+        "https://www.biorxiv.org/content/early/2026/06/04/2026.05.20.726698.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.05.20.726698.source.xml"
+      ],
+      "title": "Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME",
+      "link": "https://doi.org/10.64898/2026.05.20.726698",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.05.20.726698v4.full.pdf",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wu",
+          "name": "Wu, X"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, X"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, J"
+        },
+        {
+          "key": "wan",
+          "name": "Wan, S"
+        }
+      ],
+      "abstract_text": "Atlas-scale single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics (ST) now span millions of cells technologies, but their value depends on integration that jointly corrects heterogeneous, often nested batch effects, while preserving subtle biology. Existing methods typically emphasize either batch mixing or local structure, and most cannot natively use spatial coordinates. We introduce PRIME (Projection-based Robust Integration via Manifold Embedding), an ensemble framework that combines random-projection consensus anchoring, graph-Laplacian correction, and spatial-neighborhood regularization. Across multiple projections of the expression manifold, consensus voting retains only cell pairs that match repeatedly, reducing false anchors from projection-specific distortion. For ST, PRIME couples this expression-based anchor graph with a coordinate-derived spatial neighborhood graph in a unified graph-Laplacian objective with a closed-form solution, enabling simultaneous cross-batch alignment and local spatial coherence. Across diverse benchmarks, PRIME outperforms state-of-the-art methods in batch correction and biological conservation for both scRNA-seq and ST. It preserves coherent developmental trajectories in an eight-donor human hematopoiesis atlas, maintains cortical laminar architecture in dorsolateral prefrontal cortex ST sections, and recovers known drug-target relationships in a perturbation atlas of more than one million cells while suppressing batch-associated confounders.These results establish PRIME as a scalable framework for atlas-level scRNA-seq and ST integration.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

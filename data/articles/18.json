@@ -4762,6 +4762,44 @@
       "curated_categories": []
     },
     {
+      "id": "18e2e9311351c5967ac0138e50d6dbfe69fde9247e10b4cceede35debcfe265d",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2612.22708",
+        "https://openalex.org/W7252441295"
+      ],
+      "title": "Inverse Folding with Assignment Flow Matching",
+      "link": "https://doi.org/10.48550/arxiv.2612.22708",
+      "pdf_url": "https://arxiv.org/pdf/2612.22708",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "françois rozet",
+          "name": "François Rozet"
+        },
+        {
+          "key": "carlón david narganes",
+          "name": "David Narganes-Carlón"
+        },
+        {
+          "key": "cipcigan flaviu",
+          "name": "Flaviu S. Cipcigan"
+        }
+      ],
+      "abstract_text": "Inverse folding is the task of designing protein sequences compatible with a given backbone and molecular environment. Leading approaches choose residues autoregressively, in a number of steps that grows with sequence length. In this work, we introduce InverseFlow, a message-passing neural network that updates all residues in parallel through continuous flow matching. We propose a simple formulation of assignment flow matching where the flow velocity is a closed-form function of the categorical denoising posterior, learned by cross-entropy. This lets us derive a second-order sampler that is accurate with few network evaluations. We benchmark InverseFlow on 1172 protein complexes from FoldBench. At matched diversity, InverseFlow improves native sequence recovery by 1.6-2.3 percentage points and refolding rate by 1.2-5.3 percentage points over LigandMPNN, while generating designs in a third of the GPU time.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "18e90eb7b25851136b5f807f7e4663b11296a96e987e311400fe7689f7528b0b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75010-y",

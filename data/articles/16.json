@@ -60,6 +60,53 @@
       "curated_categories": []
     },
     {
+      "id": "1605109403b4a5df3747fd5cdc4362c01b83684de812d128a318155983c379ab",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.14.773882v1",
+        "https://doi.org/10.64898/2026.12.14.773882",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.14.773882.source.xml"
+      ],
+      "title": "Improving Generative Molecular Design with On-the-Fly Diversity Metrics",
+      "link": "https://doi.org/10.64898/2026.12.14.773882",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "winkler",
+          "name": "Winkler, J. M"
+        },
+        {
+          "key": "lopez perez",
+          "name": "Lopez Perez, K"
+        },
+        {
+          "key": "loffler",
+          "name": "Loffler, H"
+        },
+        {
+          "key": "chehreghani haghir",
+          "name": "Haghir Chehreghani, M"
+        },
+        {
+          "key": "miranda quintana",
+          "name": "Miranda Quintana, R. A"
+        }
+      ],
+      "abstract_text": "Reinforcement learning (RL) is remarkably effective at steering generative models towards molecules that score well against a given objective, but it is just as effective at getting stuck: agents routinely collapse onto a single, narrow region of chemical space and keep re-sampling minor variations of the same compound. The standard remedy is to penalize molecules that share a Bemis-Murcko scaffold with structures already generated. Scaffolds, however, are an all-or-nothing descriptor, and they are blind to how different two molecules actually are. The natural alternative, penalizing on the basis of fingerprint similarity, has been considered impractical because every standard similarity analysis scales as O(N^2) in the number of molecules kept in memory. Here we show how to overcome this limitation. Using the instant similarity (iSIM) formalism and the BitBIRCH clustering algorithm, both of which scale linearly with the number of molecules, we can cluster the complete history of a RL run in the original fingerprint space and update it on the fly, at essentially no cost relative to the generation and scoring steps. We implement this idea as a modular diversity framework in REINVENT, in which any cluster assignment (scaffolds, BitBIRCH, Taylor-Butina, k-means) can be combined with any penalty shape and, optionally, with an intrinsic reward. Over three Therapeutics Data Commons oracles and 20 independent runs per condition, the BitBIRCH penalty combined with a soft tanh shape and a random network distillation bonus gives remarkably diverse sets of high-scoring molecules, with up to a five-fold increase in the number of #Circles-diverse hits over the best scaffold-based alternative. We also show that the fingerprint type and the clustering threshold can help interpret the final results, and that monitoring scaffold counts alone can be actively misleading.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "160789742fce9b2298f43d928e873612eeda4a34f81bee098ad10fa0b630de03",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-025-03400-1",
@@ -1316,54 +1363,78 @@
       ],
       "title": "Structural Plausibility Without Binding Specificity: Limits of AI-Based Antibody-Antigen Structure Prediction Confidence Scores",
       "link": "https://doi.org/10.64898/2026.03.02.709004",
-      "pdf_url": null,
-      "publication_date": "2026-03-03",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.03.02.709004v2.full.pdf",
+      "publication_date": "2026-12-15",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "eva smorodina",
-          "name": "Eva Smorodina"
+          "key": "smorodina",
+          "name": "Smorodina, E"
         },
         {
-          "key": "ali montader",
-          "name": "Montader Ali"
+          "key": "ali",
+          "name": "Ali, M"
         },
         {
-          "key": "klara kropivšek",
-          "name": "Klara Kropivšek"
+          "key": "brumat kropivsek",
+          "name": "Kropivsek Brumat, K"
         },
         {
-          "key": "leonardo salicari",
-          "name": "Leonardo Salicari"
+          "key": "salicari",
+          "name": "Salicari, L"
         },
         {
-          "key": "miklavc samo",
-          "name": "Samo Miklavc"
+          "key": "miklavc",
+          "name": "Miklavc, S"
         },
         {
-          "key": "aibek kappassov",
-          "name": "Aibek Kappassov"
+          "key": "kappassov",
+          "name": "Kappassov, A"
         },
         {
-          "key": "chengcheng fu",
-          "name": "Chengcheng Fu"
+          "key": "cotet",
+          "name": "Cotet, T.-S"
         },
         {
-          "key": "pietro sormanni",
-          "name": "Pietro Sormanni"
+          "key": "kasa",
+          "name": "Kasa, K"
         },
         {
-          "key": "ario de marco",
-          "name": "Ario de Marco"
+          "key": "kozlova",
+          "name": "Kozlova, E"
         },
         {
-          "key": "greiff victor",
-          "name": "Victor Greiff"
+          "key": "nilsson",
+          "name": "Nilsson, J. K. M"
+        },
+        {
+          "key": "peterkin",
+          "name": "Peterkin, F"
+        },
+        {
+          "key": "schmid",
+          "name": "Schmid, H"
+        },
+        {
+          "key": "fu",
+          "name": "Fu, C"
+        },
+        {
+          "key": "sormanni",
+          "name": "Sormanni, P"
+        },
+        {
+          "key": "de marco",
+          "name": "de Marco, A"
+        },
+        {
+          "key": "greiff",
+          "name": "Greiff, V"
         }
       ],
-      "abstract_text": "Antibody-antigen binding prediction remains a central challenge for AI-driven therapeutic discovery, particularly in discriminating cognate interactions from structurally plausible but incorrect pairings. We present a controlled, AI-method- and antibody-format-agnostic evaluation framework that measures binding specificity under realistic conditions. Using 106 experimentally determined single-chain antibody (nanobody)-antigen complexes and 11,342 shuffled non-cognate pairings, we benchmarked publicly-available state-of-the-art structure prediction methods (AlphaFold3, Boltz-2, Chai-1). Although the methods tested often generated geometrically plausible complexes, internal confidence metrics (ipTM) frequently failed to discriminate correct from incorrect pairings. Increased sampling improved structural refinement but not pairing discrimination, indicating that computational resources are better allocated across independent seeds and explicit negative controls. We conclude that internal confidence scores are not inherently calibrated to binding specificity and require validation against realistic decoys. To enable community benchmarking and method development, we release ∼1.8 million AI-generated complex structures and guidance for the benchmarks ahead.",
+      "abstract_text": "AI-based structure prediction could accelerate antibody discovery, but only if models distinguish cognate interactions from structurally plausible mismatches. Here we establish a model- and antibody-format-agnostic framework for benchmarking cognate antibody-antigen identification and apply it to AlphaFold3 (AF3), Boltz-2 and Chai-1. The framework exhaustively recombines antibodies and antigens from experimentally determined nanobody-antigen and Fv-antigen pairings, including experimentally supported non-binders. Across ~2.1 million predicted structures, native confidence scores poorly discriminate cognate from non-cognate pairings in both antibody formats. Replicate sampling improved structural accuracy but not partner discrimination, with diminishing returns relative to energy consumption. The models showed partial, model-dependent epitope specificity, but confidence scores did not reliably capture correct epitope localization. Using a custom machine-learning oracle, we show that integrating confidence, interface geometry and consistency across replicates can recover additional specificity information. Current models therefore generate plausible antibody-antigen interfaces without reliably identifying biological partners. We provide practical guidance for sampling, negative-control design and candidate prioritization, and release the structures, confidence scores and benchmarking framework to support the development of specificity-aware prediction methods.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -5916,6 +5987,7 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.09.771872v1",
         "https://doi.org/10.64898/2026.12.09.771872",
+        "https://openalex.org/W7252452106",
         "https://www.biorxiv.org/content/early/2026/12/14/2026.12.09.771872.source.xml"
       ],
       "title": "Reconciling AI and X-ray with FoldXPro, repair it first",
@@ -5953,6 +6025,12 @@
       ],
       "abstract_text": "Artificial intelligence has revolutionized protein structure prediction, generating models with accuracy approaching that of experimentally determined structures. Here, we show that these models are, paradoxically, too perfect when compared with X-ray structures determined at atomic resolution ([&le;]1 [A]). AlphaFold-3 and Boltz-2 models accurately reproduce average backbone geometries but exhibit substantially reduced variability in bond lengths and angles, a feature not captured by confidence scores or global accuracy measures. To overcome this limitation, we developed FoldXPro, a new version of the FoldX suite that incorporates local backbone movements using fragments derived from X-ray protein structures, with the regions to be repaired detected by a sequence-context-dependent torsional energy term (TorX). By combining backbone relaxation with side-chain optimization, FoldXPro partially restores the geometric variability observed in experimental structures, increasing their structural realism. It also improves predictions of mutation-induced stability changes ({Delta}{Delta}G) for both experimental and AI-generated structures, in a manually curated benchmark of 2,427 mutations in 122 proteins with X-ray structures and reliable experimental {Delta}{Delta}G values. Importantly, repairing AI-generated structures reduced prediction errors approaching the accuracy achieved using experimental structures. Our results demonstrate that structural repair with experimentally derived backbone flexibility improves the suitability of both experimental and AI-generated structures for energetic calculations and protein engineering, narrowing the gap between AI predictions and X-ray data. The algorithm is publicly available for academics under the name of FoldXPro at https://crg.eu.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:bioinformatics",
