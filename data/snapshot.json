@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:03:13Z",
+  "generated_at": "2026-12-16T00:06:04Z",
   "generator_version": "0.1.7",
-  "freshness_policy": "required_discovery_refresh",
+  "freshness_policy": "bounded_stale_feed_fallback",
   "default_feed": "bioml",
   "feeds": [
     {
       "id": "bioml",
       "title": "Machine Learning & Synthetic Biology",
       "description": "Machine Learning & Synthetic Biology. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-15T22:00:40Z",
+      "collected_at": "2026-12-16T00:00:35Z",
       "article_ids": [
         "3f33ea36969992a79ea0ba1b9061e1717d191ef804c93c5710cbacec85b82278",
         "23dec327e74f68615a79cab252d5fb2707939445a6fe4ccd2d06802e5db3ca43",
@@ -621,9 +621,7 @@
         "d04d2e440f95b228638779e3c926d2888c28156fb294494976750e907929f8ad",
         "14f45fb3b5b8c5d08607f7726baac1d8f96df7d417d4ab9592ddb8824dbd82d8",
         "2c029fc425b0ba6be2ce0bc2639ab42f44ba9d1eaf0a2b36a25c11a3b73bac91",
-        "187f4829a5153d0fea07685f9042b440aca655da86dd0d79e1ecda1facb2c7fc",
-        "d96ddeaa4e723b76ef98dda5278ba747ec3d52f88221060b9a6d8f4322d88bb0",
-        "a85ba7283ab6db157ad14cfe88d12b137d17572693f629f3cd82f14fafdb3788"
+        "187f4829a5153d0fea07685f9042b440aca655da86dd0d79e1ecda1facb2c7fc"
       ],
       "authors": [
         {
@@ -1868,9 +1866,6 @@
         "a84cbc34caacf4cdda86880c83c8ad0b3d8eaeaeb57b1e8b3eda15119cabd184": [
           "brian hie"
         ],
-        "a85ba7283ab6db157ad14cfe88d12b137d17572693f629f3cd82f14fafdb3788": [
-          "charlotte deane mary"
-        ],
         "a87ac1731754fa2eff18a802a4dfcf2b69f47236027a907438cac37b4a3ecc22": [],
         "a886cf6bfc69a2148687da7ce2c40d01fd2df850c997c9946ff269b3e552643f": [],
         "a90c601181aed65c8e6f57b0d769f8a510ebb4a23bf7c5a1e211e3c3bbf32d1f": [
@@ -2204,9 +2199,6 @@
         "d95516051e3959f180ca31104c0417cebab7e1fb8ed7e2b843ce80e37c6fdd7d": [
           "jure leskovec"
         ],
-        "d96ddeaa4e723b76ef98dda5278ba747ec3d52f88221060b9a6d8f4322d88bb0": [
-          "koh pang wei"
-        ],
         "da46ced7133e9c476e592616eb7e39a15e1d0918a15dede29e92dd6f1032205e": [
           "baker david"
         ],
@@ -2457,7 +2449,7 @@
       "id": "nanopore-foundations",
       "title": "Nanopore Foundations & Signal Analysis",
       "description": "Nanopore Foundations & Signal Analysis. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-15T22:00:40Z",
+      "collected_at": "2026-12-16T00:00:36Z",
       "article_ids": [
         "8b85569145b8b3987a927dad17b524b50ed4026bfc6e00f7b982d84918db8b19",
         "01f28340f3fca0e132bebbab9dedee1eb2fdd5efbdd19babd1c8c8934b88731a",
@@ -3203,7 +3195,7 @@
       "id": "protein-design",
       "title": "Protein Design & Biomolecular Models",
       "description": "Protein Design & Biomolecular Models. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-15T22:02:00Z",
+      "collected_at": "2026-12-16T00:02:53Z",
       "article_ids": [
         "3f33ea36969992a79ea0ba1b9061e1717d191ef804c93c5710cbacec85b82278",
         "9a74c86d8d0dbcc30b16aaf751d5f900c941a4c4bbe35b5c71f775ae2fba1658",
@@ -6278,7 +6270,7 @@
       "id": "protein-design-archive",
       "title": "Deep Learning for Protein Design",
       "description": "Deep Learning for Protein Design. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-15T22:02:15Z",
+      "collected_at": "2026-12-16T00:03:11Z",
       "article_ids": [
         "2d5d6bce1dcb80b1dd36d5069c40b2059d1bd67bb20fa03c6a8a34a64116656c",
         "f9bac27d2c173be6cfdc115c4a48564a0b154ea83f991ff786bd7841834d3dfa",
@@ -7865,7 +7857,7 @@
       "id": "protein-nanopores",
       "title": "Protein Nanopores & Protein Sequencing",
       "description": "Protein Nanopores & Protein Sequencing. Recent publications parsed from OpenAlex.",
-      "collected_at": "2026-12-15T22:03:11Z",
+      "collected_at": "2026-12-16T00:06:03Z",
       "article_ids": [
         "0aa3e365f0c9b130934e9d1a4bb830bf845d28bc86a89ff46572d5159c8d6682",
         "c8a7836fbc42a23946f1fc9726369ceb80f1f7251edb3fb2461d6cb15b89ae77",
@@ -8531,7 +8523,7 @@
     },
     {
       "path": "articles/01.json",
-      "sha256": "7d0ca3953e5097625e70db06db10422581904d512da899a54a9a26b77be43fbe",
+      "sha256": "859ba4c408bddbca6b52c2fd4b342c42ab763697d98f43d373c528de60e7594f",
       "count": 87
     },
     {
@@ -8611,7 +8603,7 @@
     },
     {
       "path": "articles/11.json",
-      "sha256": "2bcfd92b8459f71739e688c6d0449cd7e9ec5bb15ac5273756849ecce07908c2",
+      "sha256": "fc033af31365ebc67befb2617d10634ba1f156bfc7a8bd5b746d4dc662996e11",
       "count": 104
     },
     {
@@ -8636,7 +8628,7 @@
     },
     {
       "path": "articles/16.json",
-      "sha256": "97c086a1803cb6813295eb1448801a68bc07d298f6567d355c20ce456567cd9f",
+      "sha256": "21eec46c79e2053e140926bfa6bdc7e1e0a8725e4fb0250361622cae25f4c199",
       "count": 89
     },
     {
@@ -9266,7 +9258,7 @@
     },
     {
       "path": "articles/94.json",
-      "sha256": "a08409b890ea2189bd7a1348e8907bb7399cae65fc3a50fd8b298c61152e4d4c",
+      "sha256": "0e415c8dde9d8b6eecfed562b6ab9cc55be1476d2a03b82091993aa954e6f418",
       "count": 89
     },
     {
@@ -9296,7 +9288,7 @@
     },
     {
       "path": "articles/9a.json",
-      "sha256": "abf77191fc6cd8e6f10f5cd720ff9be16df056cc1e726c0067e2bf29e928fbfa",
+      "sha256": "8a35fa77bc5b2990f900f47bd20656422036c967f7a40c4eb56a590718439191",
       "count": 90
     },
     {
@@ -9626,7 +9618,7 @@
     },
     {
       "path": "articles/dc.json",
-      "sha256": "ded3ec7d355265850cc5961c127572965393b20703abf9a71a9c150b79c5e75b",
+      "sha256": "e29ccda53ab4dcfc06bdb110917ccc86a2b29946bb7514ada4bc618caf22404e",
       "count": 109
     },
     {
@@ -9741,7 +9733,7 @@
     },
     {
       "path": "articles/f3.json",
-      "sha256": "3f799152279b9b14da37a8f4dc3f9806cb5f69d17f175399c6f46a8fd8b5ce82",
+      "sha256": "ceae3b125c9d9dbcbf22fc20775512d52024f5a8984b27a4be6179ceaa7dc854",
       "count": 104
     },
     {
@@ -9781,7 +9773,7 @@
     },
     {
       "path": "articles/fb.json",
-      "sha256": "ee4d0aeee7befbd9bd23957ac72b948e35a14c522ff01778a3cfbc65b9bde967",
+      "sha256": "1cc5134b7148581408cd12b0010ddccae4a08318314c9880def363f15682567d",
       "count": 91
     },
     {
