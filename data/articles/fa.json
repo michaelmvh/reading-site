@@ -4499,6 +4499,65 @@
       "curated_categories": []
     },
     {
+      "id": "faa9f3e00f7cbb8512fd7aa4438272073819c7d1a29d5979d96656d951fc0048",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.10.772935v1",
+        "https://doi.org/10.64898/2026.12.10.772935",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.10.772935.source.xml"
+      ],
+      "title": "Same name, different entity: disambiguating genes and proteins with pretrained language models: a CoDiet study",
+      "link": "https://doi.org/10.64898/2026.12.10.772935",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772935v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gu",
+          "name": "Gu, Y"
+        },
+        {
+          "key": "rowlands",
+          "name": "Rowlands, T"
+        },
+        {
+          "key": "lain",
+          "name": "Lain, A. D"
+        },
+        {
+          "key": "choi",
+          "name": "Choi, D"
+        },
+        {
+          "key": "rei",
+          "name": "Rei, M"
+        },
+        {
+          "key": "codiet consortium the",
+          "name": "The CoDiet consortium,"
+        },
+        {
+          "key": "posma",
+          "name": "Posma, J. M"
+        },
+        {
+          "key": "beck",
+          "name": "Beck, T"
+        }
+      ],
+      "abstract_text": "Gene and protein entities often share the same name in biomedical documents, making their disambiguation a challenging task for automatic named entity recognition (NER) systems. Most existing biomedical corpora either group genes and proteins into one category or use overlapping annotations, rather than considering them as separate entity types. We use the CoDiet corpus, one of the few biomedical resources that annotates genes and proteins separately, to evaluate gene and protein disambiguation using several BERT-based pretrained models, including an independent evaluation on a private Gold CoDiet subset. The best performing model, BioLinkBERT (base), achieves an F1 score of 0.83 for gene and protein disambiguation on the public CoDiet test set, while BioLinkBERT (large) achieves 0.75 on the private Gold subset. We compare their performance with JNLPBA, a widely used biomedical NER corpus. Models disambiguate protein entities more accurately than gene entities since more protein annotations are available during training. Cross-corpus evaluation shows a large performance gap for gene entities under strict matching, but this gap becomes much smaller under relaxed matching, due to the different annotation guidelines between these two corpora. CoDiet and JNLPBA also differ in entity domain focus, which may further limit how well models generalise across corpora.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "fab34cbed4e9ecdf1b9e836e89c07e11b0a91fb32145dc9c1ddd9427ed20fa48",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10415-9",
