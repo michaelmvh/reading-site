@@ -2200,6 +2200,45 @@
       "curated_categories": []
     },
     {
+      "id": "6c634cc5bd9726481d9999dec367f1c418ac72af2a1159c1caed33a3256fec3a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.15.774177v1",
+        "https://doi.org/10.64898/2026.12.15.774177",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.15.774177.source.xml"
+      ],
+      "title": "GeneFacet: Contextual gene representations in heterogeneous biological graphs",
+      "link": "https://doi.org/10.64898/2026.12.15.774177",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774177v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "andreu mellina",
+          "name": "Mellina Andreu, J. L"
+        },
+        {
+          "key": "cisterna garcia",
+          "name": "Cisterna Garcia, A"
+        },
+        {
+          "key": "botia",
+          "name": "Botia, J. A"
+        }
+      ],
+      "abstract_text": "Gene prioritization depends on the disease, tissue, or pathway under study, yet reusable gene embeddings still summarize each gene with a single fixed vector. We introduce GeneFacet, a two-stage framework that combines heterogeneous graph learning with query-time cross-attention. First, a graph backbone integrates Gene Ontology (GO) annotations with tissue and cell-type expression for 16,922 genes. With the backbone frozen, a shared attention head then re-embeds every gene given a set of context nodes (supplied directly by the user or derived automatically from seed genes), avoiding per-query retraining. Conditioning on seed-derived context outperformed the static backbone in every evaluation. It raised mean Recall@100 on curated disease gene panels from Genomics England at every seed-set size (from 0.052 to 0.078 with five seeds), beat the static model in 6 of 7 resources on a large gene-set benchmark, and improved both masked GO annotation recovery and prospective retrieval of newly curated genes (4 of 19 targets in the top 500, against 1 without context). Compared with exported embeddings from other learned models, GeneFacet was the most accurate on curated disease and phenotype sets (GenCC, Orphanet, and HPO), whereas expression-trained single-cell embeddings were stronger on variant- and association-derived sets, and direct GO-semantic similarity remained a strong reference for GO-defined retrieval. GeneFacet shows that a single frozen biological graph can be adapted to different prioritization tasks at query time without retraining, and points to where graph-based, single-cell, and ontology-based representations are each most useful.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6c69d1ec48d51ec8d386a87e295233664d0550b16652591d4580b81f5ca4956b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64506-8",
