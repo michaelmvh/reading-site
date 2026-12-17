@@ -72,6 +72,41 @@
       "curated_categories": []
     },
     {
+      "id": "1d035fe1bbddecf8af9502b1f9fdd94880922ec3a81de4fd6924183a6ae8b67e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.15.774388v1",
+        "https://doi.org/10.64898/2026.12.15.774388",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.15.774388.source.xml"
+      ],
+      "title": "Adapting protein language models to the candidate pool: Transductive learning for antibody developability under distribution shift",
+      "link": "https://doi.org/10.64898/2026.12.15.774388",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774388v1.full.pdf",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "masud",
+          "name": "Masud, Z. I"
+        },
+        {
+          "key": "boroumand",
+          "name": "Boroumand, M"
+        }
+      ],
+      "abstract_text": "Early developability assessment of antibody candidates helps prevent downstream attrition in therapeutic discovery. At deployment, machine learning models face both sequence distribution shift and class-prior shift across screening campaigns, while labeled data remain scarce. Although unlabeled candidate pools are available at screening time, leveraging them to adapt PLM-based predictors under distribution shift remains underexplored. We present a standardized evaluation comparing zero-shot likelihoods, linear probes, learnable feature transformations (FT) on frozen embeddings, LoRA fine-tuning, and Gini-TIM, a transductive objective that leverages unlabeled candidate pools without test labels. Across two curated developability benchmarks (scFv expression and nanobody polyreactivity) spanning relatives-present IID, held-out-CDR, sequence-novelty, and prevalence-shift settings, FT provides substantial improvements in the label-scarce, relatives-present scFv setting, while Gini-TIM offers modest, setting-dependent additional gains. Under CDR holdout, no method uniformly dominates, and LoRA heads degrade at default decision rules despite preserving ranking signal. On large-scale nanobody datasets, Gini-TIM matches strong linear probes, improving performance primarily where probes are weak. Curated datasets, group-disjoint splits, and code are available at \\url{https://github.com/AstraZeneca/PLM-Developability}.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "1d05548e224f444bb7c0fc97ad72e0d32a68c95962add0c2f918e2933f1f115c",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01448-1",

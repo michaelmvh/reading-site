@@ -3161,6 +3161,41 @@
       "curated_categories": []
     },
     {
+      "id": "876de2ca021f9211b67e0dd28f243867faed4d7f5b640cd182060becf5eab6e2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774640v1",
+        "https://doi.org/10.64898/2026.12.16.774640",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.16.774640.source.xml"
+      ],
+      "title": "AlphaFit: Memory-efficient AlphaFold 3 for long proteins and complexes on small GPUs",
+      "link": "https://doi.org/10.64898/2026.12.16.774640",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774640v1.full.pdf",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hemmati",
+          "name": "Hemmati, M"
+        },
+        {
+          "key": "zarringhalam",
+          "name": "Zarringhalam, K"
+        }
+      ],
+      "abstract_text": "Motivation: AlphaFold 3 (AF3) predicts biomolecular structures with high accuracy, but its inference memory grows quadratically with input length, so long proteins and large complexes exceed the memory of most GPUs. CUDA unified memory can accommodate larger inputs, at a substantial cost in inference time. Results: We present AlphaFit, a drop-in framework for the official AF3 that runs inference as four separately compiled stages, using compiler estimates to fit each stage to the available GPU memory. AlphaFit increased the largest input from 1,152 to 2,944 tokens with an 8 GB memory budget, from 2,048 to 4,736 with 16 GB and from 3,072 to 7,424 on a 40 GB GPU. Above the original limits AlphaFit was faster than AF3 with unified memory, with median speed-ups of 1.6-5.3-fold per budget and 7-11-fold for the longest inputs that both completed. For models paired by seed and sample, AlphaFit and AF3 had median TM-scores of 0.993-0.999, higher than the corresponding medians between AF3 predictions from different seeds or samples (0.891-0.955). Within an 8 GB budget, AlphaFit folded inputs for which original AF3 needed a 40 GB GPU. Availability and implementation: AlphaFit is available at https://github.com/hemmati-mo/AlphaFit under CC BY-NC-SA 4.0. It contains no model parameters; AF3 weights are obtained from Google DeepMind.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "876e4436c0f729ac1f68335c2d3f63682a6845b48ad29ab029e864b21a650d0b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70959-2",
