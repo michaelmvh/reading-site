@@ -2363,6 +2363,40 @@
       "curated_categories": []
     },
     {
+      "id": "f54d339c85f15e07583e08e4b9f05e3e711bc45a1f7d4d5688d4f3a3c008a301",
+      "identity_keys": [
+        "arxiv:2612.25770",
+        "https://doi.org/10.48550/arXiv.2612.25770"
+      ],
+      "title": "The power of simplicity: band power outperforms frozen EEG embeddings in a controlled temporal test",
+      "link": "https://doi.org/10.48550/arXiv.2612.25770",
+      "pdf_url": "https://arxiv.org/pdf/2612.25770",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "marzieh zare",
+          "name": "Marzieh Zare"
+        },
+        {
+          "key": "samer zumot",
+          "name": "Samer Zumot"
+        }
+      ],
+      "abstract_text": "EEG foundation models often encode short windows independently. Can a readout use the resulting sequence of vectors to detect how periods of strong and weak alpha activity cluster over time? Each of 96 synthetic families contained 60 four-second EEG-like windows. We arranged the same windows in five orders using a Hurst parameter $H$ to control alpha-amplitude persistence. REVE, LaBraM and CBraMod encoded each window independently. An external regression predicted $H$ from lag statistics of the vector sequences or of measured alpha and broadband power. In exploratory analyses of ds004504 (45 participants) and CAUEEG (11 evaluation recordings), we predicted the detrended fluctuation analysis (DFA) exponent of the alpha envelope. The readout predicted $H$ from the embeddings of all three models. Shuffling the windows removed that accuracy. Held-out $R^2$ was 0.561 for REVE, 0.514 for CBraMod and 0.391 for LaBraM, compared with 0.650 for measured power. All three paired 95% intervals favored power. When we pooled windows across families, REVE and LaBraM recovered window alpha power poorly ($R^2$ of 0.396 and 0.404, against 0.953 for CBraMod), yet REVE ranked first within families (0.935). Across five random initializations, untrained REVE and CBraMod averaged 0.011 and 0.123 on the $H$ task. Untrained LaBraM ranged from 0.11 to 0.54, leaving the contribution of pretraining unclear. In real EEG, order-free summaries often predicted the DFA exponent. Adding lag features improved none of the six encoder and readout combinations in either full sample. In this controlled test, sequences of frozen vectors retained information about alpha-amplitude persistence. With this readout, held-out $R^2$ was 14% to 40% lower than for measured power. We recommend reporting paired differences from direct measurements, feature recovery within recordings and scores for untrained encoders.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f54e9818d136a241752371d022ee110213046a6e1af0ff5fc77a92be30616c66",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75397-8",
@@ -5728,13 +5762,15 @@
       "id": "f5e1727dcfc812dd8e31891602451de00915f703103c1fb1dcec61cd83fb5baa",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.13.773687v1",
+        "biorxiv:10.64898/2026.12.13.773687v2",
         "https://doi.org/10.64898/2026.12.13.773687",
-        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.13.773687.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.13.773687.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.13.773687.source.xml"
       ],
       "title": "Predictive modeling of starter unit incorporation in bacterial nonribosomal peptides based on condensation starter domains",
       "link": "https://doi.org/10.64898/2026.12.13.773687",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773687v1.full.pdf",
-      "publication_date": "2026-12-15",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773687v2.full.pdf",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5744,8 +5780,8 @@
           "name": "Axt, K"
         },
         {
-          "key": "meier",
-          "name": "Meier, D"
+          "key": "meijer",
+          "name": "Meijer, D"
         },
         {
           "key": "vu",

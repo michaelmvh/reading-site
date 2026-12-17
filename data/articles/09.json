@@ -2874,14 +2874,16 @@
       "id": "098ffef2cbe071a74bbd226e09d0c7142ec3b49e20c1c8f752690da7e57e60f7",
       "identity_keys": [
         "biorxiv:10.64898/2026.09.16.752029v2",
+        "biorxiv:10.64898/2026.09.16.752029v3",
         "https://doi.org/10.64898/2026.09.16.752029",
         "https://www.biorxiv.org/content/early/2026/09/18/2026.09.16.752029.source.xml",
-        "https://www.biorxiv.org/content/early/2026/11/06/2026.09.16.752029.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/06/2026.09.16.752029.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.09.16.752029.source.xml"
       ],
       "title": "Interrogating contrastive learning embeddings for structure-based virtual screening: a case study on DrugCLIP",
       "link": "https://doi.org/10.64898/2026.09.16.752029",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.16.752029v2.full.pdf",
-      "publication_date": "2026-11-06",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.16.752029v3.full.pdf",
+      "publication_date": "2026-12-16",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2899,7 +2901,7 @@
           "name": "Orengo, C"
         }
       ],
-      "abstract_text": "Virtual screening has become central to early-stage drug discovery, and structure-based approaches have recently been reframed as a retrieval problem through contrastive learning methods such as DrugCLIP, which project protein pockets and ligands into a shared embedding space. However, what these abstract representations encode and how they relate to conventional notions of structural and chemical similarity remain unclear. Here we present a systematic dissection of DrugCLIP's latent space. We show that its pocket embeddings, despite not being explicitly trained for this task, achieve state-of-the-art performance in pocket similarity search while running over 10,000 times faster than existing structural descriptors. We further demonstrate that this embedding space is structurally coherent and robust to conformational variation. Ligand embeddings, by contrast, capture a pocket-aware notion of chemical similarity that extends beyond conventional fingerprint-based measures. Using a rigorous de-leakage benchmark, we show that DrugCLIP generalises beyond its fine-tuning set, retrieving the crystallographic ligand within the top 1% of a library of 48,999 compounds for 56.5% of 223 pockets with low protein sequence identity (SI [&le;] 30%) and limited ligand chemical similarity (TS [&le;] 0.7) to the fine-tuning set. Nevertheless, performance declines under increasingly realistic screening conditions, primarily due to differences in sidechain orientation across apo, holo and AlphaFold-predicted structures, and mismatches in pocket residue composition when using predicted pockets. These findings delineate the practical limits of DrugCLIP's applicability, highlight accurate pocket identification and representation as key factors for improving performance, and provide a transferable framework for interpreting the latent spaces of related contrastive pocket-ligand models. Together, these results offer insight to guide the refinement of existing methods and the development of future contrastive screening approaches.",
+      "abstract_text": "Virtual screening has become central to early-stage drug discovery, and structure-based approaches have recently been reframed as a retrieval problem through contrastive learning methods such as DrugCLIP, which project protein pockets and ligands into a shared embedding space. However, what these abstract representations encode and how they relate to conventional notions of structural and chemical similarity remain unclear. Here we present a systematic dissection of DrugCLIP's latent space. We show that its pocket embeddings, despite not being explicitly trained for this task, achieve state-of-the-art performance in pocket similarity search. Additionally, DrugCLIP encodes pockets approximately 33,000 times faster than PocketVec based on total compute time. We further demonstrate that this embedding space is structurally coherent and robust to conformational variation. Ligand embeddings, by contrast, capture a pocket-aware notion of chemical similarity that extends beyond conventional fingerprint-based measures. Using a rigorous de-leakage benchmark, we show that DrugCLIP generalises beyond its fine-tuning set, retrieving the crystallographic ligand within the top 1% of a library of 48,999 compounds for 56.5% of 223 pockets with low protein sequence identity (SI [&le;] 30%) and limited ligand chemical similarity (TS [&le;] 0.7) to the fine-tuning set. Nevertheless, performance declines under increasingly realistic screening conditions, primarily due to differences in sidechain orientation across apo, holo and AlphaFold-predicted structures, and mismatches in pocket residue composition when using predicted pockets. These findings delineate the practical limits of DrugCLIP's applicability, highlight accurate pocket identification and representation as key factors for improving performance, and provide a transferable framework for interpreting the latent spaces of related contrastive pocket-ligand models. Together, these results offer insight to guide the refinement of existing methods and the development of future contrastive screening approaches.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

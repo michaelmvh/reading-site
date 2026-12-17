@@ -2695,6 +2695,36 @@
       "curated_categories": []
     },
     {
+      "id": "8b7ee1a2cbfd8162b88a921d7d532289d7317aa316a37060aa184a2ef66cf5e9",
+      "identity_keys": [
+        "arxiv:2612.25654",
+        "https://doi.org/10.48550/arXiv.2612.25654"
+      ],
+      "title": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
+      "link": "https://doi.org/10.48550/arXiv.2612.25654",
+      "pdf_url": "https://arxiv.org/pdf/2612.25654v1",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "qunbo zhou",
+          "name": "Qunbo Zhou"
+        }
+      ],
+      "abstract_text": "RNA foundation models predict secondary structure accurately within familiar families but often generalize poorly to new ones. Here, we show that a decoder can recover transferable folding patterns from these models without updating their weights. Our method, Vizsla, combines intermediate layers of frozen RNA foundation models with thermodynamic pairing probabilities to predict a two-dimensional map of base pairs. Vizsla encodes the sequence once, then revises the map by preserving confident stems and reconsidering competing pairs. Training on incomplete reference structures teaches the decoder to add missing pairs but gives it no examples of incorrect pairs to remove. We therefore train it for one additional epoch on its own partial predictions, with three teachers providing feedback on each candidate pair. On 18,718 RNAs from held-out families in CHANRG, increasing refinement from one to eight rounds lowers F1 under supervised training alone but raises it after on-policy distillation in all three variants. On RNAs of at least 280 nucleotides, replacing the baseline decoder on frozen RiboLoop with Vizsla reduces the false positive rate for pseudoknots by a factor of 28. Combining three open-weight encoders with 1.66 million trainable parameters, Vizsla-Open improves equal-stratum F1 by 17.2 points over RiNALMo-651M and 7.4 over structRFM. In leave-one-family-out tests on ArchiveII, Vizsla outperforms Loop-148M on all nine matched families without distillation, gaining 13.3 macro F1 points.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8b80b3e5dd58c695f8b82733700c5ddc90ca682632b3d0cf42a00b887fbe5815",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78794-1",

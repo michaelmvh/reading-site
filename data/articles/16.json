@@ -6039,38 +6039,38 @@
       ],
       "title": "Reconciling AI and X-ray with FoldXPro, repair it first",
       "link": "https://doi.org/10.64898/2026.12.09.771872",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.09.771872.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771872v1.full.pdf",
       "publication_date": "2026-12-14",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "ania de la nuez veulens",
-          "name": "Ania de la Nuez Veulens"
+          "key": "de la nuez",
+          "name": "de la Nuez, A"
         },
         {
-          "key": "der kant rob van",
-          "name": "Rob van der Kant"
+          "key": "der kant van",
+          "name": "van der Kant, R"
         },
         {
-          "key": "frédéric rousseau",
-          "name": "Frédéric Rousseau"
+          "key": "rousseau",
+          "name": "Rousseau, F"
         },
         {
-          "key": "joost schymkowitz",
-          "name": "Joost W. H. Schymkowitz"
+          "key": "schymkowitz",
+          "name": "Schymkowitz, J"
         },
         {
-          "key": "delgado javier",
-          "name": "Javier Delgado"
+          "key": "delgado",
+          "name": "Delgado, J"
         },
         {
-          "key": "luís serrano",
-          "name": "Luís Serrano"
+          "key": "serrano",
+          "name": "Serrano, L"
         }
       ],
-      "abstract_text": "Artificial intelligence has revolutionized protein structure prediction, generating models with accuracy approaching that of experimentally determined structures. Here, we show that these models are, paradoxically, too perfect when compared with X-ray structures determined at atomic resolution (≤1 Å). AlphaFold-3 and Boltz-2 models accurately reproduce average backbone geometries but exhibit substantially reduced variability in bond lengths and angles, a feature not captured by confidence scores or global accuracy measures. To overcome this limitation, we developed FoldX Pro, a new version of the FoldX suite that incorporates local backbone movements using fragments derived from X-ray protein structures, with the regions to be repaired detected by a sequence-context-dependent torsional energy term (TorX). By combining backbone relaxation with side-chain optimization, FoldX Pro partially restores the geometric variability observed in experimental structures, increasing their structural realism. It also improves predictions of mutation-induced stability changes (ΔΔG) for both experimental and AI-generated structures, in a manually curated benchmark of 2,427 mutations in 122 proteins with X-ray structures and reliable experimental ΔΔG values. Importantly, repairing AI-generated structures reduced prediction errors approaching the accuracy achieved using experimental structures. Our results demonstrate that structural repair with experimentally derived backbone flexibility improves the suitability of both experimental and AI-generated structures for energetic calculations and protein engineering, narrowing the gap between AI predictions and X-ray data. The algorithm is publicly available for academics under the name of FoldX Pro at https://crg.eu.",
+      "abstract_text": "Artificial intelligence has revolutionized protein structure prediction, generating models with accuracy approaching that of experimentally determined structures. Here, we show that these models are, paradoxically, too perfect when compared with X-ray structures determined at atomic resolution ([&le;]1 [A]). AlphaFold-3 and Boltz-2 models accurately reproduce average backbone geometries but exhibit substantially reduced variability in bond lengths and angles, a feature not captured by confidence scores or global accuracy measures. To overcome this limitation, we developed FoldXPro, a new version of the FoldX suite that incorporates local backbone movements using fragments derived from X-ray protein structures, with the regions to be repaired detected by a sequence-context-dependent torsional energy term (TorX). By combining backbone relaxation with side-chain optimization, FoldXPro partially restores the geometric variability observed in experimental structures, increasing their structural realism. It also improves predictions of mutation-induced stability changes ({Delta}{Delta}G) for both experimental and AI-generated structures, in a manually curated benchmark of 2,427 mutations in 122 proteins with X-ray structures and reliable experimental {Delta}{Delta}G values. Importantly, repairing AI-generated structures reduced prediction errors approaching the accuracy achieved using experimental structures. Our results demonstrate that structural repair with experimentally derived backbone flexibility improves the suitability of both experimental and AI-generated structures for energetic calculations and protein engineering, narrowing the gap between AI predictions and X-ray data. The algorithm is publicly available for academics under the name of FoldXPro at https://crg.eu.",
       "discovery_sources": [
         {
           "kind": "open_alex",

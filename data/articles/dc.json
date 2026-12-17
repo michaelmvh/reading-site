@@ -543,6 +543,49 @@
       "curated_categories": []
     },
     {
+      "id": "dc0e4236e96c5bf0a72b267bd0a3241eb00b7f6244e4a06fa621dbdfd6844159",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.10.773140v1",
+        "https://doi.org/10.64898/2026.12.10.773140",
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.10.773140.source.xml"
+      ],
+      "title": "Cross-dataset Consensus and Robustness of Tumour-againstNormal Gene Expression in Three Gynaecological Cancers.",
+      "link": "https://doi.org/10.64898/2026.12.10.773140",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773140v1.full.pdf",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "deshpande",
+          "name": "Deshpande, H"
+        },
+        {
+          "key": "misar",
+          "name": "Misar, S"
+        },
+        {
+          "key": "ebnezer",
+          "name": "Ebnezer, J"
+        },
+        {
+          "key": "aggarwal",
+          "name": "Aggarwal, N"
+        }
+      ],
+      "abstract_text": "Abstract Background: Many public gene expression studies of cervical, ovarian and endometrial cancer exist, but how many can answer the tumour-against-normal question, and how far they agree, is rarely reported for all datasets together. Methods: Every Gene Expression Omnibus series found was assessed as one or more dataset units, each given one of five levels stating whether it can answer the question. Units were analysed under rules fixed in a dated record, with every deviation recorded, and combined by robust rank aggregation, with one vote per patient source. Robustness was tested by sensitivity, leave-out and gene-universe checks, and the consensus lists were tested in TCGA tumours against GTEx and TCGA normals by a pre-set test. Results: Of 131 units from 116 series, 43 could vote: 21 of 56 cervical, 17 of 44 ovarian and 5 of 31 endometrial units; 17 endometrial units were treatment experiments, and 17 units repeated the patients of another unit. The consensus held 483 up and 508 down cervical genes, 457 and 459 ovarian genes, and 111 and 24 endometrial genes. Down lists were less robust than up lists; in ovarian cancer the down genes differed strongly with the kind of normal tissue, and the endometrial result depended strongly on single datasets. All eight validation tests were met; the endometrial down list passed narrowly. Conclusions: Public data support cervical and ovarian tumour-against-normal lists whose direction holds in independent tissue, but only a thin, dataset-dependent endometrial list;ovarian down genes depend on the kind of normal tissue.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "dc198c139e02a96212791404b8c8af21736ce2f374bc26fa3ed83ed2d8bab953",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01392-0",
@@ -6211,39 +6254,39 @@
       ],
       "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
       "link": "https://doi.org/10.64898/2026.12.11.773280",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/11/2026.12.11.773280.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1.full.pdf",
       "publication_date": "2026-12-12",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "aaron feller",
-          "name": "Aaron L. Feller"
+          "key": "feller",
+          "name": "Feller, A. L"
         },
         {
-          "key": "harrison ian",
-          "name": "Ian T. Harrison"
+          "key": "harrison madrigal",
+          "name": "Madrigal Harrison, I"
         },
         {
-          "key": "phillip woolley",
-          "name": "Phillip R. Woolley"
+          "key": "woolley",
+          "name": "Woolley, P. R"
         },
         {
-          "key": "daniel gutierrez",
-          "name": "Daniel Gutierrez"
+          "key": "gutierrez",
+          "name": "Gutierrez, D"
         },
         {
-          "key": "emily fisher",
-          "name": "Emily Fisher"
+          "key": "fisher",
+          "name": "Fisher, E"
         },
         {
-          "key": "andrew ellington",
-          "name": "Andrew D. Ellington"
+          "key": "ellington",
+          "name": "Ellington, A"
         },
         {
-          "key": "claus wilke",
-          "name": "Claus O. Wilke"
+          "key": "wilke",
+          "name": "Wilke, C. O"
         }
       ],
       "abstract_text": "The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to existing data or average out site-specific information when regressing against mean-pooled sequence representations. Here, we avoid both failure modes via a novel, regularized dynamic-margin ranking objective that is particularly effective under data-sparse conditions. Our method, named SMITEpro, achieves up to 4.6-fold top-1% enrichment across 106 deep mutational scanning assays, outperforming the prior state-of-the-art sequence-level regression model, EVOLVEpro (3.2-fold). Ensembling SMITEpro with EVOLVEpro further improves discovery of top mutants with a 5.5-fold enrichment. In a prospective experimental campaign, we use this method to engineer a natural catalyst, HpaB, for increased L-DOPA production, evaluating 119 novel amino acid substitutions across six progressively mutated backgrounds. Experimental validation shows a 23.5% hit rate, where several novel mutations match or exceed previously measured variants, ultimately achieving a 42.5-fold improvement over wild-type. A post-hoc analysis suggests that experimental failure is often due to loss of thermodynamic stability, which, when considered, elevated the hit rate to 40.0%. In summary, we believe that the combination of SMITEpro, EVOLVEpro, and stability filtering sets a new standard for protein engineering under data-sparse conditions.",

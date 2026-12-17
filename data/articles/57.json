@@ -2340,13 +2340,15 @@
       "id": "57770c780208716ecd4fe36c874d6dcc8d87116fc8d186a20c3ffa5b1587a237",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.18.767389v1",
+        "biorxiv:10.64898/2026.11.18.767389v2",
         "https://doi.org/10.64898/2026.11.18.767389",
-        "https://www.biorxiv.org/content/early/2026/11/19/2026.11.18.767389.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/19/2026.11.18.767389.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.11.18.767389.source.xml"
       ],
-      "title": "RapidGLM: genome-scale differential expression, CRISPR screen and eQTL analysis",
+      "title": "RapidGLM: accelerated CPU and GPU library for genome-scale differential expression, CRISPR screen and eQTL analysis",
       "link": "https://doi.org/10.64898/2026.11.18.767389",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767389v1.full.pdf",
-      "publication_date": "2026-11-19",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767389v2.full.pdf",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2356,11 +2358,15 @@
           "name": "Hung, L.-H"
         },
         {
+          "key": "mckeever",
+          "name": "McKeever, P"
+        },
+        {
           "key": "yeung",
           "name": "Yeung, K. Y"
         }
       ],
-      "abstract_text": "Genome-scale differential expression, CRISPR screen and expression QTL analyses fit millions of count regressions and estimate p-values from billions of random draws. RapidGLM, a C++ library, makes both steps fast, with Newton fits specialized to count models and draws made in batches. Its DESeq2, edgeR, SCEPTRE and cis-QTL analyses agree with the reference tools and run 2.5-17.8 times faster on the same cores. On one compute node, a CRISPR screen's 28.0 million tests took SCEPTRE 11.6 hours and RapidGLM 44 minutes, or 2.8 hours with more accurate small p-values. RapidGLM is MIT-licensed, with C, Python, R and command-line interfaces.",
+      "abstract_text": "Many bioinformatics applications, such as genome-scale differential expression, CRISPR screen, and expression QTL (eQTL) analyses, require fitting millions of count regressions and drawing billions of resamples to estimate p-values, thus creating major computational bottlenecks. We present RapidGLM, an MIT-licensed C++ library that accelerates both steps using specialized Newton fits for count models and batched random sampling on CPUs and GPUs. It matches reference implementations while achieving single-core speedups of 6.6-8.6x over R's glm and 5.6-11.1x over Python's statsmodels for Gaussian, Poisson and binomial regression. For negative binomial regression with dispersion estimation, median speedups were 17.2x over R's MASS::glm.nb and 4.35x over statsmodels. On a consumer NVIDIA RTX 4080, for batches of 96 responses sharing a design matrix, speedups reached 381-2,170x over serial R fits and 276-497x over serial statsmodels fits. We also provide optimized implementations of GLM applications including SCEPTRE, DESeq2, edgeR, and cis-QTL mapping. For the CRISPR screen of Gasperini et al., comprising 28.0 million tests in 207,324 cells, RapidGLM achieved a 13.8x speedup over SCEPTRE and a 7.8-fold reduction in memory usage. On the same eight workstation cores, an RTX 4080 reduced runtime from 48 h 14 min for SCEPTRE to 23 min 24 s for RapidGLM, a 124-fold speedup. Across GPU workflows and workstations, speedups ranged from 48- to 208-fold. The GPU implementations also support deeper adaptive resampling, avoiding skew-normal approximations. For the other applications, speedups ranged from 2.53x to 13.4x on a single CPU core and from 17.2x to 198.5x on the RTX 4080. In same-GPU chromosome 22 scans, RapidGLM was 1.91-2.66x faster than tensorQTL for Gaussian models and 98.7x faster than jaxQTL for a negative binomial model on the RTX 4060. RapidGLM is MIT-licensed and provides C, Python, R, and command-line interfaces for scalable, reproducible count modeling and resampling.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

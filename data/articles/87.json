@@ -610,13 +610,15 @@
       "id": "8717eb1b72c04636ff4aaad165885850183e5fe05365b3de87700471c76442b3",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.11.773385v1",
+        "biorxiv:10.64898/2026.12.11.773385v2",
         "https://doi.org/10.64898/2026.12.11.773385",
-        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.11.773385.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/15/2026.12.11.773385.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.11.773385.source.xml"
       ],
-      "title": "empiROAR: a next-generation toolkit for biobank-scale genetic studies.",
+      "title": "empiROAR: a next-generation toolkit for biobank-scale genetic studies",
       "link": "https://doi.org/10.64898/2026.12.11.773385",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773385v1.full.pdf",
-      "publication_date": "2026-12-15",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773385v2.full.pdf",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -628,6 +630,10 @@
         {
           "key": "avila",
           "name": "Avila, R"
+        },
+        {
+          "key": "mcinnes",
+          "name": "McInnes, G"
         },
         {
           "key": "bartell",
@@ -646,10 +652,6 @@
           "name": "Karra, N"
         },
         {
-          "key": "mcinnes",
-          "name": "McInnes, G"
-        },
-        {
           "key": "bruse",
           "name": "Bruse, S"
         },
@@ -662,7 +664,7 @@
           "name": "Gottesman, O"
         }
       ],
-      "abstract_text": "Large-scale biobanks offer unprecedented opportunities for genetic discovery and therapeutic target identification. However, as their size and diversity increase, so do computational costs. Biobank-scale genome-wide association studies (GWAS) must account for population structure, relatedness and case-control imbalance, while multi-ancestry studies require ancestry-stratified GWAS and meta-analysis across populations, often in pay-for-use cloud environments. Here, we introduce empiROAR, an open-source toolkit integrating genetic data processing, whole-genome regression, ancestry-stratified GWAS and meta-analysis. empiROAR's unified architecture leverages ROAR, a highly-compressed format encoding genotypes as Roaring bitmaps, optimized for cloud streaming and sparse operations. With performance that substantially exceeds state-of-the-art tools across common genetic operations and association testing, empiROAR enables ancestry-stratified GWAS and meta-analysis in a single pass. We apply empiROAR to whole-genome sequencing data from 504,425 All of Us participants, performing ancestry-stratified GWAS and meta-analysis across 4,189 binary traits, and generating over one trillion associations at less than one-twentieth the cost of comparable analyses.",
+      "abstract_text": "Large-scale biobanks offer unprecedented opportunities for genetic discovery and therapeutic target identification. However, as their size and diversity increase, so do computational costs. Biobank-scale genome-wide association studies (GWAS) must account for population structure, relatedness and case-control imbalance, while diverse cohorts require separate GWAS within ancestry groups followed by meta-analysis, often in pay-per-use cloud environments. We introduce empiROAR, an open-source toolkit for end-to-end genetic analyses spanning genotype quality control, whole-genome regression, association testing, meta-analysis and fine-mapping. empiROAR's unified architecture leverages ROAR, a highly compressed format encoding genotypes as Roaring bitmaps, optimized for cloud streaming and sparse operations. With performance that substantially exceeds state-of-the-art tools across common genetic operations and association testing, empiROAR enables ancestry-stratified GWAS and meta-analysis in a single pass. We apply empiROAR to whole-genome sequencing data from 504,425 All of Us participants and 4,189 binary traits, generating over one trillion associations at less than one-twentieth the cost of comparable analyses.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

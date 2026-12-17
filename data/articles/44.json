@@ -2059,7 +2059,7 @@
       "publication_date": "2026-08-02",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "Colloids and Surfaces B Biointerfaces",
+      "venue": "Colloids and Surfaces B: Biointerfaces",
       "authors": [
         {
           "key": "adar chen",
@@ -2474,13 +2474,15 @@
       "id": "447718b41d3f242286965b298c8b35cefd35a026cba8b95af95bc3f311f2597e",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.07.765075v1",
+        "biorxiv:10.64898/2026.11.07.765075v2",
         "https://doi.org/10.64898/2026.11.07.765075",
-        "https://www.biorxiv.org/content/early/2026/11/10/2026.11.07.765075.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/10/2026.11.07.765075.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.11.07.765075.source.xml"
       ],
       "title": "Statistical significance testing for spatial domain detection in spatial transcriptomics",
       "link": "https://doi.org/10.64898/2026.11.07.765075",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.07.765075v1.full.pdf",
-      "publication_date": "2026-11-10",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.07.765075v2.full.pdf",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2506,7 +2508,7 @@
           "name": "Yan, G"
         }
       ],
-      "abstract_text": "In spatial transcriptomics, domain-detection methods group platform-specific spatial measurement units--cells, bins or multicellular spots--into spatial domains for comparing molecular programs, cellular composition and interactions among tissue regions. However, the number of candidate domains detected in the same tissue can vary with user-specified parameters or model-selection criteria. Whether candidate domains should be merged can be framed as a test of a single-domain null hypothesis, under which each gene has constant mean expression across all spatial units in the combined region. However, testing candidate domains on the same gene-expression data used to detect them may induce post-selection bias and yield anti-conservative p-values, increasing the risk of oversegmentation. To address these challenges, we introduce SigDoTS (statistical Significance testing for Domain deTection in Spatial transcriptomics), a hypothesis-testing framework for spatial domain detection. SigDoTS uses hierarchical testing to determine which candidate domains to retain or merge, with adjustment for family-wise error control. It accounts for gene-gene covariance and spatial dependence and computes p-values by rerunning the upstream domain-detection pipeline on datasets simulated under the fitted single-domain null. In simulations, SigDoTS controlled the type I error rate at the root node under the single-domain null and improved recovery of the true spatial domains when multiple domains were present. In human dorsolateral prefrontal cortex, SigDoTS retained superficial and deep Layer 6 domains but merged Layer 3 candidate domains across different initial numbers of candidate domains. In ovarian and colorectal cancers, SigDoTS retained epithelial domains with different gene-expression programs and local immune environments, together with immune, stromal and vascular domains.",
+      "abstract_text": "Domain-detection methods divide spatial transcriptomics data into domains whose number depends on user-specified parameters. Testing domain differences on the data that defined them yields anti-conservative p-values, risking oversegmentation. We introduce SigDoTS, a framework that tests spatial domains hierarchically against a single-domain null to decide which to merge, with family-wise error control. It models gene-gene and spatial covariance, computing p-values by rerunning domain detection on data simulated under the null. In simulations, SigDoTS controlled type I error and improved domain recovery over the initial domain detection. In human cortex and mouse liver, SigDoTS reproduced known structure, separating superficial from deep Layer 6, merging Layer 3 candidates and retaining the acetaminophen-injured region and lobular zones. In ovarian and colorectal tumors, SigDoTS distinguished epithelial domains that shared cell-type annotations but differed in immune microenvironment or differentiation state. SigDoTS thus provides a statistical criterion for the number of domains across methods and platforms.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

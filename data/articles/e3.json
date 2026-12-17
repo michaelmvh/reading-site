@@ -3753,6 +3753,75 @@
       "curated_categories": []
     },
     {
+      "id": "e3c40473cde2236ac8e12dbd71ea6f1a882d626920505fe4a640d4ec29cdf378",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.30.695181v3",
+        "https://doi.org/10.64898/2025.12.30.695181",
+        "https://www.biorxiv.org/content/early/2025/12/30/2025.12.30.695181.source.xml",
+        "https://www.biorxiv.org/content/early/2026/06/15/2025.12.30.695181.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2025.12.30.695181.source.xml"
+      ],
+      "title": "Rapid and consistent clustering of millions of genomes highlights the diversity of prokaryotic life",
+      "link": "https://doi.org/10.64898/2025.12.30.695181",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.695181v3.full.pdf",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "von wachsmann",
+          "name": "von Wachsmann, J. H"
+        },
+        {
+          "key": "russell",
+          "name": "Russell, M. J"
+        },
+        {
+          "key": "lorenz",
+          "name": "Lorenz, L. J"
+        },
+        {
+          "key": "gurbich",
+          "name": "Gurbich, T. A"
+        },
+        {
+          "key": "bouza rodriguez",
+          "name": "Rodriguez Bouza, V"
+        },
+        {
+          "key": "ryan",
+          "name": "Ryan, K"
+        },
+        {
+          "key": "mcdonagh",
+          "name": "McDonagh, F"
+        },
+        {
+          "key": "horsfield",
+          "name": "Horsfield, S. T"
+        },
+        {
+          "key": "lees",
+          "name": "Lees, J. A"
+        },
+        {
+          "key": "finn",
+          "name": "Finn, R. D"
+        }
+      ],
+      "abstract_text": "Bacterial genome and metagenome databases collectively contain over 5 million high-quality assemblies. However, the redundancy of these databases and the limited scalability of existing tools create bottlenecks for fully comprehensive, tree-of-life-scale genomic analyses. A fundamental task is to first break this data into smaller chunks, guided by their genome similarity. However, alignment-based comparative methods struggle to handle more than a few tens of thousands of genomes at a time, making the global organisation computationally complex and expensive. Here, we present gemsparcl (https://github.com/johannahelene/gemsparcl), a tool that clusters bacterial genomes into genomic cohesive units (GCUs), at approximately species-level resolution, over 500 times faster than existing methods. As part of developing gemsparcl, we developed sketchlib.rust, a one-permutation MinHash approach that implements an auxiliary inverted index to further accelerate all-versus-all comparisons. We added a statistical correction for incomplete metagenome-assembled genomes (MAGs) to enable accurate distance estimation and network-based edge quality filtering. After genome completeness quality control, we clustered 5.6 million high-quality bacterial genomes (2.88 million isolates and 2.77 million MAGs) into 92,954 GCUs in ~14 hours using 48 CPU threads and less than 16.5 GB of memory. Using taxonomic validation of the GCUs, the method achieves very high (99.76%) cluster purity (meaning only one species label occurs per GCU). We demonstrate that the clustering also highlights cases where taxonomic naming can be potentially harmonised or improved. Furthermore, we identify the most frequently reconstructed MAGs that lack a corresponding isolate genome and are thus priorities for culturing. The enhanced speed of gemsparcl enables routine database updates to incorporate the latest genomes. It also makes reference-free microbiome analysis across millions of genomes computationally tractable for the first time.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "e3c4f87df2c487cf1e7fd96949de4066ec1f167370ade14cd1cd912fe06cad72",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76127-w",
@@ -5013,8 +5082,8 @@
           "name": "Changjian Zhou"
         },
         {
-          "key": "邱岳希",
-          "name": "邱岳希"
+          "key": "xinyue zhang",
+          "name": "Zhang, Xinyue"
         },
         {
           "key": "邱岳希",

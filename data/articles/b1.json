@@ -568,13 +568,15 @@
       "id": "b112ba9495c67e9e8d5e580459e32b89f91367e670c1d4199fe9662d18c38b9d",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.12.766176v1",
+        "biorxiv:10.64898/2026.11.12.766176v2",
         "https://doi.org/10.64898/2026.11.12.766176",
-        "https://www.biorxiv.org/content/early/2026/11/16/2026.11.12.766176.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/16/2026.11.12.766176.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.11.12.766176.source.xml"
       ],
       "title": "OrthoSimulator: Empirically trained simulations for ground-truth benchmarking of orthology inference",
       "link": "https://doi.org/10.64898/2026.11.12.766176",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766176v1.full.pdf",
-      "publication_date": "2026-11-16",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766176v2.full.pdf",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -592,7 +594,7 @@
           "name": "Belcher, L. J"
         }
       ],
-      "abstract_text": "Orthology inference is foundational for comparative genomics, enabling the reconstruction of phylogenetic relationships and transfer of biological knowledge between species. Methods often infer different orthogroups and orthologous relationships, making robust benchmarking essential for evaluating their accuracy. Existing resources such as the Quest for Orthologs benchmark service and OrthoBench provide valuable benchmarks grounded in real biological data and expert curation. However, the true evolutionary histories in all of these benchmarks are unknown, and therefore the true accuracy of orthology inference methods is unknown. Simulations provide an approach to evaluate accuracy where the complete ground truth is known. However, simulations are only useful for benchmarking if they realistically reflect empirical data. Here, we introduce OrthoSimulator, a Python package for generating realistic, empirically calibrated benchmark datasets with known orthogroups, orthologous relationships, gene trees, and evolutionary events. We demonstrate its utility by benchmarking widely used orthology inference methods across simulations calibrated from multiple methods and empirical datasets. We show that method-to-method variability in ortholog inference accuracy is robust to variation in simulation parameters. We further provide a detailed evaluation of ortholog inference accuracy through independent cross-validation, and show that OrthoFinder is the most accurate of the four methods tested. OrthoSimulator is freely available at https://github.com/lauriebelch/OrthoSimulator.",
+      "abstract_text": "Orthology inference methods often disagree, so benchmarking their accuracy is essential. Existing benchmarks such as the Quest for Orthologs benchmark service and OrthoBench are biologically grounded, but the true evolutionary histories of their genes are unknown. Simulations provide a complete ground truth, but are only useful if they realistically reflect empirical data. Here we present OrthoSimulator, a Python package that generates empirically calibrated benchmark datasets with known orthogroups, orthologs, gene trees and evolutionary events. We use it to benchmark widely used orthology inference methods, and show that differences between methods are consistent across simulation parameters and agree with empirical benchmarks.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
@@ -4502,16 +4504,17 @@
     {
       "id": "b1c1bbd027a352461190525d12846b2570963bad8039764436242096c74b361b",
       "identity_keys": [
+        "https://doi.org/10.1038/s41586-026-11398-3",
         "https://doi.org/10.64898/2026.09.24.754223",
         "https://openalex.org/W7214633041"
       ],
-      "title": "Computational design of a versatile, zero-radius proximity labeling enzyme",
-      "link": "https://doi.org/10.64898/2026.09.24.754223",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/09/28/2026.09.24.754223.full.pdf",
-      "publication_date": "2026-09-28",
+      "title": "Computational design of a zero-radius proximity labelling enzyme",
+      "link": "https://doi.org/10.1038/s41586-026-11398-3",
+      "pdf_url": null,
+      "publication_date": "2026-12-16",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Nature",
       "authors": [
         {
           "key": "dai shizhong",
@@ -4526,20 +4529,32 @@
           "name": "Albert Qiang"
         },
         {
+          "key": "geng qixiang",
+          "name": "Qixiang Geng"
+        },
+        {
           "key": "zhang zijuan",
           "name": "Zijuan Zhang"
         },
         {
-          "key": "geng qixiang",
-          "name": "Qixiang Geng"
+          "key": "brendan dwyer",
+          "name": "Brendan G. Dwyer"
         },
         {
           "key": "anguiano maribel",
           "name": "Maribel Anguiano"
         },
         {
+          "key": "chang lin",
+          "name": "Chang Lin"
+        },
+        {
           "key": "andrew xue",
           "name": "Andrew G. Xue"
+        },
+        {
+          "key": "namrata udeshi",
+          "name": "Namrata Udeshi"
         },
         {
           "key": "matsui tsutomu",
@@ -4558,6 +4573,14 @@
           "name": "Sam Pellock"
         },
         {
+          "key": "gray nathanael",
+          "name": "Nathanael Gray"
+        },
+        {
+          "key": "qin wei",
+          "name": "Wei Qin"
+        },
+        {
           "key": "brian hie",
           "name": "Brian Hie"
         },
@@ -4567,7 +4590,7 @@
         },
         {
           "key": "christina kim",
-          "name": "Christina K. Kim"
+          "name": "Christina Kim"
         },
         {
           "key": "gray nathanael",
@@ -4582,7 +4605,7 @@
           "name": "Alice Y. Ting"
         }
       ],
-      "abstract_text": "The ability to map protein interactomes and organelle proteomes is foundational for achieving a molecular understanding of living cells. Proximity labeling (PL) provides a powerful strategy for this, but existing enzymes and photocatalysts are limited by their spatial resolution, reliance on biotin, and/or in vivo compatibility. Here we report FlexID, an engineered promiscuous ligase that catalyzes the rapid attachment of diverse small-molecule probes to proximal endogenous proteins. Critically, FlexID operates through a zero-radius, direct-contact mechanism, offering superior spatial precision compared to existing PL tools. We engineered FlexID by combining the strengths of sequence- and structure-trained computational models to enhance its catalytic activity and structural stability. Biophysical analysis revealed that specific conformational changes in FlexID improve its ability to recognize diverse target proteins while simultaneously preventing the premature release of the reactive intermediate. We demonstrate FlexID's versatility through in vivo proximity labeling, comprehensive organelle proteome mapping, and a high-throughput, fluorescence-based screen for molecular glues. Our work shows that computational methods can be harnessed to create mechanistically distinct PL enzymes and establishes FlexID as a flexible, high-resolution tool for mapping protein interactions and proteomes in living cells.",
+      "abstract_text": "Accurate mapping of interactomes and organelle proteomes is foundational for achieving a molecular understanding of living cells1. Proximity labelling provides a powerful strategy, but existing enzymes2–4 and photocatalysts5,6 are limited by their spatial resolution, reliance on biotin and/or in vivo compatibility. Here we report FlexID, an engineered promiscuous ligase that catalyses the rapid attachment of diverse small-molecule probes to proximal endogenous proteins in living cells. Critically, FlexID operates through a zero-radius, direct-contact mechanism, offering superior spatial specificity compared with other proximity labelling methods. We engineered FlexID by combining sequence- and structure-trained computational models7–9 to increase the promiscuous activity and structural stability of our starting template, lipoic acid ligase. FlexID was used for in vivo proximity labelling, organelle proteome mapping, molecular glue target identification, and a high-throughput, fluorescence-based screen for drug-modulated protein–protein interactions. Our study shows that computational protein design methods can be harnessed to create mechanistically distinct proximity labelling enzymes and establishes FlexID as a flexible, high-resolution tool for mapping protein interactions and organelle proteomes in living cells. FlexID, a computationally engineered promiscuous ligase, enables zero-radius proximity labelling of endogenous proteins in living cells with diverse probes, providing high-resolution interactome and organelle proteome mapping, target identification and interaction screening.",
       "discovery_sources": [
         {
           "kind": "open_alex",

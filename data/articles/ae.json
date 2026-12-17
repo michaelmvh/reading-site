@@ -1560,7 +1560,7 @@
       "publication_date": "2026-10-13",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "Machine Learning Health",
+      "venue": "Machine Learning: Health",
       "authors": [
         {
           "key": "eva marsalkova",
@@ -4734,6 +4734,64 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "aee4e5cad31e55c5905d047050c08c58d5bd7a8279fbda5692055af8fd84e607",
+      "identity_keys": [
+        "arxiv:2612.25773",
+        "https://doi.org/10.48550/arXiv.2612.25773"
+      ],
+      "title": "Privacy risks and glycaemic fidelity of synthetic continuous glucose monitoring data",
+      "link": "https://doi.org/10.48550/arXiv.2612.25773",
+      "pdf_url": "https://arxiv.org/pdf/2612.25773v1",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "cheng ling",
+          "name": "Ling Cheng"
+        },
+        {
+          "key": "kexin wei",
+          "name": "Kexin Wei"
+        },
+        {
+          "key": "sun yidan",
+          "name": "Yidan Sun"
+        },
+        {
+          "key": "anna bird",
+          "name": "Anna Bird"
+        },
+        {
+          "key": "mohan vivek",
+          "name": "Vivek Mohan"
+        },
+        {
+          "key": "nick oliver",
+          "name": "Nick Oliver"
+        },
+        {
+          "key": "anil anthony bharath",
+          "name": "Anil Anthony Bharath"
+        },
+        {
+          "key": "schlegel viktor",
+          "name": "Viktor Schlegel"
+        }
+      ],
+      "abstract_text": "Publicly available continuous glucose monitoring (CGM) data can support diabetes research, but even synthetic records may reveal information about the patients used to generate them. Obfuscation may mitigate this risk but reduces clinical utility, so fidelity and patient-level privacy require joint evaluation. We developed CGM-FM, a flow-matching generator with auxiliary imputation, and evaluated it in a cohort of 506 people with type 1 diabetes across three release settings. CGM-FM achieved higher fidelity than published baselines and closely reproduced clinically relevant glycaemic characteristics. We also developed a patient-level membership inference audit testing whether synthetic data reveal an individual's participation in generator training. Among 13 patients with atypical glycaemic profiles and 13 matched controls, membership was detected in only 1--3 patients per setting for CGM-FM, compared with 14--20 for DiM-TS, the highest-fidelity published baseline. High clinical fidelity can therefore coexist with low membership detectability, but fidelity alone cannot establish patient-level privacy.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

@@ -1448,6 +1448,57 @@
       "curated_categories": []
     },
     {
+      "id": "f83e5442a30098ecf296b4a7f20e5dbc735f264bac8538b8c22843bf89694001",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774690v1",
+        "https://doi.org/10.64898/2026.12.16.774690",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.16.774690.source.xml"
+      ],
+      "title": "Dose moves the output, not the accuracy: a pre-registered in-domain test of a cell-perturbation foundation model",
+      "link": "https://doi.org/10.64898/2026.12.16.774690",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774690v1.full.pdf",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dong",
+          "name": "Dong, Y"
+        },
+        {
+          "key": "li",
+          "name": "Li, M"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Q"
+        },
+        {
+          "key": "yin",
+          "name": "Yin, M"
+        },
+        {
+          "key": "xie",
+          "name": "Xie, C"
+        },
+        {
+          "key": "li",
+          "name": "Li, L"
+        }
+      ],
+      "abstract_text": "Cell-perturbation foundation models are trained on chemical screens that contain dose series, but whether the concentration written in a prompt is used as a dose has not been tested inside the model's own training domain. We pre-registered an in-domain test of CellGemma's concentration field. On the tahoe decoder and its bundled A549 baseline we varied only the Concentration value (0.04-10 uM, six points) for 40 compounds sampled from L1000 (GSE70138, A549, 24 h) and generated 546 responses (two seeds for the 40 compounds, plus a third seed for the six pilot compounds). The pre-registered primary endpoint asked whether the predicted down-set at dose d matched the measured response at that same dose better than at the other five doses. It did not: the mean dose-matching advantage was 0.0023 (95% CI -0.0024 to 0.0071; one-sided permutation P = 0.145; 23/40 compounds positive). The concentration field was nevertheless read. Changing the dose altered the predicted down-set far more than changing the seed (mean Jaccard 0.112 between 0.04 and 10 uM against 0.602 between seeds; 40/40 compounds), and the predicted down-set shrank at the lowest dose only (median 132 genes against 236-252 at the other doses). Accuracy against the measured z-scores was near chance and flat across dose (mean AUC 0.515; dose trend -0.057). A concentration token that visibly moves the answer without making it more dose-specific did not function as a dose in this read-out.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f83e7c9aed69f9e2a898e26dab70efabb6bd0f1d9223ae8824ce2c57d1409f6f",
       "identity_keys": [
         "https://doi.org/10.1039/d5nr02885j",

@@ -3096,6 +3096,41 @@
       ]
     },
     {
+      "id": "2889e4d3bd2ac0212bbd358a898c7de55185b964e797ce7a70e193aaae36f2fe",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774509v1",
+        "https://doi.org/10.64898/2026.12.16.774509",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.16.774509.source.xml"
+      ],
+      "title": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
+      "link": "https://doi.org/10.64898/2026.12.16.774509",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774509v1.full.pdf",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "vaaben",
+          "name": "Vaaben, T. H"
+        },
+        {
+          "key": "sommer",
+          "name": "Sommer, M. O. A"
+        }
+      ],
+      "abstract_text": "Identifying additional proteins with a known activity can reveal alternatives with higher catalytic efficiency, greater thermal stability or different substrate preferences. Protein language models (PLMs) learn representations of protein sequences that capture structural and functional information, offering a complementary approach to conventional sequence similarity searches. However, whether PLMs improve activity-directed protein retrieval over BLAST and how best to use their representations for this purpose remain unclear. Here, we introduce Probata, a curated benchmark linking 544 protein sequences to experimental evidence of activity across seven endpoints in four collections. We compared four PLM encoders and PLMSearch with BLAST by measuring recovery of held-out targets among the first 25 candidates ranked against a background of 96,244 proteins. Combining multiple reference matches improved both BLAST and PLM retrieval. Following whitening and reference-score aggregation, all four PLMs outperformed BLAST on average, with ESM-C achieving 71.7% mean normalized recovery@25 compared with 57.7% for BLAST. Whitening improved recovery in all four collections for ESM-C and ProstT5, the two encoders with the most anisotropic embeddings. The advantage of PLMs extended to searches with few known examples and searches lacking close sequence relatives. With only one characterized protein available as a reference, all four whitened PLMs recovered more targets on average than BLAST. When references were restricted to less than 30% global sequence identity, PLMs recovered approximately twice as many targets as BLAST across individual target searches. These findings highlight the potential of PLMs to identify proteins with a desired activity even when few characterized examples are available or known relatives are evolutionarily distant. Probata provides a resource for evaluating activity-directed protein retrieval and comparing how PLM representations are used across diverse activities.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "288fec3b48085927cf13a6ac62b21075e1121ff81e3760fe2511ec90580ba26e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69287-2",

@@ -635,14 +635,16 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.02.770721v1",
         "biorxiv:10.64898/2026.12.02.770721v2",
+        "biorxiv:10.64898/2026.12.02.770721v3",
         "https://doi.org/10.64898/2026.12.02.770721",
         "https://www.biorxiv.org/content/early/2026/12/02/2026.12.02.770721.source.xml",
-        "https://www.biorxiv.org/content/early/2026/12/06/2026.12.02.770721.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/06/2026.12.02.770721.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.02.770721.source.xml"
       ],
-      "title": "What is a cell state? A Schrödinger-inspired cell state language for foundation models of life",
+      "title": "Translating Virtual Cells into Drug Discovery: A Regulatory-Program-Based Cell State Language for Target Identification and Intervention Planning",
       "link": "https://doi.org/10.64898/2026.12.02.770721",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770721v2.full.pdf",
-      "publication_date": "2026-12-06",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770721v3.full.pdf",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -654,9 +656,25 @@
         {
           "key": "yan",
           "name": "Yan, J"
+        },
+        {
+          "key": "zhao",
+          "name": "Zhao, L"
+        },
+        {
+          "key": "yin",
+          "name": "Yin, R"
+        },
+        {
+          "key": "sun",
+          "name": "Sun, Y"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, J"
         }
       ],
-      "abstract_text": "What makes a useful unit for describing a cell? Gene-based models can predict transcriptional responses to perturbations. We ask whether an explicit vocabulary of regulatory programs can also make those responses easier to measure and interpret. Drawing on Schrodinger's arguments about fluctuations, heredity and the maintenance of order, we propose a cell state language (CSL). Each cell has a sparse set of program activities, and their distribution in a defined context describes population variability. We formulate eight predictions and examine three in public K562 Perturb-seq data. Median single-gene count-split reliability was 0.07. Program readouts had split-half reliabilities of 0.77 and 0.87 at 64 and 128 genes, respectively, compared with 0.77 for 128 expression-matched random genes. Among 674 selected CRISPRi perturbations, one program chosen after observing a held-out effect reconstructed a median 57% of its squared magnitude, versus 30% for the best single principal component. For 128 double CRISPRa perturbations, programs reduced the non-additive share relative to random gene sets. Comparisons with single genes and principal components were inconclusive. These results support program-level measurement and compression in K562. We propose a matched comparison with gene tokens to test whether these advantages extend to predicting unseen responses.",
+      "abstract_text": "AI-driven virtual cells promise to accelerate target identification and preclinical validation by forecasting cellular responses to genetic and chemical perturbations in silico. Yet current single-cell foundation models tokenize individual genes or opaque whole-cell embeddings--units that suffer from severe measurement dropout, poor cross-modal transferability and limited mechanistic interpretability in drug discovery workflows. Here we propose a cell state language (CSL) that shifts the basic modelling unit from ~20,000 noisy genes to a finite, standardized vocabulary of ~1,000-4,000 co-regulated gene regulatory programmes. Disease states are encoded as sparse programme combinations, and therapeutic interventions act as operators that tilt cellular landscapes towards healthy attractors. In genome-scale K562 Perturb-seq screens, programme-level readouts raise split-half assay reliability from 0.07 for single genes to 0.77-0.87, reconstruct a median 57% of single-perturbation responses through a single dominant axis (versus 30% for principal components) and reduce non-additive noise in double perturbations. We set out eight falsifiable benchmarks, a matched-compute comparison protocol and a 15-month translational roadmap--from open-private lexicons to patient-derived organoid validation--to establish programme-centric virtual cells as a reproducible, interpretable engine for therapeutic discovery.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
