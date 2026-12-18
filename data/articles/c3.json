@@ -3924,6 +3924,40 @@
       "curated_categories": []
     },
     {
+      "id": "c3afcd8b90286bdc8f2dcf791187ecd2f594427c91753f6ca44f31b228f74da4",
+      "identity_keys": [
+        "arxiv:2612.27467",
+        "https://doi.org/10.48550/arXiv.2612.27467"
+      ],
+      "title": "Fast generation and analysis of random binary matrices with fixed marginals via bitpacking and GPU acceleration",
+      "link": "https://doi.org/10.48550/arXiv.2612.27467",
+      "pdf_url": "https://arxiv.org/pdf/2612.27467",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "giovanni strona",
+          "name": "Giovanni Strona"
+        },
+        {
+          "key": "clemente giulio virginio",
+          "name": "Giulio Virginio Clemente"
+        }
+      ],
+      "abstract_text": "Generating random binary matrices with prescribed marginal totals is a fundamental task in pattern detection across multiple fields, including ecology, genomics, social sciences, psychology, and economics. Methods dedicated to this goal must sample random matrices uniformly from the universe of matrices with the target marginals, and must do so efficiently, since thousands of matrices are needed to achieve adequate statistical power. Available solutions rely on Markov Chain approaches that apply progressive small changes to an initial matrix, exchanging zeros and ones following simple rules that preserve marginal totals. While these rules introduce no bias, ensuring proper mixing, and hence uniform sampling, requires many elementary changes, constituting a basic optimization bottleneck. State-of-the-art approaches using trades to randomize many cells per step have provided massive speedups over classical checkerboard-swapping algorithms. However, recent incremental gains suggest limited remaining room for optimization. Here we challenge this perception by introducing ``Fireball'', an unbiased algorithm with three innovations: a bitpacked redesign of the Curveball algorithm, representing matrix rows as 64-bit integers to enable hardware-accelerated bitwise operations that reduce sequential operations by tens of times; massive GPU parallelization of trades and matrix processing, which combined with bitpacking yields raw speedups of 3 orders of magnitude (1012x-8665x, median speedup 2867x) over the fastest available tool; and the extension of these advances to metric computation itself, demonstrated with a bitpacked, GPU-parallelized implementation of the nestedness metric NODF. Combined, Fireball and this NODF implementation achieve speedups of four-five orders of magnitude (6269x-224290x, median speedup 79733x), turning analyses that once took days into ones completed in seconds.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c3b00e662de6e013240605249af04a5dd7d76a658f68af51d0bc591c9fb487c5",
       "identity_keys": [
         "https://arxiv.org/abs/2411.04165",
@@ -3959,8 +3993,8 @@
           "name": "Pieter-Jan Hoedt"
         },
         {
-          "key": "brandstetter",
-          "name": "J. Brandstetter"
+          "key": "brandstetter johannes",
+          "name": "Johannes Brandstetter"
         },
         {
           "key": "andreas mayr",
@@ -4178,7 +4212,7 @@
         },
         {
           "key": "jaakkola tommi",
-          "name": "Tommi Jaakkola"
+          "name": "Tommi S. Jaakkola"
         }
       ],
       "abstract_text": "Generating protein sequences that fold into a intended 3D structure is a fundamental step in de novo protein design. De facto methods utilize autoregressive generation, but this eschews higher order interactions that could be exploited to improve inference speed. We describe a non-autoregressive alternative that performs inference using a constant number of calls resulting in a 23 times speed up without a loss in performance on the CATH benchmark. Conditioned on the 3D structure, we fine-tune ProteinMPNN to perform discrete diffusion with a purity prior over the index sampling order. Our approach gives the flexibility in trading off inference speed and accuracy by modulating the diffusion speed. Code: https://github.com/johnyang101/pmpnndiff",

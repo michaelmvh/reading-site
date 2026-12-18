@@ -1238,6 +1238,36 @@
       "curated_categories": []
     },
     {
+      "id": "2532ac158c31b5fedbafe633a438dfe7fbe9db36d9aa975bdb33431dfef8e3be",
+      "identity_keys": [
+        "arxiv:2612.27901",
+        "https://doi.org/10.48550/arXiv.2612.27901"
+      ],
+      "title": "Supervised Calibration of Microbiome Network Scores with Partial Experimental Measurements",
+      "link": "https://doi.org/10.48550/arXiv.2612.27901",
+      "pdf_url": "https://arxiv.org/pdf/2612.27901v1",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "agyapong daniel",
+          "name": "Daniel Agyapong"
+        }
+      ],
+      "abstract_text": "Co-occurrence network interaction labels are extremely difficult to obtain due to its vast costs. Typically, biologists would have to study say two organisms under controlled experimental conditions to obtain their interaction. This limitation has motivated extensive research into algorithms for inferring microbial networks from abundance data. With most of these algorithms being entirely unsupervised (due to lack of ground-truth labels) and using simulated data or network consistency to validate the accuracy of their inferred network. These present a great challenge as to whether their inferred network corresponds to the real experimental interaction labels. We propose LENS, Label-Enriched Network Scores, as a partial measurement procedure to help improve the accuracy of networks inferred especially in the rare case of existence of some ground truth labelled data. LENS begins with the equal mean of score percentiles from some existing algorithms (PLNNetwork, Poisson neighborhood selection, and SparCC) and updates this reference through centred ridge logistic regression, with pair abundance features entering only when supported by the labels. We evaluated the procedure with stratified five fold Cross-validation and nested measurement budgets. Test pairs remained fixed across budgets, so each budget differed only in the interaction labels available for training. With only 10 measured interaction labels, LENS achieved higher mean AUPRC and AUROC than OneNet (an unsupervised consensus method that combines multiple network estimators) in the butyrate assembly, Carlström, and Schäfer real systems that we tested. Relative AUPRC gains ranged from 9.0% to 39.9%, suggesting that limited experimental measurements can improve interaction ranking.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "25365b94348bf40040c1bf59e23d341e71261d757f0b056553dcae025d2e6a66",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74076-y",

@@ -272,8 +272,8 @@
           "name": "Oras A. Hussein"
         },
         {
-          "key": "al eman shamery",
-          "name": "Eman S. Al-Shamery"
+          "key": "al eman salih shamery",
+          "name": "Eman Salih Al-Shamery"
         }
       ],
       "abstract_text": "Protein-protein interaction site (PPIS) prediction is essential for understanding molecular recognition mechanisms and supporting applications such as drug discovery and protein engineering. However, existing computational approaches often suffer from limited structural representation capability or insufficient integration of sequence and three-dimensional information. This study proposes a deep residual graph attention network, termed DR-GATv2, for residue-level PPIS prediction by integrating protein language model representations with structural and physicochemical features. In the proposed framework, proteins are represented as residue-level graphs, where residues serve as nodes and spatial relationships are modeled as graph edges. The model combines ESM-2 embeddings with DSSP-derived structural descriptors and physicochemical characteristics within residual GATv2 blocks. Furthermore, jumping knowledge aggregation is introduced to preserve multi-scale residue representations across different graph layers. Experiments were conducted on a benchmark of protein complex datasets with strict protein-level separation to avoid data leakage. The proposed model achieved an AUROC of 0.9625, an AUPRC of 0.9149, an F1-score of 0.8192, and an MCC of 0.7674 on the independent test set. Comparative experiments and ablation studies demonstrate that the integration of sequence-derived embeddings, structural information, and hierarchical graph representation contributes to improved PPIS prediction performance. The proposed framework provides an effective computational strategy for residue-level protein interaction analysis.",
@@ -3088,6 +3088,48 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "3c6cd90c13511d8a2e2c0c43dfd631d58d928527ae7cd3ea14e88b4a8616b109",
+      "identity_keys": [
+        "arxiv:2612.29391",
+        "https://doi.org/10.48550/arXiv.2612.29391"
+      ],
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "link": "https://doi.org/10.48550/arXiv.2612.29391",
+      "pdf_url": "https://arxiv.org/pdf/2612.29391v1",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "reddy sai",
+          "name": "Sai T. Reddy"
+        },
+        {
+          "key": "evangelos stamkopoulos",
+          "name": "Evangelos Stamkopoulos"
+        },
+        {
+          "key": "schifferli théo",
+          "name": "Théo Schifferli"
+        },
+        {
+          "key": "bikias thomas",
+          "name": "Thomas Bikias"
+        }
+      ],
+      "abstract_text": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives. Without execution (0.019 GPU-s/program), codeTLM lifts first-call solving from 20.0% to 56.2%, compounds top-5% enrichment 24.0-fold with two sample tests, prunes 43% of frontier LLM-judge calls without accuracy loss, and predicts single-token (AUROC 0.896) and multi-token (0.806) edit survival and broken tests (0.773). Trained on 6,222 problems, the decoder generates 95.1% non-copied solutions at 8.9-fold higher verified hits/GPU-s than Qwen-7B and scales without saturation, motivating a testable path toward frontier coding performance within ~$5 \\times 10^4$ GPU-hours.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
         }
       ],
       "curated_categories": []

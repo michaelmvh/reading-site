@@ -6170,6 +6170,56 @@
       "curated_categories": []
     },
     {
+      "id": "d9e48ec94b047a308fbc6bdd4956fb0ce3d4c13305cd71b3a9dc9f044eed76d3",
+      "identity_keys": [
+        "arxiv:2612.29218",
+        "https://doi.org/10.48550/arXiv.2612.29218"
+      ],
+      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "link": "https://doi.org/10.48550/arXiv.2612.29218",
+      "pdf_url": "https://arxiv.org/pdf/2612.29218v1",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "fredin haslum johan",
+          "name": "Johan Fredin Haslum"
+        },
+        {
+          "key": "alán muñoz",
+          "name": "Alán F. Muñoz"
+        },
+        {
+          "key": "cihan ruan",
+          "name": "Cihan Ruan"
+        },
+        {
+          "key": "anne carpenter",
+          "name": "Anne E. Carpenter"
+        },
+        {
+          "key": "shantanu singh",
+          "name": "Shantanu Singh"
+        },
+        {
+          "key": "runxi shen",
+          "name": "Runxi Shen"
+        }
+      ],
+      "abstract_text": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants, with replicates that separate biological signal from technical variation. We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. It contains approximately 3.3 million single-cell images, covering 250 reference proteins and 1,291 variants, with experimental replicates spanning imaging wells, plates, and batches. We evaluate 19 image representations from five model families (CellProfiler, Cytoself, SubCell, MorphEM, and DINOv3), including handcrafted features, pretrained representations, and models retrained or fine-tuned on MisLocus, alongside four intensity and cell-count baselines. We assess representations along three complementary axes: detecting variant-induced mislocalizations, testing agreement between mislocalization scores and clinical pathogenicity, and organizing reference proteins by annotated subcellular localization. We find that no single representation dominates all evaluation axes. When a supervised classifier is trained for each reference-variant pair, all image representations achieve similar agreement with expert visual mislocalization annotations and clinical variant classifications. However, when evaluated directly in embedding space without classifier training (via nearest-neighbor retrieval), representations diverge sharply: a SubCell model fine-tuned on MisLocus best aligns with expert and clinical labels and best organizes proteins by subcellular localization. MisLocus establishes a controlled and reproducible framework for benchmarking how well single-cell microscopy representations detect protein mislocalization.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d9e7e44a3c5677fa73d53bcc796cb040e71a1ef2d44fb044b9c952a2fe617d08",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67810-5",

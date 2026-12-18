@@ -1337,7 +1337,7 @@
         },
         {
           "key": "jaakkola tommi",
-          "name": "Tommi Jaakkola"
+          "name": "Tommi S. Jaakkola"
         },
         {
           "key": "barzilay regina",
@@ -5101,6 +5101,48 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "3ecb642bf7e377b3d4b93f64e856a63a4641ee7e2bbf489c36e715e7702a54cd",
+      "identity_keys": [
+        "arxiv:2612.29045",
+        "https://doi.org/10.48550/arXiv.2612.29045"
+      ],
+      "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+      "link": "https://doi.org/10.48550/arXiv.2612.29045",
+      "pdf_url": "https://arxiv.org/pdf/2612.29045v1",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kapur maia",
+          "name": "Maia S. Kapur"
+        },
+        {
+          "key": "bram stone",
+          "name": "Bram Stone"
+        },
+        {
+          "key": "angela cintolesi",
+          "name": "Angela Cintolesi"
+        },
+        {
+          "key": "boe timothy",
+          "name": "Timothy Boe"
+        }
+      ],
+      "abstract_text": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the field does not yet have diagnostics with known error rates for monitoring closed-loop experiments for batch effects, despite several common techniques for pre-processing plate data. We explore how batch effects, and standard ways of correcting for them, change outcomes in an AI-driven SDL, and the detection performance of 37 candidate diagnostics. We built a closed-loop simulator calibrated to published wet-lab data. We ran 27,000 campaigns crossing batch effect levels, pre-processing methods and learner-acquisition architectures including BacterAI and ART and scored diagnostic performance as well as total regret (missed discoveries versus a baseline). We found that data pre-processing methods impaired model accuracy and performance as much as the batch effect. For example, per-plate centering removed the batch effect but cost ART a fixed 19 percent of discoveries at every magnitude, including zero, by discarding real between-cycle signal. Rank-based diagnostics detected batch effects in every pipeline. Interval-based diagnostics tracked losses in target variables only for learners without an explicit plate term. Whether a diagnostic reads raw or processed data therefore decides what it detects, so the trigger points for each diagnostic should be specified for individual architectures (or a uniform processing approach determined). Closed-loop simulation may supply the context-specific null distributions needed to choose a correction strategy and deploy live monitors in autonomous biological laboratories.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

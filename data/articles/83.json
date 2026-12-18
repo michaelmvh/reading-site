@@ -510,16 +510,17 @@
     {
       "id": "8312df74bd82ef362ae04bdb367d2ccc2eca5e423a0ec8632d8ec067b30f1881",
       "identity_keys": [
+        "https://doi.org/10.1073/pnas.2625112123",
         "https://doi.org/10.64898/2026.01.23.701068",
         "https://openalex.org/W7125695480"
       ],
-      "title": "Overcoming systematic data biases enables accurate prediction of enzyme k cat fold-changes for computational protein design",
-      "link": "https://doi.org/10.64898/2026.01.23.701068",
+      "title": "Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design",
+      "link": "https://doi.org/10.1073/pnas.2625112123",
       "pdf_url": null,
-      "publication_date": "2026-01-26",
+      "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Proceedings of the National Academy of Sciences",
       "authors": [
         {
           "key": "rousset yvan",
@@ -534,7 +535,7 @@
           "name": "Martin J. Lercher"
         }
       ],
-      "abstract_text": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for the turnover number (k cat) of enzymes report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant k cat prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant–mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
+      "abstract_text": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers (k cat) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant k cat prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant–mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -603,7 +604,7 @@
         },
         {
           "key": "brian hie",
-          "name": "Brian Hie"
+          "name": "Brian L. Hie"
         },
         {
           "key": "engineering of school stanford university",
