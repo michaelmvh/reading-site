@@ -2544,6 +2544,61 @@
       "curated_categories": []
     },
     {
+      "id": "6d688b8c0528f2c9300712375452e0b915aabeca686b46c9a9a690d55a2e85a3",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774671v1",
+        "https://doi.org/10.64898/2026.12.16.774671",
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.16.774671.source.xml"
+      ],
+      "title": "Cells are not sentences: rank-based tokenization in single-cell foundation models limits the capture of gene regulation",
+      "link": "https://doi.org/10.64898/2026.12.16.774671",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774671v1.full.pdf",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xue",
+          "name": "Xue, Z"
+        },
+        {
+          "key": "gao",
+          "name": "Gao, Y"
+        },
+        {
+          "key": "jia",
+          "name": "Jia, Y"
+        },
+        {
+          "key": "casale",
+          "name": "Casale, F. P"
+        },
+        {
+          "key": "theis",
+          "name": "Theis, F. J"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, W"
+        },
+        {
+          "key": "kotlarz",
+          "name": "Kotlarz, D"
+        }
+      ],
+      "abstract_text": "Single-cell foundation models (scFMs) learn representations of gene expression by treating cells as sequences of gene tokens, often ordered by expression rank. These models perform competitively in benchmarks of cell-type classification, yet they often provide limited improvements over simpler methods for regulatory network inference and perturbation prediction. Here we investigate whether these limitations relate to the gene relationships learned during pretraining. Specifically, we distinguish co-occurrence, reflecting shared rank contexts across cells, from co-variation, reflecting coordinated changes in expression levels. Two genes can occupy distant positions in expression-ranked sequences yet co-vary as a result of regulatory interactions. We thus test which relationships rank-based models learn and whether these model representations provide regulatory information beyond these statistical associations. During training, rank-tokenized transformers aligned their gene geometry with rank co-occurrence rather than co-variation, whereas expression-based approaches aligned substantially better. In GRN inference evaluation, rank-tokenized models recovered the simulated GRN at near-chance levels, while expression-aware approaches achieved higher recovery. In real single-cell data, pretrained embeddings recovered ChIP-seq interactions comparably to atlas-scale PCA and co-occurrence. Across T-cell states, changes in model-derived gene similarities showed little correspondence with changes in CRISPRi effects. Their representations also did not improve over a simple mean baseline in perturbation-response prediction, compared to substantially larger gains from external gene knowledge. Thus, capturing ranking-derived associations did not translate into substantial additional performance for regulatory prediction. These findings show that rank-tokenized training can reinforce gene co-occurrence without capturing co-variation caused by gene regulation. We identify expression encoding and training objectives as joint priorities for improving scFMs for regulatory inference and perturbation prediction. Our study exposes a limitation of adapting language-model formulations to single-cell data. Progress towards mechanistic cell modeling should therefore be assessed by whether alternative encoding approaches capture state-dependent gene regulatory effects, beyond their performance in cell-level classification and transfer.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6d6fa15e66e4430425620c0667da06bfa88e7aa169311df82273655a6da72969",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76159-2",
