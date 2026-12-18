@@ -182,6 +182,41 @@
       "curated_categories": []
     },
     {
+      "id": "1b141c48e5da16f80f1687355a70d0b2ff4eba61880b45b2d537428451e7546c",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.11.771006v1",
+        "https://doi.org/10.64898/2026.12.11.771006",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.11.771006.source.xml"
+      ],
+      "title": "CytoNucs: Hierarchical Instance Segmentation in 2D and 3D with StarDist-Guided Mask Refinement",
+      "link": "https://doi.org/10.64898/2026.12.11.771006",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.771006v1.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "maiurov",
+          "name": "Maiurov, M"
+        },
+        {
+          "key": "horvath",
+          "name": "Horvath, P"
+        }
+      ],
+      "abstract_text": "Many objects in biomedical images form hierarchies: nuclei belong to cells, nucleoli to nuclei, and lesions to organs. Quantitative analysis requires both instance masks and the links between related objects. We present CytoNucs, a hierarchical instance segmentation framework with StarDist-guided mask refinement. A shared network generates object proposals whose locations and extents define prompts for jointly trained mask refinement branches. Each child prompt predicts masks for both the child and its parent. Parents can also be proposed independently of child detections. The resulting instances are linked using spatial overlap and the masks predicted from the same prompt. CytoNucs achieved the highest or comparable nucleus-cell pair recall on all microscopy test sets and generally ranked first in segmentation accuracy averaged over nuclei and whole cells. Prompted refinement improved segmentation accuracy, and nucleus prompts recovered cells missed by cell proposals alone. The resulting masks and links allowed per-cell measurements such as nuclear counts and nuclear-to-whole-cell area ratios, with multinucleated cells remaining the main difficulty. In a spheroid volume, CytoNucs recovered more nucleus-cell pairs on average than fully supervised StarDist-3D even when nuclear annotations were restricted to a small subset of training cells. On synthetic volumes, the same framework achieved higher whole-chain recall than three separately trained StarDist-3D models. On abdominal CT, it linked renal masses to their kidneys, although nnU-Net segmented the masses more accurately.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "1b16ac4eb1a4890ee65d8487748215dd372c1baee0728a3038e697f0398b8356",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76825-5",

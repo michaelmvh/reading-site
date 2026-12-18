@@ -376,6 +376,49 @@
       "curated_categories": []
     },
     {
+      "id": "970bb3f7528daf41b2b3d0991417d9720470761f41e4928ce07d733c2b868b5a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.11.773291v1",
+        "https://doi.org/10.64898/2026.12.11.773291",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.11.773291.source.xml"
+      ],
+      "title": "Patient-specific prediction of glioblastoma recurrence networks with a variational graph autoencoder",
+      "link": "https://doi.org/10.64898/2026.12.11.773291",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773291v1.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "sun",
+          "name": "Sun, M. H"
+        },
+        {
+          "key": "gamsiz uzun",
+          "name": "Gamsiz Uzun, E. D"
+        },
+        {
+          "key": "lawler",
+          "name": "Lawler, S. E"
+        },
+        {
+          "key": "uzun",
+          "name": "Uzun, A"
+        }
+      ],
+      "abstract_text": "Glioblastoma (GBM) protein-protein interaction networks undergo many biological changes in the transition from primary tumor to recurrence. Predicting the recurrence protein-protein interaction network from a patient's primary tumor network has not, to our knowledge, been formally introduced as a graph reconstruction task. We report a variational graph autoencoder (VGAE) that reconstructs a patient's full recurrence network as an adjacency matrix from bulk RNA-seq data of the primary tumor. Training, validation and testing sets were constructed from a cohort of 75 paired IDH-wildtype GBM samples from the GLASS consortium and TCGA. Our model achieves a cross-validated edge-level AUROC of 0.957, recovering Louvain communities with NMI = 0.75 (vs. 0.09 for a random null). We classified predicted recurrence hubs into persistent and emergent hubs, defined as hubs also central at primary and newly central at recurrence, respectively. The model recovers emergent hubs above chance (29.9% at K = 10, 5.9-fold enrichment over null, z = 19.2) and generalizes to held-out genes and patients. Unique hits uncovered by our VGAE are twice as likely to be recurrence specific as a Personalized PageRank benchmark. A full-cohort analysis on prediction outputs reveals fibronectin biology (FN1) as an emergent hub target, correctly predicted in 8% of patients. Other emergent pathways in the predicted networks included targets being investigated in both ongoing and completed GBM clinical trials.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "970edcf166dbcb8d623e6bd2d87cf9719955029f924ce7d84141547975328884",
       "identity_keys": [
         "arxiv:2606.05980",

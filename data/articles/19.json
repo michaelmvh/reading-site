@@ -110,6 +110,49 @@
       "curated_categories": []
     },
     {
+      "id": "19045242271f0b50ddf46635f5e492cea79a90b06467a3ecd3cb1f828383bf6b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775133v1",
+        "https://doi.org/10.64898/2026.12.18.775133",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.18.775133.source.xml"
+      ],
+      "title": "A virtual screening pipeline for ultra-large library ranking based on Boltz-2 scoring",
+      "link": "https://doi.org/10.64898/2026.12.18.775133",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775133v1.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lennoi",
+          "name": "Lennoi, A"
+        },
+        {
+          "key": "korelskaia",
+          "name": "Korelskaia, K"
+        },
+        {
+          "key": "sinenka",
+          "name": "Sinenka, G"
+        },
+        {
+          "key": "cecchini",
+          "name": "CECCHINI, M"
+        }
+      ],
+      "abstract_text": "AI-based cofolding methods like Boltz-2 were shown to improve ligand prioritization but remain too expensive for navigating ultra-large chemical spaces. We present BoltzDock that combines docking-generated poses by UniDock with Boltz-2 affinity predictions, and then couple it to a one-shot machine learning model for scaling ultra large. In retrospective benchmarks across six targets from the Large-Scale Docking (LSD) database, BoltzDock achieved threefold higher enrichment within the top 1% of million-compound libraries compared to UniDock, while being 38-fold faster than Boltz-2. Upon training on hundreds to thousands explicitly scored compounds, BoltzDock surrogate models were shown to approach the original oracle's classification performance, while reducing the number of direct BoltzDock evaluations by more than two orders of magnitude. Albeit more expensive, BoltzDock re-scoring of the surrogate-model predictions improved early enrichment further. When applied to AmpC {beta}-lactamase semi-prospectively, a surrogate model trained on 10,000 BoltzDock scores could rank 1.47 billion compounds in less than one day and achieved approximately eightfold higher enrichment in the top 1% than an equivalent UniDock-trained model. Among experimentally tested AmpC compounds, the BoltzDock surrogate distinguished inhibitors with Ki <10 M with a ROC-AUC of 0.915, compared to 0.799 for the original scorer. These results establish a practical route to billion-scale chemical libraries prioritization with Boltz-2-informed scoring.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "19093bf6268e45d0f01626f975855332039b524a1a262e638c22fd28edbc3231",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67659-8",

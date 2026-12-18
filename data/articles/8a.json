@@ -459,6 +459,61 @@
       "curated_categories": []
     },
     {
+      "id": "8a20c2bac4f3705ac48aa8834cba58c92aeb038b8215a28f5000b5889e623348",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.11.772282v1",
+        "https://doi.org/10.64898/2026.12.11.772282",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.11.772282.source.xml"
+      ],
+      "title": "ROOTS: Reasoning Over Ontological Triples for Summarization of Entity-based Curation Activity for the Comparative Toxicogenomics Database",
+      "link": "https://doi.org/10.64898/2026.12.11.772282",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772282v1.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "cheerla",
+          "name": "Cheerla, S"
+        },
+        {
+          "key": "davis",
+          "name": "Davis, A. P"
+        },
+        {
+          "key": "wiegers",
+          "name": "Wiegers, T. C"
+        },
+        {
+          "key": "heber",
+          "name": "Heber, S"
+        },
+        {
+          "key": "mattingly",
+          "name": "Mattingly, C. J"
+        },
+        {
+          "key": "anyanwu",
+          "name": "Anyanwu, K"
+        },
+        {
+          "key": "singh",
+          "name": "Singh, M. P"
+        }
+      ],
+      "abstract_text": "Objective: To assist biomedical researchers and practitioners who rely on the Comparative Toxicogenomics Database (CTD) to explore specific chemicals, genes, phenotypes, and diseases for their individual use cases, triaging relevant biological data, and making informed decisions based on summarized evidence, we present Roots. Roots aims to improve the accuracy of and confidence in LLM-generated summaries by providing traceable supporting evidence and reducing hallucinations through a neurosymbolic approach that balances Large Language Model (LLM)-based generation with Knowledge Graph (KG) symbolic verification. Methods: Roots is a five-stage, training-free pipeline. (1) Construct a KG using CTD data. (2) Construct entity-centric subgraphs, rank KG data by importance, and encode the subgraph topological structure to generate biomedical summaries via structured chain-of-thought prompting for domain-expert and general-public audiences. (3) Verify each summary claim against the KG using Scallop logic. (4) Evaluate summaries using structural, readability, and semantic coherence metrics. (5) Compute Correctness Score (CS) and Quality Score (QS) to grade the summaries and iteratively refine summaries until CS and QS are satisfied or three iterations are reached. Results: We evaluated Roots using three LLMs (Claude-Haiku-4.5, DeepSeek-V4-Flash, GPT-4.1), two audiences (expert and general), and 600 entities (200 chemicals, 200 genes, 200 diseases). Claude, DeepSeek, and GPT achieved CS [&ge;] 0.92 and QS [&ge;] 0.94. The feedback loop improved CS and QS as the summaries were updated at each stage. Ablation experiment results show that pipeline components incrementally improve CS and QS. GPT achieved the highest CS and QS at 0.99 and 0.96, respectively. Conclusion: Roots provides biomedical researchers and practitioners with more reliable and verifiable summaries by iteratively resolving inconsistencies through neurosymbolic reasoning, supporting a more reliable interpretation of biological relationships.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8a2392b891d2dba088a965dc59ea4d6dafc36fa55293e97c0c8b5497cf083b81",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10341-w",
