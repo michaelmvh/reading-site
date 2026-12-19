@@ -1454,6 +1454,7 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.17.774732v1",
         "https://doi.org/10.64898/2026.12.17.774732",
+        "https://openalex.org/W7252824474",
         "https://www.biorxiv.org/content/early/2026/12/18/2026.12.17.774732.source.xml"
       ],
       "title": "A Large-Scale Experimental Benchmark of Open-Source Generative Antibody Design Methods",
@@ -1495,6 +1496,12 @@
       ],
       "abstract_text": "Generative antibody design methods have proliferated, but comparisons of experimental hit rates are confounded by differences in targets, compute budgets, and binding assays, making community assessment of progress difficult. We introduce a wet-lab benchmark that compares six open-source antibody design methods on the shared task of designing nanobodies against 17 therapeutic targets. We matched the computational and experimental conditions and tested up to 24 designs per panel via surface plasmon resonance (SPR). Of 2,445 designs, 178 bind, with a median apparent KD of 310 nM. The best methods yield binders for up to 15 of the 17 targets and attain per-design success rates up to 13.8%. Across methods, mean ipTM from an independent cofolding model correlates with per-design success rates (r = 0.78) and the fraction of targets with a binder (r = 0.92). We also examined the effects of panel selection on framework usage and sequence diversity, the predicted epitope coverage of binders, and differences in sequence and interface properties between designed and natural VHHs. We release all tested sequences and their sensorgrams for community inspection and reanalysis.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:bioinformatics",
@@ -3697,6 +3704,46 @@
         }
       ],
       "abstract_text": "Background: Efficient FASTQ archiving requires high compression ratios and fast compression and decompression. Existing methods often achieve high compression ratios at substantial processing cost, creating a need for tools that combine storage efficiency with rapid processing. Uneven coverage of sequencing workloads in published evaluations further limits assessment of their practical performance. Objective: To develop SeqArc, a lossless FASTQ compressor combining high compression ratios with fast compression and decompression, and evaluate it on a benchmark reflecting the diversity and practical importance of sequencing workloads. Methods: SeqArc codes identifiers, sequences and quality scores separately within parallel record blocks, with optional reference-based sequence compression. Benchmark selection considered public-archive holdings, recent releases and sequencing applications. Results: The benchmark comprises 52 datasets across 8 sequencing technology groups and 91 gzip FASTQ files. SeqArc passed all 52 reference-free and 43 reference-based full-file validation tests. In the common 22-dataset larger short-read comparison, reference-based SeqArc reduced total compressed size by 5.8% relative to reference-based Genozip 13.0.8, with 2.11-fold compression and 1.38-fold decompression speedups and 45.8% less compression CPU time. Reference preparation and storage were excluded. Reference-free SeqArc also achieved the shortest total compression and decompression times on the common larger short-read and long-read cohorts. Conclusion: SeqArc supports efficient FASTQ archiving across short- and long-read workloads, offering fast reference-free processing and additional storage savings with external references. Its combined advantages in compression ratio and processing speed are most pronounced on larger short-read datasets with references. Keywords: FASTQ; lossless compression; benchmark dataset; sequencing archives; reference-based compression",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "449de5bc962659f6e23a3c65347c6d84573ad6e0f048023644b195afb696a023",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.30.755672v2",
+        "https://doi.org/10.64898/2026.09.30.755672",
+        "https://www.biorxiv.org/content/early/2026/10/06/2026.09.30.755672.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.09.30.755672.source.xml"
+      ],
+      "title": "Flock: A Negative-Enriched Protein-Protein Interaction Dataset",
+      "link": "https://doi.org/10.64898/2026.09.30.755672",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.30.755672v2.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "kashif khan",
+          "name": "Kashif-Khan, N"
+        },
+        {
+          "key": "gregory",
+          "name": "Gregory, H"
+        },
+        {
+          "key": "potterton",
+          "name": "Potterton, A. G"
+        }
+      ],
+      "abstract_text": "Protein-protein interactions (PPIs) govern fundamental biological processes and are central to therapeutic discovery, yet computational prediction methods remain severely limited by a lack of high-quality negative data (non-interacting PPIs). Existing models are trained almost exclusively on positive interactions or random pairs designated as negatives, while legacy negative datasets are limited in scale and contain correctness errors. To address this, we introduce Flock, a negative-enriched PPI dataset of unprecedented scale, containing 26,934 positive and 374,063 negative pairs. Flock integrates biological assemblies from the PDB with highly confident, curated negatives mined from scientific literature using a state-of-the-art agentic LLM workflow. To address the evaluation leakage seen in protein structure modelling, we also present Flock's Leakage-Free Set, a benchmark that strictly controls for sequence and interface similarity, and historical date-based cutoffs used in the training of co-folding models. Our evaluation reveals that the co-folding model ESMFold2 shows performance degradation on the Leakage-Free set, whereas the protein language model ESMC demonstrates stronger generalisation. Flock provides the most comprehensive and challenging PPI benchmark to date, establishing a rigorous new standard for evaluating the generalisability of protein structure and language models on this task.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

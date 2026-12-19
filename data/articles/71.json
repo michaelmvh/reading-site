@@ -3888,6 +3888,53 @@
       "curated_categories": []
     },
     {
+      "id": "71b2100ca89cd35765d17a58acb48274005c5f344a66e6dee7bb824384efaaf6",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.12.773488v1",
+        "https://doi.org/10.64898/2026.12.12.773488",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.12.773488.source.xml"
+      ],
+      "title": "Rapid and robust pairwise genome alignment with high sensitivity",
+      "link": "https://doi.org/10.64898/2026.12.12.773488",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773488v1.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gonzales irribarren",
+          "name": "Gonzales-Irribarren, A"
+        },
+        {
+          "key": "mu",
+          "name": "Mu, N. T"
+        },
+        {
+          "key": "kirilenko",
+          "name": "Kirilenko, B"
+        },
+        {
+          "key": "stadler",
+          "name": "Stadler, P. F"
+        },
+        {
+          "key": "hiller",
+          "name": "Hiller, M"
+        }
+      ],
+      "abstract_text": "Pairwise whole-genome alignments are fundamental for comparative genomics, but generating sensitive, high-quality alignments at scale remains computationally demanding. Here, we present hspZ, a GPU engine for the seed-and-filter stage of LASTZ. Through several algorithmic improvements, including more efficient seed indexing and a two-stage ungapped extension procedure, hspZ increases GPU utilization and reduces computational overhead, identifying high-scoring segment pairs 50-times faster than KegAlign. We integrate hspZ into make_lastz_chains, a containerized Nextflow pipeline that automates high-quality pairwise genome alignment generation. The pipeline combines sensitive alignment parameters with methods that provide robustness to incompletely-masked repeats, improve alignment specificity, and recover additional repeat-overlapping alignments. We show that make_lastz_chains increases alignment coverage across 92 mammalian genomes, with median gains of 1.58% in exons and 3.17% genome-wide, and enables alignments of diverse eukaryotes, including genomes as large as 82 Gb. Finally, we demonstrate its scalability by generating 7,661 pairwise alignments against eight vertebrate T2T references.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "71b573433023b3d260ba084e13b246ed5017fbce225ea298fff4f47b6eaf881f",
       "identity_keys": [
         "https://doi.org/10.64898/2026.05.06.723381",

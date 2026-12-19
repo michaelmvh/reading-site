@@ -1363,6 +1363,36 @@
       "curated_categories": []
     },
     {
+      "id": "3f2d52172e831fe5b3a00151d7942eed35e1171d7a1a7f6538715588fdc912e6",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.25387543",
+        "https://openalex.org/W7252817044"
+      ],
+      "title": "A pre-registered negative result for latent world models in protein design, and what current benchmarks cannot show",
+      "link": "https://doi.org/10.5281/zenodo.25387543",
+      "pdf_url": null,
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "loghman samani",
+          "name": "Loghman Samani"
+        }
+      ],
+      "abstract_text": "A latent world model learns a transition function in representation space and uses it to plan, or to train a policy, without repeatedly querying the environment. Protein engineering looks like a natural fit, because mutations are discrete actions, fitness measurements are expensive, and the same substitutions recur across different sequence backgrounds. We built such a model and registered 21 predictions before the corresponding experiments. Thirteen were scored as holding, including one vacuous prediction, and eight did not. On HIS3 mutation-order generalisation and on the matched-budget, matched-distribution reciprocal-sign-epistasis (RSE) comparison, no world-model arm beat the one-hot additive ridge baseline by the pre-specified margin. One registered RSE comparison did favour a world-model arm when additional reads were sampled uniformly, but that advantage disappeared when the same budget was sampled locally near the evaluation region. Uniform sampling had degraded the additive baseline rather than improved the world model. An intervention on the inverse-dynamics objective shows that allowing its gradients to reach the encoder degrades fitness prediction. Blocking that gradient path restores precision@100 to the reward-only baseline in all ten experimental cells and improves the inverse head's accuracy. Training a policy on imagined latent rollouts has an estimated cost about 87 times lower than training it on re-encoded real states, but the cheaper policy is not better, and greedy optimisation of the reward model beats both at lower estimated cost. Finally, we examine what current protein-engineering benchmarks can establish. Their coverage of mutation orders has a gap between five and nine substitutions, commonly reported ranking metrics do not always agree with performance on the design task, and an additive model can attain a 26-fold lift over chance on an epistasis metric without representing an epistatic interaction.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3f30fb1520ceb581cf223c072b2a5ff57ff28129fb34a191d0026f23f5a1ddd6",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77929-8",
@@ -2197,8 +2227,8 @@
           "name": "Qingchun Tong"
         },
         {
-          "key": "buddy ratner",
-          "name": "Buddy D. Ratner"
+          "key": "arun shukla",
+          "name": "Arun K. Shukla"
         },
         {
           "key": "baker david",

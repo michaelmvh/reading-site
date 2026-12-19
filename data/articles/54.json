@@ -642,6 +642,41 @@
       "curated_categories": []
     },
     {
+      "id": "5414f39afeea0c1615133298ef3637c483954682ebd5d70dfcd2b1edeae81b6b",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.12.773494v1",
+        "https://doi.org/10.64898/2026.12.12.773494",
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.12.773494.source.xml"
+      ],
+      "title": "DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes",
+      "link": "https://doi.org/10.64898/2026.12.12.773494",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773494v1.full.pdf",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zorea",
+          "name": "Zorea, A"
+        },
+        {
+          "key": "burstein",
+          "name": "Burstein, D"
+        }
+      ],
+      "abstract_text": "Identifying protein-coding genes in DNA is a key step in analyzing prokaryotic genomes and metagenomes. As sequencing expands, accurate, high-throughput gene prediction becomes increasingly important. We present DeepGeneFinder, a gene caller based on a compact neural network. It uses only short windows around each start codon and shares upstream features across overlapping candidates. Across 100 held-out bacterial genomes, it predicted start sites of curated Swiss-Prot proteins more accurately than Prodigal and GeneMarkS-2. It also achieved the highest accuracy on starts mapped experimentally in Escherichia coli. On the CAMI II metagenomic benchmark, F1 reached 0.876, versus 0.861 for MetaGeneMark-2 and 0.846 for metagenomic Prodigal. DeepGeneFinder's throughput was 3.7 and 76.3 times that of Prodigal and MetaGeneMark-2, respectively. A faster variant, with accuracy comparable to MetaGeneMark-2, reached 341 Mbp per second, 24 times that of Prodigal. Although trained only on bacteria, the model generalized to archaea. DeepGeneFinder enables accurate annotation and re-annotation of large prokaryotic genome and metagenome collections on a single laptop GPU.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5415e5b88e1976c6dfc495bfe9c651c093fb7557ad420f86e984c0c61749edea",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75383-0",
@@ -3532,7 +3567,7 @@
           "name": "Kaspar Podgorski"
         }
       ],
-      "abstract_text": "Neurons transform thousands of synaptic inputs into spiking output, and understanding this transformation requires measuring many submicron synapses at millisecond timescales in vivo . Here we present SLAP2, a two-photon random access projection microscope with no per-target access time cost, yielding over 5-fold faster imaging than existing methods, and performant real-time hardware >800 synapses volumetrically at 50-100 Hz, and compartment-resolved dendritic voltage at 2-10 kHz motion correction. Flexible scanning modes enable measurement of hundreds of synapses at ~ 200 Hz, in behaving mice. Simultaneous dendritic glutamate and somatic calcium imaging in visual cortex pyramidal neurons revealed nonlinear input-output amplification of stimulus onset and preferred stimulus orientation responses. Amplified features are associated with spatially organized inputs and stronger trial-to-trial coupling between synaptic activity and somatic output. These measurements establish SLAP2 as a powerful tool for recording intricate patterns of subcellular fluorescence dynamics in behaving animals.",
+      "abstract_text": "Neurons transform thousands of synaptic inputs into spiking output, and understanding this transformation requires measuring many submicron synapses at millisecond timescales in vivo. Here we present SLAP2, a two-photon random access projection microscope with no per-target access time cost, yielding over 5-fold faster imaging than existing methods, and performant real-time hardware motion correction. Flexible scanning modes enable measurement of hundreds of synapses at ~200 Hz, >800 synapses volumetrically at 50-100 Hz, and compartment-resolved dendritic voltage at 2-10 kHz in behaving mice. Simultaneous dendritic glutamate and somatic calcium imaging in visual cortex pyramidal neurons revealed nonlinear input-output amplification of stimulus onset and preferred stimulus orientation responses. Amplified features are associated with spatially organized inputs and stronger trial-to-trial coupling between synaptic activity and somatic output. These measurements establish SLAP2 as a powerful tool for recording intricate patterns of subcellular fluorescence dynamics in behaving animals.",
       "discovery_sources": [
         {
           "kind": "open_alex",
