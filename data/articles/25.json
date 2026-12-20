@@ -5452,6 +5452,76 @@
       "curated_categories": []
     },
     {
+      "id": "25f5c53a93d83786f6bf33c8ac76787bfd40adb69cccda8a3977f94de1bfca79",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2509.23102",
+        "https://openalex.org/W7083798796"
+      ],
+      "title": "Multiplayer Nash Preference Optimization",
+      "link": "https://doi.org/10.48550/arxiv.2509.23102",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/63796148c99205adb0fcac069cc714d4-Paper-Conference.pdf",
+      "publication_date": "2026-04-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "International Conference on Learning Representations",
+      "authors": [
+        {
+          "key": "fang wu",
+          "name": "Fang Wu"
+        },
+        {
+          "key": "huang xu",
+          "name": "Huang, Xu"
+        },
+        {
+          "key": "weihao xuan",
+          "name": "Weihao Xuan"
+        },
+        {
+          "key": "zhang zhiwei",
+          "name": "Zhang, Zhiwei"
+        },
+        {
+          "key": "xiao yijia",
+          "name": "Xiao, Yijia"
+        },
+        {
+          "key": "guancheng wan",
+          "name": "Guancheng Wan"
+        },
+        {
+          "key": "li xiaomin",
+          "name": "Li, Xiaomin"
+        },
+        {
+          "key": "bing hu",
+          "name": "Hu, Bing"
+        },
+        {
+          "key": "peng xia",
+          "name": "Xia, Peng"
+        },
+        {
+          "key": "jure leskovec",
+          "name": "Jure Leskovec"
+        },
+        {
+          "key": "choi yejin",
+          "name": "Yejin Choi"
+        }
+      ],
+      "abstract_text": "Reinforcement learning from human feedback (RLHF) has emerged as the standard paradigm for aligning large language models with human preferences. However, reward-based methods grounded in the Bradley-Terry assumption struggle to capture the nontransitivity and heterogeneity of real-world preferences. To address this, recent studies have reframed alignment as a two-player Nash game, giving rise to Nash learning from human feedback (NLHF). While this perspective has inspired algorithms such as INPO, ONPO, and EGPO that offer strong theoretical and empirical guarantees, they remain fundamentally restricted to two-player interactions, introducing a single-opponent bias that fails to capture the full complexity of realistic preference structures. This work introduces Multiplayer Nash Preference Optimization (MNPO), a novel framework that generalizes NLHF to the multiplayer regime. It formulates alignment as an n-player game, where each policy competes against a population of opponents while being regularized toward a reference model. We demonstrate that MNPO inherits the equilibrium guarantees of two-player methods while enabling richer competitive dynamics and improved coverage of diverse preference structures. Comprehensive empirical evaluation shows that MNPO consistently outperforms existing NLHF baselines on instruction-following benchmarks, achieving superior alignment quality under heterogeneous annotator conditions and mixed-policy evaluation scenarios. Together, these results establish MNPO as a principled and scalable framework for aligning LLMs with complex, non-transitive human preferences. Code is available at: https://github.com/smiles724/MNPO",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "25f658ab8669b6896305ed4161da53e7c890b177b1c4ce6ae08f84b1bca9314c",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-03177-x",

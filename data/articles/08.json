@@ -1549,6 +1549,60 @@
       "curated_categories": []
     },
     {
+      "id": "084523a53b492e78b06262196e90cb918d7e30a676d3692ccfe4b66429220f20",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2510.00177",
+        "https://openalex.org/W7084412542"
+      ],
+      "title": "PrefDisco: Benchmarking Proactive Personalized Reasoning",
+      "link": "https://doi.org/10.48550/arxiv.2510.00177",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/82d50077a0e140b524a18f380c95d55a-Paper-Conference.pdf",
+      "publication_date": "2026-04-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "International Conference on Learning Representations",
+      "authors": [
+        {
+          "key": "li shuyue stella",
+          "name": "Shuyue Stella Li"
+        },
+        {
+          "key": "avinandan bose",
+          "name": "Avinandan Bose"
+        },
+        {
+          "key": "brahman faeze",
+          "name": "Faeze Brahman"
+        },
+        {
+          "key": "du shaolei simon",
+          "name": "Simon Shaolei Du"
+        },
+        {
+          "key": "koh pang wei",
+          "name": "Pang Wei Koh"
+        },
+        {
+          "key": "fazel maryam",
+          "name": "Maryam Fazel"
+        },
+        {
+          "key": "tsvetkov yulia",
+          "name": "Tsvetkov, Yulia"
+        }
+      ],
+      "abstract_text": "Current large language model (LLM) development treats task-solving and preference-alignment as separate challenges, optimizing first for objective correctness, then for alignment to aggregated human preferences. This paradigm fails in human-facing applications where solving a problem correctly is insufficient if the response mismatches the user's needs. This challenge intensifies in just-in-time scenarios where no prior user interaction history exists due to cold-start conditions or privacy constraints. LLMs need to proactively identify what they don't know about the user, strategically elicit preference values through questioning, then adapt their reasoning processes and responses accordingly -- a complicated chain of cognitive processes which we term personalized reasoning. We introduce PrefDisco, an evaluation methodology that transforms static benchmarks into interactive personalization tasks using psychologically-grounded personas with sparse, context-dependent preferences, and define PrefAlign as a fine-grained rubric-based metric for measuring preference alignment. PrefDisco builds scenarios where identical questions require different reasoning chains depending on user context, as optimal explanation approaches vary by individual expertise and preferences while maintaining factual accuracy. Evaluation of 21 frontier models across 10 tasks reveals 29.0% of naive personalization attempts produce worse preference alignment than generic responses, yet generic responses also fail to serve individual user needs. These findings suggest personalized reasoning requires dedicated development rather than emerging naturally. PrefDisco provides a foundation for developing systems that can adapt to individual users in education, healthcare, and technical domains where personalization is critical.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "084b3b6e5858e73bf8a929112c764b40b8baabda57c5f94aba800d33c4cc4534",
       "identity_keys": [
         "https://doi.org/10.57967/hf/12024",

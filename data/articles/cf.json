@@ -2177,6 +2177,64 @@
       "curated_categories": []
     },
     {
+      "id": "cf4e3c2d653dd625e2772268d4cafdc736251fc29cae420b1971777604ef0fc5",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2509.23405",
+        "https://openalex.org/W7083817527"
+      ],
+      "title": "Planner Aware Path Learning in Diffusion Language Models Training",
+      "link": "https://doi.org/10.48550/arxiv.2509.23405",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/cdc1d08ee82d4818758d229abb7f1ce8-Paper-Conference.pdf",
+      "publication_date": "2026-04-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "International Conference on Learning Representations",
+      "authors": [
+        {
+          "key": "fred peng zhangzhi",
+          "name": "Fred Zhangzhi Peng"
+        },
+        {
+          "key": "bezemek zachary",
+          "name": "Zachary Bezemek"
+        },
+        {
+          "key": "brooks jarrid rector",
+          "name": "Jarrid Rector-Brooks"
+        },
+        {
+          "key": "shuibai zhang",
+          "name": "Shuibai Zhang"
+        },
+        {
+          "key": "anru zhang",
+          "name": "Zhang, Anru R."
+        },
+        {
+          "key": "bronstein michael",
+          "name": "Michael M. Bronstein"
+        },
+        {
+          "key": "alexander tong",
+          "name": "Alexander Tong"
+        },
+        {
+          "key": "avishek bose joey",
+          "name": "Bose, Avishek Joey"
+        }
+      ],
+      "abstract_text": "Diffusion language models have emerged as a powerful alternative to autoregressive models, enabling fast inference through more flexible and parallel generation paths. This flexibility of sampling is unlocked by new engineered sampling strategies, or planners, that select more favorable generation paths by iteratively planning - versus uniformly at random - where to denoise along the sequence. However, by modifying the reverse paths via planning, planners create an irrevocable mismatch between the uniformly random denoising paths assumed during training and planning-based inference. In this paper, we systematically investigate the mismatch of discrete diffusion training and inference under planning and theoretically prove that the standard discrete diffusion training evidence lower bound (ELBO) does not accurately describe a denoiser that uses a non-uniform planner. To address this gap, we derive a new planned evidence lower bound (P-ELBO) that incorporates planner-based reverse dynamics directly into the training objective. Using the P-ELBO, we introduce Planner Aware Path Learning (PAPL), a novel training scheme that aligns training and inference under a planned denoiser. PAPL is implemented as a simple yet effective modification to the standard masked discrete diffusion loss, making it widely applicable and easy to adopt. Empirically, we show PAPL delivers consistent gains across domains, including a 40% relative improvement in protein sequences, improved text generation with up to a 4x relative MAUVE gain, and 23% relative improvement in code generation HumanEval pass@10. Code is available at github.com/pengzhangzhi/PAPL .",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "cf4f37b9d4512ae0b0b3a90ebef3e3490489f84fa3072f5ded22dadd1a63bcc5",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-025-04032-1",

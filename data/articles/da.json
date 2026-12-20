@@ -4602,6 +4602,52 @@
       "curated_categories": []
     },
     {
+      "id": "dab2fae7c0859332704d39409a1a5fd950c224c2cb988bbfbd43b9a8cd83ad38",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2509.24779",
+        "https://openalex.org/W7083834981"
+      ],
+      "title": "MarS-FM: Generative Modeling of Molecular Dynamics via Markov State Models",
+      "link": "https://doi.org/10.48550/arxiv.2509.24779",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/205f007604f14b702a7594b695de52bc-Paper-Conference.pdf",
+      "publication_date": "2026-04-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "International Conference on Learning Representations",
+      "authors": [
+        {
+          "key": "kacper kapusniak",
+          "name": "Kacper Kapusniak"
+        },
+        {
+          "key": "cristian gabellini",
+          "name": "Cristian Gabellini"
+        },
+        {
+          "key": "bronstein michael",
+          "name": "Michael M. Bronstein"
+        },
+        {
+          "key": "prudencio tossou",
+          "name": "Prudencio Tossou"
+        },
+        {
+          "key": "di francesco giovanni",
+          "name": "Francesco Di Giovanni"
+        }
+      ],
+      "abstract_text": "Molecular Dynamics (MD) is a powerful computational microscope for probing protein functions. However, the need for fine-grained integration and the long timescales of biomolecular events make MD computationally expensive. To address this, several generative models have been proposed to generate surrogate trajectories at lower cost. Yet, these models typically learn a fixed-lag transition density, causing the training signal to be dominated by frequent but uninformative transitions. We introduce a new class of generative models, MSM Emulators, which instead learn to sample transitions across discrete states defined by an underlying Markov State Model (MSM). We instantiate this class with Markov Space Flow Matching (MarS-FM), whose sampling offers more than two orders of magnitude speedup compared to implicit- or explicit-solvent MD simulations. We benchmark Mars-FM ability to reproduce MD statistics through structural observables such as RMSD, radius of gyration, and secondary structure content. Our evaluation spans protein domains (up to 500 residues) with significant chemical and structural diversity, including unfolding events, and enforces strict sequence dissimilarity between training and test sets to assess generalization. Across all metrics, MarS-FM outperforms existing methods, often by a substantial margin.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "dabd32a0515802875a7beb3c0688c74688a848f2c68cb13ebd454d3e0c754582",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68943-x",
