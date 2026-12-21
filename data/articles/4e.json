@@ -2139,7 +2139,7 @@
           "name": "Jinsong Tan"
         }
       ],
-      "abstract_text": "Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is the same in both halves and stays in the score, so shrinkage of the baseline can score above zero without any data from the new context. Correcting the absolute level, R* = 1 - (1 - R)/(1 - q), is classical disattenuation applied to the reference side of a split-sample skill score, with the noise share q estimated from independent splits of the training data. Around it we make three contributions: (i) the covariance of the error of the q estimate, shared by every context scored against the same training data, with a plug-in estimate and a first-order coverage result under Gaussian context effects (that the plug-in is large enough rests on simulation); (ii) a reporting principle: decisions rest on contrasts with pre-specified training-only comparators, whose sign needs no q estimate; (iii) for leave-one-context-out with few contexts, a variance decomposition and a nested interval built from refits that leave out pairs of contexts. In exchangeable-context simulations the nested interval covered 0.93 to 0.97 with four to ten contexts, where the usual interval covered 0.87 to 0.91, but it under-covered for a panel-rescaled baseline against a comparator selected on the same folds; none of the intervals studied is justified for a new-study target under leave-one-out. In functional MRI data about half of the baseline's item-specific yardstick was noise: with four subjects every predictor scored above the measured group mean and none above the noise-free group mean. In Perturb-seq screens training-only shrinkage alone scored 0.07 to 0.14 over the measured mean.",
+      "abstract_text": "Predictions are often scored by improvement over a baseline, estimated from two independent test-data halves. When the baseline averages noisy training data, its noise is shared by both halves and stays in the score: shrinking the baseline can score above zero without new-context data. We correct the score by classical disattenuation, estimating the baseline's noise share from independent training splits; the algebra is exact, and the moments of its numerator, denominator and noise estimate are proved. With one shared training set and Gaussian context effects, a large enough variance term for the shared noise-estimate error provably keeps first-order coverage; our plug-in's adequacy rests on simulation. For leave-one-out with few contexts we propose a nested interval (refits omitting context pairs); coverage rests on simulation. Decisions should rest on contrasts with pre-specified training-only comparators, under a rule needing >= 8 contexts (a convention). Simulated with exchangeable contexts and pre-specified comparators, the nested interval covered 0.93-0.97 with 4-10 contexts. With study-clustered contexts, the simulated leave-one-out mean was biased upwards for new-study contexts in contrasts of a panel predictor with cross-validated comparators, so no interval studied is justified there. On overlapping 4- and 8-line subsets of 43 cell lines, the nested interval covered an estimated target 0.98 and 0.95 (SE 0.05 with eight), without assessing the shared-error term. Downsampling the reference with fixed predictions raised the uncorrected score 0.35-0.45 and moved the corrected one at most 0.008. In fMRI, about half of the item-specific denominator was baseline noise, and no predictor examined beat the noise-free group mean. In Perturb-seq, training-only shrinkage scored 0.07-0.14 over the measured mean; a few-shot predictor's advantage over it depended on benchmark construction.",
       "discovery_sources": [
         {
           "kind": "arxiv",
@@ -4145,6 +4145,64 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "4e788cea99e034d3b240151a79e6e55a83c802a7f701f49dc3ef8260b8c29f36",
+      "identity_keys": [
+        "arxiv:2605.08566",
+        "https://doi.org/10.48550/arXiv.2605.08566"
+      ],
+      "title": "MicroDiffuse3D: A Foundation Model for 3D Microscopy Imaging Restoration",
+      "link": "https://doi.org/10.48550/arXiv.2605.08566",
+      "pdf_url": "https://arxiv.org/pdf/2605.08566",
+      "publication_date": "2026-05-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "li yongkang",
+          "name": "Yongkang Li"
+        },
+        {
+          "key": "brian wong",
+          "name": "Brian Wong"
+        },
+        {
+          "key": "chiu king wai",
+          "name": "King Wai Chiu"
+        },
+        {
+          "key": "hanwen xu",
+          "name": "Hanwen Xu"
+        },
+        {
+          "key": "fang tangqi",
+          "name": "Tangqi Fang"
+        },
+        {
+          "key": "dunnington erin",
+          "name": "Erin Dunnington"
+        },
+        {
+          "key": "dan fu",
+          "name": "Dan Fu"
+        },
+        {
+          "key": "sheng wang",
+          "name": "Sheng Wang"
+        }
+      ],
+      "abstract_text": "Chemical imaging enables label-free visualization of cells, tissues and living systems while providing direct biochemical information that is difficult to obtain with conventional fluorescence microscopy. Despite its promise in applications ranging from intraoperative diagnosis to drug-response analysis, its broader use remains limited by slow data acquisition, particularly for three-dimensional imaging. Here we present MicroDiffuse3D, a pretrained foundation model for 3D microscopy image restoration that recovers high-quality volumetric structure from degraded low-resolution measurements acquired at substantially higher throughput. We evaluated MicroDiffuse3D across three challenging restoration settings, including 3D super-resolution under 16-fold volumetric sparsity, joint degradation in resolution and noise, and 3D denoising in the low signal-to-noise ratio (SNR) regime, where the model delivered clear gains over strong baselines. Under the sparse 3D super-resolution setting, MicroDiffuse3D produced clearer continuity across depth with fewer artifacts and improved segmentation quality by 10.58% and line-profile concordance by 15.59%. Together, our results establish pretrained 3D restoration as a broadly applicable strategy for overcoming the throughput and SNR limitations in volumetric chemical imaging, enabling high-resolution analysis at scales and speeds that were previously difficult to achieve.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

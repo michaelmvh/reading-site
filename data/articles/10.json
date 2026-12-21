@@ -5144,6 +5144,63 @@
       "curated_categories": []
     },
     {
+      "id": "10eaefc6b3b5932ea7f074732354686fbfd3ee070a4937214a5fcc1d5cc14b8a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.18.733197v3",
+        "https://doi.org/10.64898/2026.06.18.733197",
+        "https://www.biorxiv.org/content/early/2026/06/22/2026.06.18.733197.source.xml",
+        "https://www.biorxiv.org/content/early/2026/10/10/2026.06.18.733197.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/20/2026.06.18.733197.source.xml"
+      ],
+      "title": "EventHorizon: A Foundation Model for Clinical Flow Cytometry",
+      "link": "https://doi.org/10.64898/2026.06.18.733197",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.18.733197v3.full.pdf",
+      "publication_date": "2026-12-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "grespan medina",
+          "name": "Medina Grespan, M"
+        },
+        {
+          "key": "morrison",
+          "name": "Morrison, M"
+        },
+        {
+          "key": "fallon",
+          "name": "O'Fallon, B"
+        },
+        {
+          "key": "jacobsen",
+          "name": "Jacobsen, J. R"
+        },
+        {
+          "key": "shean",
+          "name": "Shean, R. C"
+        },
+        {
+          "key": "spies",
+          "name": "Spies, N. C"
+        },
+        {
+          "key": "ng",
+          "name": "Ng, D"
+        }
+      ],
+      "abstract_text": "Clinical flow cytometry is central to diagnosing hematologic malignancies, but its reliance on manual expert interpretation and fixed panel designs limits scalability and adaptability. To address this, we developed EventHorizon, a self-supervised foundation model that combines a hierarchical, marker-aware transformer with self-distillation pre-training. EventHorizon integrates heterogeneous, multi-tube panels into a unified, specimen-level embedding. Pre-trained without labels on 100,937 routine clinical specimens, comprising over 50 billion cells, the model yields frozen embeddings that enable lightweight classifiers to accurately identify recurrent genetic abnormalities in acute myeloid leukemia (AML), including t(15;17) (AUROC 0.991) and an unexpected signal for DDX41 mutations (AUROC 0.970). EventHorizon maintained strong performance on a temporally separated 2026 cohort (macro AUROC 0.970 across 28 diagnoses) and demonstrated zero-shot transferability across a five-site B-cell lymphoma cohort (CLL vs. normal AUROC 0.988), the FlowCAP-II AML challenge (AUROC 0.973), and B-ALL measurable residual disease detection (AUROC 0.920 at [&ge;]1% disease burden). Although class ranking transferred reliably across sites, decision thresholds shifted; however, these were rapidly recalibrated using as few as four labeled AML cases. Sensitivity decreased at disease burdens below 0.1%, yet embeddings remained robust to simulated assay perturbations. Overall, EventHorizon offers a reusable, panel-agnostic representation for diagnostic flow cytometry.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "10eb03b6be559b7459fe1f4cbc634baadf882a3c6ad1eeebb5d7080b604fec2a",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02442-3",

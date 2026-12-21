@@ -4646,6 +4646,50 @@
       "curated_categories": []
     },
     {
+      "id": "a0c1827c1fe680a54f6136e901bd8b280a0250b3815edd2d69f058f6692b3ca6",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.10.08.757593v2",
+        "https://doi.org/10.64898/2026.10.08.757593",
+        "https://www.biorxiv.org/content/early/2026/10/15/2026.10.08.757593.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.10.08.757593.source.xml"
+      ],
+      "title": "Constructed Negatives Shape the Evaluation of Sequence-Based Protein--Protein Interaction Models",
+      "link": "https://doi.org/10.64898/2026.10.08.757593",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757593v2.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "durand",
+          "name": "Durand, E"
+        },
+        {
+          "key": "grudinin",
+          "name": "Grudinin, S"
+        },
+        {
+          "key": "durand",
+          "name": "Durand, B"
+        },
+        {
+          "key": "laine",
+          "name": "Laine, E"
+        }
+      ],
+      "abstract_text": "Many machine-learning tasks, including representation learning, rely on negative examples that are constructed rather than directly observed. This issue is especially important for protein--protein interaction (PPI) prediction, where experimentally established non-interactions are scarce. PPI models are therefore commonly trained and evaluated against sampled, unobserved protein pairs treated as negatives. We study how this construction affects model comparison. Keeping positives, protein-disjoint splits, class balance, and model selection fixed, we vary training and evaluation negatives independently across six constructions and four sequence-based models, three of which use protein language model (pLM) representations. Changing only the test negatives shifts AUPRC by up to 0.26, and the top-ranked architecture changes with the construction. Negatives matched to true partners in pLM representation space provide a challenging stress test for all pLM-based models, reducing their performance to near-chance. Uniform training negatives give the highest mean performance across test constructions for the three pLM-based models. On external sources with assay non-detections or curated negatives, absolute AUROC is often close to chance. Across test constructions, partner shuffling reveals substantial pair dependence for the two strongest models, yet a pooled-embedding control recovers much of their discrimination. Our results show that with constructed negatives, model comparisons are not just noisy but systematically sensitive to how negatives are defined, a methodological choice that is often left implicit. We therefore recommend treating negative construction as an evaluation axis: use uniform sampling as a training baseline, not a universal default, evaluate on separate measured sources, and test architectural claims with pooled-embedding and partner-shuffling controls.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a0c24823fbfbb57f11bd72fd80e5530ce9062e83b20ab40796a818e6e2cd2521",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77098-8",

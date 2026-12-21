@@ -159,7 +159,7 @@
           "name": "Dave Goel"
         }
       ],
-      "abstract_text": "About ten protein \"superfolds\" account for a disproportionate share of known proteins. The Protein Designability Hypothesis holds that they prevail because they are compatible with the largest numbers of foldable sequences. We test this hypothesis with three separately reported measures: wet-lab single-mutant stability tolerance (359,226 mutants in 360 domains), the sequence entropy of inverse-folding generators (149,520 ProteinMPNN decodes, plus ESM-IF1), and single-sequence structure-prediction recovery with AlphaFold 3, Boltz-2 and ESMFold (more than 10,000 predictions). We pair them with a structural census of 22,585 domains, including 14,751 CATH domains in 1,378 topologies. We find an asymmetric spectral duality. The normalized algebraic connectivity of the residue contact graph rises with superfamily diversity across topologies (partial t = +6.13, p = 1.2 × 10⁻⁹) and, in a primary 65-domain benchmark, with single-sequence foldability in all three predictors. Sites with high loading on the burial-weighted Perron eigenvector, by contrast, tolerate fewer mutations (cluster-collapsed mean ρ = −0.716 across 255 wet-lab domains). In stability-matched wet-lab data, designed \"dark-matter\" folds with no natural ancestry show a larger core-minus-surface tolerance gap than natural domains (+0.330 bits per residue across 6 design clusters; cluster-permutation p = 0.031). For sequences sampled at high temperature (T = 1.0), single-sequence AlphaFold 3 refolds 12 of 14 designed backbones to a TM-score of at least 0.5, against 5 of 17 superfolds (Fisher p = 0.003). Boltz-2 shows no significant overall contrast, and only an indicative positive contrast for designs released after 2023. These associations do not establish an ordering of global basin volumes. They are consistent with historical accessibility and functional constraints, rather than designability alone, shaping which folds nature uses. We also prove a lower bound on the number of sequences that a fixed predictor folds into a given backbone, distribution-free finite-sample lower confidence bounds for that number, an exact identity for the gap in the bound, and an exact decomposition of single-mutant energy variance in a pairwise contact-energy model with a dominant hydrophobic mode. These mathematical results are verified in Lean (https://github.com/david44hello/paper_fold-space-designability/tree/v1/lean).",
+      "abstract_text": "About ten protein \"superfolds\" account for a disproportionate share of known proteins. The Protein Designability Hypothesis holds that they prevail because they are compatible with the largest numbers of foldable sequences. We test this hypothesis with three separately reported measures: wet-lab single-mutant stability tolerance (359,226 mutants in 360 domains), the sequence entropy of inverse-folding generators (149,520 ProteinMPNN decodes, plus ESM-IF1), and single-sequence structure-prediction recovery with AlphaFold 3, Boltz-2 and ESMFold (more than 10,000 predictions). We pair them with a structural census of 22,585 domains, including 14,751 CATH domains in 1,378 topologies. We find an asymmetric spectral duality. The normalized algebraic connectivity of the residue contact graph rises with superfamily diversity across topologies (partial t = +6.13, p = 1.2 × 10⁻⁹) and, in a primary 65-domain benchmark, with single-sequence foldability in all three predictors. Sites with high loading on the burial-weighted Perron eigenvector, by contrast, tolerate fewer mutations (cluster-collapsed mean ρ = −0.716 across 255 wet-lab domains). In stability-matched wet-lab data, designed \"dark-matter\" folds with no natural ancestry show a larger core-minus-surface tolerance gap than natural domains (+0.330 bits per residue across 6 design clusters; cluster-permutation p = 0.031). For sequences sampled at high temperature (T = 1.0), single-sequence AlphaFold 3 refolds 12 of 14 designed backbones to a TM-score of at least 0.5, against 5 of 17 superfolds (Fisher p = 0.003). Boltz-2 shows no significant overall contrast, and only an indicative positive contrast for designs released after 2023. These associations do not establish an ordering of global basin volumes. They are consistent with historical accessibility and functional constraints, rather than designability alone, shaping which folds nature uses. We also prove a lower bound on the number of sequences that a fixed predictor folds into a given backbone, distribution-free finite-sample lower confidence bounds for that number, an exact identity for the gap in the bound, and an exact decomposition of single-mutant energy variance in a pairwise contact-energy model with a dominant hydrophobic mode. The main results are verified in Lean (the mathematical theorems on sequence-count lower bounds, finite-sample confidence bounds, gap identity, and pairwise energy variance decomposition are verified in Lean 4 using only Lean's three standard axioms, checked with lake comparator using nanoda 0.4.32; empirical proteome, AlphaFold 3, Boltz-2, wet-lab, and numerical analyses lie outside Lean; Lean source: https://github.com/david44hello/paper_fold-space-designability/tree/v2/lean). Timestamp proofs: https://github.com/david44hello/paper_fold-space-designability/tree/main/timestamps",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -4174,6 +4174,45 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "64be567748ca10b3dab62a2c99254242e68127cc3318acc28e60baf77810ce66",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.12.773608v1",
+        "https://doi.org/10.64898/2026.12.12.773608",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.12.773608.source.xml"
+      ],
+      "title": "From Sequence to Mechanism: Interpretable Machine Learning and Multiscale Molecular Analysis of Spectral Tuning in Microbial Rhodopsins",
+      "link": "https://doi.org/10.64898/2026.12.12.773608",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773608v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "pandey",
+          "name": "Pandey, S. K"
+        },
+        {
+          "key": "naik",
+          "name": "Naik, A"
+        },
+        {
+          "key": "patel",
+          "name": "Patel, J. S"
+        }
+      ],
+      "abstract_text": "Microbial rhodopsins are light-sensitive membrane proteins widely used in optogenetics and bioengineering. Their functional properties are largely determined by the absorption maximum ({lambda}max), making accurate prediction and mechanistic understanding of spectral tuning essential for rational protein engineering. Experimental characterization of {lambda}max remains labor-intensive, whereas computational approaches such as molecular dynamics and hybrid quantum mechanics/molecular mechanics calculations are computationally demanding and difficult to scale. Although machine learning (ML) models have shown promise for {lambda}max prediction, the molecular mechanisms underlying ML-derived spectral determinants remain poorly understood. Here, we present an interpretable ML framework that combines sequence-based prediction with multiscale molecular analysis to identify residues associated with spectral tuning and investigate their molecular effects. Using a dataset of 878 microbial rhodopsin sequences, we evaluated multiple classical ML regressors. The best-performing XGBoost model achieved a test-set coefficient of determination (R2) of 0.91 and a mean absolute error of 6.5 nm. SHAP-based interpretation identified key chromophore-proximal residues associated with {lambda}max prediction and prioritized two experimentally characterized mutations for mechanistic investigation in Krokinobacter rhodopsin 2 (KR2): the blue-shifted G153V and red-shifted S254M variants. Molecular dynamics simulations revealed distinct local structural changes in the two mutants. S254M expands and hydrates the retinal-binding pocket, promoting a more planar retinal conformation. In contrast, G153V introduces local steric constraints that contribute to retinal distortion. Subsequent bond-length alternation analysis of the QM/MM-optimized structures revealed increased bond-length alternation in G153V, consistent with reduced {pi}-conjugation, whereas S254M remained comparable to the wild type. Together, these results connect sequence-based predictions with structural and electronic changes associated with spectral tuning. The proposed framework provides a practical approach for prioritizing variants and investigating the molecular basis of spectral tuning in microbial rhodopsins, with potential applications in rational protein engineering.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

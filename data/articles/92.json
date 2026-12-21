@@ -4911,6 +4911,56 @@
       "curated_categories": []
     },
     {
+      "id": "92c9b27f5766f5443ada84928580ea8b1267e1a6bf416d170e8c216a64e4c739",
+      "identity_keys": [
+        "arxiv:2612.30890",
+        "https://doi.org/10.48550/arXiv.2612.30890"
+      ],
+      "title": "A four-branch contrastive learning framework for metabolite identification from tandem mass spectra",
+      "link": "https://doi.org/10.48550/arXiv.2612.30890",
+      "pdf_url": "https://arxiv.org/pdf/2612.30890v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "botella manuel ruiz",
+          "name": "Manuel Ruiz-Botella"
+        },
+        {
+          "key": "capellades jordi",
+          "name": "Jordi Capellades"
+        },
+        {
+          "key": "giné roger",
+          "name": "Roger Giné"
+        },
+        {
+          "key": "oscar yanes",
+          "name": "Oscar Yanes"
+        },
+        {
+          "key": "marta pardo sales",
+          "name": "Marta Sales-Pardo"
+        },
+        {
+          "key": "guimerà roger",
+          "name": "Roger Guimerà"
+        }
+      ],
+      "abstract_text": "Assigning chemical structures to metabolites measured by tandem mass spectrometry (MS/MS) is essential for drug discovery from natural samples, clinical biomarker identification, and the mapping of biochemical pathways. However, structure annotation remains difficult because a single molecular formula can correspond to hundreds of isomeric candidates, and fragmentation spectra provide only a partial view of the underlying molecule. Here we introduce QuadCoMS, a four-branch contrastive learning framework that aligns molecular and spectral representations within a shared 512-dimensional embedding space. Thanks to the joint alignment of four complementary representations and an inference-time asymmetric fusion mechanism, QuadCoMS outperforms prior retrieval methods on the standardized MassSpecGym formula-constrained benchmark, achieving Recall@1 of 25.9%, Recall@5 of 53.8%, and Recall@20 of 78.4% on the held-out test split. Furthermore, encoding spectra via a data-driven peak vocabulary rather than precursor-dependent subformulae eliminates the need for prior chemical formula annotations. Systematic analysis of the 512-dimensional latent space demonstrates that the cross-modal modality gap is a structured geometric displacement that collapses under deterministic Procrustes alignment. To illustrate the potential of the model, we show that QuadCoMS reliably recovers the correct isomer among up to 256 formula-matched candidates and outline how its continuous spectral embeddings provide a direct conditioning signal for de novo generative molecular graph models beyond fixed-database retrieval.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "92cac26d1ac55010f538c5fc404fc667bdb1a827d5cf495728d13a083c1a0de0",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-64672-9",

@@ -2347,6 +2347,42 @@
       "curated_categories": []
     },
     {
+      "id": "556c8442285fa107a8a139e504a8244b78f35b984a221737fccb4ebf8ba7dcdc",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.05.16.725171v2",
+        "https://doi.org/10.64898/2026.05.16.725171",
+        "https://www.biorxiv.org/content/early/2026/05/19/2026.05.16.725171.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/20/2026.05.16.725171.source.xml"
+      ],
+      "title": "Geometric averaging provides normalization-invariant group-level feature rankings in compositional sequencing data",
+      "link": "https://doi.org/10.64898/2026.05.16.725171",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.05.16.725171v2.full.pdf",
+      "publication_date": "2026-12-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "nunzi",
+          "name": "Nunzi, E"
+        },
+        {
+          "key": "romani",
+          "name": "Romani, L"
+        }
+      ],
+      "abstract_text": "In compositional next-generation sequencing (NGS) analyses, including microbiome studies, RNA-seq and metagenomics, the arithmetic mean (AM) of relative proportions can be used to summarize feature abundances. Since these measurements are meaningful only relative to one another in each sample, different choices of within-sample scaling provide distinct representations of the same compositional information. Thus, when the objective is to compare observed group compositions, the used aggregation operator should ensure that rankings are invariant to the normalization choice. We show that AM may not satisfy this requirement. Across 102 prevalent genera in the DietSwap dataset (38 baseline samples from a dietary intervention study), 23 genera (22.5%), including members of Eubacterium and Bilophila, exhibited opposite directions of between-group abundance differences under AM and the geometric mean (GM). Our theoretical analysis establishes, independently of zero-handling procedures, that AM-based rankings may depend on the adopted normalization, whereas GM-based rankings are invariant. This distinction extends to between-group comparisons: when log fold-changes are computed from AM- or GM-based summaries, their numerical values may depend on the adopted normalization in both cases, whereas feature rankings by signed log fold-change are normalization-invariant only for GM-based summaries. The centered log-ratio (CLR) transformation addresses this remaining issue: arithmetic averaging of CLR-transformed abundances exactly preserves GM-based feature rankings and, for a fixed feature set, provides log fold-change values invariant to within-sample rescaling. Normalization-invariant rankings can thus be obtained using standard aggregation operators applied to appropriately transformed compositional data, and can complement existing differential-abundance pipelines, providing a consistent descriptive basis for biomarker discovery.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "556d9bdb6adbb4d8fc4a55ede7049e11e9d5584704da459e1b366ef2168e184d",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02931-5",

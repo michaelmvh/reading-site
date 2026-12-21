@@ -3999,13 +3999,15 @@
       "id": "ba7fdbd4631b510dacdb342d96024a3eeabccb4901f27768baf52586f88393ca",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.18.775090v1",
+        "biorxiv:10.64898/2026.12.18.775090v2",
         "https://doi.org/10.64898/2026.12.18.775090",
-        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.18.775090.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.18.775090.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/20/2026.12.18.775090.source.xml"
       ],
       "title": "AR-STR: Transformer-amortized DNA mixture analysis enables fast, large-scale mixture-to-mixture search",
       "link": "https://doi.org/10.64898/2026.12.18.775090",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775090v1.full.pdf",
-      "publication_date": "2026-12-18",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775090v2.full.pdf",
+      "publication_date": "2026-12-20",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4023,7 +4025,7 @@
           "name": "Tseng, C.-C"
         }
       ],
-      "abstract_text": "Weighing DNA evidence and linking cases rely on likelihood ratios (LRs), which for mixtures require inferring contributor profiles. Existing probabilistic genotyping systems fit each profile iteratively for every number of contributors (NoC) considered, and one five-person fit takes hours. Here we present AR-STR, an autoregressive Transformer that amortizes inference of NoC 2-5, parameters and genotypes into one forward pass to produce a reusable matrix Q. The weighted inner product of two Qs gives the LR across kits without specifying NoC or refitting. Trained only on simulations, AR-STR matches STRmix and EuroForMix in discrimination and EuroForMix in deconvolution on PROVEDIt, with inference up to 40,000-fold faster than EuroForMix. LRs are calibrated under the simulation prior, with real-data departures traceable through Q. From peak heights, one GPU processes 5,503 PROVEDIt mixtures and scores 15 million pairs in under 1 min. Inner-product bounds losslessly cut daily CPU searches to about 2 s.",
+      "abstract_text": "Probabilistic genotyping turns DNA mixtures into likelihood ratios (LRs) for weighing evidence and linking cases. Established MCMC and maximum-likelihood systems are widely adopted, yet their per-profile iterative inference--repeated for every assumed number of contributors over an exponentially growing genotype space--takes hours for a five-person profile, limiting routine database searches of complex mixtures. Here we apply simulation-based amortized inference in AR-STR, an autoregressive Transformer that jointly infers contributor number (2-5), profile parameters and genotypes in one forward pass without sampling to produce a reusable posterior matrix Q. Because this transforms LR calculation into a weighted inner product of stored Q matrices, profiles can be compared across kits without fixing contributor number. Without training on real data, AR-STR matches EuroForMix in discrimination and deconvolution while running up to 40,000-fold faster, and matches STRmix in discrimination; LRs are calibrated under the simulation prior, with real-data departures traceable locus by locus through Q. From peak heights, one GPU processes 5,503 PROVEDIt mixtures and scores 15 million pairs in under 1 min. Real crime-scene databases are far larger and sparse; because the LR is an inner product, Cauchy-Schwarz bounds losslessly prune nearly all pairs, cutting daily CPU searches to ~2 s and enabling routine case linkage on ordinary hardware.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

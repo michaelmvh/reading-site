@@ -2995,6 +2995,52 @@
       "curated_categories": []
     },
     {
+      "id": "42646bf96daca2ed8f3dd9b5d0fe50d93959e3c979288601c89a1e3b4c99725f",
+      "identity_keys": [
+        "arxiv:2612.31211",
+        "https://doi.org/10.48550/arXiv.2612.31211"
+      ],
+      "title": "Topology of spatiotemporal trajectories",
+      "link": "https://doi.org/10.48550/arXiv.2612.31211",
+      "pdf_url": "https://arxiv.org/pdf/2612.31211v1",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "benjamin katherine",
+          "name": "Katherine Benjamin"
+        },
+        {
+          "key": "gäfvert oliver",
+          "name": "Oliver Gäfvert"
+        },
+        {
+          "key": "hamid rahkooy",
+          "name": "Hamid Rahkooy"
+        },
+        {
+          "key": "amethyst silviana",
+          "name": "Silviana Amethyst"
+        },
+        {
+          "key": "harrington heather",
+          "name": "Heather A. Harrington"
+        }
+      ],
+      "abstract_text": "Persistent homology (PH) is a tool in topological data analysis which describes the shape of data sets at multiple scales. While PH has been hugely successful, its applications have typically focused on static spatial behavior of natural systems. For real world applicability, it is often essential for data analytic tools to capture, simultaneously, dynamic and spatial behavior. Here we leverage recent theoretical developments in computational algebra and topology to implement a 3-parameter extension to PH that provides a comprehensive fingerprint of spatiotemporal data sets. We develop a sparse representation of spatiotemporal persistence landscapes based on minimal presentations and Gröbner bases, and extend the framework to forest clouds to accommodate branching trajectories. We illustrate this fingerprint on a range of synthetic examples, showing that it distinguishes subtle temporal behaviors that remain invisible to static methods. We then show how the fingerprint can be used in a machine learning context, to infer parameters of simulated swarm data from an agent-based model, improving predictive performance compared to single-parameter PH. Finally, we demonstrate its utility on real-world data by capturing the emergence of a sphere-like void in cell-tracking data of C. elegans embryogenesis.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "426c4b7c2bd8fdb920a9e0ebca1104cdf340af98484d65d2746ea29bac3169ad",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.22.760932v1",
@@ -4908,14 +4954,16 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.07.771801v1",
         "biorxiv:10.64898/2026.12.07.771801v2",
+        "biorxiv:10.64898/2026.12.07.771801v3",
         "https://doi.org/10.64898/2026.12.07.771801",
         "https://www.biorxiv.org/content/early/2026/12/07/2026.12.07.771801.source.xml",
-        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.07.771801.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/08/2026.12.07.771801.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.07.771801.source.xml"
       ],
       "title": "Trimming antigen space for T cell receptors through conditional peptide generation",
       "link": "https://doi.org/10.64898/2026.12.07.771801",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771801v2.full.pdf",
-      "publication_date": "2026-12-08",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771801v3.full.pdf",
+      "publication_date": "2026-12-21",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4933,6 +4981,18 @@
           "name": "Gokcek, S. M"
         },
         {
+          "key": "calanche",
+          "name": "Calanche, A"
+        },
+        {
+          "key": "altunok",
+          "name": "Altunok, S"
+        },
+        {
+          "key": "akkaya",
+          "name": "Akkaya, M"
+        },
+        {
           "key": "akkaya",
           "name": "Akkaya, B"
         },
@@ -4941,7 +5001,7 @@
           "name": "Yilmaz, A"
         }
       ],
-      "abstract_text": "Identifying the natural peptide ligands recognized by a given T-cell receptor (TCR) in its restricting major histocompatibility complex (MHC) context remains a central obstacle in adaptive immunology, autoimmune target discovery, and cancer immunotherapy. Most computational predictors adopt a discriminative classification paradigm that lacks a mechanism to propose candidate ligands de novo across a combinatorially vast peptide space; conversely, unconstrained generative sampling conflates generic peptide frequency priors with genuine receptor specificity. Here we present TRIM, a two-stage TCR-conditioned generative model paired with a dual-channel inference framework. TRIM integrates an unconditional autoregressive decoder, a pretrained protein language model, and a bidirectional interaction bridge that captures inter-chain dependencies, while incorporating HLA-binding prediction during downstream candidate filtering. Functional validation of 26 TRIM-generated candidates carrying one to five substitutions using primary HLA-A*02:01 antigen-presenting cells and NY-ESO-1-specific 1G4-95:LY (c259) CD8+ Jurkat-MA responders confirmed cellular CD69 activation for 15 peptides, including 11 newly identified triple- and quadruple-substitution agonists. Moreover, continuous TRIM-L1 scores discriminated activating peptides above chance (AUROC 0.75, 95% CI 0.53 to 0.96, P = 0.036), outperforming TCR-conditioned baselines (EpitopeGen and evoTCR) in functional scoring. Finally, on the same-distribution split of a standardized TCR-epitope benchmark, pairing TRIM with a lightweight supervised head (L1) achieves a pooled AUPRC of 0.721 (rising to 0.733 with extended fold-specific training). These findings establish TRIM as a calibrated, experimentally grounded antigen discovery framework for trimming peptide space de novo.",
+      "abstract_text": "Identifying the natural peptide ligands recognized by a given T-cell receptor (TCR) in its restricting major histocompatibility complex (MHC) context remains a central obstacle in adaptive immunology, autoimmune target discovery, and cancer immunotherapy. Most computational predictors adopt a discriminative classification paradigm that lacks a mechanism to propose candidate ligands de novo across a combinatorially vast peptide space; conversely, unconstrained generative sampling conflates generic peptide frequency priors with genuine receptor specificity. Here we present TRIM, a two-stage TCR-conditioned generative model paired with a dual-channel inference framework. TRIM integrates an unconditional autoregressive decoder, a pretrained protein language model, and a bidirectional interaction bridge that captures inter-chain dependencies, while incorporating HLA-binding prediction during downstream candidate filtering. Functional validation of 26 TRIM-generated candidates carrying one to five substitutions using primary HLA-A*02:01 antigen-presenting cells and NY-ESO-1-specific 1G4-95:LY (c259) CD8+ Jurkat-MA responders confirmed cellular CD69 activation for 15 peptides, including 11 newly identified triple- and quadruple-substitution agonists. Moreover, continuous TRIM-L1 scores discriminated activating peptides above chance (AUROC 0.745, 95% CI 0.519 to 0.972 by DeLong, P = 0.034), outperforming TCR-conditioned baselines (EpitopeGen and evoTCR) in functional scoring. These findings establish TRIM as a calibrated, experimentally grounded antigen discovery framework for trimming peptide space de novo.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
