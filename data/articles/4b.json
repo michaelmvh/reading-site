@@ -4559,6 +4559,73 @@
       ]
     },
     {
+      "id": "4bd54a0ea4df99282cd4fee81b6acc8825e8f3ebb20503e4f37820a3e5dbfaf6",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.19.775421v1",
+        "https://doi.org/10.64898/2026.12.19.775421",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.19.775421.source.xml"
+      ],
+      "title": "Beyond final answer accuracy: how supervised fine-tuning and reinforcement learning shape biological reasoning in LLMs",
+      "link": "https://doi.org/10.64898/2026.12.19.775421",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775421v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "espin perez",
+          "name": "Espin-Perez, A"
+        },
+        {
+          "key": "bodinier",
+          "name": "Bodinier, B"
+        },
+        {
+          "key": "minassian ter",
+          "name": "Ter-Minassian, L"
+        },
+        {
+          "key": "bigaud",
+          "name": "Bigaud, N"
+        },
+        {
+          "key": "fontaine",
+          "name": "Fontaine, X"
+        },
+        {
+          "key": "dissez",
+          "name": "Dissez, G"
+        },
+        {
+          "key": "gillet",
+          "name": "Gillet, L"
+        },
+        {
+          "key": "klein",
+          "name": "Klein, J"
+        },
+        {
+          "key": "wainrib",
+          "name": "Wainrib, G"
+        },
+        {
+          "key": "codato",
+          "name": "Codato, R"
+        }
+      ],
+      "abstract_text": "Large Language Models (LLMs) hold immense potential to accelerate scientific discovery, yet their application to complex biology is limited by shortcut learning and post-hoc rationalizations. Evaluating models solely on final answer accuracy masks latent hallucinations in safety-critical fields. In this study, we built a framework generating over 9.2 million verifiable question-answer pairs from diverse multi-omic, pharmacological, spatial, and longitudinal data. A text-only TF-IDF classifier showed that some tasks can be partly solved from question wording alone, so such baselines are needed when benchmarking LLMs. Using strict entity-based splits to test generalization to unseen drugs and targets, we post-trained the Qwen3-32B architecture via Reinforcement Learning from Verifiable Rewards (RLVR) and Supervised Fine-Tuning (SFT) on expert-scored reasoning traces, and benchmarked it against frontier models. Across benchmarks, post-training yielded selective 10-15% accuracy gains in transcriptomic perturbation tasks and outperformed Claude Sonnet 4.5 in histomics (56.67% vs. 49.33%). However, overall accuracy gains across the broader benchmark remained modest, and several tasks remained near chance level for all models. Crucially, hybrid LLM-judge and expert analysis of 1,600 reasoning traces suggested that post-training reshaped model reasoning rather than static knowledge. RLVR achieved a 7-fold reduction in \"silent inferential leaps,\" increased reasoning strategy consistency across independent rollouts from 29% to 72%, improved experimental context engagement (drug concentration usage rose from 59.1% to 73.8%), and shifted reasoning from simple textbook recall to systems-level compensatory mechanisms. Our results demonstrate that, while SFT requires careful alignment to prevent hallucinated logic, RLVR successfully instils epistemic humility, reasoning stability, and factual rigor required for biomedical applications.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4bda631b50e771f4853adecf3717f6a6e4a88c23055ba03f4adda8cb66afddbf",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77863-9",

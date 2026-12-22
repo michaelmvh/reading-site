@@ -6149,6 +6149,71 @@
       "curated_categories": []
     },
     {
+      "id": "84f2fcf9a776e5ae6863f67bdeab62bdb8c8f7f6f834119272f127fa1cf2ca22",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.03.13.711253v3",
+        "https://doi.org/10.64898/2026.03.13.711253",
+        "https://www.biorxiv.org/content/early/2026/03/16/2026.03.13.711253.source.xml",
+        "https://www.biorxiv.org/content/early/2026/03/25/2026.03.13.711253.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.03.13.711253.source.xml"
+      ],
+      "title": "DCS Tools: A high-performance, resource-efficient and scalable computing suite for population-scale genomic analysis and data compression",
+      "link": "https://doi.org/10.64898/2026.03.13.711253",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.03.13.711253v3.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gong",
+          "name": "Gong, C"
+        },
+        {
+          "key": "yuan",
+          "name": "Yuan, D"
+        },
+        {
+          "key": "zhao",
+          "name": "Zhao, Z"
+        },
+        {
+          "key": "li",
+          "name": "Li, X"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, Y"
+        },
+        {
+          "key": "yang",
+          "name": "Yang, Q"
+        },
+        {
+          "key": "wan",
+          "name": "Wan, R"
+        },
+        {
+          "key": "li",
+          "name": "Li, S"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        }
+      ],
+      "abstract_text": "The advent of population-scale genomics has created significant bottlenecks in computational infrastructure and storage. Traditional BWA-GATK Best Practices require massive resources, while most existing acceleration solutions depend on specialized hardware like GPUs or FPGAs, increasing costs and limiting deployment. To address this, we developed DCS Tools, a high-performance suite optimized for standard CPU architectures. For linear germline analysis, DCS Tools processes a 30X WGS sample from raw FASTQ to variant calls in just 30.9 minutes (0.52 hours) on a 32-thread instance, a ~50-fold speedup over traditional open-source pipelines without additional hardware, while keeping peak memory under 40 GB. For oncology workflows, the integrated somaticCaller module completes paired tumor-normal somatic variant calling in 140 seconds for WES and 3.0 hours for WGS, achieving 19-42-fold speedups over GATK Mutect2 with high concordance. The suite also integrates DPGT for million-scale joint calling and introduces SeqArc and VarArc, which reduce storage footprints by up to 80% (FASTQ) and 66% (VCF) compared to GZIP. DCS Tools offers a cost-effective, hardware-agnostic solution for petabyte-scale genomic analysis.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "84f3d85109401ffb42bd2c0f182bf142210b1dac1df36bf2b3b6ad9f1197654e",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00513-z",

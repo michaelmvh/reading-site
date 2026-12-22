@@ -3502,13 +3502,15 @@
       "id": "8e5e8847e89c2370384c5c07163c0298239783ba5ac711667f50a12697bfa6a2",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.17.774946v1",
+        "biorxiv:10.64898/2026.12.17.774946v2",
         "https://doi.org/10.64898/2026.12.17.774946",
-        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.17.774946.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/18/2026.12.17.774946.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.17.774946.source.xml"
       ],
       "title": "Pandia: rotating and orienting circular genomes for multiple sequence alignment by progressive variation-graph alignment",
       "link": "https://doi.org/10.64898/2026.12.17.774946",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774946v1.full.pdf",
-      "publication_date": "2026-12-18",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774946v2.full.pdf",
+      "publication_date": "2026-12-21",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -3538,7 +3540,7 @@
           "name": "Renaud, G"
         }
       ],
-      "abstract_text": "Circular genomes, such as mitochondrial genomes, are stored as linear sequences that start at an arbitrary position and are given on an arbitrary strand. A multiple sequence alignment (MSA) of downloaded records therefore combines sequences that differ in rotation and strand, lowering its quality. General-purpose MSA programs can reverse-complement a sequence but cannot rotate it, whereas MARS, a dedicated tool for rotating circular sequences, does not change their orientation. This study presents Pandia, which rotates and reverse-complements a set of circular genomes into a common frame before MSA. Pandia orders the sequences along a neighbor-joining tree built from strand- and rotation-invariant k-mer distances, grows a variation graph by aligning the sequences in this order with vg giraffe, and cuts every sequence at the position homologous to a common start, in a common orientation. Because of this order, each sequence is aligned to a graph that usually already contains close relatives. Pandia was compared with MARS on 142 benchmark cases, comprising 80 simulated sets and 62 manipulated empirical sets of 6 to 136 animal mitogenomes. Pandia oriented every sequence correctly in every case. The two tools were ranked by orientation accuracy first and then by the weighted column entropy of the MAFFT alignment of the output. By this ranking, Pandia was better than MARS in 76 cases and tied in 66; MARS was better in none. On sets in which about half of the sequences had been reverse-complemented, MARS left the input orientation unchanged. As a result, 10 to 50% of the sequences in each set remained on the strand opposite to the rest. In terms of run time, Pandia was a median of 6.5 times faster than MARS (3.4 h versus 24.7 h over all cases). Pandia is implemented in Python, uses vg v1.79.0 and is available at https://github.com/grenaud/pandia.",
+      "abstract_text": "Circular genomes, such as mitochondrial genomes, are stored as linear sequences that start at an arbitrary position and are given on an arbitrary strand. A multiple sequence alignment (MSA) of downloaded records therefore combines sequences that differ in rotation and strand, lowering its quality. General-purpose MSA programs can reverse-complement a sequence but cannot rotate it; MARS, a tool for rotating circular sequences, does not change their orientation and anchor-based tools such as rotate require a sequence that occurs once in every genome. This study presents Pandia, which rotates and reverse-complements a set of circular genomes into a common frame before MSA. Pandia adds the genomes one at a time to a variation graph, in the order of a neighbor-joining tree built from strand- and rotation-invariant k-mer distances. Each genome is oriented by circular pairwise alignment to its closest relatives already in the graph, aligned to the graph by partial-order alignment between anchors taken from these alignments, and added to the graph as a circular path. A common start is then projected through the graph onto every path, and every sequence is cut at the homologous position, in a common orientation. Pandia was compared with MARS, with the clustering tool circuclust and with the reference-based tool anvi-reorient-genomes of anvi'o on 142 benchmark cases: 80 simulated sets of 10 to 50 mitogenomes and 62 cases derived from 10 empirical sets of 6 to 136 animal mitogenomes. Pandia offered accuracy comparable to that of these tools while requiring less run time in total and less memory in every case. Pandia is a self-contained C++ program that builds its graph without an external graph toolkit and requires no software other than the zlib library. It writes the graph in GFA format together with the rotated sequences and is available at https://github.com/grenaud/pandia.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

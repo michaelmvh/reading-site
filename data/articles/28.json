@@ -2134,42 +2134,42 @@
       ],
       "title": "Interfacial contacts and scores in iterative pocket-directed peptide design with AstroPep",
       "link": "https://doi.org/10.64898/2026.12.16.774492",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/17/2026.12.16.774492.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774492v1.full.pdf",
       "publication_date": "2026-12-17",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "ma xiaowei",
-          "name": "Xiaowei Ma"
+          "key": "ma",
+          "name": "Ma, X"
         },
         {
-          "key": "tianke wang",
-          "name": "Tianke Wang"
+          "key": "wang",
+          "name": "Wang, T"
         },
         {
-          "key": "deng zhiyang",
-          "name": "Zhiyang Deng"
+          "key": "deng",
+          "name": "Deng, Z"
         },
         {
-          "key": "huijian zhao",
-          "name": "Huijian Zhao"
+          "key": "zhao",
+          "name": "Zhao, H"
         },
         {
-          "key": "lian yue",
-          "name": "Yue Lian"
+          "key": "lian",
+          "name": "Lian, Y"
         },
         {
-          "key": "he ying",
-          "name": "Ying He"
+          "key": "he",
+          "name": "He, Y"
         },
         {
-          "key": "chunwang li",
-          "name": "Chunwang Li"
+          "key": "li",
+          "name": "Li, C"
         }
       ],
-      "abstract_text": "Generative models can propose peptide sequences and structures for a chosen pocket on a protein surface. The scores used to rank these designs often summarize interactions across the entire protein–peptide interface. When a score improves between design rounds, it can be difficult to tell whether the peptide has gained contacts within the intended pocket or shifted to a different site. We examined 1,600 models from two rounds of peptide design with AstroPep across eight target–epitope systems. In the seven systems with traceable design histories, the set of fixed peptide positions changed after redocking in all 122 usable poses. In three of eight systems, the second-round model with the highest composite score made no contact with the target site. Median Rosetta separation energy and its area-normalized counterpart both fell in two systems (28SD and 9WRI). When each distinct sequence received equal weight, both measures fell only for human CtBP2 (9WRI). Models meeting all four prediction confidence thresholds were obtained only in 28SD. In a selected CtBP2 lineage, the peptide backbone shifted most at the N-terminus. The largest decrease in the local interaction score (6.07 Rosetta energy units) occurred at position 5, where the parent and descendant Cα atoms were only 0.27 Å apart. All 11 models of the descendant sequence had lower scores at position 5 than both parent models, but only four also had lower separation energies than both. Local scores and contact patterns reveal changes that overall scores can obscure. Their effects on binding affinity require experimental testing.",
+      "abstract_text": "Generative models can propose peptide sequences and structures for a chosen pocket on a protein surface. The scores used to rank these designs often summarize interactions across the entire protein-peptide interface. When a score improves between design rounds, it can be difficult to tell whether the peptide has gained contacts within the intended pocket or shifted to a different site. We examined 1,600 models from two rounds of peptide design with AstroPep across eight target-epitope systems. In the seven systems with traceable design histories, the set of fixed peptide positions changed after redocking in all 122 usable poses. In three of eight systems, the second-round model with the highest composite score made no contact with the target site. Median Rosetta separation energy and its area-normalized counterpart both fell in two systems (28SD and 9WRI). When each distinct sequence received equal weight, both measures fell only for human CtBP2 (9WRI). Models meeting all four prediction confidence thresholds were obtained only in 28SD. In a selected CtBP2 lineage, the peptide backbone shifted most at the N-terminus. The largest decrease in the local interaction score (6.07 Rosetta energy units) occurred at position 5, where the parent and descendant C atoms were only 0.27 [A] apart. All 11 models of the descendant sequence had lower scores at position 5 than both parent models, but only four also had lower separation energies than both. Local scores and contact patterns reveal changes that overall scores can obscure. Their effects on binding affinity require experimental testing.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -3640,6 +3640,65 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "289e2306c8eac231ba8ed6bb28fec29c7a7ba6f2d2500254e2870edf032a7cc2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.14.773885v1",
+        "https://doi.org/10.64898/2026.12.14.773885",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.14.773885.source.xml"
+      ],
+      "title": "All-atom biomolecular foundation models learn biological handedness, not 3D chirality",
+      "link": "https://doi.org/10.64898/2026.12.14.773885",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wang",
+          "name": "Wang, D"
+        },
+        {
+          "key": "jin",
+          "name": "Jin, J"
+        },
+        {
+          "key": "ma",
+          "name": "Ma, X"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, D"
+        },
+        {
+          "key": "qiao",
+          "name": "Qiao, J"
+        },
+        {
+          "key": "wei",
+          "name": "Wei, L"
+        },
+        {
+          "key": "wu",
+          "name": "Wu, S"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, Q"
+        }
+      ],
+      "abstract_text": "Three-dimensional chirality governs drug potency and macromolecular folding, yet whether all-atom foundation models learn chiral physics or reflect biological handedness bias remains untested. Across six open-weight architectures and four scales, every model silently rewrites disfavored stereoisomers into pocket-preferred hands (chiral laundering), inverting distomers 2.3- to 5.3-fold more often than eutomers. Reading this rewriting direction alone selects the active enantiomer in 43 of 51 activity cliffs and generalizes to 2024-2026 patents, while the same prior disrupts de novo design, atropisomers, sulfoxides, D-peptides and mirror-image proteins. Reverse-diffusion trajectories reveal why: chirality-blind trunks pre-lock pocket side chains from step 0, anchoring ligand scaffolds near 2.5 [A] before steric caging forces inversion near 1.2 [A]. Guided by this bifurcation window, we introduce MirrorBind to pair valid 3D generation with stereoselective scoring. Its training-free sampler (PlasticReseat) restores stereochemistry across Boltz-2, Protenix-v1 (88-96% PoseBusters validity), four chiral motifs and de novo refolding, while steric strain and a zero-achiral-drift calibration layer (MirrorBind-Aff) lift joint validity and top-1 selection 13-fold across 2^k drug series. Probing up to 48 backbone layers via LoRA suppresses local D-to-L flips yet leaves global mirror folds and tight-pocket biases intact, explaining why inference-time control is essential today and motivating more symmetric training strategies.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

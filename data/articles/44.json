@@ -1459,39 +1459,39 @@
       ],
       "title": "A Large-Scale Experimental Benchmark of Open-Source Generative Antibody Design Methods",
       "link": "https://doi.org/10.64898/2026.12.17.774732",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.17.774732.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774732v1.full.pdf",
       "publication_date": "2026-12-18",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "samuel sledzieski",
-          "name": "Samuel Sledzieski"
+          "key": "sledzieski",
+          "name": "Sledzieski, S"
         },
         {
-          "key": "assel ismoldayeva",
-          "name": "Assel Ismoldayeva"
+          "key": "ismoldayeva",
+          "name": "Ismoldayeva, A"
         },
         {
-          "key": "nathan robertson",
-          "name": "Nathan J. Robertson"
+          "key": "robertson",
+          "name": "Robertson, N"
         },
         {
-          "key": "erives ezra",
-          "name": "Ezra Erives"
+          "key": "erives",
+          "name": "Erives, E"
         },
         {
-          "key": "larus nicholas stone",
-          "name": "Nicholas Larus-Stone"
+          "key": "larus stone",
+          "name": "Larus-Stone, N"
         },
         {
-          "key": "ashu singhal",
-          "name": "Ashu Singhal"
+          "key": "singhal",
+          "name": "Singhal, A"
         },
         {
-          "key": "bowen jing",
-          "name": "Bowen Jing"
+          "key": "jing",
+          "name": "Jing, B"
         }
       ],
       "abstract_text": "Generative antibody design methods have proliferated, but comparisons of experimental hit rates are confounded by differences in targets, compute budgets, and binding assays, making community assessment of progress difficult. We introduce a wet-lab benchmark that compares six open-source antibody design methods on the shared task of designing nanobodies against 17 therapeutic targets. We matched the computational and experimental conditions and tested up to 24 designs per panel via surface plasmon resonance (SPR). Of 2,445 designs, 178 bind, with a median apparent KD of 310 nM. The best methods yield binders for up to 15 of the 17 targets and attain per-design success rates up to 13.8%. Across methods, mean ipTM from an independent cofolding model correlates with per-design success rates (r = 0.78) and the fraction of targets with a binder (r = 0.92). We also examined the effects of panel selection on framework usage and sequence diversity, the predicted epitope coverage of binders, and differences in sequence and interface properties between designed and natural VHHs. We release all tested sequences and their sensorgrams for community inspection and reanalysis.",
@@ -3126,6 +3126,46 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "448772ff13298dbd2b17cc707f1b5bba61d02c8d9bb73dda7d0e1dd6d622a401",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.08.10.744007v2",
+        "https://doi.org/10.64898/2026.08.10.744007",
+        "https://www.biorxiv.org/content/early/2026/08/11/2026.08.10.744007.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.08.10.744007.source.xml"
+      ],
+      "title": "orthoSynAssign: partition orthogroups into positional orthologs using local synteny",
+      "link": "https://doi.org/10.64898/2026.08.10.744007",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.10.744007v2.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "tsai",
+          "name": "Tsai, C.-H"
+        },
+        {
+          "key": "paez pina",
+          "name": "Pina Paez, C. G"
+        },
+        {
+          "key": "stajich",
+          "name": "Stajich, J. E"
+        }
+      ],
+      "abstract_text": "Orthogroups inferred by sequence-similarity clustering capture the full duplication history of a gene family and often contain several genes per species. For analyses such as phylogenomics, gene family evolution and pangenome comparison, it is also useful to know which of these genes occupy the same ancestral genomic locus. Incorporating synteny offers a robust strategy to partition these clusters into locus-level groups of positional orthologs, the orthologs that retain a shared ancestral genomic position. We introduce orthoSynAssign, a user-friendly, high-performance rewrite of the orthogroup refinement tool OrthoRefine, combining an intuitive Python interface with a core computing engine written in Rust. This hybrid architecture ensures straightforward installation, seamless data parsing, and exceptional computational efficiency. Compared with the curated syntenic orthogroups of the Yeast Gene Order Browser (YGOB), orthoSynAssign increased the area under the precision-recall curve from 0.516 to 0.896. In four mesohexaploid Brassiceae genomes, it raised this value from 0.706 to 0.976 against subgenome-resolved syntenic orthologs. Multi-threading benchmarks across 193 Eurotiomycetes genomes confirmed strong scalability, reducing runtime from 14.0 to 1.6 minutes between 1 and 32 threads while peak memory rose by only about 12%. orthoSynAssign provides a reliable and scalable framework for identifying positional orthologs in high-throughput comparative genomic workflows.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

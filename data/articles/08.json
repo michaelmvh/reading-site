@@ -32,6 +32,53 @@
       "curated_categories": []
     },
     {
+      "id": "0808be4a8a6158b2c3018e6682e0ed9dd12b664f2eb217ad3c113f5b00f33e31",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775307v1",
+        "https://doi.org/10.64898/2026.12.18.775307",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.775307.source.xml"
+      ],
+      "title": "Integrating deep learning models into MorphoGraphX for cell segmentation and quantitative tissue analysis",
+      "link": "https://doi.org/10.64898/2026.12.18.775307",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775307v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "trozzi",
+          "name": "Trozzi, N"
+        },
+        {
+          "key": "beemster",
+          "name": "Beemster, G. T. S"
+        },
+        {
+          "key": "lane",
+          "name": "Lane, B"
+        },
+        {
+          "key": "majda",
+          "name": "Majda, M"
+        },
+        {
+          "key": "smith",
+          "name": "Smith, R. S"
+        }
+      ],
+      "abstract_text": "Understanding how tissues develop requires measuring the size, shape, and arrangement of individual cells. Finding where one cell ends and the next begins in microscope images is often the most time-consuming step, and convolutional neural network (CNN) models can help find these cell boundaries. Using models from different research groups typically requires installing and learning separate software packages, then exporting the data for downstream quantification. Here we present MX-CNN, an add-on for MorphoGraphX that lets researchers run compatible CNN models from many sources within a framework where they can be directly used for quantification. Cell boundary predictions can be turned into cell outlines, checked and corrected against the original images, and quantified into meaningful measurements, such as cell size and shape. The public models we tested closely reproduced their released outputs in MX-CNN, matching cell outlines and volume estimates from published benchmarks. We also present a 2D cell boundary model trained on cleared leaves, leaf surface imprints, and confocal sections. It detects both bright and dark cell walls in images with uneven contrast, including brightfield, differential interference contrast (DIC), and scanning electron microscopy. By connecting model inference, segmentation, interactive curation, and quantification in one environment, MX-CNN makes published and locally trained CNNs directly usable for quantitative analysis of developing tissues.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "08093cd313aeb2af9ecf4c77971f9ac6437a5e2171c6656b57ae61539c5f35eb",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68767-9",
@@ -2884,6 +2931,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "0872542169766822d1eac7562df63c9e1381df0c6e6e3eaf27792097a2bcdfbe",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.21.775554v1",
+        "https://doi.org/10.64898/2026.12.21.775554",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.21.775554.source.xml"
+      ],
+      "title": "Decoding context-dependent regulatory landscapes across cells, tissues and species",
+      "link": "https://doi.org/10.64898/2026.12.21.775554",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775554v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zeng",
+          "name": "Zeng, Z"
+        },
+        {
+          "key": "song",
+          "name": "Song, X"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, M"
+        },
+        {
+          "key": "mao",
+          "name": "Mao, S"
+        },
+        {
+          "key": "qiu",
+          "name": "Qiu, X"
+        }
+      ],
+      "abstract_text": "How does the same genetic variant affect different cells in a developing organism? Answering this requires inferring chromatin accessibility in cells where only RNA has been measured. Here we introduce Epione (https://github.com/aristoteleo/epione), which unifies and extends 24 chromatin tools and introduces eight methods for sparse single-cell data, and ACESO, a sequence model that learns cell states from chromatin and infers them from RNA. Trained on 2,038,905 nuclei from 19 fetal and adult organs, ACESO predicts variant effects from RNA profiles. Across 228,635 imaged cells of a human fetal heart, predicted eQTL responses recapitulated cardiac anatomy and localized trait-associated variants to distinct compartments. ACESO mapped regulatory elements across mouse embryos, predicted accessibility along continuous endothelial states, and revealed that conserved lineage programs cannot guarantee conserved variant effects, driven by local sequence context. Together, Epione and ACESO provide Virtual Embryos and Tissues with a predictive regulatory layer beyond measured chromatin accessibility.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

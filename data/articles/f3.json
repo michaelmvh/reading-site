@@ -7200,6 +7200,54 @@
       "curated_categories": []
     },
     {
+      "id": "f3f99850b9bca7aa207e3e8a5eec98a2a9cbd47b52905bd6bffab8f006636b9d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.01.04.697581v2",
+        "https://doi.org/10.64898/2026.01.04.697581",
+        "https://www.biorxiv.org/content/early/2026/01/05/2026.01.04.697581.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.01.04.697581.source.xml"
+      ],
+      "title": "Learning a PRECISE language for small-molecule binding",
+      "link": "https://doi.org/10.64898/2026.01.04.697581",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.01.04.697581v2.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "erden",
+          "name": "Erden, M"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, X"
+        },
+        {
+          "key": "devkota",
+          "name": "Devkota, K"
+        },
+        {
+          "key": "singh",
+          "name": "Singh, R"
+        },
+        {
+          "key": "cowen",
+          "name": "Cowen, L"
+        }
+      ],
+      "abstract_text": "Querying a given protein target against a large set of candidate small-molecule binders is a crucial first step in the drug-discovery pipeline. With billion-compound libraries now available, accurate and fast virtual screening is critical for identifying potential drugs. Sequence-based drug-target interaction (DTI) prediction methods are fast and highly scalable, but leave important challenges in localizing binding sites, handling targets beyond single-chain proteins, and selecting candidates for expensive downstream assessment. We introduce PRECISE, which learns a structure-based protein representation and its compatibility with a quantized codebook of small-molecule space. Specifically, we build on the molecular codebook introduced by CoNCISE and formulate DTI prediction as querying quantized drug representations against a geometric neural network-based representation of the protein surface enriched with electrostatic and geometric features. PRECISE addresses key limitations of previous approaches while remaining highly accurate and scalable. It also generalizes automatically to protein complexes and metal-binding proteins without specialized training. High-throughput virtual screening often fails to align well with downstream workflows. To fix this, we introduce PRECISE-MCTS, a tree search algorithm that uses feedback from a downstream scoring oracle to refine PRECISE hits under a limited time or evaluation budget. Across Vina, Boltz, and Protenix, PRECISE-MCTS acts as a force multiplier for downstream methods. Under matched evaluation budgets, it improves top-10 mean oracle scores in 21 of 30 target-oracle comparisons.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f3fcb24e9e6823c53fa24a4df2f8ae44d3598423952688ac0b6d492021288f70",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67280-9",

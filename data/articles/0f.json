@@ -2494,6 +2494,53 @@
       "curated_categories": []
     },
     {
+      "id": "0f6f841bc62d8e416571935623b97e8506442c75eec8f6540b15f0bb1ea587ab",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775252v1",
+        "https://doi.org/10.64898/2026.12.18.775252",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.775252.source.xml"
+      ],
+      "title": "RedKinNet: exact selection of unrelated individuals from kinship networks, with selection uncertainty and composition targets",
+      "link": "https://doi.org/10.64898/2026.12.18.775252",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775252v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dalena",
+          "name": "Dalena, P"
+        },
+        {
+          "key": "geremia",
+          "name": "Geremia, S"
+        },
+        {
+          "key": "caimo",
+          "name": "Caimo, A"
+        },
+        {
+          "key": "barbati",
+          "name": "Barbati, G"
+        },
+        {
+          "key": "adamo",
+          "name": "d'Adamo, A. P"
+        }
+      ],
+      "abstract_text": "Motivation: Many genetic analyses require the largest set of mutually unrelated individuals, a maximum independent set of the kinship network. Greedy tools may lose individuals, and enumeration becomes intractable in the large families of genetic isolates. Cohorts have vast numbers of equally large unrelated sets: tools return one without quantifying how arbitrary the choice is, or controlling its composition. Results: RedKinNet splits the network into families and resolves each exactly by dynamic programming, within limits that no family of the real cohort exceeded. It counts the largest unrelated sets, draws one uniformly and gives each individual's exact probability of selection, quantifying selection uncertainty. It can bring the proportion or mean of a covariate over the selection as close as possible to a target, flagging families where this is not guaranteed. In 30 synthetic cohorts, all selections had maximum size, and counts and probabilities matched exhaustive enumeration wherever feasible. In 1,927 samples from six Italian genetic isolates, delivered without sample exclusions, RedKinNet flagged four likely contaminated ones that merged almost the whole cohort into one family. Without them, it always reached the maximum size, whereas PLINK 2, KDPS and NAToRA retained up to 8, 19 and 12 fewer and plinkQC failed beyond the first degree. Two uniform selections differed in a fifth of their members; allele frequencies varied across them with a standard deviation of about a third of their standard error. Availability and implementation: R package (GPL-3), https://CRAN.R-project.org/package=RedKinNet and https://github.com/PaoloDalena/RedKinNet, archived at https://doi.org/10.5281/zenodo.24499855.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0f6fd7efebbf2de0a2eedbc6cf4e3310419b6a55e65b3142cc63cbdf88e8fbb7",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78345-8",

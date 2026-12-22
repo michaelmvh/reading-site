@@ -1362,6 +1362,41 @@
       "curated_categories": []
     },
     {
+      "id": "b5301ddf374b0eddca49544a548da84ee632b1b08ef0bb17d52995a245770e5d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775322v1",
+        "https://doi.org/10.64898/2026.12.18.775322",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.775322.source.xml"
+      ],
+      "title": "Closed-end gene prediction generates antisense shadow candidates in the human gut microbiome protein catalog",
+      "link": "https://doi.org/10.64898/2026.12.18.775322",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775322v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wang",
+          "name": "Wang, G"
+        },
+        {
+          "key": "crook",
+          "name": "Crook, N. C"
+        }
+      ],
+      "abstract_text": "Many proteins encoded by gut bacteria lack functional annotation. Among these, orphan genes, which lack detectable homologs outside their species, have attracted interest as a potential source of adaptation and new protein functions. However, some predicted orphan genes may result from gene prediction errors. In this study, we clustered the 631,104 predicted orphan proteins using sparse autoencoder (SAE) features derived from the protein language model ESMC-6B. Proteins in two of the four clusters were often found in highly fragmented metagenome-assembled genomes (MAGs) and were enriched for proteins matching the opposite-strand translations of protein-coding genes. These observations led us to examine Prodigal's closed-end option (-c), which excludes partial genes at contig ends. When we allowed partial genes during the reannotation of the 133,204 genome assemblies, 191,397 (30.33%) predicted orphan genes were replaced by partial coding sequences on the opposite strand. We termed these original predictions antisense shadow candidates (ASCs). Interestingly, 45.23% of orphan genes that are expressed are predicted to be ASCs. We further randomly selected 100 metagenome-assembled genomes (MAGs) from different samples for each of 229 human gut bacterial species, generating 22,900 MAGs. Across these 22,900 MAGs, ASCs represented 0.46% of all predicted proteins. However, removing them reduced the number of hypothetical protein families by 6.48% in those genomes. These findings suggest that ASCs may account for a substantial portion of predicted orphan genes and inform the annotation of MAG-based gene catalogs.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b53034c1ad89e719037ec5998782c24e6c996db55b1870a8934f2ef0a226d6cc",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70864-8",
@@ -4316,26 +4351,26 @@
       ],
       "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
       "link": "https://doi.org/10.64898/2026.12.12.769985",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.12.769985.full.pdf",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.769985v1.full.pdf",
       "publication_date": "2026-12-18",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
           "key": "itermix labs team",
-          "name": "IterMIX Labs Team"
+          "name": "IterMIX Labs Team,"
         },
         {
-          "key": "shihao xu",
-          "name": "Shihao Xu"
+          "key": "xu",
+          "name": "Xu, S"
         },
         {
-          "key": "chen xindong",
-          "name": "Xindong Chen"
+          "key": "chen",
+          "name": "Chen, X"
         }
       ],
-      "abstract_text": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
+      "abstract_text": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ [&ge;] 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ [&ge;] 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
       "discovery_sources": [
         {
           "kind": "open_alex",

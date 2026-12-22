@@ -4092,6 +4092,41 @@
       "curated_categories": []
     },
     {
+      "id": "15903f9dc5e4278251241311dc60b6abbac32e8d60842b95d103fb596b616c04",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775253v1",
+        "https://doi.org/10.64898/2026.12.18.775253",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.775253.source.xml"
+      ],
+      "title": "Data Leakage and Evaluation Bias in Protein Function Prediction with Protein Language Models",
+      "link": "https://doi.org/10.64898/2026.12.18.775253",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775253v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "nishiwaki",
+          "name": "Nishiwaki, H"
+        },
+        {
+          "key": "wong",
+          "name": "Wong, L"
+        }
+      ],
+      "abstract_text": "Protein language models (PLMs) have been widely reported to outperform traditional alignment-based methods for protein function prediction, even for sequences in the \"twilight zone\" of low sequence identity. However, these claims rest on evaluation protocols that may systematically inflate performance through two mechanisms: multi-label bias in the F1-score and data leakage from pretraining corpora. Recent work has begun to quantify leakage in property prediction and protein-protein interaction tasks, but its consequences for protein function prediction remain under-examined. We conducted a controlled reevaluation using single-domain proteins from the COG 2024 database, the Hit@k metric, and explicit stratification by sequence identity to both the training set and the PLM pretraining corpus (UniRef90). In this setting, a simple cosine-similarity model using ProteinBERT embeddings underperformed relative to the alignment-based tool DIAMOND for twilight-zone proteins. Moreover, both methods exhibited degraded performance on proteins with low identity to the pretraining set--a finding that complicates the interpretation of PLM gains as evidence of learned biological principles rather than memorization. A follow-up analysis revealed an additional, unrecognised limitation: PLM-based classifiers suffer a marked performance drop on short proteins that alignment tools do not share. These results suggest that existing function-prediction benchmarks may overstate the robustness of PLM-based methods and highlight the need for single-label, leakage-aware, and length-stratified evaluation protocols.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "159130fd3fb0770f3920133688fb061b7530766353815e79d7e577b8d27293bf",
       "identity_keys": [
         "https://arxiv.org/abs/2410.17173",

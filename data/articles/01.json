@@ -91,82 +91,82 @@
       ],
       "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
       "link": "https://doi.org/10.64898/2026.12.01.770703",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/02/2026.12.01.770703.full.pdf",
-      "publication_date": "2026-12-02",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v7.full.pdf",
+      "publication_date": "2026-12-15",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "han zhang",
-          "name": "Han Zhang"
+          "key": "zhang",
+          "name": "Zhang, H"
         },
         {
-          "key": "chen tang",
-          "name": "Chen Tang"
+          "key": "tang",
+          "name": "Tang, C"
         },
         {
-          "key": "aoran wang",
-          "name": "Aoran Wang"
+          "key": "wang",
+          "name": "Wang, A"
         },
         {
-          "key": "li mingxiao",
-          "name": "Mingxiao Li"
+          "key": "li",
+          "name": "Li, M"
         },
         {
-          "key": "jinouwen zhang",
-          "name": "Jinouwen Zhang"
+          "key": "zhang",
+          "name": "Zhang, J"
         },
         {
-          "key": "kong linghao",
-          "name": "Linghao Kong"
+          "key": "kong",
+          "name": "Kong, L"
         },
         {
-          "key": "encheng su",
-          "name": "Encheng Su"
+          "key": "su",
+          "name": "Su, E"
         },
         {
-          "key": "jianyu wu",
-          "name": "Jianyu Wu"
+          "key": "wu",
+          "name": "Wu, J"
         },
         {
-          "key": "li yulin",
-          "name": "Yulin Li"
+          "key": "li",
+          "name": "Li, Y"
         },
         {
-          "key": "yang zhenyu",
-          "name": "Zhenyu Yang"
+          "key": "yang",
+          "name": "Yang, Z"
         },
         {
-          "key": "jianyang zhang",
-          "name": "Jianyang Zhang"
+          "key": "zhang",
+          "name": "Zhang, J"
         },
         {
-          "key": "fu rong",
-          "name": "Rong Fu"
+          "key": "fu",
+          "name": "Fu, R"
         },
         {
-          "key": "hengjie li",
-          "name": "Hengjie Li"
+          "key": "li",
+          "name": "Li, H"
         },
         {
-          "key": "wang yizhou",
-          "name": "Yizhou Wang"
+          "key": "wang",
+          "name": "Wang, Y"
         },
         {
-          "key": "ouyang wanli",
-          "name": "Wanli Ouyang"
+          "key": "ouyang",
+          "name": "Ouyang, W"
         },
         {
-          "key": "shixiang tang",
-          "name": "Shixiang Tang"
+          "key": "tang",
+          "name": "Tang, S"
         },
         {
-          "key": "bai lei",
-          "name": "Lei Bai"
+          "key": "bai",
+          "name": "Bai, L"
         }
       ],
-      "abstract_text": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) † and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. A variant that writes DPLM2 structure codes as part of its reasoning, Structure of Thought, raises novelty substantially while holding structural and functional quality in the same band as the text-only configurations. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
+      "abstract_text": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -4282,6 +4282,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "01d7087d3177bf023db62baf76d4c1692304d3f7c660f896c82f6ce420f09a9f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.774469v1",
+        "https://doi.org/10.64898/2026.12.18.774469",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.774469.source.xml"
+      ],
+      "title": "Graphs of Literature Knowledge produced with LLMs unlock decades of research on the filamentous fungus Posospora anserina",
+      "link": "https://doi.org/10.64898/2026.12.18.774469",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774469v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gualdoni",
+          "name": "Gualdoni, A"
+        },
+        {
+          "key": "grognet",
+          "name": "Grognet, P"
+        },
+        {
+          "key": "malagnac",
+          "name": "Malagnac, F"
+        },
+        {
+          "key": "denecker",
+          "name": "Denecker, T"
+        },
+        {
+          "key": "lelandais",
+          "name": "Lelandais, G"
+        }
+      ],
+      "abstract_text": "Background A comprehensive understanding of existing literature is essential for developing critical and innovative thinking. The emergence of Large Language Models (LLMs) marks a significant shift in how scientific literature can be accessed and analysed: beyond saving time, they enable broader searches and unexpected discoveries, less influenced by the researcher's preconceptions. Methods In this work, we present a bioinformatics workflow that builds Graphs of Literature Knowledge (GLKs) from published papers. Article metadata are first retrieved from bibliographic databases. Raw texts are then processed by an LLM through a three-step procedure: (1) rewriting original texts into simple, declarative 'statements'; (2) extracting scientific terms of interest ('entities') from these statements; and (3) linking entities whose semantic similarity in the LLM latent space exceeds a given threshold. Results We applied this strategy to a corpus of 70 references on the model fungal species Podospora anserina. More than 1,200 statements were formulated, yielding around 2,000 entities and 222 semantic connections, revealing thematic overlaps between articles from different times and research teams. We illustrate use of the GLK with two approaches: the first is 'top-down', selecting related articles and analysing the entities connecting them, and the second 'bottom-up' approach, choosing an entity and exploring its neighbourhood. Conclusion Overall, GLK provides a free, customisable system that automates mechanical literature synthesis, while keeping human critical thinking at the core of scientific investigation. The complete workflow and dataset are publicly available to support broader applications across diverse scientific fields.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []
