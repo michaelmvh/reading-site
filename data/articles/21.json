@@ -2425,8 +2425,8 @@
           "name": "Tamim Alkhalifah"
         },
         {
-          "key": "du mengze",
-          "name": "Mengze Du"
+          "key": "du meng ze",
+          "name": "Meng‐Ze Du"
         }
       ],
       "abstract_text": "Advances in artificial intelligence (AI) and multi-omics integration are reshaping precision oncology by enabling deeper mechanistic understanding, improved characterization of tumor heterogeneity, and the accelerated discovery of targeted therapeutics. Antimicrobial peptides (AMPs) have emerged as promising candidates for cancer treatment due to their selective cytotoxicity, immunomodulatory properties, and ability to alter the tumor microenvironment. However, their accurate computational identification remains challenging because existing models struggle to capture the complex structural and functional determinants of AMP activity. In this study, we propose GAC-BiTCNN-AMP, a hybrid generative and explainable deep learning framework designed to advance peptide discovery for precision oncology. The architecture integrates a Generative Adversarial Network to enhance data diversity, Capsule Networks to model hierarchical molecular dependencies, and a Bidirectional Temporal Convolutional Neural Network for capturing contextual sequence information. To strengthen biological signal representation, the model incorporates embeddings from advanced protein language model including ProtTrans-T5, UniRep, and ESM-2 alongside a novel PsePSSM-DCT evolutionary descriptor. A wrapper-based XGBoost Forward Feature Selection strategy further refines the feature space by identifying the most discriminative sequence patterns. GAC-BiTCNN-AMP delivers strong predictive performance, achieving 97.42% accuracy and 0.923 MCC in cross-validation, and 95.32% accuracy with 0.914 MCC on the same independent test set. SHapley Additive exPlanations (SHAP) analysis highlights key contributions from the fused latent representations to peptide activity, demonstrating the framework's interpretability at the representation level. By integrating generative modeling, deep representation learning, and explainable AI, this study provides a scalable computational pipeline supporting therapeutic peptide discovery for targeted, immune-modulatory, and precision cancer applications.",
@@ -6269,6 +6269,64 @@
         }
       ],
       "abstract_text": "Abstract Relapsed/refractory (R/R) acute myeloid leukemia (AML) remains a major clinical challenge, particularly in patients previously exposed to hypomethylating agents (HMAs). Despite the widespread use of HMAs in combination with venetoclax, the mechanisms of action and resistance remain poorly defined, and predictive biomarkers are lacking. To address this, we applied the Proximity Network Assay (PNA) (Karlsson et al. 2025. bioRxiv doi:10.1101/2025.06.19.660329), a next-generation single-cell spatial proteomics platform, to longitudinal bone marrow biopsies from 10 R/R AML patients treated with decitabine – 5 complete responders (CR) and 5 non-responders (NR). PNA constructs nanoscale protein interaction maps by combining barcoded antibodies, rolling circle amplification, and proximity-dependent ligation, enabling sequencing-based reconstruction of single-cell protein networks. Each cell yields multiplexed spatial nodes across 155 proteins, allowing simultaneous quantification of protein abundance, colocalization, and polarity with ~50 nm resolution. We employed this approach to capture the dynamic remodeling of the tumor interface and stem cell compartment during therapy. Despite similar blast count prior to treatment, patients who responded to decitabine exhibited higher proportions of monocytes and NK cells. Blasts from responding patients showed increased abundance and colocalization of immune recognition molecules (HLA, B2M), adhesion proteins (CD18, CD43, CD54), and reduced CD45RB. In contrast, CD44 abundance and clustering was increased in blasts from non-responders, with increased abundance of different adhesion proteins (CD62P, CD82, CD26), suggesting differential membrane organization and interaction with the microenvironment and immune effectors. Following decitabine, CR patients maintained lower blast counts, and persistence of higher numbers of immune effector cell frequencies were observed. Early upregulation of CD71 and CD36 on CD34+ cells with a distinct immunophenotypic “proxiome” likely indicates early erythroid recovery and metabolic activation in healthy HSC recovery. CD90 remained elevated in remission marrows, consistent with physiologic HSC expansion. In contrast, non-responding patients retained high CD34 clustering and adhesion molecule abundance, potentially representing a marker of persistent leukemic stem-like cells. Using proximity and abundance features, we trained a classifier to predict response. Prediction modeling utilizing the random forest algorithm was able to discriminate between healthy versus leukemic HSC based on PNA protein interactions (AUC 0.889), with CD36/CD82, CD71/CD71, and B2M/HLA-ABC colocalization emerging as top predictive features based on importance scores. These signatures enabled tracking of clonal evolution across timepoints. This study represents the first longitudinal spatial proteomics analysis of AML response to HMA therapy. PNA reveals dynamic remodeling of the tumor interface and identifies predictive signatures of response and resistance. Integration with methylation-aware Oxford Nanopore Technology sequencing is underway to correlate chromatin accessibility with proteomic remodeling and stem cell fate.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "21ebd2f414eff93bcc070f4fa2741273e9809aee6c1bb51be3b84616bd861641",
+      "identity_keys": [
+        "https://doi.org/10.34133/csbj.0344",
+        "https://openalex.org/W7253884524"
+      ],
+      "title": "De novo design of CXCL12 minibinders with three workflows under a common computational screen",
+      "link": "https://doi.org/10.34133/csbj.0344",
+      "pdf_url": null,
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Computational and Structural Biotechnology Journal",
+      "authors": [
+        {
+          "key": "lin zhihao",
+          "name": "Zhihao Lin"
+        },
+        {
+          "key": "hao zhang",
+          "name": "Hao Zhang"
+        },
+        {
+          "key": "zhou ziqi",
+          "name": "Ziqi Zhou"
+        },
+        {
+          "key": "qiqi zheng",
+          "name": "Qiqi Zheng"
+        },
+        {
+          "key": "hongbin luo",
+          "name": "Hongbin Luo"
+        },
+        {
+          "key": "jia xing",
+          "name": "Xing Jia"
+        },
+        {
+          "key": "li xia",
+          "name": "Xia Li"
+        },
+        {
+          "key": "li qinglin",
+          "name": "Qinglin Li"
+        }
+      ],
+      "abstract_text": "Using CXCL12 as a chemokine target with a flexible receptor-binding region, we compared static-input RFdiffusion, RFdiffusion with MD-derived target conformations, and BindCraft under a common downstream computational screen. All 5,547 candidates were screened with a unified AlphaFold2-multimer protocol (i_pAE < 10 Å, binder pLDDT > 80, ipTM > 0.8, scRMSD < 2.0 Å); the 305 candidates passing this screen were then ranked with Prodigy, and top designs were further assessed with Boltz-2 predictions, short molecular dynamics, and sequence and structural novelty searches. At least one sequence passed the common screen for 56 of 200 recorded BindCraft trajectories (28.0%), 5 of 200 static RFdiffusion backbones (2.5%), and 6 of 200 dynamics-informed RFdiffusion backbones (3.0%). The BindCraft rate was 47.5% when restricted to the 118 sequence-producing trajectories. Static-input and dynamics-informed RFdiffusion yielded similar screening yields, so no increase was detected under these conditions. We performed additional structure predictions for eight selected and eight screen-failed candidates and short molecular dynamics analyses for five selected modeled complexes; none of the five met the prespecified stability criteria. Sequence searches found no significant matches for the five candidates. Structural comparisons identified similarities to known scaffolds. BindCraft yielded a higher proportion of recorded upstream units with at least one passing sequence; this screening-yield measure reflects workflow-specific generation, selection, and compute settings as implemented. The screened candidates provide a starting point for experimental evaluation. Binding to CXCL12 and competition with CXCR4 remain hypotheses for experimental testing.",
       "discovery_sources": [
         {
           "kind": "open_alex",

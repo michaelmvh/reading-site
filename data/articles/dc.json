@@ -6307,6 +6307,36 @@
       "curated_categories": []
     },
     {
+      "id": "dce828a84edc0d985f9e2cba444183b36f43e75d02f3f707f676d3e1b2b67c11",
+      "identity_keys": [
+        "arxiv:2603.18497",
+        "https://doi.org/10.48550/arXiv.2603.18497"
+      ],
+      "title": "Which Partial Recordings Identify a Neural Circuit? Coverage Conditions and a Pooled-Covariance Estimator",
+      "link": "https://doi.org/10.48550/arXiv.2603.18497",
+      "pdf_url": "https://arxiv.org/pdf/2603.18497",
+      "publication_date": "2026-03-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "quilee simeon",
+          "name": "Quilee Simeon"
+        }
+      ],
+      "abstract_text": "Imaging rarely captures a whole circuit at once, so the connectivity matrix $W$ must be inferred from many partial recordings. We study the linear recurrent model $x_{t+1} = W x_t + \\varepsilon_t$ with independent noise in each neuron, using the same-time and one-step covariances recorded across sessions. Pooling these covariances recovers $W$ whenever every pair of neurons is recorded together in some session, but full pair coverage is not necessary. A coverage pattern lists the pairs never recorded together. We give two conditions that every pattern must meet for generic local identification: at most $n(n+1)/6$ of the $n(n-1)/2$ pairs may be missing (40 of 105 for 15 neurons), and missing pairs that involve a small set of neurons must be correspondingly few. Exact computation over every coverage pattern on three to ten neurons (12,005,168 patterns at ten) shows that these conditions are also sufficient there, with the two-neuron circuit the one exception in the zero-diagonal model. For every size we prove three sufficient conditions, including that any $\\lfloor n/3 \\rfloor$ missing pairs are harmless, and conjecture that the two necessary conditions suffice in general. For the nonlinear model $x_{t+1} = W\\phi(x_t) + b_{t+1}$ we state what the pooled estimator converges to and prove contraction for non-negative weights in a Perron-weighted norm; the core algebraic steps are checked in Lean 4. Synthetic experiments on 15- to 300-neuron circuits, in designs that record nearly every pair together, measure the estimator, a lag-covariance screen, and the effects of stimulation, recording fraction, noise and mislabeled cells. An oracle given the inputs and nonlinearity is two to five times more accurate than the estimator.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "dce889cbd9b4674e5464e0ebebce2be667d63f419887dda40500b6db9973fb0f",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66510-4",

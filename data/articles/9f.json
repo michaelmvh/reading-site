@@ -1613,6 +1613,72 @@
       "curated_categories": []
     },
     {
+      "id": "9f3d73839080e25f45318b94e6e240a2f158bac665d984908a96a53874f89399",
+      "identity_keys": [
+        "arxiv:2612.33491",
+        "https://doi.org/10.48550/arXiv.2612.33491"
+      ],
+      "title": "Looped Virtual Cell",
+      "link": "https://doi.org/10.48550/arXiv.2612.33491",
+      "pdf_url": "https://arxiv.org/pdf/2612.33491",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chloe wang",
+          "name": "Chloe Wang"
+        },
+        {
+          "key": "chen xingyu",
+          "name": "Xingyu Chen"
+        },
+        {
+          "key": "adam litterman",
+          "name": "Adam J. Litterman"
+        },
+        {
+          "key": "neal ravindra",
+          "name": "Neal G. Ravindra"
+        },
+        {
+          "key": "benjamin herken",
+          "name": "Benjamin Herken"
+        },
+        {
+          "key": "ann huang",
+          "name": "Ann C. Huang"
+        },
+        {
+          "key": "rui xinyue",
+          "name": "Xinyue Rui"
+        },
+        {
+          "key": "cui haotian",
+          "name": "Haotian Cui"
+        },
+        {
+          "key": "chu ci",
+          "name": "Ci Chu"
+        },
+        {
+          "key": "bo wang",
+          "name": "Bo Wang"
+        }
+      ],
+      "abstract_text": "Virtual cell perturbation models often collapse a dynamic cellular response into a static endpoint expression profile. We introduce Looped Virtual Cell, instantiated as Looped X-Cell, which turns endpoint prediction into a learned recurrent rollout over genes. Rather than predict all genes in one pass, Looped X-Cell repeatedly ranks unresolved genes, commits selected expression values, carries the partial endpoint state forward, and uses lookahead supervision so stages preview genes that will be committed shortly afterward. A scorer-latent outer loop can then revisit the staged rollout through recurrent latent state without directly feeding predicted expression values back into the input. Across four Replogle-Nadig cellular contexts, Looped X-Cell improves endpoint prediction over a fine-tuned X-Cell model, scGPT, scDFM, and a linear baseline under matched held-out perturbation splits. The learned ranks recover Reactome pathways across Th17, Replogle-Nadig, and Marson. Perturbations with similar rollout ranks also tend to target members of the same CORUM protein complex. Component ablations identify staged global ranking and lookahead supervision as the main drivers of HepG2 endpoint gains, while compute sweeps show that inner-loop resolution improves prediction more consistently than outer-loop recurrence. Together, these results show that learned gene rollout is a structured compute axis for virtual-cell endpoint models and an auditable internal trace for perturbation biology.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9f3dd099f0bfe9d1255766aa187f2fa221b5db21e840c24a7e1d2a61b3599d97",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67419-8",

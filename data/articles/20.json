@@ -4586,6 +4586,64 @@
       "curated_categories": []
     },
     {
+      "id": "20aff4f94471f2ac5508f91e6a400eddeb466270736117ede1bdd6d3ac0ae84e",
+      "identity_keys": [
+        "arxiv:2506.17857",
+        "https://doi.org/10.48550/arXiv.2506.17857"
+      ],
+      "title": "AbRank: A Benchmark for Generalizable Antibody-Antigen Binding Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2506.17857",
+      "pdf_url": "https://arxiv.org/pdf/2506.17857",
+      "publication_date": "2025-06-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "aurelien pelissier",
+          "name": "Aurelien Pelissier"
+        },
+        {
+          "key": "chunan liu",
+          "name": "Chunan Liu"
+        },
+        {
+          "key": "akshay nuthanapati",
+          "name": "Akshay Nuthanapati"
+        },
+        {
+          "key": "shao yanjun",
+          "name": "Yanjun Shao"
+        },
+        {
+          "key": "denzler lilian",
+          "name": "Lilian Denzler"
+        },
+        {
+          "key": "andrew martin",
+          "name": "Andrew C. R. Martin"
+        },
+        {
+          "key": "brooks paige",
+          "name": "Brooks Paige"
+        },
+        {
+          "key": "ia iguez inez mar mart rodr",
+          "name": "Mar\\'ia Rodr\\'iguez Mart\\'inez"
+        }
+      ],
+      "abstract_text": "Accurate prediction of antibody-antigen binding affinity can guide therapeutic design and vaccine development. Yet fragmented datasets, measurement noise, heterogeneous assays and study-specific splits make it difficult to assess how well predictors generalize to unfamiliar antibodies and antigens. We introduce AbRank, a unified benchmark integrating 430,636 experimental measurements across 192 antigen groups and 851 structural scaffolds. Its ranking-based framework accounts for experimental uncertainty and encompasses three complementary tasks: affinity maturation, candidate selection (including generative binder verification), and transfer across assays and antibody formats. We find that relative performance depends on the novelty of the binding partners and the experimental objective. Controlling for antibody and antigen similarity between training and test data can reverse model rankings, while predictors that excel at ranking mutations can perform near chance when selecting binders from diverse libraries. Models trained on binding affinity (Kd) also transfer poorly to neutralization potency (IC50) without assay-specific supervision. We envision AbRank as a common reference for developing and evaluating generalizable antibody-antigen binding predictors.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "20b13c8aa8c70c06e3d572245f4336e19a39c9bc5b8c9259d93ecd85f314115b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78588-5",

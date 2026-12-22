@@ -2,6 +2,52 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "9b003417836486b8559ef62fd5f274979405432304b1d067131d5c59501ed0bf",
+      "identity_keys": [
+        "arxiv:2612.34657",
+        "https://doi.org/10.48550/arXiv.2612.34657"
+      ],
+      "title": "Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift",
+      "link": "https://doi.org/10.48550/arXiv.2612.34657",
+      "pdf_url": "https://arxiv.org/pdf/2612.34657v1",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "li yanting",
+          "name": "Yanting Li"
+        },
+        {
+          "key": "lei wang",
+          "name": "Lei Wang"
+        },
+        {
+          "key": "cai wen ye",
+          "name": "Wen-Cai Ye"
+        },
+        {
+          "key": "dai enyan",
+          "name": "Enyan Dai"
+        },
+        {
+          "key": "li liu",
+          "name": "Li Liu"
+        }
+      ],
+      "abstract_text": "Scientific machine learning routinely combines foundation models, neural networks, and tabular learners, yet ensembling heterogeneous predictors under structured shift remains poorly understood. Drug-discovery ADMET assays exemplify this regime, with discrete Bemis-Murcko scaffold shifts, incompatible scales, and shifting paradigm dominance. We diagnose why standard heuristics fail here and establish two structural principles governing reliability and complexity. First, we uncover double blindness in ensemble uncertainty: disagreement misses errors when diverse models trained on the same library share a bias (agreement blindness), while post-stacking fold variance loses opposing shifts cancelled in the average (fold-cancellation blindness). Applying the Law of Total Variance to existing K-fold models yields an exact, parameter-free, single-query three-way ANOVA identity separating both effects, plus a Delta-Method aleatoric-epistemic boundary predicting when calibrated entropy governs binary risk versus when fold sensitivity dominates regression. Second, we establish dual parsimony: a provably dimension-free single-parameter local probe shows that dynamic routers fail not merely from high-dimensional overfitting but from scarce local signal, and linear residual fusion with fold sensitivity beats nonlinear learners. Across 22 TDC-ADMET and 45 external MoleculeNet assays, aligned convex stacking plus fold sensitivity (SCADA) ranks first among 13 ensembles, lifts blind-spot AUROC up to 0.799 externally, and cuts conformal Interval Scores by up to 19.5%.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9b08fab6d5f742432831477fb43e397de79d2e524be4b54de665647368d86076",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69831-0",

@@ -1674,14 +1674,16 @@
       "id": "904d71288518a24a68d5f0b7212b0e6fa80131526959c7671c3931993367b985",
       "identity_keys": [
         "biorxiv:10.64898/2026.08.23.746524v2",
+        "biorxiv:10.64898/2026.08.23.746524v3",
         "https://doi.org/10.64898/2026.08.23.746524",
         "https://www.biorxiv.org/content/early/2026/08/26/2026.08.23.746524.source.xml",
-        "https://www.biorxiv.org/content/early/2026/11/30/2026.08.23.746524.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.08.23.746524.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.08.23.746524.source.xml"
       ],
       "title": "ppigFinder: an integrated desktop application for bacterial genome annotation and AlphaFold 3 based protein protein interaction screening",
       "link": "https://doi.org/10.64898/2026.08.23.746524",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.23.746524v2.full.pdf",
-      "publication_date": "2026-11-30",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.08.23.746524v3.full.pdf",
+      "publication_date": "2026-12-21",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2367,6 +2369,56 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "906d0c713a759a8bbc7cd24187520a81e43d5174385ed05efaa39c5558d1c133",
+      "identity_keys": [
+        "arxiv:2612.32532",
+        "https://doi.org/10.48550/arXiv.2612.32532"
+      ],
+      "title": "Snapshot 3D Fluorescence Microscopy by PSF Engineering",
+      "link": "https://doi.org/10.48550/arXiv.2612.32532",
+      "pdf_url": "https://arxiv.org/pdf/2612.32532",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "danielle sapir",
+          "name": "Danielle Sapir"
+        },
+        {
+          "key": "cohen ori refael",
+          "name": "Ori Refael Cohen"
+        },
+        {
+          "key": "ileimi leen",
+          "name": "Leen Ileimi"
+        },
+        {
+          "key": "noam zoref",
+          "name": "Noam Zoref"
+        },
+        {
+          "key": "alalouf onit",
+          "name": "Onit Alalouf"
+        },
+        {
+          "key": "shechtman yoav",
+          "name": "Yoav Shechtman"
+        }
+      ],
+      "abstract_text": "Three-dimensional fluorescence microscopy trades acquisition speed and phototoxicity against axial coverage, which limits volumetric imaging of live, dynamic samples. We present genZ, a snapshot 3D microscopy framework that combines point-spread-function (PSF) engineering, with a deep learning network that reconstructs a 16-plane z-stack from one or two 2D frames in a single forward pass. genZ is trained on the largest paired experimental dataset to date of PSF-encoded and conventionally scanned z-stacks, which we provide here, and learns the acquisition plane of the system jointly with the network (zSelect). A physics-informed consistency constraint of repropagating through a model of the experimental PSF improves single-frame reconstruction from the PSF-encoded channel, and a dual-channel configuration, which acquires a standard and a PSF-encoded frame simultaneously, preserves near-focus detail while sustaining reconstruction farther from focus, enabling volumetric reconstruction of a live-cell time-lapse without z-scanning. Using a differentiable forward model, we also learn the phase mask end-to-end: masks learned for mitochondria, microtubules or both converge in simulation to one family of compact, depth-encoding PSFs that reconstruct better than a classical Tetrapod mask and generalize across structures. The method is also demonstrated to work on a second microscope via retraining, showing that genZ offers an accessible, scalable route to snapshot 3D imaging of live cells.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

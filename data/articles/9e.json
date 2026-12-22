@@ -368,6 +368,36 @@
       "curated_categories": []
     },
     {
+      "id": "9e176ca6634f16ed7c19f38a916904203c3e2341dec95abf922d3a02aee6e93f",
+      "identity_keys": [
+        "arxiv:2612.32820",
+        "https://doi.org/10.48550/arXiv.2612.32820"
+      ],
+      "title": "Ensemble Learning Outperforms BioPathNet in Knowledge Graph-Based Gene Prediction for Progeroid Aging Models, Neurodegenerative, and Monogenic Metabolic Disorders",
+      "link": "https://doi.org/10.48550/arXiv.2612.32820",
+      "pdf_url": "https://arxiv.org/pdf/2612.32820v1",
+      "publication_date": "2026-12-20",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "abolfazl alipour",
+          "name": "Abolfazl Alipour"
+        }
+      ],
+      "abstract_text": "Biomedical knowledge graphs rank candidate disease genes, yet random edge splits can inflate performance through memorization, gene popularity, and information leakage. Such evaluations measure profile completion rather than prediction for an unseen disease. We evaluated gene ranking under disease holdout, withholding each target disease, close relatives, and related labels from training while retaining phenotype context. The primary cohort comprised segmental progeroid aging models, neurodegenerative disorders, and monogenic metabolic disorders. We compared BioPathNet, a Neural Bellman-Ford graph neural network that uses path-based reasoning, with gene degree, personalized PageRank, their equal percentile-rank consensus, and a target-label-free ensemble combining gradient boosting, matrix factorization, and phenotype-similarity voting. The ensemble outperformed BioPathNet and recovered withheld genes near the top most strongly in most disease groups, whereas BioPathNet outperformed degree and PageRank alone but performed comparably to their consensus. In seen-disease completion, BioPathNet achieved the best average ranking, although supervision counting matched its top-ten recovery and recovery of later-reported genes remained near zero for every method. Reanalysis of published splits showed diseases described as unseen remained in training supervision in most areas, and a simple disease-similarity rule beat published BioPathNet in cardiovascular drug ranking and nearly tied it in adrenal ranking. Our results suggest that the ensemble may provide a strong first-line approach for unseen diseases, under an hour on a CPU in checked runs versus about a day of GPU training for one BioPathNet seed on the primary cohort. Results support phenotype-guided transfer first for unseen diseases, graph models for completion, and disease-level holdout with simple baselines before discovery claims.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9e1d0c33168c8baa2664ecd3d036f1e4975c80681910f13ab7d8bbcb4a124c40",
       "identity_keys": [
         "https://doi.org/10.61919/zhzayt81",
@@ -1357,7 +1387,7 @@
         },
         {
           "key": "kalinin sergei",
-          "name": "Sergei Kalinin"
+          "name": "Sergei V. Kalinin"
         },
         {
           "key": "baker david",
@@ -3359,16 +3389,17 @@
     {
       "id": "9e8ff5bc62adcc8aeb553d028619b82fc27fd753dcf7529b65098fb3debba1b3",
       "identity_keys": [
+        "https://doi.org/10.1038/s41592-026-03293-6",
         "https://doi.org/10.64898/2025.12.30.696949",
         "https://openalex.org/W7125529673"
       ],
       "title": "Template-based RNA structure prediction advanced through a blind code competition",
-      "link": "https://doi.org/10.64898/2025.12.30.696949",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/12/30/2025.12.30.696949.full.pdf",
-      "publication_date": "2025-12-30",
+      "link": "https://doi.org/10.1038/s41592-026-03293-6",
+      "pdf_url": "https://www.nature.com/articles/s41592-026-03293-6.pdf",
+      "publication_date": "2026-12-21",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Nature Methods",
       "authors": [
         {
           "key": "lee youhan",
@@ -3607,7 +3638,7 @@
           "name": "Rhiju Das"
         }
       ],
-      "abstract_text": "Automatically predicting RNA 3D structure from sequence remains an unsolved challenge in biology and biotechnology. Here, we describe a Kaggle code competition engaging over 1700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical error of the winners of the recent CASP16 competition. Unexpectedly, the top Kaggle strategy involved a pipeline for discovering 3D templates, without the use of deep learning. We integrated this template-modeling pipeline and other Kaggle strategies to develop a single model RNAPro that retrospectively outperformed individual Kaggle models on the same test set. These results suggest a growing importance of template-based modeling in RNA structure prediction.",
+      "abstract_text": "Automatically predicting RNA three-dimensional (3D) structure from sequence remains an unsolved challenge in biology and biotechnology. Here we describe a Kaggle code competition engaging over 1,700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical error of the winners of the recent CASP16 (16th Critical Assessment of Structure Prediction) competition. Unexpectedly, the top Kaggle strategy involved a pipeline for discovering 3D templates, without the use of deep learning. We integrated this template-modeling pipeline and other Kaggle strategies to develop a single model, RNAPro, that retrospectively outperformed individual Kaggle models on the same test set. These results suggest a growing importance of template-based modeling in RNA structure prediction.",
       "discovery_sources": [
         {
           "kind": "open_alex",

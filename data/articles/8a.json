@@ -335,6 +335,48 @@
       ]
     },
     {
+      "id": "8a12c8c187a8283461aee7c0fd75e804ff2d8303a8a04b12819323f4333fb20a",
+      "identity_keys": [
+        "arxiv:2601.22971",
+        "https://doi.org/10.48550/arXiv.2601.22971"
+      ],
+      "title": "Dynamic modelling and evaluation of preclinical trials in acute leukaemia",
+      "link": "https://doi.org/10.48550/arXiv.2601.22971",
+      "pdf_url": "https://arxiv.org/pdf/2601.22971",
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "asche julian",
+          "name": "Julian W\\\"asche"
+        },
+        {
+          "key": "ludwig romina",
+          "name": "Romina Ludwig"
+        },
+        {
+          "key": "irmela jeremias",
+          "name": "Irmela Jeremias"
+        },
+        {
+          "key": "christiane fuchs",
+          "name": "Christiane Fuchs"
+        }
+      ],
+      "abstract_text": "Dynamic models are widely used to mathematically describe biological phenomena that evolve over time. One important area of application is leukaemia research, where leukaemia cells are genetically modified in preclinical studies to explore new therapeutic targets for reducing leukaemic burden. In advanced experiments, these studies are often conducted in mice and generate time-resolved data, the analysis of which may reveal growth-inhibiting effects of the investigated gene modifications. However, the experimental data is oftentimes evaluated using statistical tests which compare measurements from only two different time points. This approach does not only reduce the time series to two instances but also neglects biological knowledge about cell mechanisms. Such knowledge, translated into mathematical models, expands the power to investigate and understand effects of modifications on underlying mechanisms based on experimental data. We utilise two population growth models -- an exponential and a logistic growth model -- to capture cell dynamics over the whole experimental time horizon and to consider all measurement times jointly. This approach enables us to derive modification effects from estimated model parameters. We demonstrate that the exponential and logistic growth model recognise simulated scenarios more reliably than a statistical test. Moreover, we apply the population growth models to evaluate the efficacy of candidate gene knockouts in patient-derived xenograft models of acute leukaemia.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8a164ce7b3233a3a0bcce586339a3ed32ade27f93a892d67fd715b186bdfbedc",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.09.757882v2",
@@ -424,6 +466,66 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "8a1b71f04f7b56b11caa5a69eb7a2ac6044f485400e8e24deaa769f2ff7453d5",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.04.02.716219v2",
+        "https://doi.org/10.64898/2026.04.02.716219",
+        "https://www.biorxiv.org/content/early/2026/04/06/2026.04.02.716219.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.04.02.716219.source.xml"
+      ],
+      "title": "sctrial: Design-Aware Participant-Level Inference for Longitudinal Single-Cell Studies",
+      "link": "https://doi.org/10.64898/2026.04.02.716219",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.04.02.716219v2.full.pdf",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "vasanthakumari",
+          "name": "Vasanthakumari, P"
+        },
+        {
+          "key": "valencia",
+          "name": "Valencia, I"
+        },
+        {
+          "key": "aghmiouni",
+          "name": "Aghmiouni, M. R"
+        },
+        {
+          "key": "magana",
+          "name": "Magana, B"
+        },
+        {
+          "key": "osrodek",
+          "name": "Osrodek, M"
+        },
+        {
+          "key": "le",
+          "name": "Le, A"
+        },
+        {
+          "key": "coleman",
+          "name": "Coleman, K"
+        },
+        {
+          "key": "omar",
+          "name": "Omar, M. N"
+        }
+      ],
+      "abstract_text": "Background Longitudinal single-cell studies seek to determine how molecular programs change within participants and whether those changes differ between treatment or response groups. Unequal cell yields, repeated sampling, and heterogeneous responses make the choice of contrast and participant weighting central to interpretation. These studies require a framework that connects the clinical question to the quantity estimated, its uncertainty, and the participants supporting the result. Results We present sctrial, an open-source Python framework that maps longitudinal, paired, and cross-sectional study designs to participant-level estimands. Integrated with AnnData and scverse, sctrial combines difference-in-differences, within-participant changes, standardized between-group comparisons, and response-stratified contrasts with wild cluster bootstrap inference, participant-level permutation testing, influence diagnostics, individual trajectories, and pathway analysis matched to the original contrast. We evaluated sctrial across 93 hierarchical simulation scenarios comprising 32.0 million method-gene results, varying participant numbers, signal architecture, effect magnitude, cell yield, missing visits, arm imbalance, and effect heterogeneity. Its change-score implementation maintained global-null Type I error rates of 4.5-5.5%, with detection power comparable to calibrated pseudobulk methods. At 2,000 tested genes, this implementation completed analysis in 1.83 seconds, 5.8-fold faster than limma-voom and more than 70-fold faster than dreamlet and NEBULA on the benchmark hardware. We applied sctrial to six clinical datasets spanning triple-negative breast cancer chemoimmunotherapy, melanoma immunotherapy, COVID-19 severity, BNT162b2 vaccination, acute myeloid leukemia chemotherapy, and chimeric antigen receptor T cell therapy. Across the clinical applications, sctrial linked group-level estimates to individual trajectories, participant influence, and contrast-specific pathway enrichment. Conclusions sctrial provides a unified framework for estimating and interrogating molecular changes across clinical study designs. It connects treatment-arm comparisons, response-associated trajectories, and disease-severity differences to explicit estimands and participant-level evidence, supporting reproducible interpretation of clinical single-cell studies. Software, documentation, and tutorials are available at https://www.omar-lab.com/sctrial/.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

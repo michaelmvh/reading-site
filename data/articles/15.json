@@ -7030,6 +7030,52 @@
       "curated_categories": []
     },
     {
+      "id": "15d98893db10e0a4d342c983eb856f5225ce827aa936d2ae51e00a9c23f6849a",
+      "identity_keys": [
+        "arxiv:2612.31749",
+        "https://doi.org/10.48550/arXiv.2612.31749"
+      ],
+      "title": "RITE: Relation-Informed Teacher Evidence-based Continual Multi-Teacher Distillation for Field Robot Onboard Perception",
+      "link": "https://doi.org/10.48550/arXiv.2612.31749",
+      "pdf_url": "https://arxiv.org/pdf/2612.31749",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "lin yiyuan",
+          "name": "Yiyuan Lin"
+        },
+        {
+          "key": "cole regnier",
+          "name": "Cole Regnier"
+        },
+        {
+          "key": "combs david",
+          "name": "David Combs"
+        },
+        {
+          "key": "gold kaitlin",
+          "name": "Kaitlin Gold"
+        },
+        {
+          "key": "jiang yu",
+          "name": "Yu Jiang"
+        }
+      ],
+      "abstract_text": "Robots deployed over long periods must learn to segment new classes while running in real time on embedded computers. Training datasets are usually annotated separately, with each labeling a single class. If classes are nested (e.g., disease lesions on a plant canopy), a negative label in one dataset can be false in another. Whether such a label can be trusted depends on the class relation, a dependence that existing continual segmentation methods do not model. We present Relation-Informed Teacher Evidence (RITE), a continual distillation framework that integrates one teacher per class into a single lightweight student. Its core mechanism, relation-informed supervision validity masking, uses known class relations to interpret teacher predictions on negative pixels: a confident subclass teacher marks the negative label as unreliable and replaces it with a soft target, whereas a confident disjoint-class teacher confirms it. Output distillation, feature alignment, prototype regularization, and a bounded replay buffer preserve earlier classes. On four vineyard classes (canopy, berry, downy mildew, and powdery mildew), RITE achieves 69.87\\% mIoU, 9.05\\% above the strongest compared continual segmentation method, with 0.95\\% forgetting, and its mIoU stays between 68.95\\% and 69.87\\% across six training orders. On an NVIDIA Jetson AGX Orin onboard a vineyard robot, the student processes 4096\\,\\texttimes\\,3000 images at 5.86 FPS, and its disease severity estimates closely match those of the teachers and of human scouting. Code is available at https://anonymous.4open.science/r/RITE-8753/",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "15db6c97f30c5c1535de8bcd6ecce06b4a7e09761099bbae912db8ec4d0ce475",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76793-w",

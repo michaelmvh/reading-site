@@ -2138,6 +2138,46 @@
       ]
     },
     {
+      "id": "846dd2274f26c6ffcee85206297bb0401b4d56c7a46342cdf239fe1d5e413188",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.20.752977v2",
+        "https://doi.org/10.64898/2026.09.20.752977",
+        "https://www.biorxiv.org/content/early/2026/09/25/2026.09.20.752977.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.09.20.752977.source.xml"
+      ],
+      "title": "ProteoScopeR: A Shiny Workflow for Method Comparison and Reproducible Quantitative Proteomics Analysis",
+      "link": "https://doi.org/10.64898/2026.09.20.752977",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.20.752977v2.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "gao",
+          "name": "Gao, B"
+        },
+        {
+          "key": "zhao",
+          "name": "Zhao, H"
+        },
+        {
+          "key": "qian",
+          "name": "Qian, J"
+        }
+      ],
+      "abstract_text": "ProteoScopeR is an R package and Shiny application for comparing and documenting quantitative proteomics workflows. Users can inspect data quality, compare normalization and missing-data strategies, and fit differential abundance models within a common experimental design. For each model, ProteoScopeR records the input matrix and analysis settings so investigators can distinguish the effects of preprocessing from those of model choice. Investigators can review optional external recommendations, record their decisions and lock the approved workflow. Exports include a combined PDF report, intermediate matrices, statistical results and a replay script. We illustrate matched-input model comparisons using aqueous humor proteomics data and evaluate sensitivity to missing-value handling using the IonStar spike-in benchmark and controlled masking. These examples show how investigators can trace a result to the choices that produced it and assess its sensitivity to alternative workflows.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "84715c3dd70fd306f4379902a05f11ce5dec2fac335e1bf1c9ee64b5b106893c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72922-7",
@@ -3753,13 +3793,15 @@
       "id": "84a6186559ec93c4eb0fe698f1cb25f42f705b9386464c611113ea2dd7c831e2",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.06.771780v1",
+        "biorxiv:10.64898/2026.12.06.771780v3",
         "https://doi.org/10.64898/2026.12.06.771780",
-        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.06.771780.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.06.771780.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.06.771780.source.xml"
       ],
-      "title": "Benchmarking scale, reference-population, and smoothness-frontier sensitivity in spatial cell-type colocalization",
+      "title": "Benchmarking spatial cell-type colocalization under heterogeneous tissue composition",
       "link": "https://doi.org/10.64898/2026.12.06.771780",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771780v1.full.pdf",
-      "publication_date": "2026-12-09",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771780v3.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -3773,7 +3815,7 @@
           "name": "Jung, H"
         }
       ],
-      "abstract_text": "Motivation: Cell-type colocalization statistics are widely used in multiplexed imaging to infer immune engagement or exclusion, yet pipelines test different null hypotheses and handle tissue heterogeneity differently, confounding biological signal with methodological sensitivity. Results: Fixing one target estimand (short-range r = 20 m cell-cell dependence beyond local composition), we audit nine workflows (squidpy, imcRtools classic/histoCAT, homog./inhom. spicyR, mgcv GAM, CRAWDAD, tile shuffling, inhom. K) plus KAMP across simulations and 1,056 breast cancer IMC cores (935 patients, METABRIC and Basel). Divergences reflect estimand mismatch, smoothing/sub-scale bias, and a CRAWDAD v1.0.1 rare-reference self-cell asymmetry. Workflows call 1-18/18 Holm-significant contrasts and flip signs across references and shuffle widths. A smoothness fragility frontier flags sharp borders (c*25 < 1), and epithelial-conditioned optimal-transport sensitivity reduces CD8+ T-cell deficits in METABRIC (-0.60 to -0.067 pp/neighbor) and T-cell deficits in Basel (-1.14 to -0.125, with TOST equivalence only at MQ = 0 for {+/-}0.15/{+/-}0.25 pp, ER-/Grade 3 residuals, and 4/4 positive controls preserved). Availability and implementation: Benchmark and Python sensitivity scripts are in Supplementary Code and archived at https://doi.org/10.5281/zenodo.24913235. Supplementary information: Audit tables, verbatim code calls, and self-contained mathematical notes appear in Supplementary_Data.pdf.",
+      "abstract_text": "In multiplexed imaging cytometry, the choice of reference population and spatial null model can reverse the sign of a cell-type colocalization conclusion even when the cells and contact definition remain unchanged. We evaluated widely used spatial colocalization workflows at a fixed contact radius across complementary controlled simulations and two breast cancer imaging mass cytometry (IMC) cohorts (METABRIC and Basel), matching spatial geometry, background designs, or eligible tissue cores within each comparison. In METABRIC, changing the reference population from all cells to non-epithelial cells switched fibroblast-CD8 T-cell conclusions from multiplicity-adjusted enrichment to depletion across three workflow families: global label permutation, spatial generalized additive modeling, and tile shuffling. Descriptive analyses restricted to identical tissue cores confirmed opposite signs across all three families. In paired simulations, image-wide permutation tests frequently rejected under spatially varying composition without local interaction, whereas spatially conditioned workflows reduced composition-driven rejection while trading off weak-clustering detection against sensitivity to abrupt tissue boundaries. A version-specific audit of CRAWDAD v1.0.1 further documented sign reversals across shuffle widths in both cohorts, with narrow-width METABRIC direction sensitive to orientation and matched-index shuffle realization, and isolated fixed-buffer anchoring behind pervasive negative rejection under uniform rare-cell labeling where matched standard tile shuffling showed little or no rejection. Colocalization studies should explicitly report the reference population, null model, spatial scale, and software version alongside matched sensitivity checks.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

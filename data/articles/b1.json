@@ -3288,6 +3288,52 @@
       "curated_categories": []
     },
     {
+      "id": "b195041c865cca306c89181ec4e024d4d3a0869a3e9ed82b2cc7fa723f5d5261",
+      "identity_keys": [
+        "arxiv:2612.34612",
+        "https://doi.org/10.48550/arXiv.2612.34612"
+      ],
+      "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+      "link": "https://doi.org/10.48550/arXiv.2612.34612",
+      "pdf_url": "https://arxiv.org/pdf/2612.34612v1",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "daud muhammad",
+          "name": "Muhammad Daud"
+        },
+        {
+          "key": "cedric damour",
+          "name": "Cedric Damour"
+        },
+        {
+          "key": "du huynh",
+          "name": "Du Huynh"
+        },
+        {
+          "key": "jingbo wang",
+          "name": "Jingbo Wang"
+        },
+        {
+          "key": "cadet frederic",
+          "name": "Frederic Cadet"
+        }
+      ],
+      "abstract_text": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these dependencies, but explicitly incorporating higher-order interactions increases the number of candidate features. We introduce the Quantum Epistasis Model (QEM), a supervised variational quantum framework that represents genotype-to-fitness relationships through computational-basis probabilities. QEM combines a parameterized epistatic phase Hamiltonian with continuous-time quantum-walk evolution on the genotype hypercube, allowing nonlinear fitness dependencies to emerge from pairwise phase interactions. Using progressive layerwise optimization, we evaluate QEM on the experimentally characterized mTagBFP2-mKate2 landscape of $2^{13}=8192$ genotypes. QEM achieves a test $R^2$ of 0.9384 using 106 variational parameters, outperforming pairwise Walsh regression and achieving accuracy comparable to third-order Walsh models. The nonlinear MoCHI benchmark achieves higher predictive accuracy with more parameters in the investigated pairwise configuration. Progressive layerwise optimization achieves approximately 26-fold lower training mean squared error than direct full-circuit optimization at depth $L=15$ in the investigated comparison. Walsh spectral analysis reveals higher-order components in the learned fitness representation despite the pairwise phase Hamiltonian. Removing these components increases test RMSE by 43.7\\%, demonstrating their contribution to predictive accuracy. These findings establish QEM as a structured quantum approach to epistatic fitness prediction, capable of generating useful higher-order dependencies without explicitly parameterizing higher-order phase interactions.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b1968b1c5f7759fcc6a62e07ed13524f88b73f718faac63eb7dd9488552d4a58",
       "identity_keys": [
         "https://doi.org/10.1360/csb-2026-0591",
@@ -3659,13 +3705,15 @@
       "id": "b1ad14f91a35e856957e9de4f55296bc8f25cd84496324a8b0ff99cc035ff674",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.02.770983v1",
+        "biorxiv:10.64898/2026.12.02.770983v2",
         "https://doi.org/10.64898/2026.12.02.770983",
-        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770983.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/03/2026.12.02.770983.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.02.770983.source.xml"
       ],
       "title": "KOBE: an integrated toolkit for evolutionary genomics analysis on multi-species A-to-I RNA editomes",
       "link": "https://doi.org/10.64898/2026.12.02.770983",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770983v1.full.pdf",
-      "publication_date": "2026-12-03",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770983v2.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4561,24 +4609,24 @@
           "name": "Tsutomu Matsui"
         },
         {
-          "key": "khanh nguyen",
-          "name": "Khanh Nguyen"
+          "key": "hung khanh nguyen",
+          "name": "Khanh Hung Nguyen"
         },
         {
           "key": "namrata udeshi",
           "name": "Namrata D. Udeshi"
         },
         {
-          "key": "pellock sam",
-          "name": "Sam Pellock"
+          "key": "pellock samuel",
+          "name": "Samuel J. Pellock"
         },
         {
           "key": "gray nathanael",
           "name": "Nathanael Gray"
         },
         {
-          "key": "qin wei",
-          "name": "Wei Qin"
+          "key": "forrest ines",
+          "name": "Ines Forrest"
         },
         {
           "key": "brian hie",
@@ -4988,6 +5036,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "b1d21c01362213e6e2385659e9c1934ca665586635f7ed71a6d5e2e6ee3f1ded",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774526v1",
+        "https://doi.org/10.64898/2026.12.16.774526",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.16.774526.source.xml"
+      ],
+      "title": "Our Losses, Your Gain: GPU-powered contrastive learning protocols to dissect chemical space",
+      "link": "https://doi.org/10.64898/2026.12.16.774526",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774526v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "pickering",
+          "name": "Pickering, I"
+        },
+        {
+          "key": "surendran",
+          "name": "Surendran, A"
+        },
+        {
+          "key": "pushpagiri",
+          "name": "Pushpagiri, S. R"
+        },
+        {
+          "key": "pasaylo",
+          "name": "Pasaylo, M. N. A"
+        },
+        {
+          "key": "miranda quintana",
+          "name": "Miranda Quintana, R. A"
+        }
+      ],
+      "abstract_text": "Molecular fingerprints are arguably the most widely used molecular representation method in cheminformatics, but they are sparse, high-dimensional, and cannot be easily inverted, which makes them inconvenient as chemical space coordinates. A set of continuous, invertible coordinates would support many applications, such as molecule interpolation and property optimization. Autoencoders trained on SMILES strings are a natural way to provide this continuous and invertible alternative, but a reconstruction objective alone does not organize the resulting latent space, so structurally similar molecules are not guaranteed to be neighbors. Contrastive learning addresses this, but with a high cost, since established supervised contrastive methods require O(B2) time and memory for a batch of B samples, and need costly data augmentation methods and hand-tuned labeling procedures. Here, we propose an approach that bypasses these bottlenecks, through the use of specially constructed loss terms and a distinct weak supervision method. First, we introduce the N-ary MSD loss, which contrasts whole label groups through their sums, instead of comparing every pair of samples, reducing the algorithmic complexity to $O(B)$ on batch samples in certain regimes. Second, we replace explicit construction of labeled examples by BitBIRCH Cluster Weak Supervision (BBCWS), which assigns labels in O(N) time by clustering fingerprints directly, and which together with the N-ary MSD loss, reproduces the latent-space structure obtained by other labeling procedures. Finally, we introduce a Tanimoto weight that biases dissimilar pairs of fingerprints apart, which increases the Spearman rank correlation of the latent representations with respect to established contrastive approaches. All these methods are implemented in the open-source NaryCL package.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -5111,6 +5111,72 @@
       "curated_categories": []
     },
     {
+      "id": "dbdaaa38d11658ef697e0343abf4f5498105b027d6a4c85880453e1b6f87a491",
+      "identity_keys": [
+        "arxiv:2612.33788",
+        "https://doi.org/10.48550/arXiv.2612.33788"
+      ],
+      "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+      "link": "https://doi.org/10.48550/arXiv.2612.33788",
+      "pdf_url": "https://arxiv.org/pdf/2612.33788v1",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "li yanjing",
+          "name": "Yanjing Li"
+        },
+        {
+          "key": "shayaan uddin",
+          "name": "Shayaan Uddin"
+        },
+        {
+          "key": "didi kieran",
+          "name": "Kieran Didi"
+        },
+        {
+          "key": "kazman maxwell",
+          "name": "Maxwell W. Kazman"
+        },
+        {
+          "key": "corley nathaniel",
+          "name": "Nathaniel Corley"
+        },
+        {
+          "key": "brent rafael",
+          "name": "Rafael I. Brent"
+        },
+        {
+          "key": "krishna rohith",
+          "name": "Rohith Krishna"
+        },
+        {
+          "key": "fanglei xue",
+          "name": "Fanglei Xue"
+        },
+        {
+          "key": "feng hanqi",
+          "name": "Hanqi Feng"
+        },
+        {
+          "key": "baker david",
+          "name": "David Baker"
+        }
+      ],
+      "abstract_text": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "dbdcc78a287bbfca1717be2fc2ea450235236bc6154523c17ce5c4e17e2f39dc",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75319-8",

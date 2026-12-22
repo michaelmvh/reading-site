@@ -2936,13 +2936,15 @@
       "id": "7e4d8b45316d4bbf68eca40c9c6614b30771d8bf39d1d769c450044179e7615a",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.09.772473v1",
+        "biorxiv:10.64898/2026.12.09.772473v2",
         "https://doi.org/10.64898/2026.12.09.772473",
-        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.09.772473.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/09/2026.12.09.772473.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.09.772473.source.xml"
       ],
       "title": "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors",
       "link": "https://doi.org/10.64898/2026.12.09.772473",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772473v1.full.pdf",
-      "publication_date": "2026-12-09",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772473v2.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2952,11 +2954,19 @@
           "name": "Hu, Y"
         },
         {
+          "key": "xu",
+          "name": "Xu, Q"
+        },
+        {
+          "key": "li",
+          "name": "Li, X"
+        },
+        {
           "key": "liao",
           "name": "Liao, C"
         }
       ],
-      "abstract_text": "MicroRNA (miRNA) target-site predictors are used to judge whether sequence variants in target sites weaken regulation, yet they are trained and evaluated only on whether a site is bound. We define the property this use relies on, site-level perturbation response, as an evaluation task distinct from binding-site and target-gene prediction. It comprises four capabilities: calling the direction of an edit's effect, ordering edits by effect size, responding to the part of the duplex that changed, and detecting whether an edit has an effect at all. Because perturbation data contain shortcuts, each primary metric is built so that a predictor-free reference scores 0.5. We benchmark seven predictors on three experimental resources: 1,895 curated wild-type-mutant pairs, 2,277 double mutants of a miR-17 site and 5,040 reporter site pairs. Conventional metrics mostly measured shortcuts; a seed-match lookup reached 0.950 concordance. After control, the capabilities dissociated, and no predictor was strong on all four. Classical tools led on noncanonical sites but could not rank substitutions at the same positions. Effect detection depended on the score scale: on raw probabilities the Manakov CNN missed real effects, but compared by rank it detected them as well as the other learned models. We release the benchmark with guidance for users and developers.",
+      "abstract_text": "MicroRNA (miRNA) target-site predictors, trained only to recognise binding, are used to judge whether sequence variants in target sites weaken regulation, yet whether their score changes follow measured effects has not been tested. We formalize the property this use relies on, site-level perturbation response, as an evaluation task with four endpoints: the direction of an edit's effect, the ordering of edits, the response to the part of the duplex that changed, and whether an edit has an effect at all. Because perturbation data contain shortcuts, each primary metric is built so that a predictor-free reference scores 0.5. We benchmark seven predictors on three experimental resources: 1,895 curated wild-type-mutant pairs, 2,277 double mutants of a miR-17 site and 5,040 reporter site pairs. Conventional metrics mostly measured shortcuts: a seed-match lookup reached 0.950 concordance, and a position-based heuristic exceeded every predictor on the mutagenesis landscape. After control, the capabilities dissociated and no predictor was reliable in every scenario. Classical tools led on noncanonical sites but could not rank substitutions at the same positions, and most predictors defaulted to one direction when seed-3' spacing changed. We release the benchmark with scenario-specific guidance for choosing predictors.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
@@ -6189,6 +6199,65 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "7eb41c19f9470e3fbc54c3a94e7f6b2f330a02bf2d68006902401818ed6f8342",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.20.775582v1",
+        "https://doi.org/10.64898/2026.12.20.775582",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.20.775582.source.xml"
+      ],
+      "title": "Scoring-Function Decomposition Reveals Divergent Binding-Site Rankings in RNA-Targeted Virtual Screening of SARS-CoV-2 SL4",
+      "link": "https://doi.org/10.64898/2026.12.20.775582",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775582v1.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dutta",
+          "name": "Dutta, S"
+        },
+        {
+          "key": "kim",
+          "name": "Kim, Y"
+        },
+        {
+          "key": "jose",
+          "name": "Jose, M"
+        },
+        {
+          "key": "thangappan",
+          "name": "Thangappan, J"
+        },
+        {
+          "key": "sardar",
+          "name": "Sardar, S"
+        },
+        {
+          "key": "lee",
+          "name": "Lee, Y"
+        },
+        {
+          "key": "wu",
+          "name": "Wu, S"
+        },
+        {
+          "key": "lee",
+          "name": "Lee, S.-G"
+        }
+      ],
+      "abstract_text": "RNA-targeted virtual screening is confounded by heterogeneous binding sites and empirical scoring functions, yet how these factors influence compound prioritization within a single RNA target remains poorly characterized. Using SARS-CoV-2 stem-loop 4 (SL4; PDB entry 8CQ1), we screened 2,003 compounds with documented ROBIN nucleic acid-target activity against four structurally distinct regions of the same hairpin. Five cross-region candidates were characterized by density functional theory, site-specific re-docking, structural-class analysis, and chemical-space profiling. The aggregate RxDock score (TOTAL) and its intermolecular components (INTER) produced divergent binding-site rankings. Neither prior RNA structural-class annotations nor STaR physicochemical compliance consistently predicted favorable SL4 INTER scores. Of four compounds evaluated experimentally, only C273-0461 produced a clear concentration-dependent TO-PRO-3 displacement-like response (apparent IC50 = 53.6 +/- 21.0 uM), without establishing direct binding affinity or site specificity. Five 500-ns molecular dynamics trajectories revealed region-dependent structural rearrangements, including persistent C36-associated stacking in the complex initiated at the looped-out U12-associated region and dynamic stacking within the apical loop. Together, these results show that at this target aggregate docking scores and prior activity annotations are insufficient on their own to prioritize binding sites within structured RNA, and that multi-region score decomposition provides a practical diagnostic for such RNA-targeted screening campaigns. These analyses also provide a basis for benchmarking docking performance against experimentally annotated outcomes.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

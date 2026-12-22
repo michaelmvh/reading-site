@@ -3040,6 +3040,50 @@
       "curated_categories": []
     },
     {
+      "id": "c1818e65421378905f929f110d4d3fd065edea5baa6851d02c5f27ec67f3f406",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.30.755660v2",
+        "https://doi.org/10.64898/2026.09.30.755660",
+        "https://www.biorxiv.org/content/early/2026/10/06/2026.09.30.755660.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.09.30.755660.source.xml"
+      ],
+      "title": "pre-miRBench: a multispecies benchmark and reference model for animal precursor microRNA prediction",
+      "link": "https://doi.org/10.64898/2026.09.30.755660",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.30.755660v2.full.pdf",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "tzimotoudis",
+          "name": "Tzimotoudis, D"
+        },
+        {
+          "key": "chatzitolios",
+          "name": "Chatzitolios, V. K"
+        },
+        {
+          "key": "alexiou",
+          "name": "Alexiou, P"
+        },
+        {
+          "key": "georgakilas",
+          "name": "Georgakilas, G"
+        }
+      ],
+      "abstract_text": "Motivation: Precursor microRNA (pre-miRNA) prediction is used to prioritize genomic hairpins for miRNA annotation. Published predictors are trained and evaluated on different species collections, negative sets and data partitions, making reported gains difficult to compare. Results: We introduce pre-miRBench, a benchmark of 7,056 200-nt windows centered on curated pre-miRNA loci and 70,560 genomic negatives with predicted hairpin structures from 71 animal species, with a fixed 1:10 positive-to-negative ratio in every partition. Four test sets cross whether the species and miRNA family are represented in training: known species/known family, known species/held-out family, held-out species/known family, and held-out species/held-out family. We retrained six published pre-miRNA predictors (DeepMir, deepMiRGene, dnnPreMiR, mirDNN, miRe2e and MuStARD) under the same benchmark splits and evaluated them alongside the pre-miRBench model, an ensemble of three neural networks developed with Agentomics, an autonomous LLM-agent system for biomedical machine learning. The pre-miRBench model achieved the highest mean average precision (AP) across the four test sets (0.9809; dnnPreMiR, 0.9719) and led three tests. The two held-out species were Gallus gallus and Drosophila melanogaster, and the joint species-and-family holdout contained 69 positives and 690 negatives. dnnPreMiR had the highest AP on the joint species-and-family holdout (0.9677 versus 0.9659). The AP difference (pre-miRBench minus dnnPreMiR) was -0.0018, with a paired bootstrap 95% confidence interval of -0.0445 to 0.0341. pre-miRBench establishes a common evaluation for species and miRNA-family holdouts and provides a reproducible reference model for future comparisons. Availability and implementation: Reproducible source code is available at https://github.com/dimostzim/pre-miRBench. Datasets, trained model weights, record-level predictions, evaluation metrics and species-panel metadata for pre-miRBench and the six retrained predictors are available at https://zenodo.org/records/22813044.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c185a797ae00ebb42e01bb52cdf114a2fe4be66faf0c26b30da7441a7d8beb7d",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65853-2",

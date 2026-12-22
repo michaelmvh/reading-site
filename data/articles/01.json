@@ -4161,6 +4161,64 @@
       "curated_categories": []
     },
     {
+      "id": "01cf472e3cd794337e8d0cf19153330b3e9f700b2d6f521eee76c41cbc817471",
+      "identity_keys": [
+        "arxiv:2612.32021",
+        "https://doi.org/10.48550/arXiv.2612.32021"
+      ],
+      "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+      "link": "https://doi.org/10.48550/arXiv.2612.32021",
+      "pdf_url": "https://arxiv.org/pdf/2612.32021",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chen lixin",
+          "name": "Lixin Chen"
+        },
+        {
+          "key": "jiale zhou",
+          "name": "Jiale Zhou"
+        },
+        {
+          "key": "lin xun",
+          "name": "Xun Lin"
+        },
+        {
+          "key": "tang zhenchao",
+          "name": "Zhenchao Tang"
+        },
+        {
+          "key": "song yidong",
+          "name": "Yidong Song"
+        },
+        {
+          "key": "liu yizhong",
+          "name": "Yizhong Liu"
+        },
+        {
+          "key": "yu zitong",
+          "name": "Zitong Yu"
+        },
+        {
+          "key": "yefeng zheng",
+          "name": "Yefeng Zheng"
+        }
+      ],
+      "abstract_text": "AI-driven protein design increasingly relies on multi-stage workflows in which backbones and sequences pass among generative models, inverse-folding tools, structure predictors, shared infrastructure, and collaborators. These intermediate artifacts encode fold-level design intent and can seed candidate libraries, making them valuable biomolecular assets. Yet exchanging them in explicit backbone or sequence form exposes the underlying asset's identity and design intent. We introduce protein steganography, a protein-native representation layer that packages a structural or sequence payload inside a cover-like backbone. It carries a sensitive, reusable protein design asset through subtle geometric modulation while preserving the carrier's global appearance and the recovered payload's biological utility. We propose ProHider, which parameterizes this channel through an asymmetric retrieve--write--read mechanism. Geo-Fusion retrieves secret token semantics and structural pair relations; AP-Injector uses cover-derived atom features and typed geometric biases to write the fused payload as atom-specific coordinate codes; and modality-specific revealers recover a backbone or sequence from stego geometry. On CAMEO and CASP benchmarks, ProHider reduces average cover--stego RMSD and secret--recovery RMSD by 59.4% and 47.4%, respectively, relative to the strongest baseline. ProteinMPNN--AlphaFold3 refolding and downstream evaluations further show that recovered structures retain fold-level design intent and biological semantics. These results position protein steganography as a new representation primitive for low-visibility exchange in AI-driven protein design workflows.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "01d06d56c90f52d7eb4e83e027a62452525c542eb88531d6a68a6e8bc662c0a2",
       "identity_keys": [
         "https://arxiv.org/abs/2407.09274",
@@ -4290,13 +4348,15 @@
       "id": "01d7087d3177bf023db62baf76d4c1692304d3f7c660f896c82f6ce420f09a9f",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.18.774469v1",
+        "biorxiv:10.64898/2026.12.18.774469v2",
         "https://doi.org/10.64898/2026.12.18.774469",
-        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.774469.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/21/2026.12.18.774469.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.18.774469.source.xml"
       ],
-      "title": "Graphs of Literature Knowledge produced with LLMs unlock decades of research on the filamentous fungus Posospora anserina",
+      "title": "Graphs of Literature Knowledge produced with LLMs unlock decades of research on the filamentous fungus Podospora anserina",
       "link": "https://doi.org/10.64898/2026.12.18.774469",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774469v1.full.pdf",
-      "publication_date": "2026-12-21",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774469v2.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
