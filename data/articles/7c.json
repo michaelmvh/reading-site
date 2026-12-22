@@ -1695,6 +1695,50 @@
       "curated_categories": []
     },
     {
+      "id": "7c58525e6b48e30561183a16efb1ccaafe1ca39a74138652363494350749c5f9",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.02.20.706982v2",
+        "https://doi.org/10.64898/2026.02.20.706982",
+        "https://www.biorxiv.org/content/early/2026/02/20/2026.02.20.706982.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.02.20.706982.source.xml"
+      ],
+      "title": "Fast and alignment-free flavivirus classification from low-coverage genomes",
+      "link": "https://doi.org/10.64898/2026.02.20.706982",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.02.20.706982v2.full.pdf",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "shahid",
+          "name": "Shahid, A"
+        },
+        {
+          "key": "ilgen",
+          "name": "Ilgen, B"
+        },
+        {
+          "key": "ulrich",
+          "name": "Ulrich, J.-U"
+        },
+        {
+          "key": "kuehnert",
+          "name": "Kuehnert, D"
+        }
+      ],
+      "abstract_text": "Classification of viral genomes from incomplete sequence data commonly relies on computationally demanding alignment-based methods or increasingly large deep learning models. How much classification performance depends on architectural choices rather than sequence representation or data availability has rarely been measured directly. We introduce a dual-input convolutional network built on universal k-mer libraries (DiCNN-UniK) for flavivirus classification across ten classes and benchmark it against seven alternative alignment-free configurations, including convolutional, classical and genomic foundation model baselines. All configurations were evaluated on identical partitions: an internal held-out set and three test sets spanning decreasing genomic coverage. On the internal partition, Matthews correlation coefficients (MCC) ranged from 0.997 to 0.999. At 20 to 50% coverage, six of the eight configurations achieved ensemble or deterministic MCC values between 0.976 and 0.984, including logistic regression on k-mer frequencies. The foundation model achieved lower mean MCC values than the k-mer-based configurations across all three reduced-coverage levels; the only exception was XGBoost at 20 to 50% coverage. Lightweight k-mer-based classifiers are therefore promising alternatives for flavivirus surveillance using incomplete genomes, while DiCNN-UniK remains suited to settings requiring position-resolved interpretation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7c5d9592b8859d4b3d777229889943e0ea901178b54fdba1c164f928910b6afb",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10155-w",
