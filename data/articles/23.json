@@ -3059,7 +3059,7 @@
         },
         {
           "key": "dimaio frank",
-          "name": "Frank DiMaio"
+          "name": "Frank P. DiMaio"
         },
         {
           "key": "gu liangcai",
@@ -5931,6 +5931,52 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "23d25351826ad646fd66e34128cb7912fdf65439d7523d6d95d84a10861dccab",
+      "identity_keys": [
+        "arxiv:2612.35883",
+        "https://doi.org/10.48550/arXiv.2612.35883"
+      ],
+      "title": "A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks",
+      "link": "https://doi.org/10.48550/arXiv.2612.35883",
+      "pdf_url": "https://arxiv.org/pdf/2612.35883",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "alassani ashraf",
+          "name": "Ashraf Alassani"
+        },
+        {
+          "key": "ayoub farkane",
+          "name": "Ayoub Farkane"
+        },
+        {
+          "key": "david lassounon",
+          "name": "David Lassounon"
+        },
+        {
+          "key": "egis ouvrard",
+          "name": "R\\'egis Ouvrard"
+        },
+        {
+          "key": "poinot thierry",
+          "name": "Thierry Poinot"
+        }
+      ],
+      "abstract_text": "Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem. The unknown coefficients interact with both the spatial structure of the state and the observation process. We study a habitat-modulated reaction--diffusion--advection model with Robin boundary conditions. Diffusivity, advective velocity, growth rate, and carrying capacity depend on a habitat-suitability index. We analyze the qualitative properties of its weak solutions and derive a persistence--extinction criterion. The inverse problem is solved for the reaction--diffusion case. A physics-informed neural network jointly reconstructs the population field and estimates the habitat-dependent coefficients. An adaptive observation model couples the latent state to single-visit counts, extending the framework to count prediction. We apply it to French Breeding Bird Survey data for the Yellowhammer (Emberiza citrinella), a passerine bird in France. The reconstructed field achieves a coefficient of determination of $R^2 = 0.716$ relative to the denoised reference. A diffusion-misfit profile leaves the diffusivity weakly constrained and favors a reaction-dominated regime. Count prediction is competitive with a Random Forest baseline. This comparison is conditional on habitat and initial-state maps built from the same data source.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

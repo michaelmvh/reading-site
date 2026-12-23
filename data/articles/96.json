@@ -4812,6 +4812,60 @@
       "curated_categories": []
     },
     {
+      "id": "96bca4f972be9fcf411f2539543acb5de7f337445406f4b65eeb2498487a3f34",
+      "identity_keys": [
+        "arxiv:2612.37403",
+        "https://doi.org/10.48550/arXiv.2612.37403"
+      ],
+      "title": "CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification",
+      "link": "https://doi.org/10.48550/arXiv.2612.37403",
+      "pdf_url": "https://arxiv.org/pdf/2612.37403",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "wang yuqian",
+          "name": "Yuqian Wang"
+        },
+        {
+          "key": "shen yekai",
+          "name": "Yekai Shen"
+        },
+        {
+          "key": "liao zishun",
+          "name": "Zishun Liao"
+        },
+        {
+          "key": "chen wenting",
+          "name": "Wenting Chen"
+        },
+        {
+          "key": "rui yan",
+          "name": "Rui Yan"
+        },
+        {
+          "key": "kevin zhou",
+          "name": "S Kevin Zhou"
+        },
+        {
+          "key": "qingsong yao",
+          "name": "Qingsong Yao"
+        }
+      ],
+      "abstract_text": "Pathology foundation models (FMs) provide heterogeneous representations of whole-slide images (WSIs), offering complementary perspectives on diverse tissue morphologies. However, effectively integrating these representations remains challenging: slide-level ensembling overlooks cross-FM interactions, while dense patch-level fusion must handle numerous high-dimensional features. We propose CoFUSE-MIL, a consensus-guided multi-FM fusion framework that organizes diagnostic evidence at the patch-group level. First, Consensus-Evidence Patch Grouping (CEPG) identifies representative patches of shared interest across FMs, capturing evidence from diverse tissue morphologies while fusing heterogeneous representations over shared tissue supports. Second, FM-Specific Residual Evidence (FSRE) explores information not adequately captured by the shared groups, extracting complementary residual evidence to refine the consensus prediction. Finally, Evidence Stability Calibration (ESC) averages predictions over randomly retained evidence-group subsets and derives confidence from the resulting probability distribution. Together, these designs leverage the complementary strengths of heterogeneous FMs through patch-group-level evidence fusion, supporting WSI classification and uncertainty quantification. Experiments across 15 tasks spanning 11 dataset groups demonstrate that CoFUSE-MIL improves balanced accuracy by an average of 2.87 percentage points over the strongest reported baseline on eight subtyping tasks. Notably, our method achieves the best uncertainty calibration among competing approaches while maintaining accurate and reliable predictions.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "96bcc7dbd56d73a5084ebe3e7062612350d06ac09a94d8c4964ebaa4d2e4e6bf",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10474-y",

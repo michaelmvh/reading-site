@@ -320,6 +320,40 @@
       "curated_categories": []
     },
     {
+      "id": "8d0c634dfc82dfac9b7abe2d49a5fbe935b3bc7ffbf1add2f39c48c9d9416f38",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2612.18623",
+        "https://openalex.org/W7252047206"
+      ],
+      "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
+      "link": "https://doi.org/10.48550/arxiv.2612.18623",
+      "pdf_url": "https://arxiv.org/pdf/2612.18623",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "casetti nicholas",
+          "name": "Nicholas Casetti"
+        },
+        {
+          "key": "coley connor",
+          "name": "Connor W. Coley"
+        }
+      ],
+      "abstract_text": "Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing computational demands of increasingly capable models limit the scale and duration of simulations. Sparse mixture-of-experts (MoE) architectures offer a way to increase model capacity without proportionally increasing inference cost. Here, we develop a sparse MoE graph-free transformer MLIP by converting the feed-forward layers of a trained dense model into smaller experts, routing each atom to a single expert per layer. We investigate fixed routing based on chemical element and learned routing with auxiliary-loss-free load balancing. Trained on the OMol25 dataset, the element-routed model recovers 81% of the force accuracy improvement achieved by increasing dense model size from 218M to 1.28B parameters, while running 4.3 times faster than the larger model and only 3% slower than the smaller one. Element routing outperforms learned routing, particularly for abundant chemical elements. In molecular dynamics, the sparse model maintains stability comparable to the larger dense model and reproduces the thermal unfolding behavior of a gas-phase polyalanine helix. These results demonstrate that sparse expert routing can substantially improve the accuracy-efficiency tradeoff of MLIPs, enabling greater model capacity without a proportional increase in inference cost.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8d0e51de65cf4dc133b8c15dcca5f1d68d886be4e19a0a8b219d65cdf9fe644e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65012-7",
