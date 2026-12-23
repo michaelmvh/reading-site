@@ -2645,14 +2645,16 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.10.772996v1",
         "biorxiv:10.64898/2026.12.10.772996v2",
+        "biorxiv:10.64898/2026.12.10.772996v3",
         "https://doi.org/10.64898/2026.12.10.772996",
         "https://www.biorxiv.org/content/early/2026/12/16/2026.12.10.772996.source.xml",
-        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.10.772996.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/17/2026.12.10.772996.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.10.772996.source.xml"
       ],
-      "title": "Auditing molecular transition boundaries on binned disease axes: a benchmark and an application to SEA-AD astrocytes",
+      "title": "Auditing molecular transition boundaries on binned disease axes: an artefact class that passes all three published gates, and a grid that forces the position",
       "link": "https://doi.org/10.64898/2026.12.10.772996",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772996v2.full.pdf",
-      "publication_date": "2026-12-17",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772996v3.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2678,7 +2680,7 @@
           "name": "Cho, Y. E"
         }
       ],
-      "abstract_text": "Background. A fixed 44-marker astrocyte panel in the SEA-AD middle temporal gyrus returns a molecular transition at CPS 0.207, which we reported as panel-specific. Boundaries of this kind are read routinely off binned disease axes and rarely interrogated afterwards. We define an audit with five sequential gates (observability, specificity, component independence, donor stability, and region or cohort recovery), calibrate it against ground truth, and turn it on our own boundary. Results. On synthetic panels built on the cohort's real donor structure the audit certifies planted boundaries in all 16 replicates and rejects five artefact classes, one of which passes every previously published gate and is caught only by the donor gate. The observed boundary survives dropping the 23 unadjudicable markers, but one donor of 84 moves it past the donor gate and 753 of 1,000 expression-matched random panels fall within 0.05 CPS of it. The published p-value below 0.001 arises because the observation was a clustering boundary and the null a principal-component breakpoint; scored like for like the value is 0.753. The cause is structural: reading a boundary at the first change of cluster label lands on the first midpoint for two-thirds of random nine-bin labellings and for 99.9% of pure-noise draws on this grid. The same audit on neuropathological staging returns a different position, so the audit is not vacuous. Conclusions. A boundary and the evidence for it have to be audited separately, and a permutation test has to be scored on the statistic that defines the observation.",
+      "abstract_text": "Background. Single-nucleus atlases of the diseased human brain are routinely ordered along a binned pathological axis, and a molecular transition is then read off it. The claim this produces is rarely interrogated afterwards, and what it has to pass has never been established. We define an audit with five sequential gates (observability, specificity, component independence, donor stability, and region or cohort recovery), calibrate it against ground truth, and then turn it on a boundary we had reported ourselves. Results. On synthetic panels on the published benchmark grid, with donor yields resampled from the cohort, the audit certifies planted boundaries in all 16 replicates and rejects five artefact classes, one of which passes all three previously published gates there and is caught only by the donor gate; on the cohort's own grid, whose bins hold 3 to 19 donors, support catches it as well. On the fixed 44-marker astrocyte panel in SEA-AD middle temporal gyrus where we had reported a panel-specific transition at CPS 0.207, the audit localizes the same boundary and finds it partly observable: it survives dropping the 23 unadjudicable markers, but one donor of 84 moves it past the donor gate and 753 of 1,000 expression-matched random panels fall within 0.05 CPS of it. The p-value we previously reported, below 0.001, arises because the observation was a clustering boundary and the null a principal-component breakpoint; scored like for like the value is 0.753. The cause is structural: reading a boundary at the first change of cluster label lands on the first midpoint for two-thirds of random nine-bin labellings and for 99.9% of pure-noise draws on this grid. The same audit on neuropathological staging returns a different position, so the audit is not vacuous. Conclusions. Three things follow for any analysis that reports a transition on a binned disease axis. Build the permutation null from the statistic that will be reported. Report donors per bin and not only nuclei: the imbalance determines where a clustering boundary lands. Test components for mutual redundancy before counting them as consensus. A boundary reported without these is a position, not a finding.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

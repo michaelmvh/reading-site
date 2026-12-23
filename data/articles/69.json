@@ -5801,14 +5801,16 @@
       "id": "69f0078ba75077a7e5b8a8b45e6d36c85c99cef2cfb27350217021629879dcf2",
       "identity_keys": [
         "biorxiv:10.64898/2026.09.17.752497v2",
+        "biorxiv:10.64898/2026.09.17.752497v3",
         "https://doi.org/10.64898/2026.09.17.752497",
         "https://www.biorxiv.org/content/early/2026/09/24/2026.09.17.752497.source.xml",
-        "https://www.biorxiv.org/content/early/2026/10/22/2026.09.17.752497.source.xml"
+        "https://www.biorxiv.org/content/early/2026/10/22/2026.09.17.752497.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.09.17.752497.source.xml"
       ],
-      "title": "ISP Platform powered by Geneformer: Framework for Cross-Species, State-feedback, and Multi-Gene In Silico Perturbation Screens with Application to iPS Cell State Transitions",
+      "title": "ISP Platform powered by Geneformer: Framework for Cross-Species and Multi-Gene In Silico Perturbation Screens with Application to iPS Cell State Transitions",
       "link": "https://doi.org/10.64898/2026.09.17.752497",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.17.752497v2.full.pdf",
-      "publication_date": "2026-10-22",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.17.752497v3.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5826,7 +5828,7 @@
           "name": "Niwa, R"
         }
       ],
-      "abstract_text": "In silico perturbation (ISP) enables virtual genetic screens by simulating targeted genetic manipulations in cells, prioritizing candidate genes before experiments. However, executing ISP requires programming expertise, limiting its use by experimental biologists. Here, we present the ISP Platform (https://github.com/YuyaSanaki/ISP-Platform, version 1.0.2), which automates ISP powered by Geneformer without code execution. The platform enables cross-species analyses in both directions by independently selecting input species and human or mouse Geneformer models. It also supports multi-gene ISP and implements State-feedback ISP, which predicts the gene expression ranking after each perturbation and feeds it into the next one. In single-cell transcriptomes of human and mouse induced pluripotent stem cells (iPSCs), genome-wide knockdown screens prioritized core pluripotency regulators with both species-matched and swapped models. In silico overexpression of seven pluripotency genes shifted somatic cells toward iPSCs more than the Yamanaka factors did. State-feedback ISP simulated all 24 orders of the Yamanaka factors and separated a factor-specific effect in every order, largest when POU5F1 or SOX2 came first. A pairwise in silico overexpression screen nominated candidate modulators of the primed-to-naive transition beyond the NANOG and KLF2 benchmark. The ISP Platform makes Cross-species, State-feedback, and Multi-gene ISP available through a graphical user interface to guide experimental validation.",
+      "abstract_text": "In silico perturbation (ISP) enables virtual genetic screens to prioritize candidate genes that may regulate transitions between two cell states (e.g., healthy to disease). However, executing ISP requires programming expertise and a computing environment, limiting its use by experimental biologists. Here, we present the ISP Platform (https://github.com/YuyaSanaki/ISP-Platform, version 1.5.0), which automates ISP powered by Geneformer on Linux/Windows (NVIDIA GPU) and Mac (Apple silicon) without requiring users to write code. The platform enables cross-species analyses in both directions by independently selecting input species and human or mouse Geneformer models. It also supports multi-gene ISP. Using public single-cell transcriptomes of human and mouse induced pluripotent stem cells (iPSCs), genome-wide knockdown screens recovered known core pluripotency regulators with both species-matched and swapped models. In silico overexpression of seven pluripotency genes shifted somatic cells toward iPSCs more than the Yamanaka factors (OSKM) did, consistent with the known cellular roles of OSKM in initiating reprogramming and of core pluripotency factors in establishing the pluripotent state. A pairwise in silico overexpression screen nominated candidate modulators of the primed-to-naive transition beyond the NANOG + KLF2 benchmark. The ISP Platform makes cross-species and multi-gene ISP available through a graphical user interface to guide experimental validation.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

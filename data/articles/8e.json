@@ -4931,14 +4931,16 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.10.28.762699v1",
         "biorxiv:10.64898/2026.10.28.762699v2",
+        "biorxiv:10.64898/2026.10.28.762699v3",
         "https://doi.org/10.64898/2026.10.28.762699",
         "https://www.biorxiv.org/content/early/2026/10/30/2026.10.28.762699.source.xml",
-        "https://www.biorxiv.org/content/early/2026/11/02/2026.10.28.762699.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/02/2026.10.28.762699.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.10.28.762699.source.xml"
       ],
-      "title": "DUET: a sequence-only ensemble for RNA-small molecule binding-site prediction",
+      "title": "Heterogeneous multi-view information fusion for leakage-aware RNA-small molecule binding-site prediction",
       "link": "https://doi.org/10.64898/2026.10.28.762699",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762699v2.full.pdf",
-      "publication_date": "2026-11-02",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762699v3.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -4952,15 +4954,11 @@
           "name": "Long, S"
         },
         {
-          "key": "lin",
-          "name": "Lin, C"
-        },
-        {
           "key": "jia",
           "name": "Jia, J"
         }
       ],
-      "abstract_text": "Sequence-only predictors can score RNA-small-molecule binding sites without the need to obtain experimental RNA structures, but reported performance can be confounded by test-homologous training records and by inconsistent treatment of within-training redundancy. We introduce DUET, a sequence-only ensemble, and evaluate it with a test-clean protocol that controls these effects separately. Test-homologous records are removed, whereas sequence-identical training records are grouped into homology components and size-balanced to prevent family dominance. Across 10 paired seeds, DUET reached 0.240 {+/-} 0.013 MCC, compared with 0.192 {+/-} 0.031 for CoBRA-M3 trained on the same data (Delta = +0.047). Increasing the training pool from 80 to 290 records raised DUET by +0.135 MCC. DUET also reached 0.246 MCC on two independent SMARTPocket sets, supporting transport beyond the benchmark source. DUET is implemented in Python and PyTorch. Source code, manifests, processed graphs, trained checkpoints and scripts that regenerate the results are available at https://github.com/xiong-0212/DUET and archived at Zenodo (10.5281/zenodo.23635381).",
+      "abstract_text": "Sequence-only prediction of RNA-small molecule binding sites requires integrating heterogeneous sequence-derived views while preventing benchmark leakage from inflating performance. We formulate this task as a leakage-aware multi-view information fusion problem and construct a test-clean resource from CoBRA benchmarks and HARIBOSS-derived training data. Training or validation records with at least 80% global identity to a canonical test chain were removed under a 0.8 length-ratio gate. The retained 290-record pool formed 115 homology components. Among sequence-identical records, 21.2% of residues carried conflicting labels, reflecting context-dependent variation. The fusion model, DUET, combines graph, temporal convolutional and dense views derived from frozen RNA language models and predicted secondary structure. Under common folds, thresholds and seeds, DUET reached a mean Matthews correlation coefficient (MCC) of 0.240 versus 0.192 for CoBRA-M3 (Holm p = 0.0073), a difference of +0.047. Component resampling gave +0.019 to +0.078 MCC, and 20 alternative partitions gave a random-effects mean of +0.035 MCC. Restoring the 98 records removed for test-linked homology increased MCC by +0.193 for DUET and +0.188 for CoBRA-M3. Union and modal labels narrowed the fusion gain to +0.035 and +0.027, and all two-tower subsets remained below the full ensemble. A 3D-informed GRASSP reference reached higher MCC on the internal benchmarks, whereas the external MCC difference was not significant (Holm p = 0.9523). Real spatial edges outperformed predicted base pairs (+0.042) but did not add to them (+0.010; p = 0.356). These results show that leakage control and fold design can dominate apparent fusion gains in multi-view binding-site prediction.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
