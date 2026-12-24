@@ -4911,6 +4911,45 @@
       ]
     },
     {
+      "id": "2fc216b074955ad220db0b912bd73f9b22f50fce5a25e01261cabe7ecdcf03b9",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.20.775674v1",
+        "https://doi.org/10.64898/2026.12.20.775674",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.20.775674.source.xml"
+      ],
+      "title": "QEFMeta: quantum evidence fusion for metagenomics, with guaranteed bounds and a circuit realisation",
+      "link": "https://doi.org/10.64898/2026.12.20.775674",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775674v1.full.pdf",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dang",
+          "name": "Dang, T"
+        },
+        {
+          "key": "lysenko",
+          "name": "Lysenko, A"
+        },
+        {
+          "key": "tsunoda",
+          "name": "Tsunoda, T"
+        }
+      ],
+      "abstract_text": "Metagenomic profilers assign many reads only to a genus or family, the lowest common ancestor (LCA) of the matching genomes, yet report species abundances without intervals. We propose QEFMeta (quantum evidence fusion for metagenomics), which treats each LCA assignment as a focal element in Dempster-Shafer theory and reports a belief-plausibility interval for each clade's abundance. The interval provably contains the composition of the sequenced reads when every assignment contains the read's true taxon; otherwise, its error is at most the mass of incorrect assignments. With one genus withheld from the reference, the intervals covered the whole profile in 0.98 of simulated replicates, whereas probabilistic intervals covered none. Between two classifiers' whole profiles, the only admissible phase of quantum evidence theory reduces to Shafer discounting, and no profile-level rule gave narrower intervals than the sharper classifier. Encoded as quantum states over taxonomic leaves, however, nested assignments of one read overlap, and mass can then be moved by interference from the coarser to the finer assignment with the guarantee preserved. On 20 CAMI II benchmark samples profiled with Kraken 2 and Kaiju, intervals covered 0.90 of marine taxa, compared with 0.48 for the bootstrap. Over all marine reads, read-level fusion gave intervals 12.6 times narrower than Kraken 2, with errors within the bound; on reads that neither classifier misassigned, they were nine times narrower, without containment violations. In a simulated quantum circuit, the interference was detected from a few hundred measurement shots, and under device noise the intervals can become wider but remain valid.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2fc77e7421fad7858216f0f56c5e5c723639c781fd1e05e7009b5bf07bfd704e",
       "identity_keys": [
         "https://arxiv.org/abs/2302.04611",

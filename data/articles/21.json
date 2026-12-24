@@ -3242,6 +3242,41 @@
       "curated_categories": []
     },
     {
+      "id": "2175c836e005d1fdb08bdb952a092fce1565a38bf906abc0d2a159bcdf83da4f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.21.775894v1",
+        "https://doi.org/10.64898/2026.12.21.775894",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.21.775894.source.xml"
+      ],
+      "title": "A peptide foundation model transfers across the MHC class I pathway and improves neoantigen prioritization",
+      "link": "https://doi.org/10.64898/2026.12.21.775894",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775894v1.full.pdf",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ma",
+          "name": "Ma, M"
+        },
+        {
+          "key": "ding",
+          "name": "Ding, J"
+        }
+      ],
+      "abstract_text": "Identifying tumor-derived peptides that activate CD8+ T cells is a bottleneck for personalized cancer vaccine development. Computational approaches treat crucial steps from antigen processing to T cell recognition largely as separate tasks, each addressed by task-specific algorithms, with limited sharing of learned representations that can be utilized to address these tasks jointly. Here, we introduce iPepFound, a peptide foundation model pretrained on 233 million human and foreign (mostly viral) 8-14-residue peptides in a self-supervised manner. We transfer iPepFound to six prediction tasks along the MHC class I antigen presentation and T cell recognition pathway: proteasomal cleavage, transport by the transporter associated with antigen processing (TAP), peptide-MHC (pMHC) binding, pMHC stability, antigen presentation, and immunogenicity. Our immunogenicity predictor, iPepFoundIMM, learns relationships among pMHC residue triads through triangular multiplicative updates. Across 13 benchmarks, the transferred predictors match or outperform domain-specific models. Across 96 cancer patients, ranking neoantigens without patient-specific training places at least one validated neoantigen in the top-20 shortlist for 20% more patients than NetMHCpan-4.0, an established antigen presentation predictor whose scores were deposited with the cohort. Recurrent cancer driver mutations such as KRAS G12D rank among the top three candidates in patients carrying these mutations.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "21768e5d63daafbc7247c9b5153d143991c91fb5f0c3a3e9a9df2d68c8424f38",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00825-0",
@@ -4175,6 +4210,77 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "219a1a195d55ca58b077c2b340de5cf45271849313901bbfc3055329c9364739",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.20.775628v1",
+        "https://doi.org/10.64898/2026.12.20.775628",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.20.775628.source.xml"
+      ],
+      "title": "Hidden severe-response tails in single-cell perturbation atlases: a measured tail-risk dimension for perturbation consequence and CRISPR safety",
+      "link": "https://doi.org/10.64898/2026.12.20.775628",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775628v1.full.pdf",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "cai",
+          "name": "cai, w"
+        },
+        {
+          "key": "zeng",
+          "name": "zeng, l"
+        },
+        {
+          "key": "yang",
+          "name": "yang, w"
+        },
+        {
+          "key": "xiao",
+          "name": "xiao, b"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, Y"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, T"
+        },
+        {
+          "key": "yu",
+          "name": "Yu, X"
+        },
+        {
+          "key": "zhou",
+          "name": "Zhou, G"
+        },
+        {
+          "key": "zhou",
+          "name": "Zhou, G"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, L"
+        },
+        {
+          "key": "zhu",
+          "name": "zhu, h"
+        }
+      ],
+      "abstract_text": "Assessing the functional consequence of an off-target cut is central to sgRNA evaluation. DNA-level assays (GUIDE-seq, CIRCLE-seq, Digenome-seq) catalog where a guide cuts, not what a cut does. Shifting from the mean to the tail, we test whether functionally damaged cell subpopulations can read out sgRNA safety. In the Replogle 2022 K562 essential screen, 71 hidden-risk genes had benign means (n_DEG no more than 100) but at least twice the control severe-cell fraction, enriched in spindle assembly checkpoint machinery. The flagship PPRC1 is graded moderate by its mean (97 DEG) yet 65.6% of its cells are severely disrupted; the program re-emerges in a genome-wide screen (Spearman 0.43). The signature survives cell-cycle confound removal and replicates across cell lines. Four virtual-cell models carry little tail information (Spearman at most 0.27); retrieval over measured signatures predicts tail risk (AUROC 0.90-0.95). We integrate these profiles with sequence scanning in a warning tool benchmarked on fifteen published sgRNAs.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

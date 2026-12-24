@@ -5764,37 +5764,46 @@
     {
       "id": "beeab5f40a61347281775a1fe955f146db2b883d07a4b627a6febb8a7707912c",
       "identity_keys": [
+        "biorxiv:10.64898/2026.04.23.719915v2",
         "https://doi.org/10.64898/2026.04.23.719915",
-        "https://openalex.org/W7155571376"
+        "https://openalex.org/W7155571376",
+        "https://www.biorxiv.org/content/early/2026/04/24/2026.04.23.719915.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.04.23.719915.source.xml"
       ],
       "title": "Additive baselines furnish no evidence for epistasis learning by MULTI-evolve",
       "link": "https://doi.org/10.64898/2026.04.23.719915",
-      "pdf_url": null,
-      "publication_date": "2026-04-24",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.04.23.719915v2.full.pdf",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "gian marco visani",
-          "name": "Gian Marco Visani"
+          "key": "visani",
+          "name": "Visani, G. M"
         },
         {
-          "key": "aayushi verma",
-          "name": "Aayushi Verma"
+          "key": "verma",
+          "name": "Verma, A"
         },
         {
-          "key": "dewitt william",
-          "name": "William S. DeWitt"
+          "key": "dewitt",
+          "name": "DeWitt, W. S"
         }
       ],
-      "abstract_text": "Recent work from Tran et al. (Science, 2026) introduced MULTI-evolve, a framework for protein engineering that combines single-mutant nomination via a protein language model (PLM) or a deep mutational scan (DMS), experimental single- and double-mutant characterization, and neural networks to engineer hyperactive multimutant proteins. The authors attribute the framework’s performance to “epistasis-aware modeling” and claim that their neural networks “learn the epistatic landscape” and “identify synergistic interactions” from limited double-mutant training data. Additive models, by definition, cannot represent epistasis, making them a natural null baseline for such claims. Here we show that MULTI-evolve’s multimutant predictions are almost perfectly correlated with an additive model’s across all three engineering applications (APEX, dCasRx, and HuABC2), such that the engineering of multimutants reduces to combining beneficial mutations with the largest additive effects—a standard protein engineering strategy for over four decades. We also find that MULTI-evolve’s neural networks do not outperform an additive model on held-out test set predictions, and do not even represent epistasis in their training data. Finally, we revisit a DMS benchmark finding presented as evidence of epistasis learning and show that the same pattern is expected even under a null additive model, due to an elementary statistical phenomenon; when we fit an additive model to the benchmark data, it reproduces the reported pattern. More broadly, our findings underscore the need to benchmark models for machine learning-guided directed evolution against additive null baselines before attributing performance to learned epistasis.",
+      "abstract_text": "Recent work from Tran et al. (Science, 2026) introduced MULTI-evolve, a framework for protein engineering that combines single-mutant nomination via a protein language model (PLM) or a deep mutational scan (DMS), experimental single- and double-mutant characterization, and neural networks to engineer hyperactive multimutant proteins across distinct phenotypes. The authors attribute the framework's performance to \"epistasis-aware modeling\" and claim that their neural networks \"learn the epistatic landscape\" and \"identify synergistic interactions\" from limited double-mutant training data. Additive models--which make multimutant predictions via adding together single-mutant predictions--cannot, by definition, represent epistasis, making them a natural null baseline for such claims. Here we show that MULTI-evolve's multimutant predictions are almost perfectly correlated with those of an additive model across all three engineering applications presented in Tran et al. (the APEX peroxidase, the dCasRx RNA-targeting CRISPR effector, and the HuABC2 anti-CD122 antibody), such that the engineering of multimutants carried with MULTI-evolve reduces to combining beneficial mutations with the largest additive effects--a standard protein engineering strategy for over four decades. We also find that MULTI-evolve's neural networks do not outperform an additive model on held-out validation set predictions, and do not even represent epistasis in their training data. Finally, we revisit a DMS benchmark finding presented in Tran et al. as evidence of epistasis learning and show that the same pattern is expected even under a null additive model, due to an elementary statistical phenomenon; when we fit an additive model to the benchmark data, it reproduces the reported pattern. More broadly, our findings underscore the need to benchmark models for machine learning-guided directed evolution against additive null baselines before attributing performance to learned epistasis.",
       "discovery_sources": [
         {
           "kind": "open_alex",
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        },
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

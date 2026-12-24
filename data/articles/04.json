@@ -2967,6 +2967,45 @@
       "curated_categories": []
     },
     {
+      "id": "0493c7392d4aba216d680f7da797984f6aff5686e6b75d7ae18e353946a9806f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775105v1",
+        "https://doi.org/10.64898/2026.12.18.775105",
+        "https://www.biorxiv.org/content/early/2026/12/22/2026.12.18.775105.source.xml"
+      ],
+      "title": "Self-supervised Bayesian denoising using Poisson and Poisson-Gaussian noise models",
+      "link": "https://doi.org/10.64898/2026.12.18.775105",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775105v1.full.pdf",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "de wolf",
+          "name": "de Wolf, T. H"
+        },
+        {
+          "key": "nonnekens",
+          "name": "Nonnekens, J"
+        },
+        {
+          "key": "smal",
+          "name": "Smal, I"
+        }
+      ],
+      "abstract_text": "Background: Fluorescence microscopy plays a crucial role in the life sciences, however low photon counts often result in noisy images that are corrupted with Poisson noise or a mixture of Poisson and Gaussian noise, the dominant noise sources in fluorescence microscopy. Results: We describe a novel self-supervised method for denoising images corrupted by Poisson noise or a mixture of Poisson and Gaussian noise. The training of the underlying neural network was performed using the concept of a blind-spot model, facilitating the self-supervised training, which we extended using a new loss function without any approximations for the Poisson noise component. Using Bayesian inference, our method is able to combine the network output with the actual value of the masked (by the ``blind spot'') pixels and greatly improve the denoising performance. To validate the proposed approach for Poisson noise, we used the MNIST data and simulated low photon count fluorescence microscopy data mimicking typical single molecule imaging. Compared to existing approaches (which all use Gaussian approximation for the Poisson noise model), the proposed exact model improves the performance of denoising, especially for images containing small spots where the results are degraded due to the blind spot of the network, which inherently discards crucial information. For Poisson-Gaussian noise with unknown noise levels, we tested the proposed approach on publicly available fluorescence microscopy datasets and obtained the best performance on five out of the six considered datasets, scoring very similar to the supervised approaches. Conclusion: Our proposed approach, which optimally deals with the mixture of Poisson and Gaussian noise without any approximations, could be of great relevance for image denoising in fluorescence microscopy. As our method makes no approximations, it is applicable to data with both low- and high-photon counts. Moreover, the same noise models arise in other fields such as astronomy or medical imaging, where our method may likewise prove beneficial",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "049435bdc1b26b83bdde398b5d193c4fe326595fb09136bf0a8e85d3dd9f6ddd",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-74535-6",
