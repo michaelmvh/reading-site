@@ -5308,6 +5308,36 @@
       "curated_categories": []
     },
     {
+      "id": "89d252cf0b989059cc104022d972e5ebc8f82cf1a7c6f80ff05d0637eb974896",
+      "identity_keys": [
+        "arxiv:2612.38469",
+        "https://doi.org/10.48550/arXiv.2612.38469"
+      ],
+      "title": "ProtoCIL: Class-Incremental Learning for Protein Representations with Adaptive Prototypes",
+      "link": "https://doi.org/10.48550/arXiv.2612.38469",
+      "pdf_url": "https://arxiv.org/pdf/2612.38469v1",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "gao ziyuan",
+          "name": "Ziyuan Gao"
+        }
+      ],
+      "abstract_text": "Protein function annotations continually expand as new enzyme classes are discovered, requiring models to incorporate new classes without retraining from scratch. Yet class-incremental learning for protein function prediction remains underexplored, especially under frozen protein encoders with highly heterogeneous embedding geometries. We present the first systematic benchmark for protein class-incremental learning, covering two enzyme datasets, five frozen protein encoders, and thirteen representative CIL baselines. Our benchmark reveals that no fixed-granularity approach, whether shared covariance, random projection, or learned subspace, scales reliably across encoders and class counts. We propose ProtoCIL, a training-free prototype method that adaptively decides how many covariance groups to share over frozen protein embeddings for Mahalanobis classification. ProtoCIL derives its target group count from intrinsic rank and sample size, then refines groups incrementally through validation-based splits as new classes arrive. ProtoCIL achieves the highest average accuracy on both datasets, 74.9% on Enzyme Reaction and 72.9% on EC Number. These results demonstrate that adapting the number of shared covariance groups to each encoder provides an effective principle for protein class-incremental learning.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "89d3f1814791c1bce616b715451fd0d82bc03bc506a8399bec317f9954c0a2f0",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75451-5",

@@ -560,6 +560,48 @@
       "curated_categories": []
     },
     {
+      "id": "d10725c5e23e55291cac91d1f0c36d3ed098085029fb4efaaa3d2447d6c352d0",
+      "identity_keys": [
+        "arxiv:2612.39698",
+        "https://doi.org/10.48550/arXiv.2612.39698"
+      ],
+      "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+      "link": "https://doi.org/10.48550/arXiv.2612.39698",
+      "pdf_url": "https://arxiv.org/pdf/2612.39698v1",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "achyuth naga ramayanam",
+          "name": "Ramayanam Naga Achyuth"
+        },
+        {
+          "key": "hitaeshi sehgal",
+          "name": "Hitaeshi Sehgal"
+        },
+        {
+          "key": "dash tirtharaj",
+          "name": "Tirtharaj Dash"
+        },
+        {
+          "key": "maji nilanjana",
+          "name": "Nilanjana Maji"
+        }
+      ],
+      "abstract_text": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the labels, and that predicts a different pattern of gains for each. We tested these patterns on ESM-2 (8M parameters) and a k-mer encoder, with three knowledge sources (a GO graph, UniProt sequence features and biophysical descriptors) and four tasks (membrane versus soluble localisation, enzyme commission (EC) numbers, protein abundance and secondary structure). With ESM-2, no source gave a gain larger than the variation between random seeds on EC numbers, abundance or secondary structure, and GO did not help localisation. On EC numbers the same GO branch multiplied the k-mer encoder's area under the precision-recall curve by 3.6, yet left it far below ESM-2. On localisation, UniProt features raised the weighted F1 score from 92.5 to 96.9 with ESM-2 and from 78.3 to 98.8 with the k-mer encoder. Removing the curated subcellular location, the field the labels were derived from, and keeping every other input took ESM-2 to 91.8, below the sequence-only model, and the k-mer encoder to 87.7, still 9.4 points above sequence alone, a gain from inputs we did not remove one at a time. An untrained rule on one UniProt annotation reached 91.3% accuracy, against 92.5% for sequence alone. What knowledge adds therefore depends on its provenance and on what the encoder can already compute. We recommend knowledge-only baselines, removal of label-derived fields and a statement of provenance for every input.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d10a3836291544f003927f8a0258300ac87a357ad26bb55cb49e8cf5330ecd5e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-76863-z",

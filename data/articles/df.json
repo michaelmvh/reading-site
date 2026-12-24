@@ -3992,6 +3992,48 @@
       "curated_categories": []
     },
     {
+      "id": "df961f8b3b3fcec8e00bf9ce724c3f233558961492dde436a37d17dbe3ad7ece",
+      "identity_keys": [
+        "arxiv:2612.38195",
+        "https://doi.org/10.48550/arXiv.2612.38195"
+      ],
+      "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+      "link": "https://doi.org/10.48550/arXiv.2612.38195",
+      "pdf_url": "https://arxiv.org/pdf/2612.38195v1",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "an wang",
+          "name": "An Wang"
+        },
+        {
+          "key": "david richmond",
+          "name": "David Richmond"
+        },
+        {
+          "key": "meena subramanian",
+          "name": "Meena Subramanian"
+        },
+        {
+          "key": "alexander wu",
+          "name": "Alexander P. Wu"
+        }
+      ],
+      "abstract_text": "In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- the in silico prioritization of promising conditions for physical validation -- as a central practical application. Yet current models frequently fail to rank candidates reliably across unseen cellular contexts, suffering from mode collapse, a behavior encouraged by pointwise reconstruction losses that lack geometric constraints to separate distinct perturbation signatures. We present CREST (Contrastive Retrieval of Expression State Transitions), a metric learning framework that co-embeds context-conditioned perturbation queries and measured transcriptional responses via contrastive alignment, learning a shared geometry that separates distinct conditions for similarity-based candidate ranking. On LINCS L1000 profiles, CREST substantially outperforms all evaluated baselines on candidate retrieval under cell line holdout, and as context diversity scales to 92 cell line-modality pairs, CREST exhibits near-linear gains in retrieval, while capacity-matched pointwise models remain nearly flat. Beyond candidate ranking, CREST's discriminative space flexibly extends to transcriptional response prediction: retrieving nearest-neighbor reference profiles for unseen queries yields response estimates that match or outperform dedicated models. Moreover, CREST extends natively to multi-context single-cell Perturb-seq: on a recently released benchmark for inverse perturbation retrieval across unseen contexts, it significantly outperforms 12 of 13 baselines and achieves near-parity with the top method despite training on fewer cellular contexts. Overall, CREST highlights contrastive metric learning as an effective, scalable foundation for candidate prioritization and perturbation response prediction within a single geometric framework.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "df96967494a4adb34a3b33a05019044da4d60b96ba78bbd070da5e48e9821e1a",
       "identity_keys": [
         "https://doi.org/10.1021/acs.jcim.6c01844",

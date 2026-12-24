@@ -2084,6 +2084,44 @@
       "curated_categories": []
     },
     {
+      "id": "b958e1e67f1ddb6adc6971f4c84cdc25c42f05dd62e281e505bf0e15336ff305",
+      "identity_keys": [
+        "arxiv:2612.39648",
+        "https://doi.org/10.48550/arXiv.2612.39648"
+      ],
+      "title": "Local sheaf spectral analysis of protein-ligand binding energies",
+      "link": "https://doi.org/10.48550/arXiv.2612.39648",
+      "pdf_url": "https://arxiv.org/pdf/2612.39648v1",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "jian liu",
+          "name": "Jian Liu"
+        },
+        {
+          "key": "liu xiugui",
+          "name": "Xiugui Liu"
+        },
+        {
+          "key": "feng hongsong",
+          "name": "Hongsong Feng"
+        }
+      ],
+      "abstract_text": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph. We develop the persistent local sheaf Laplacian (PLSL) to capture the geometry and topology of atom-centered neighborhoods across scales. At each simplex, the local sheaf Laplacian is unitarily equivalent, up to a degree shift, to the Laplacian of the induced sheaf on its augmented link. Inverse-distance weights in the restriction maps allow the positive spectrum to distinguish geometrically distinct neighborhoods with identical contacts. For two thresholds, the PLSL kernel is naturally isomorphic to the space of local sheaf cohomology classes at the smaller threshold that extend to the larger one. We also construct local harmonic sheaves that recover global sheaf cohomology when local cohomology is concentrated in a single degree. To predict protein--ligand binding affinity, we pool local spectral statistics across atoms at each threshold, separately for the complex and the isolated ligand. A gradient-boosted tree regressor using these local sheaf spectral (LSS) descriptors achieves Pearson correlations of 0.820, 0.800, and 0.843 on PDBbind-v2007, v2013, and v2016, respectively. On ATOM3D, the correlations are 0.626 on LBA30 and 0.796 on LBA60. Averaging LSS predictions with those of a sequence-based model improves correlation and reduces root-mean-square error on all three PDBbind benchmarks and LBA60 but worsens both metrics on LBA30.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b95fd182244a542df04c53653a657910af6094c651aee85fec67f23b4739f3af",
       "identity_keys": [
         "biorxiv:10.64898/2026.10.30.763198v1",
@@ -2471,6 +2509,44 @@
           "key": "biorxiv:bioinformatics",
           "label": "bioRxiv: Bioinformatics",
           "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "b96f702f8d99ec8a05f3104dabd47ef4f2283a570ab8252e8a3cc8d3d478d604",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.25561013",
+        "https://openalex.org/W7254163833"
+      ],
+      "title": "Metadata graph of the Saudi colorectal cancer organoid cohort",
+      "link": "https://doi.org/10.5281/zenodo.25561013",
+      "pdf_url": null,
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "castillo de gomez los maria àngeles",
+          "name": "Maria de los Àngeles Gomez Castillo"
+        },
+        {
+          "key": "alhattab dana",
+          "name": "Dana M. Alhattab"
+        },
+        {
+          "key": "hoehndorf robert",
+          "name": "Robert Hoehndorf"
+        }
+      ],
+      "abstract_text": "OWL 2 DL description of the non-clinical metadata of a cohort of patient-derived colorectal cancer organoids from Saudi patients, built directly on the Semanticscience Integrated Ontology (SIO 1.62). It records 11 pseudonymous donors, 70 biospecimens, their derivation and culture, and 152 assays (exome, RNA and nanopore sequencing, DIA proteomics, Raman microspectroscopy, drug screening) with 113 sequencing-library identifiers. It contains no clinical information and no measurements; the underlying data are under controlled access (see http://phenomebrowser.net/crc-organoids/). Included: the schema and the graph in Turtle, ShEx shapes, the SIO version used, and the scripts that build and validate the graph. All SIO terms were checked against the SIO file with the OWL API; the graph is consistent with SIO under HermiT and ELK, and every node conforms to its ShEx shape.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
         }
       ],
       "curated_categories": []

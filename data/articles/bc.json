@@ -1373,6 +1373,56 @@
       "curated_categories": []
     },
     {
+      "id": "bc4011f3a6030bb7a951f994629b44722d0d0f87adcf7b6d17f6028f7fcc3e0a",
+      "identity_keys": [
+        "arxiv:2608.10011",
+        "https://doi.org/10.48550/arXiv.2608.10011"
+      ],
+      "title": "HIPNO: Symmetry-Aware Physics-Informed Neural Operators for Noninvasive Hemodynamic Inference",
+      "link": "https://doi.org/10.48550/arXiv.2608.10011",
+      "pdf_url": "https://arxiv.org/pdf/2608.10011",
+      "publication_date": "2026-08-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "pan yunbei",
+          "name": "Yunbei Pan"
+        },
+        {
+          "key": "jiahang sha",
+          "name": "Jiahang Sha"
+        },
+        {
+          "key": "lee simon",
+          "name": "Simon A. Lee"
+        },
+        {
+          "key": "cannesson maxime",
+          "name": "Maxime Cannesson"
+        },
+        {
+          "key": "wang wei",
+          "name": "Wei Wang"
+        },
+        {
+          "key": "chiang jeffrey",
+          "name": "Jeffrey N. Chiang"
+        }
+      ],
+      "abstract_text": "Continuous hemodynamic monitoring guides treatment decisions in surgery and intensive care. However, gold-standard signals are only measured in severe cases due to risks associated with invasive measurement. In this work, we introduce HIPNO (Hemodynamic Inference via Physics-informed Neural Operators) to recover hemodynamic state from ubiquitous, non-invasive signals and expand access to advanced monitoring. HIPNO addresses a problem of scale symmetry in physics-informed hemodynamic inference, where different combinations of flow, resistance, and compliance can generate the same observed pressure. We identify the symmetry group of the observation model and parameterize the network in its quotient space. For the 3-element Windkessel model, the quotient coordinates are the compliance-normalized flow $U=Q/C$, the decay time constant $\\tau_{WK}=R_2 C$, and the characteristic-impedance coordinate $\\kappa=R_1 C$. Across 945499 intraoperative windows from 2562 patients, HIPNO predicts $\\tau_{wave}$, a proxy for vascular decay derived from pressure, with 32% lower error on the log scale than a population baseline while preserving mean arterial pressure accuracy. Because vascular decay and flow drive occupy separate coordinates, counterfactual perturbations produce the expected directional responses in at least 90% of windows in almost all prespecified scenarios, a separation unavailable to pressure-only baselines. The coordinates are also used as inputs to a calibration model for monitored cardiac output. Finally, the formulation identifies the external compliance or flow reference required to recover absolute physical scale.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "bc4a32e09d0a9c37d84dbcbd4770f2c347148c9ea1339a68740cadf665a5f5f4",
       "identity_keys": [
         "biorxiv:10.64898/2025.12.12.693901v5",
