@@ -5836,6 +5836,52 @@
       "curated_categories": []
     },
     {
+      "id": "81dfe52a6e7b4a5b366d077cac46860c8e87fa4ea3e259785adb510450fdcec9",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.25090408",
+        "https://openalex.org/W7254166186"
+      ],
+      "title": "Just Add Structure: Protein Language Models Combined with Structure Excel at Protein Tasks",
+      "link": "https://doi.org/10.5281/zenodo.25090408",
+      "pdf_url": null,
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "ain qurat ul",
+          "name": "Qurat-ul-ain"
+        },
+        {
+          "key": "carlos outeiral",
+          "name": "Carlos Outeiral"
+        },
+        {
+          "key": "cagiada matteo",
+          "name": "Matteo Cagiada"
+        },
+        {
+          "key": "teh whye yee",
+          "name": "Yee Whye Teh"
+        },
+        {
+          "key": "charlotte deane mary",
+          "name": "Charlotte Mary Deane"
+        }
+      ],
+      "abstract_text": "The data and trained models of Just Add Structure: Protein Language Models Combined with Structure Excel at Protein Tasks (bioRxiv, doi:10.64898/2026.05.28.728196): the eight protein datasets used in the paper with their predicted structures, and the trained models behind the paper's main results (its Table 1), each with its configuration and test-set predictions. The SeqStruct code reads all of it as it is: the datasets, the structures, the SeqStruct models and the paper's own Pre-trained and Fine-tuned baselines. Files. One <dataset>.zip per dataset, which unpacks into a folder of the same name. esmc-l_train_cost.csv holds the training cost of the ESMc-L (6B) models (below). SHA256SUMS gives the SHA-256 checksum of each file, and MANIFEST.tsv its size and checksum. Dataset Folder Task (metric) Rows Train / validation / test Structures Model folders Meltome meltome regression (Spearman) 23,339 18,434 / 1,771 / 3,134 23,339 12 Stability stability regression (Spearman) 68,908 53,571 / 2,512 / 12,825 68,908 12 Solubility solubility binary (ROC-AUC) 11,122 five folds of 2,922 / 2,261 / 2,222 / 1,893 / 1,824 11,122 20 GFP GFP regression (Spearman) 54,026 21,447 / 5,362 / 27,217 1 (wild type) 12 GB1 GB1 regression (Spearman) 8,733 2,691 / 299 / 5,743 1 (wild type) 12 Sub-loc subloc 10 classes (accuracy) 11,671 9,503 / 1,678 / 490 11,671 12 PRICE price binary (ROC-AUC) 1,322 test only: an external test set for the Solubility models 1,322 none SBI (DeTango) detango binary (ROC-AUC and AUPRC within each test protein) 43,725 3 proteins (9,309 rows) / none / 8 proteins (34,416 rows) 11 (wild types) 1 Labels. <dataset>/<dataset>.csv has one row per protein or variant, with protein_id, sequence, label and split (Solubility: fold, 1 to 5; PRICE, all test, has neither). In the mutational datasets (GFP, GB1, DeTango) each wild type is also a row (is_wt = 1), counted in the table above; wt_id names the wild type whose structure a variant uses, and mut_idx lists its mutated positions as a JSON list of 0-based indices into sequence. Sub-loc adds location, the name of the class in label; DeTango adds protein and mutant. Solubility run k tests on fold k, validates on fold (k mod 5) + 1 and trains on the other three. DeTango has no validation proteins: each run holds out 20% of the training variants, drawn with its seed, for early stopping. Structures. <dataset>/structures/<id>.pdb, one structure per protein named by its protein_id. The mutational datasets hold one structure per wild type, named by wt_id and used by all its variants: the model is given the wild-type backbone, and only the residue embeddings change between variants. Except for DeTango, the structures are ESMFold predictions with the per-residue pLDDT (0 to 100) in the B-factor column; SeqStruct builds its graphs from the C-alpha atoms only. Sequence lengths. Proteins of up to 2,046 residues are given whole. Longer ones, 400 in Meltome and 138 in Sub-loc, are given as their first 1,023 and last 1,023 residues joined, in the CSV and in the structure, which is ESMFold's prediction for the joined sequence. Trained models. <dataset>/models/ holds one folder per model with all its runs: seeds 97, 98 and 99 on the fixed split, Solubility test folds 1 to 5, or seed 98 alone for DeTango. The file names say fold for seeds too (fold97.pt is seed 97). Each folder holds: config.json: the model and training settings and, in paper, the runs, the result's value, the parameter count and, where it was recorded, the device each run was trained on; fold<run>.pt: the weights of each run; datapoints/fold<run>.csv: the run's test-set predictions, from which the result's value is computed. A result's value is 100 × the mean test metric over its runs ± 1.96 × SD/√n (n = 3 seeds or 5 folds); for DeTango it is the mean ± SD, over the 8 test proteins, of the per-protein ROC-AUC and AUPRC of its single run. SeqStruct datapoints have the columns prot_name, target, prediction and score: for regression the prediction is the score; for binary tasks the prediction is the logit and the score the probability; Sub-loc has prediction_0 to prediction_9 (class log-probabilities) and score_0 to score_9. Targets and predictions are on the scale set by y_norm in config.json (for GB1, the log2 of the label). The Pre-trained and fine-tuned models' datapoints have protein_id, y_true and pred (Sub-loc fine-tunes also logit_0 to logit_9), described in models/README.md. The folders are: seqstruct/<backbone>/: SeqStruct on the residue embeddings of one protein language model: esm2-t6 (ESM2-T6, 8M parameters), ankh-base (Ankh-Base), ankh-large (Ankh-Large), prott5 (Prot-T5), esmc-m (ESMc-M, ESM C 600M), esmc-l-forge (ESMc-L, ESM C 6B, embedded through EvolutionaryScale Forge) and esm3-98b (ESM3 98B) for each of the six Table 1 datasets (all but PRICE and DeTango), and esmc-s (ESMc-S, ESM C 300M) for DeTango; 43 models. pretrained/<backbone>/: a small head, Linear(d, 32), ReLU, Linear(32, out), trained on the frozen embeddings of one protein language model averaged over the residues, the Pre-trained rows of Table 1 trained for the paper: esm2-t6, ankh-base, ankh-large, prott5, esmc-m, esmc-l-forge and esm3-98b for Solubility, and esmc-m, esmc-l-forge and esm3-98b for the other five Table 1 datasets; 22 models. seqstruct-probe runs them. finetune/<backbone>/: the protein language model itself fine-tuned with LoRA adapters and a small head, the Fine-tuned rows of Table 1 trained for the paper: esmc-l (ESMc-L, ESM C 6B) and esmc-m (ESMc-M) for each of the six Table 1 datasets, and ankh-base, ankh-large, esm2-t6 and prott5 for Solubility; 16 models. The weights hold the adapters and the head; the backbone, named by model.backbone_repo in config.json and under its own licence, is not included. seqstruct-finetune runs them from their config.json and weights. Of the paper's Table 1, the record holds every SeqStruct result and every Pre-trained and Fine-tuned result trained for the paper; the other baseline values in Table 1 are taken from Schmirler et al. (2024) and are not included. models/README.md lists every folder of a dataset with its runs, value, parameter count and training device, and gives the commands that run them. Using the models. Residue embeddings are not included; seqstruct-embed makes them. The ESM3 (98B) embeddings, and the Forge ESMc-L embeddings that the esmc-l-forge models expect, need an EvolutionaryScale Forge token. For example, with the SeqStruct code: seqstruct-download --record <id of this record> --datasets GB1 seqstruct-embed --model esmc-m --input data/GB1/GB1.csv --out data/GB1/embeddings/esmc-m seqstruct-predict GB1/esmc-m --run 97 --out predictions.csv PRICE is scored with a Solubility model once PRICE's embeddings are made: seqstruct-predict solubility/<backbone> --run <fold> --on price --out price.csv. The baselines run the same way. cell recomputes a folder's value from its datapoints, predict scores a run with its stored weights and train trains a run again with its config.json. The Pre-trained baselines use the embeddings of seqstruct-embed; the fine-tuned ones need none, as they download their backbone from Hugging Face (model.backbone_repo; this needs the SeqStruct code's baselines extra): seqstruct-probe cell GB1/esmc-m seqstruct-probe predict GB1/esm3-98b --run 97 --out probe.csv seqstruct-finetune predict GB1/esmc-m --run 97 --out finetune.csv Training cost. esmc-l_train_cost.csv holds the data of Supplementary Table S7, the training cost of the ESMc-L (6B) models of Table 1: one row per run of the fine-tuned models (finetune/esmc-l) and of the SeqStruct models (seqstruct/esmc-l-forge), with the dataset, the model's folder, the run, the number of trained parameters, the peak GPU memory allocated (GB), the minutes per epoch, the epochs run, the GPU-hours of the whole run and the GPU, one NVIDIA GH200 for every run. Table S7 gives, per dataset and method, the mean over the runs (minutes per epoch, GPU-hours per model), their sum (GPU-hours of all runs), the maximum (peak memory) and the range (epochs run). Licensing. Each underlying dataset keeps the licence of its original publication. Please cite both this record and the original publication of any dataset you use.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "81e077c6e2329bb362c2d113e1d069b8be406be26500fb8c5fa98bf467b179e9",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70893-3",

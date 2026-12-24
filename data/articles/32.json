@@ -1533,7 +1533,7 @@
       "publication_date": "2026-01-01",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": null,
+      "venue": "Open Science Framework",
       "authors": [
         {
           "key": "cheongwoo han",
@@ -4320,7 +4320,7 @@
       "title": "Joint optimisation of amino acid and coding sequence for de novo designed proteins",
       "link": "https://doi.org/10.1016/j.rechem.2026.104203",
       "pdf_url": null,
-      "publication_date": "2026-12-01",
+      "publication_date": "2026-12-22",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "Results in Chemistry",
@@ -4338,7 +4338,7 @@
           "name": "Everette Jacob Remington Nelson"
         }
       ],
-      "abstract_text": "De novo protein design now produces backbones whose predicted structures are routinely excellent, yet fewer than half of published designs succeed experimentally, and every design must be expressed from a gene before it can be deployed. A natural protein has a native coding sequence to fall back on; a de novo protein has none, so its gene is built from scratch by a codon optimiser that treats the amino-acid sequence as fixed, while inverse-folding models treat the gene as something that happens afterwards. Here we show that the inverse-folding posterior over designed backbones carries a median of 93 nats of positional entropy per design, with no position on any of 862 backbones fixed, and that this entropy can be spent on properties no codon optimiser can reach. We generalise the codon lattice used in exact mRNA design into an amino-acid-degenerate lattice weighted by unconditional inverse-folding marginals, giving a dynamic program that returns the k best (protein, gene) pairs jointly. Five protein-level liabilities lie outside a codon optimiser's reach by construction; what is not given by construction is that 99.1% of 447 published designs carry at least one removable liability, and that three clear for about a fifth of a nat. The joint lattice improves on the fixed-protein codon dynamic program on 447 of 447 backbones, half a nat captures 89% of the achievable gain, and vendor synthesis-constraint violations more than halve. We release JANUS, which takes a backbone and a host organism and returns an orderable gene.",
+      "abstract_text": "De novo design produces backbones with excellent predicted structures, yet fewer than half succeed experimentally, and every design must be expressed from a gene it lacks. Codon optimisers build that gene with the amino-acid sequence fixed; inverse-folding models treat the gene as a later step. We show that the inverse-folding posterior over designed backbones carries a median of 93 nats of positional entropy summed over the positions of a design, with no position on any of 862 backbones below 0.1 nats, and that this entropy buys properties no codon optimiser reaches. Generalising the exact mRNA-design codon lattice into an amino-acid-degenerate lattice weighted by unconditional marginals returns the k best (protein, gene) pairs jointly, exact under the decomposable first-tier objective; mRNA folding, protein-level liabilities and the conditional likelihood are optimised in a rescoring tier. Five liabilities lie outside a codon optimiser's reach by construction, and 99.1% of 447 published designs carry at least one removable liability, three clearing for a fifth of a nat. Under the objective defined here, the joint lattice improves on the fixed-protein dynamic program on 447 of 447 backbones, and half a nat captures 89% of the achievable gain. Vendor synthesis-constraint violations more than halve, redesigns refold to the target backbone at a median TM-score of 0.911, and selected single substitutions are non-inferior to sampled and random draws across 58,456 measured stabilities. Expression is a model prediction; validation spans 26- to 74-residue miniproteins. An open-source implementation turns a backbone and a host into an orderable gene.",
       "discovery_sources": [
         {
           "kind": "open_alex",
