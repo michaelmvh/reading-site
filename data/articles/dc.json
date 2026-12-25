@@ -546,13 +546,15 @@
       "id": "dc0e4236e96c5bf0a72b267bd0a3241eb00b7f6244e4a06fa621dbdfd6844159",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.10.773140v1",
+        "biorxiv:10.64898/2026.12.10.773140v2",
         "https://doi.org/10.64898/2026.12.10.773140",
-        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.10.773140.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/16/2026.12.10.773140.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/24/2026.12.10.773140.source.xml"
       ],
-      "title": "Cross-dataset Consensus and Robustness of Tumour-againstNormal Gene Expression in Three Gynaecological Cancers.",
+      "title": "Consensus and Robustness of Tumour versus Normal Gene Expression across Public Datasets in Three Gynaecological Cancers",
       "link": "https://doi.org/10.64898/2026.12.10.773140",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773140v1.full.pdf",
-      "publication_date": "2026-12-16",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773140v2.full.pdf",
+      "publication_date": "2026-12-24",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2193,6 +2195,84 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "dc568ac68183ce20aaabc1864bb58712476d103c68d72b2018db3837f282c251",
+      "identity_keys": [
+        "arxiv:2609.27234",
+        "https://doi.org/10.48550/arXiv.2609.27234"
+      ],
+      "title": "Beyond Accuracy: Hypothesis-Driven Model Auditing for Scientific Agents in Cellular Response Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2609.27234",
+      "pdf_url": "https://arxiv.org/pdf/2609.27234",
+      "publication_date": "2026-09-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "li mengran",
+          "name": "Mengran Li"
+        },
+        {
+          "key": "bo li",
+          "name": "Bo Li"
+        },
+        {
+          "key": "jiaying wang",
+          "name": "Jiaying Wang"
+        },
+        {
+          "key": "chengyang zhang",
+          "name": "Chengyang Zhang"
+        },
+        {
+          "key": "jinfeng xu",
+          "name": "Jinfeng Xu"
+        },
+        {
+          "key": "tang zhenchao",
+          "name": "Zhenchao Tang"
+        },
+        {
+          "key": "jianqing zhu",
+          "name": "Jianqing Zhu"
+        },
+        {
+          "key": "lian zhang",
+          "name": "Lian Zhang"
+        },
+        {
+          "key": "jinlin wu",
+          "name": "Jinlin Wu"
+        },
+        {
+          "key": "zang zelin",
+          "name": "Zelin Zang"
+        },
+        {
+          "key": "lei zhen",
+          "name": "Zhen Lei"
+        },
+        {
+          "key": "jiebo luo",
+          "name": "Jiebo Luo"
+        },
+        {
+          "key": "li stan",
+          "name": "Stan Z. Li"
+        }
+      ],
+      "abstract_text": "Scientific agents are extending automation beyond data analysis to hypothesis generation, model design, and experimental validation. When predictions improve, how can we establish whether the gain stems from the hypothesis that motivated the design? The multiple levels of regulation in biological systems make this question particularly pressing. We introduce CellDFR (Discover, Falsify, Revise), a framework for developing cellular response models and testing the biological explanations for their performance. Its model development agent, CellScientist, uses structured feedback from program execution and validation to revise candidate models. CellAudit traces how biological inputs affect predictions and selectively replaces those inputs to test the agent's explanations. We evaluated CellDFR on five tasks. Across two compound screens, its predictors improved the global Pearson correlation coefficient (PCC) by an average of 2.46% relative to the strongest baseline in each screen. In the larger screen, CellAudit ruled out the proposed explanation for an initial gain because molecular structure could not affect the prediction. A residual correction by CellScientist restored the predictive contribution of molecular structure and increased global PCC by 1.36% relative to the uncorrected model. On LINCS-Pilot1 and LKCP, dose consistently improved predictions on both test sets in 100% of fits, whereas structure met the same criterion in 18% and 0% of fits, respectively. In a dual-gene activation experiment, jointly replacing gene pairs and their corresponding single-gene responses reduced global PCC by 60.55%-69.26% relative to correct inputs across models selected by four agents. Code is available at https://github.com/limengran98/CellDFR.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

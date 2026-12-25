@@ -2470,6 +2470,60 @@
       "curated_categories": []
     },
     {
+      "id": "c37923f2a4229196a46fb28dc074c41d9f5a781d5b6664b62c88c28a3316db89",
+      "identity_keys": [
+        "arxiv:2612.41316",
+        "https://doi.org/10.48550/arXiv.2612.41316"
+      ],
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "link": "https://doi.org/10.48550/arXiv.2612.41316",
+      "pdf_url": "https://arxiv.org/pdf/2612.41316v1",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hossein sholehrasa",
+          "name": "Hossein Sholehrasa"
+        },
+        {
+          "key": "xu xuan",
+          "name": "Xuan Xu"
+        },
+        {
+          "key": "raza shahzad",
+          "name": "Shahzad Raza"
+        },
+        {
+          "key": "caragea doina",
+          "name": "Doina Caragea"
+        },
+        {
+          "key": "muhammad shaukat talha",
+          "name": "Muhammad Talha Shaukat"
+        },
+        {
+          "key": "anwer faiz",
+          "name": "Faiz Anwer"
+        },
+        {
+          "key": "douraki jaberi majid",
+          "name": "Majid Jaberi-Douraki"
+        }
+      ],
+      "abstract_text": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c37935e56aface31e51471d9ed7dc6a73789c9e73c5715320c23a5bd6721210d",
       "identity_keys": [
         "https://doi.org/10.1093/bioinformatics/btaf657",

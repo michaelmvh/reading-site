@@ -1880,6 +1880,44 @@
       "curated_categories": []
     },
     {
+      "id": "6d3dc6bb52793ac8dd138b505b84a4da3cf78623388b8e8fb43e3db02f07f565",
+      "identity_keys": [
+        "arxiv:2612.39780",
+        "https://doi.org/10.48550/arXiv.2612.39780"
+      ],
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "link": "https://doi.org/10.48550/arXiv.2612.39780",
+      "pdf_url": "https://arxiv.org/pdf/2612.39780v1",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "charalampos koilakos",
+          "name": "Charalampos Koilakos"
+        },
+        {
+          "key": "alexandros tzanakakis",
+          "name": "Alexandros Tzanakakis"
+        },
+        {
+          "key": "georgakopoulos ilias soares",
+          "name": "Ilias Georgakopoulos-Soares"
+        }
+      ],
+      "abstract_text": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6d407aa492326e25b158fe556a8f52120b4a03971cb73858505a5d21323c932b",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-025-04021-4",

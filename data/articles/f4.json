@@ -4762,6 +4762,41 @@
       "curated_categories": []
     },
     {
+      "id": "f4a9c76444fa7f39f1905d77073be992b359df63e5b6db92a037e7a8671ee1eb",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.19.775439v1",
+        "https://doi.org/10.64898/2026.12.19.775439",
+        "https://www.biorxiv.org/content/early/2026/12/23/2026.12.19.775439.source.xml"
+      ],
+      "title": "AMRsift: which antimicrobial resistance associations survive adjustment, and which adjustments were never made",
+      "link": "https://doi.org/10.64898/2026.12.19.775439",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775439v1.full.pdf",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "thakur",
+          "name": "Thakur, A"
+        },
+        {
+          "key": "kulharia",
+          "name": "Kulharia, M"
+        }
+      ],
+      "abstract_text": "Background. An association between a genomic feature and antimicrobial susceptibility can lose statistical support after adjustment. A list of significant results cannot tell readers whether the estimate changed direction, became less precise, or could no longer be estimated, nor whether the covariates named in the methods actually entered the fitted model. AMRsift links each association to its model history so that these outcomes can be distinguished. Results. The R package compares successive logistic models and records, for every test at every step, the covariates used, effect estimates, standard errors, adjusted P values and fit diagnostics. We examined results from 11 Staphylococcus aureus cohorts comprising 314 feature-drug tests. Of 170 tests significant at baseline, 63 (37.1%) remained significant in the same direction, 104 (61.2%) had an estimable but nonsignificant final result and three (1.8%) lacked a usable final estimate; a further 23 tests met the final threshold without meeting the baseline threshold, so the ratio of endpoint totals (50.6%) overstated persistence by 13.5 percentage points. Every estimate carries a record of the model that produced it, including whether each requested adjustment domain contributed a column to the fitted model. Auditing a single organism-agnostic set of determinant patterns against six organisms showed two ways such a set fails: it matched no staphylococcal determinant at all, and elsewhere it counted chromosomal determinants as acquired, 16 of 21 matches in Acinetobacter baumannii and 16 of 19 in Pseudomonas aeruginosa. AMRsift therefore takes the determinant groups as an argument, with a curated catalogue of 69 patterns in 24 classes, organism presets, and a check that reports what each group would count before any model is fitted. On a synthetic cohort in which the association is generated entirely by lineage, modelling lineage removes the association (q = 1.00), whereas omitting the lineage term leaves it intact (q = 3.6 * 10e-9). Conclusions. AMRsift lets investigators trace changes in statistical support to individual model records and check which adjustments were actually applied. The worked example illustrates why the number of significant results at the final step cannot by itself measure persistence of baseline findings, and the determinant audit shows why an adjustment set should be verified against the organism's own determinants before it is reported.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f4ad43a204778328f12e077e65638e8b11a1909b1e726d7a41987fba84d4d919",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-025-09429-6",

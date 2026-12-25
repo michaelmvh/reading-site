@@ -3993,6 +3993,78 @@
       "curated_categories": []
     },
     {
+      "id": "58c1b4230f2ebd6dbf00db5c890204d3870d9a28dad26e7766f752777222e376",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.10.07.757122v2",
+        "https://doi.org/10.64898/2026.10.07.757122",
+        "https://www.biorxiv.org/content/early/2026/10/14/2026.10.07.757122.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/24/2026.10.07.757122.source.xml"
+      ],
+      "title": "Decomposing scanner batch effects and their impact on pathology foundation models",
+      "link": "https://doi.org/10.64898/2026.10.07.757122",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.07.757122v2.full.pdf",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lee",
+          "name": "Lee, J"
+        },
+        {
+          "key": "takemaru",
+          "name": "Takemaru, L"
+        },
+        {
+          "key": "zhu",
+          "name": "Zhu, Y"
+        },
+        {
+          "key": "sullivan",
+          "name": "Sullivan, W"
+        },
+        {
+          "key": "lee",
+          "name": "Lee, M. E"
+        },
+        {
+          "key": "ge",
+          "name": "Ge, A"
+        },
+        {
+          "key": "kreiger",
+          "name": "Kreiger, P. A"
+        },
+        {
+          "key": "baxter",
+          "name": "Baxter, A. E"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, Z"
+        },
+        {
+          "key": "kim",
+          "name": "Kim, D"
+        },
+        {
+          "key": "oldridge",
+          "name": "Oldridge, D. A"
+        }
+      ],
+      "abstract_text": "Pathology foundation models (PFMs) pretrained on large datasets are expected to represent tissue biology consistently across acquisition scanners, but their embeddings still encode scanner-associated variation. Recent studies have therefore developed methods to quantify and correct scanner effects. However, it remains poorly understood how scanner-induced image changes shift PFM embeddings. To separate scanner effects from tissue biology, we built PanNormal by imaging slides from 37 normal tissue types across six scanners and matched the same tissue locations across scanners. Decomposing the image differences showed that each scanner had a distinct phenotype of joint changes in color and spatial frequency, which combinations of image augmentations could not easily reproduce. Scanner effects also interacted with tissue type: a scanner's effect could not be fully described without considering the tissue. In line with these findings, corrections toward the real paired target improved image fidelity more than representation alignment. The same corrected images decreased the embedding distance to the target in some PFMs but increased it in others. Thus, image correction did not consistently reduce scanner signals in PFM embeddings. Across eight PFMs pretrained on whole-slide image tiles, sensitivity to small spatial-frequency changes was strongly and negatively correlated with robustness to real scanner differences. In a continued-pretraining experiment, changing the scanner composition of the training data altered both this sensitivity and the embedding distance between scanners. These changes suggest that PFMs learn the image characteristics of the scanners in their pretraining data alongside tissue biology.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "58c2004009fb6395234c1559b5987623bc138f7c844023ddefc6721352ca1393",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77319-0",

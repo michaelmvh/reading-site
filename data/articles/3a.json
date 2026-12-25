@@ -5616,6 +5616,41 @@
       "curated_categories": []
     },
     {
+      "id": "3ab32032f380c4c35f094e6c216180ed5341c27cf1f515ba6f4ee91dd2687ae1",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.22.776055v1",
+        "https://doi.org/10.64898/2026.12.22.776055",
+        "https://www.biorxiv.org/content/early/2026/12/23/2026.12.22.776055.source.xml"
+      ],
+      "title": "Recovering high-fidelity DNA methylation profiles from low-depth whole-genome bisulfite sequencing data with ASAHI",
+      "link": "https://doi.org/10.64898/2026.12.22.776055",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776055v1.full.pdf",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "singh",
+          "name": "Singh, J"
+        },
+        {
+          "key": "yao",
+          "name": "Yao, V"
+        }
+      ],
+      "abstract_text": "Whole-genome bisulfite sequencing (WGBS) libraries are often sequenced at low depth to limit cost, leading to missing or noisy per-CpG methylation estimates. Minimum read-depth thresholds are commonly recommended for reliable downstream analyses, such as differentially methylated region (DMR) calling. However, filtering poorly covered CpGs can discard informative sites, whereas retaining them risks introducing unreliable measurements. Existing denoising and imputation methods can improve low-depth methylomes but often fail to preserve genuine biological variation. We introduce ASAHI, a slice-based, self-supervised transformer model that jointly denoises and imputes genome-wide methylation profiles from low-depth WGBS data. Using low-depth profiles simulated from a large, deeply sequenced cohort spanning 39 cell types, we demonstrate that ASAHI outperforms state-of-the-art baselines across sequencing depths when evaluated on unseen donors and cell types. ASAHI also generalizes to an independent WGBS dataset without any retraining. Crucially, ASAHI restores methylation variance toward matched high-depth reference levels and better preserves methylation patterns at cell-type-specific DMRs. These results establish ASAHI as a framework for recovering high-fidelity methylation profiles from shallow WGBS libraries, enabling more reliable biological discovery. \\textbf{Code availability:} \\href{https://github.com/ylaboratory/ASAHI}{https://github.com/ylaboratory/ASAHI}",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "3ab386e343afc222b0ce9a72b24658e52387388762d59527992116618aeb5f76",
       "identity_keys": [
         "https://doi.org/10.1093/jimmun/vkaf283.496",
@@ -6359,6 +6394,81 @@
         }
       ],
       "abstract_text": "Spatially resolved transcriptomics has revolutionized the molecular profiling of intact tissues, yet accurate spatial domain identification remains a major analytical bottleneck. While numerous algorithms have emerged, previous benchmarking efforts typically evaluate pipeline components such as normalization, feature selection and clustering separately, using default parameters, which ignores the cumulative and interactive impacts of these methodological choices. Here, we present SpaBench, a comprehensive framework for sequencing-based spatial platforms (including 10X Visium, Visium HD, Slide-seq and Stereo-seq) that evaluates 400 analytical workflows using various metrics across 8 tissue types and 12 datasets with ground truth labeling. Based on 4,663 workflow results under default parameter settings, we observe that intrinsic sample characteristics have the largest effect on spatial annotation accuracy, followed by the choice of clustering algorithm, whereas the choice of normalization and feature selection methods has a minor effect on downstream results. Overall, we observe that workflows using stlearn and SpaGCN provide accurate outputs under default settings. Applying targeted hyperparameter optimization over 50,000 parameter trials, we show that results from 88.6% workflows can be improved across various tissues, with pipeline combinations involving SpatialPCA, SpatialLeiden and BANKSY showing the most substantial and consistent performance improvements. Supported by the interactive web application SpaBench Explorer, our findings provide researchers with practical guidelines for navigating technical trade-offs and optimizing workflow design in sequencing-based spatial transcriptomics analysis.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "3ad00b7e02000ad19db99d392f7f0b767b4efd1246d47873756a0e6d94ffc1b2",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774206v1",
+        "https://doi.org/10.64898/2026.12.16.774206",
+        "https://www.biorxiv.org/content/early/2026/12/23/2026.12.16.774206.source.xml"
+      ],
+      "title": "STARE enables whole-slide multiplexed immunofluorescence on conventional microscopes by bounded-memory non-rigid registration",
+      "link": "https://doi.org/10.64898/2026.12.16.774206",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774206v1.full.pdf",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "fassi",
+          "name": "Fassi, V"
+        },
+        {
+          "key": "borriero",
+          "name": "Borriero, C"
+        },
+        {
+          "key": "dondi",
+          "name": "Dondi, A"
+        },
+        {
+          "key": "chodin",
+          "name": "Chodin, A"
+        },
+        {
+          "key": "compagnoni",
+          "name": "Compagnoni, M"
+        },
+        {
+          "key": "frige",
+          "name": "Frige, G"
+        },
+        {
+          "key": "chiocca",
+          "name": "Chiocca, S"
+        },
+        {
+          "key": "barberis",
+          "name": "Barberis, M"
+        },
+        {
+          "key": "bossi",
+          "name": "Bossi, P"
+        },
+        {
+          "key": "mazzarella",
+          "name": "Mazzarella, L"
+        },
+        {
+          "key": "rodighiero",
+          "name": "Rodighiero, S"
+        },
+        {
+          "key": "zhan",
+          "name": "Zhan, Y"
+        }
+      ],
+      "abstract_text": "Iterative staining and stripping on a conventional microscope or scanner measures tens of markers on one whole-slide section but slide repositioning leads to misalignment between rounds. Joining rounds into single-cell profiles requires non-rigid registration at nuclear precision, and existing methods hold the whole slide in memory or require a GPU. Here we present STARE, which measures local displacements tile by tile and fits them into one continuous displacement field, so that memory per task is set by a fixed window. Across 64 round pairs from eight cases, STARE reached a significantly higher matched-pair nuclear Dice than VALIS, PALOM, DeeperHistReg and ASHLAR in every case, with no task above 2.4 GB of memory and no GPU. MIRAGE, a Nextflow pipeline, runs STARE from raw images to single-cell tables, and FlowPath gates phenotypes hierarchically in QuPath. We applied STARE and MIRAGE to the 18-marker profiles of eight laryngeal and hypopharyngeal carcinomas and showed that immune-cell fractions recapitulated matched RNA-seq.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

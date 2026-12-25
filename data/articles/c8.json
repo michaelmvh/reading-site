@@ -653,6 +653,53 @@
       "curated_categories": []
     },
     {
+      "id": "c8192266c692e8cad3daabba2c8bcad5870f573fd2cf88813c31a30782795baf",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.17.774781v1",
+        "https://doi.org/10.64898/2026.12.17.774781",
+        "https://www.biorxiv.org/content/early/2026/12/23/2026.12.17.774781.source.xml"
+      ],
+      "title": "BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations",
+      "link": "https://doi.org/10.64898/2026.12.17.774781",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774781v1.full.pdf",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "kang",
+          "name": "Kang, B"
+        },
+        {
+          "key": "fei",
+          "name": "Fei, Q"
+        },
+        {
+          "key": "ye",
+          "name": "Ye, J"
+        },
+        {
+          "key": "cui",
+          "name": "Cui, C"
+        },
+        {
+          "key": "cui",
+          "name": "Cui, Q"
+        }
+      ],
+      "abstract_text": "Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements. Predictors can partially compensate for this gap by inferring protein abundance from measured RNA expression, however, traditional methods largely fail to capture expression patterns specific to individual proteins. Here we present BulkBridge, a machine learning framework for estimating relative protein abundance from bulk RNA profiles. For each target protein, BulkBridge extracts a contextual representation of the encoding gene from BulkFormer, a foundation model pretrained on bulk transcriptomes. A protein-specific tabular regressor then uses paired RNA-protein measurements to relate this representation, together with RNA principal component scores, to protein abundance. Across held-out cell lines, mean per-protein Pearson correlations reached 0.561 in ProCan-DepMapSanger and 0.592 in the Cancer Cell Line Encyclopedia (CCLE), exceeding the best comparators by 15.7% and 16.7%, respectively. BulkBridge tracked abundance across samples for many proteins with weak cognate RNA-protein correlations. In intrahepatic cholangiocarcinoma, predictions for held-out patients recovered selected associations between measured protein abundance and survival. In cell-line screens, the estimates also highlighted candidate associations with drug sensitivity and gene dependency. BulkBridge can extend protein-level analyses to cohorts profiled by bulk RNA sequencing alone, and the approach could be adapted to other omics modalities.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c81a4ab31d9d16521d7253c36f52967f76a125904c1ebc6ef723eeb0bb8e7f07",
       "identity_keys": [
         "https://doi.org/10.64898/2026.09.18.752645",
@@ -4052,6 +4099,37 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "c89b835f0b70a65f99b531f787590a060f48fe1533cc1de67eb3c7e4e3d867b9",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.773405v1",
+        "https://doi.org/10.64898/2026.12.16.773405",
+        "https://www.biorxiv.org/content/early/2026/12/23/2026.12.16.773405.source.xml"
+      ],
+      "title": "Can Pooled SNP Representations Detectably Improve Drug Response Prediction Cancer Cell Lines?",
+      "link": "https://doi.org/10.64898/2026.12.16.773405",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773405v1.full.pdf",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lin",
+          "name": "Lin, W.-Z"
+        }
+      ],
+      "abstract_text": "Predicting drug response from SNPs and drug structure could serve compounds lacking pharmacogenomic evidence, but only if SNP features add information beyond tissue, drug and dose. We tested this in unseen cancer cell lines from the PRISM screen (346 lines, 10,409 compound-dose treatments), using cross-validation grouped by cell line and compound, and replicated it in independent GDSC lines. Over a tissue-only model, somatic driver mutations raised the control-drug correlation from 0.264-0.362, confirming sensitivity, whereas an SNP language-model embedding (0.012) and genotype principal components (-0.008) did not; GDSC agreed. Two evaluation designs manufactured an apparent signal: on lines seen in training, shuffled genotypes reproduced the genomic gain exactly (0.268 against 0.268), and a mean by drug and dose reached a pooled correlation of 0.877 without cell-line information. On GDSC, the same baseline accounted for 73% of the variance in the logarithm of IC50, close to the pooled figures published for genomic models of this kind. Pooled SNP encodings give no detectable gain beyond tissue; single-variant effects remain possible.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

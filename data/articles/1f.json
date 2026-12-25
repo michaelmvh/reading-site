@@ -1583,6 +1583,61 @@
       "curated_categories": []
     },
     {
+      "id": "1f547815656c95c2f26eeecafc991d8ea9e80b293ecd68c04e963118bc87643a",
+      "identity_keys": [
+        "arxiv:2608.19201",
+        "https://doi.org/10.48550/arXiv.2608.19201",
+        "https://doi.org/10.6084/m9.figshare.31558663"
+      ],
+      "title": "Automatic bioinformatic software named entity recognition from literature",
+      "link": "https://doi.org/10.48550/arXiv.2608.19201",
+      "pdf_url": "https://arxiv.org/pdf/2608.19201",
+      "publication_date": "2026-08-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hao xuan",
+          "name": "Hao Xuan"
+        },
+        {
+          "key": "pasupuleti rithvij",
+          "name": "Rithvij Pasupuleti"
+        },
+        {
+          "key": "ben liu",
+          "name": "Ben Liu"
+        },
+        {
+          "key": "haishuo sun",
+          "name": "Haishuo Sun"
+        },
+        {
+          "key": "jun zhang",
+          "name": "Jun Zhang"
+        },
+        {
+          "key": "yao zijun",
+          "name": "Zijun Yao"
+        },
+        {
+          "key": "cuncong zhong",
+          "name": "Cuncong Zhong"
+        }
+      ],
+      "abstract_text": "Bioinformatics tools and databases are central to modern biology research, and the emerging era of AI agents that select and orchestrate these resources makes a comprehensive, up-to-date catalog of them essential. No such catalog currently exists, and building one requires automatically identifying tool and database mentions in the literature. This task is more challenging than standard biomedical named entity recognition (NER): new tools appear at a rapid pace, so there is no stable dictionary to rely on; and tool names are often deliberately chosen to resemble common English words, which confounds general purpose large language models (LLMs) whose representations of such names are dominated by their conventional English meanings. To address these challenges, we present SNAIL, a framework of two complementary submodels that explicitly disentangle the lexical features of a name from the contextual cues in the surrounding text; their predictions are then fused into the final prediction. SNAIL achieves an F1 score of 94.4%, outperforming a fine-tuned LLM baseline (88.4%) and a leading bioinformatics NER tool bioNerDS2 (64.2%) on an evaluation dataset that contains 25 manually annotated articles. SNAIL also outperforms commercial LLMs such as ChatGPT, Claude, Grok, and Gemini on a smaller evaluation dataset. Applied to 2,000 articles from 10 leading bioinformatics journals, SNAIL's extracted tool mentions correlate strongly with citation counts and reveal distinct topical preferences across journals. SNAIL is freely available for academic use at https://doi.org/10.6084/m9.figshare.31558663.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "1f5aad8f24f27ddd74e445adcb2c17f534ddc3fec80b88dd81a0aaacc7c0d091",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-025-09806-1",
