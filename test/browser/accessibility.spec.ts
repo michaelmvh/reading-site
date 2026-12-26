@@ -29,6 +29,8 @@ for (const width of [390, 1280]) {
       }
       await page.goto("/404.html");
       await expectAccessible(page, testInfo, "not-found");
+      await page.goto("/explainers/");
+      await expectAccessible(page, testInfo, "explainers");
     });
 
     test("expanded filters, empty results, and validation errors", async ({ page }, testInfo) => {
