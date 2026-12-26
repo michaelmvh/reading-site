@@ -27,10 +27,12 @@ paired with [collector/publisher PR #2](https://github.com/michaelmvh/scholarly-
 | `schema/snapshot-v1.json` | Versioned public JSON contract |
 | `data/snapshot.json` | NAS collection timestamp, named feeds, author associations, and checksummed shard manifest |
 | `data/articles/<bucket>.json` | Canonical retained records, with stable IDs and provider identity aliases |
+| `explainers/<address>.html` | Unlisted paper explainers, published by the collector's publisher |
 | `src/data-model.ts` | Typed data contracts and source-key mapping |
 | `src/client/` | Strict TypeScript browser filters and navigation |
 | `src/assets/` | Reader styling and its SVG/Apple touch icons |
 | `scripts/data.ts`, `validate-data.ts` | Schema, file, identity, association, checksum, and transition validation |
+| `scripts/explainers.ts`, `validate-explainers.ts` | Checks for explainer pages, and the policy added to each |
 | `scripts/render.ts`, `build.ts` | Static HTML/RSS generation |
 | `scripts/validate-site.ts` | Generated-file, URL, RSS, and freshness checks |
 | `scripts/monitor.ts` | Independent published-data staleness monitor |
@@ -55,6 +57,19 @@ Deploy this reader support before publishing collector data containing aliases.
 The collector determines discovery/identity associations. The reader does not infer
 provider matches from author names. Publication-date precision is explicit when known;
 `unknown` is not guessed from an apparent January 1 or first-of-month value.
+
+## Paper explainers
+
+`explainers/some-paper.html` is served at `/explainers/some-paper/`. Nothing in the reader, its
+feeds or `status.json` links to these pages, and each one asks search engines to skip it.
+**They are not private:** this repository is public, so anyone can find the files here, and a
+deleted page stays in the Git history.
+
+Each page is one self-contained HTML file of at most 2 MiB. The build rejects pages that load
+files, embed other pages or contain forms, and adds a content security policy so that a page
+can't load or send anything. To check a folder of pages: `node scripts/validate-explainers.ts DIRECTORY`.
+
+To take a page down, delete its file and push.
 
 ## Local work
 
