@@ -1538,6 +1538,46 @@
       "curated_categories": []
     },
     {
+      "id": "185d6cb156575052f86ef3fa3255200746834d0e05f1cfc4e4c18cdd8a4ed86e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.09.27.754849v2",
+        "https://doi.org/10.64898/2026.09.27.754849",
+        "https://www.biorxiv.org/content/early/2026/10/07/2026.09.27.754849.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/26/2026.09.27.754849.source.xml"
+      ],
+      "title": "AmbiDose: per-cell removal budgets for ambient RNA contamination",
+      "link": "https://doi.org/10.64898/2026.09.27.754849",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.09.27.754849v2.full.pdf",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "li",
+          "name": "Li, Z"
+        },
+        {
+          "key": "james",
+          "name": "James, A"
+        },
+        {
+          "key": "li",
+          "name": "Li, S"
+        }
+      ],
+      "abstract_text": "Ambient RNA contamination distorts expression profiles in droplet-based single-cell and single-nucleus RNA sequencing. We present AmbiDose, a Python package that combines an empty-droplet ambient profile with cell-specific removal budgets and two-stage count subtraction that prioritizes unexpressed foreign markers, scales remaining genes by expected ambient share under per-(type, gene) ambient caps, and protects lineage-specific markers. The per-cell dose guides count removal rather than estimating a calibrated contamination fraction. In a held-out human-mouse GEM-X mixture (11,875 singlets; genome-derived species groups), AmbiDose removed 96.5% of cross-species UMIs while retaining 99.999% of same-species UMIs (precision 0.999). Across kidney-tumor and fetal-liver cohorts, it lowered marker leakage to 0.82% and 2.16% (95.8% and 96.2% on-target retention) with zero count inflation, and achieved the lowest proximal-tubule marker UMI loss in four of five strain-mixed kidney libraries (0.2-6.8%; 0.64% vs. 0.46% for SoupX on rep2). AmbiDose integrates natively with Scanpy.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "185e99a3158721c51fd3b9ab341d713dc81ac9f2cdb86ff1e50a450c816e9a85",
       "identity_keys": [
         "https://doi.org/10.5281/zenodo.25511763",
