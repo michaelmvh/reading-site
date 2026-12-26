@@ -4,13 +4,14 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import { loadData } from "./data.ts";
+import { loadExplainers, type Explainers } from "./explainers.ts";
 import { renderArticle, renderFeed, renderNotFound, renderRss, Site } from "./render.ts";
 import type { Dataset } from "../src/data-model.ts";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const execute = promisify(execFile);
 
-export async function buildSite(data: Dataset, output: string, site: Site, builtAt = new Date().toISOString()): Promise<void> {
+export async function buildSite(data: Dataset, output: string, site: Site, builtAt = new Date().toISOString(), explainers: Explainers = new Map()): Promise<void> {
   const write = async (relative: string, contents: string) => {
     const file = path.join(output, relative);
     await mkdir(path.dirname(file), { recursive: true });
@@ -24,6 +25,8 @@ export async function buildSite(data: Dataset, output: string, site: Site, built
     if (feed.id === data.snapshot.default_feed) { await write("index.html", html); await write("feed.xml", rss); }
   }
   for (const article of data.articles.values()) await write(`article/${article.id}/index.html`, renderArticle(site, data, article));
+  // Unlisted: nothing in the reader links to these.
+  for (const [address, html] of explainers) await write(`explainers/${address}/index.html`, html);
   await write("404.html", renderNotFound(site));
   await write("status.json", JSON.stringify({
     schema_version: 1, data_generated_at: data.snapshot.generated_at, data_digest: data.digest,
@@ -42,8 +45,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   const input = path.resolve(process.env.DATA_DIR || path.join(root, "data"));
   if (input === output || input.startsWith(`${output}${path.sep}`)) throw new Error("DATA_DIR cannot be inside the generated dist/ directory");
   const data = await loadData(input);
+  const explainers = await loadExplainers(path.join(root, "explainers"));
   // Only the repository's documented generated directory is replaced, never data/ or source.
   await rm(output, { recursive: true, force: true });
-  await buildSite(data, output, new Site(process.env.SITE_URL || "https://michaelmvh.com/reading-site/"));
-  console.log(`Built ${data.articles.size} article pages from data collected ${data.snapshot.generated_at}.`);
+  await buildSite(data, output, new Site(process.env.SITE_URL || "https://michaelmvh.com/reading-site/"), undefined, explainers);
+  console.log(`Built ${data.articles.size} article pages and ${explainers.size} explainers from data collected ${data.snapshot.generated_at}.`);
 }

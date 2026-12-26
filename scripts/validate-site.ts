@@ -5,6 +5,7 @@ import { parse, type DefaultTreeAdapterMap } from "parse5";
 import { XMLParser, XMLValidator } from "fast-xml-parser";
 import type { Dataset } from "../src/data-model.ts";
 import { loadData } from "./data.ts";
+import { loadExplainers, type Explainers } from "./explainers.ts";
 import { Site } from "./render.ts";
 
 async function inventory(root: string, prefix = ""): Promise<Map<string, number>> {
@@ -29,11 +30,13 @@ export function rssChannel(xml: string, decodeEntities = false): Record<string, 
   return object(object(object(value).rss).channel);
 }
 
-export async function validateSite(root: string, data: Dataset, site: Site): Promise<void> {
+export async function validateSite(root: string, data: Dataset, site: Site, explainers: Explainers = new Map()): Promise<void> {
   const files = await inventory(root);
   const expected = new Set(["index.html", "404.html", "feed.xml", "status.json", "reader.css", "favicon.svg", "apple-touch-icon.png", "assets/model.js", "assets/reader.js", "assets/collections.js"]);
   for (const feed of data.snapshot.feeds) { expected.add(`feeds/${feed.id}/index.html`); expected.add(`feeds/${feed.id}/feed.xml`); }
   for (const id of data.articles.keys()) expected.add(`article/${id}/index.html`);
+  const explainerFiles = new Set([...explainers.keys()].map((address) => `explainers/${address}/index.html`));
+  for (const file of explainerFiles) expected.add(file);
   if (expected.size !== files.size || [...expected].some((file) => !files.has(file))) throw new Error("Missing or unexpected generated files");
   if ([...files.values()].reduce((sum, size) => sum + size, 0) > 500 * 1024 * 1024) throw new Error("Site exceeds 500 MiB");
   const status: unknown = JSON.parse(await readFile(path.join(root, "status.json"), "utf8"));
@@ -53,7 +56,8 @@ export async function validateSite(root: string, data: Dataset, site: Site): Pro
   }
   if (await readFile(path.join(root, "feed.xml"), "utf8") !== await readFile(path.join(root, `feeds/${data.snapshot.default_feed}/feed.xml`), "utf8")) throw new Error("Default RSS alias mismatch");
   for (const file of files.keys()) {
-    if (!file.endsWith(".html")) continue;
+    // loadExplainers has its own, stricter rules for explainers.
+    if (!file.endsWith(".html") || explainerFiles.has(file)) continue;
     const document = parse(await readFile(path.join(root, file), "utf8"));
     const visit = (node: DefaultTreeAdapterMap["node"]) => {
       if ("tagName" in node) for (const attr of node.attrs) {
@@ -77,6 +81,6 @@ export async function validateSite(root: string, data: Dataset, site: Site): Pro
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
-  await validateSite("dist", await loadData(process.env.DATA_DIR || "data"), new Site(process.env.SITE_URL || "https://michaelmvh.com/reading-site/"));
+  await validateSite("dist", await loadData(process.env.DATA_DIR || "data"), new Site(process.env.SITE_URL || "https://michaelmvh.com/reading-site/"), await loadExplainers("explainers"));
   console.log("Generated HTML, RSS, assets, links, and data freshness validated.");
 }
