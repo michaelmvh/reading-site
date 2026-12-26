@@ -2660,11 +2660,14 @@
       "id": "0b83083cbc5dfe69a5e6d786dd7c7bfbd6f5c2c6ad43c18e486cb06c704dfd9d",
       "identity_keys": [
         "arxiv:2612.23719",
-        "https://doi.org/10.48550/arXiv.2612.23719"
+        "https://arxiv.org/abs/2612.23719",
+        "https://doi.org/10.48550/arXiv.2612.23719",
+        "https://doi.org/10.48550/arxiv.2612.23719",
+        "https://openalex.org/W7252496082"
       ],
       "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
-      "link": "https://doi.org/10.48550/arXiv.2612.23719",
-      "pdf_url": "https://arxiv.org/pdf/2612.23719v1",
+      "link": "https://doi.org/10.48550/arxiv.2612.23719",
+      "pdf_url": "https://arxiv.org/pdf/2612.23719",
       "publication_date": "2026-12-15",
       "publication_date_precision": "unknown",
       "collection_date": null,
@@ -2693,6 +2696,12 @@
       ],
       "abstract_text": "Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (RAbD) benchmark, demonstrating substantial improvements in Binding-lDDT and DockQ, reductions in I-RMSD, and transfer of the resulting tokens to downstream antibody modeling.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "arxiv",
           "key": "arxiv:q-bio.BM",

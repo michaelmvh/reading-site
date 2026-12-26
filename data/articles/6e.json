@@ -656,6 +656,36 @@
       "curated_categories": []
     },
     {
+      "id": "6e299e5e8395f95863c4bc9f735b86f8860cde9a2e2e1a6a8ef1898fd3182e29",
+      "identity_keys": [
+        "https://doi.org/10.5281/zenodo.25632797",
+        "https://openalex.org/W7254662105"
+      ],
+      "title": "From Decades of Experimental Mapping to 200 Million Predicted Structures: AlphaFold, Artificial Intelligence, and the Transformation of Structural Biology and Protein 3D Shape Prediction",
+      "link": "https://doi.org/10.5281/zenodo.25632797",
+      "pdf_url": null,
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        {
+          "key": "geruganti sudhakar",
+          "name": "Sudhakar Geruganti"
+        }
+      ],
+      "abstract_text": "ALTERNATIVE TITLES 1. Scientists Spent Decades Mapping Protein Structures; AI Predicted 200 Million 3D Shapes by 2022 — How Deep Learning Rewrote Structural Biology 2. The 200-Million-Protein Revolution: Google DeepMind's AlphaFold, the Protein Data Bank Legacy, and the New Era of AI-Driven Structural Biology 3. From X-Ray Crystallography to AlphaFold: A Comprehensive Review of AI Protein 3D Structure Prediction and Its Scientific Impact by 2022 4. Ending the Protein Folding Bottleneck: Artificial Intelligence, 200 Million Predicted 3D Structures, and the Future of Molecular Medicine 5. The Sequence-to-Structure Leap: How AI Collapsed a Fifty-Year Bottleneck and Mapped the Known Protein Universe SUBTITLE A Comprehensive Review of the Historical Protein Structure Mapping Effort,the AlphaFold AI Breakthrough (2020–2022), the Release of ~200 MillionPredicted Protein 3D Structures, and Their Profound Implications for Physics,Materials Science, Drug Discovery, and Biotechnology DETAILED DESCRIPTION Proteins are the molecular machines of life, and their biological functionis dictated by their three-dimensional shape — the specific spatialarrangement of amino acid chains folded into helices, sheets, and loops. Understanding this 3D structure is fundamental to deciphering biology,designing drugs, and engineering biomaterials. Yet for more than fivedecades, determining the three-dimensional shape of a protein was one ofthe most labor-intensive and expensive endeavors in modern science. Using experimental techniques such as X-ray crystallography, nuclearmagnetic resonance (NMR) spectroscopy, and cryo-electron microscopy(cryo-EM), scientists painstakingly mapped protein structures one at atime. Each structure required cloning, expression, and purification ofthe protein; crystallization trials or specialized sample preparation;data collection at large facilities such as synchrotrons; andcomputational phasing, refinement, and validation. Mapping a singlestructure could take months or years of expert effort. As a result, afterroughly fifty years of experimental work, the Protein Data Bank (PDB),established in 1971, had accumulated only about 200,000 experimentallydetermined structures by the early 2020s. Meanwhile, DNA sequencing technologies advanced exponentially, culminatingin the Human Genome Project (completed in 2003) and later metagenomic andenvironmental sequencing efforts. These revealed hundreds of millions ofdistinct protein sequences across bacteria, archaea, plants, animals,fungi, and humans. The vast majority of these sequences had noexperimental 3D structure, creating an enormous and growing gap betweenknown sequences and known structures — the central \"protein foldingbottleneck\" of structural biology. Before artificial intelligence, computational approaches such as homology(comparative) modeling, threading, fold recognition, and ab initiophysics-based folding simulations attempted to close this gap, but theystruggled whenever no close structural template existed and fell farshort of experimental accuracy for many targets. The Critical Assessmentof Structure Prediction (CASP), a biennial blind benchmark running since1994, tracked this slow progress. In CASP13 (2018), Google DeepMind'sAlphaFold 1 made a strong showing using deep learning. In CASP14 (2020),AlphaFold 2 achieved a dramatic leap, reaching median Global Distance Test(GDT) scores around 92.4 and approaching experimental accuracy for manywell-folded single-protein domains. Conceptually, AlphaFold 2 combinedmultiple sequence alignments (MSAs) capturing evolutionary co-variation,attention-based neural network architectures (the Evoformer), anend-to-end structural module predicting 3D coordinates directly, anditerative refinement with per-residue confidence estimation (pLDDT). Thekey insight was that evolutionary information encoded in MSA co-variation,processed by deep attention networks, contains rich geometric constraintssufficient to infer 3D structure with high accuracy. In July 2022, DeepMind and EMBL-EBI announced the expansion of theAlphaFold Protein Structure Database to approximately 200 millionpredicted structures, covering nearly all cataloged proteins acrossUniProt — animals, plants, bacteria, fungi, archaea, and other organisms— including the human proteome and the proteomes of more than twentymodel organisms and many pathogens. This represented a leap of roughlythree orders of magnitude over the total number of experimentallydetermined structures accumulated over five decades. In terms of timespan, fifty years of experimental mapping were surpassed by roughly twoto three years of AI-driven prediction; in terms of cost, what oncerequired months or years of laboratory work per structure could now begenerated at negligible marginal cost through computation; and in termsof accessibility, the entire database was made freely available toresearchers worldwide. Each prediction carries a per-residue confidencescore (pLDDT), with high-confidence regions often matching experimentalaccuracy and low-confidence regions frequently corresponding tointrinsically disordered regions, making the database a researchaccelerator rather than a replacement for experimental validation. The paper then examines the broad scientific importance of this milestone. In basic biology and evolution, the database enables rapid structuralannotation of uncharacterized proteins, comparative and evolutionarystructural genomics, and a deeper understanding of protein families,folds, and functional motifs. In medicine and drug discovery, itaccelerates structure-based drug design against novel targets, helpsinterpret disease mutations at structural resolution, supports vaccineand antibody research, and speeds up target identification for neglecteddiseases and pathogens. In biotechnology and bioengineering, it enablesenzyme engineering and biocatalysis, protein design and syntheticbiology, and the development of biomaterials and industrial enzymes. Inphysics, chemistry, and materials science, it improves understanding offolding landscapes and molecular interactions, provides data-driven modelslinking sequence, structure, and function, and inspires new AI methods inmaterials discovery and molecular simulation. The paper also critically reviews the limitations and open challenges ofcurrent AI structure prediction: predictions typically give a singledominant conformation (a static snapshot) rather than the dynamic ensembleor alternative states; multi-chain protein complexes and protein–proteininteractions require specialized extensions such as AlphaFold-Multimer;post-translational modifications such as phosphorylation andglycosylation are not fully captured; intrinsically disordered proteinsremain challenging and often show low confidence; predicting binding withsmall-molecule ligands, DNA, or RNA remains an active research frontier;and high-confidence predictions still require experimental confirmation incritical applications. Finally, the paper outlines future directions: integrating AI structureprediction with molecular dynamics and cryo-EM; predicting conformationalensembles and dynamics; modeling the full complexome and interactome;AI-driven de novo protein design; generative models for biomolecularengineering; and the democratization of structural biology for globalresearch and education. Overall, the paper concludes that while experimental structural biologyremains essential for dynamics, complexes, modifications, and validation,the AlphaFold-driven release of approximately 200 million predicted 3Dstructures by 2022 represents one of the most significant scientificaccelerations of the twenty-first century — fundamentally changing thespeed and scale at which science can understand and engineer the molecularmachinery of life. Keywords: AlphaFold, protein structure prediction, 3D protein shapes,structural biology, artificial intelligence, deep learning, Protein DataBank, 200 million proteins, CASP, drug discovery, computationalbiophysics",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6e2b0c484f26821e72e96b35c583c2af7fd56996114a79e713e9e670a88a5b8f",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.12.766082v1",
@@ -5061,12 +5091,15 @@
       "id": "6eab06d78183d323b6d5c2640950522e1ab180ef3fd535a49ac8a02bbcec73b6",
       "identity_keys": [
         "arxiv:2606.05474",
-        "https://doi.org/10.48550/arXiv.2606.05474"
+        "https://arxiv.org/abs/2606.05474",
+        "https://doi.org/10.48550/arXiv.2606.05474",
+        "https://doi.org/10.48550/arxiv.2606.05474",
+        "https://openalex.org/W7163657710"
       ],
       "title": "AlloGen: Conformation-Selective Binder Generation with Differential State Scoring",
-      "link": "https://doi.org/10.48550/arXiv.2606.05474",
+      "link": "https://doi.org/10.48550/arxiv.2606.05474",
       "pdf_url": "https://arxiv.org/pdf/2606.05474",
-      "publication_date": "2026-06-01",
+      "publication_date": "2026-06-03",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "arXiv",
@@ -5077,15 +5110,15 @@
         },
         {
           "key": "aastha pal",
-          "name": "Aastha Pal"
+          "name": "Pal, Aastha"
         },
         {
           "key": "kimura sumi",
           "name": "Sumi Kimura"
         },
         {
-          "key": "kim yesol",
-          "name": "Yesol Kim"
+          "key": "kimura sumi",
+          "name": "Sumi Kimura"
         },
         {
           "key": "jingjie zhang",
@@ -5100,16 +5133,31 @@
           "name": "Pranam Chatterjee"
         }
       ],
-      "abstract_text": "Protein binder design commonly optimizes compatibility with a single receptor conformation, leaving preference over alternative functional states unresolved. To address this gap, we introduce AlloGen, a modular method that decouples backbone generation from state-selectivity scoring. We train its SE(3)-invariant interface graph transformer, $Q_\\theta$, through interface-quality regression followed by paired conformational discrimination. By comparing scores across states, we rerank candidates and guide frozen backbone generators without retraining. On a benchmark of 65 targets spanning 15 protein families, $Q_\\theta$ achieved a mean Spearman correlation of $0.520$ on eight held-out targets. All 15 evaluated generator-guidance combinations achieved positive predicted selectivity averaged over these targets, and RFdiffusion with Langevin refinement reached $\\bar{S}_{\\mathrm{cons}}=0.677$ on calmodulin (CaM). To test the predicted preference experimentally, we measured binding by bio-layer interferometry. Five designed peptides bound holo CaM, with the strongest measured $K_D$ of 46.6 nM, and none showed detectable apo CaM binding under the tested conditions. Together, these results support computational prioritization of conformation-selective binders.",
+      "abstract_text": "Protein binder design commonly optimizes compatibility with a single receptor conformation, leaving preference over alternative functional states unresolved. To address this gap, we introduce AlloGen, a modular method that decouples backbone generation from state-selectivity scoring. We train its SE(3)-invariant interface graph transformer, $Q_θ$, through interface-quality regression followed by paired conformational discrimination. By comparing scores across states, we rerank candidates and guide frozen backbone generators without retraining. On a benchmark of 65 targets spanning 15 protein families, $Q_θ$ achieved a mean Spearman correlation of $0.520$ on eight held-out targets. All 15 evaluated generator-guidance combinations achieved positive predicted selectivity averaged over these targets, and RFdiffusion with Langevin refinement reached $\\bar{S}_{\\mathrm{cons}}=0.677$ on calmodulin (CaM). To test the predicted preference experimentally, we measured binding by bio-layer interferometry. Five designed peptides bound holo CaM, with the strongest measured $K_D$ of 46.6 nM, and none showed detectable apo CaM binding under the tested conditions. Together, these results support computational prioritization of conformation-selective binders.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "arxiv",
           "key": "arxiv:q-bio.BM",
           "label": "arXiv: Biomolecules",
           "url": "https://arxiv.org/list/q-bio.BM/recent"
+        },
+        {
+          "kind": "curated_collection",
+          "key": "peldom-protein-design",
+          "label": "Papers for Protein Design Using Deep Learning",
+          "url": "https://github.com/Peldom/papers_for_protein_design_using_DL"
         }
       ],
-      "curated_categories": []
+      "curated_categories": [
+        "3. Function to Scaffold",
+        "3.4 Diffusion-based"
+      ]
     },
     {
       "id": "6eabcd8a2bd33f16551e26f3f97cb45e8d44355f245ec79a37591a1d4124f9de",

@@ -5306,6 +5306,41 @@
       "curated_categories": []
     },
     {
+      "id": "a6d4c19ff33199e88174fb031264dfd9887965f388c9d08bc1d3f2f0f16e463d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775061v1",
+        "https://doi.org/10.64898/2026.12.18.775061",
+        "https://www.biorxiv.org/content/early/2026/12/25/2026.12.18.775061.source.xml"
+      ],
+      "title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
+      "link": "https://doi.org/10.64898/2026.12.18.775061",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1.full.pdf",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "liu",
+          "name": "Liu, M"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, Z"
+        }
+      ],
+      "abstract_text": "A large language model (LLM) can choose which parameters of a protein language model to edit and how to update them. We introduce PLM-EditBench to measure the contribution of each decision across four protein language models and 20 non-generative prediction tasks comprising 25,236 test items. We compare updates at matched locations and vary location while holding the update rule fixed. Across 18 primary tasks, LLM-designed updates followed by 32 gradient steps improved the mean score by 2.248 percentage points over a fixed gradient protocol. Task-level differences were positive on all 18 tasks. Without gradients, the mean advantage was 1.582 points. On nine tasks, LLM selection changed mean scores by at most 0.214 points relative to always editing the output layer (readout). Keeping the readout location fixed and changing the update protocol yielded gains of 1.225 points without gradients and 2.724 points with gradients. On the same subset, updating the final attention layer and readout together outperformed 32-step full fine-tuning by 0.539 points but trailed ridge regression on frozen features by 0.785 points. The largest deficit occurred in fold classification. For the LLM and training budget tested here, the update protocol had a larger effect than the choice of edit location.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a6d70615970dab9e1fcdfaa4bc9dc22f0a0011d519b56ee588964e2b4810221d",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10613-5",

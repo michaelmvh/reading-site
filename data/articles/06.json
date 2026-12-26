@@ -3092,12 +3092,14 @@
     {
       "id": "065a4b83a6ff1d3e94061f65c5496f98bd4f76f6c44da386088879feb9ae14a1",
       "identity_keys": [
+        "arxiv:2612.33788",
+        "https://doi.org/10.48550/arXiv.2612.33788",
         "https://doi.org/10.48550/arxiv.2612.33788",
         "https://openalex.org/W7253979965"
       ],
       "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
-      "link": "https://doi.org/10.48550/arxiv.2612.33788",
-      "pdf_url": "https://arxiv.org/pdf/2612.33788",
+      "link": "https://doi.org/10.48550/arXiv.2612.33788",
+      "pdf_url": "https://arxiv.org/pdf/2612.33788v1",
       "publication_date": "2026-12-21",
       "publication_date_precision": "unknown",
       "collection_date": null,
@@ -3141,7 +3143,7 @@
         },
         {
           "key": "baker david",
-          "name": "David A. Baker"
+          "name": "David Baker"
         }
       ],
       "abstract_text": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
@@ -3151,6 +3153,12 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        },
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
         }
       ],
       "curated_categories": []
@@ -6368,7 +6376,7 @@
       "title": "Bridging the translational gap in psychiatry using a multimodal multi-omics collaboration: the consortium for preclinical psychiatric research",
       "link": "https://doi.org/10.1093/ijnp/pyag040.090",
       "pdf_url": "https://academic.oup.com/ijnp/article-pdf/29/Supplement_1/i48/71009437/pyag040.090.pdf",
-      "publication_date": "2026-09-01",
+      "publication_date": "2026-09-09",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "The International Journal of Neuropsychopharmacology",
