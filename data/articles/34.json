@@ -609,11 +609,13 @@
       "id": "3420d077329a91871868f06cda82ef24c5acea3072ac6eddefcbda04557057f2",
       "identity_keys": [
         "arxiv:2611.05055",
-        "https://doi.org/10.48550/arXiv.2611.05055"
+        "https://doi.org/10.48550/arXiv.2611.05055",
+        "https://doi.org/10.48550/arxiv.2611.05055",
+        "https://openalex.org/W7225267260"
       ],
       "title": "Ablating Design Choices for Protein Ensemble Generators Across Structural Regimes",
-      "link": "https://doi.org/10.48550/arXiv.2611.05055",
-      "pdf_url": "https://arxiv.org/pdf/2611.05055v1",
+      "link": "https://doi.org/10.48550/arxiv.2611.05055",
+      "pdf_url": "https://arxiv.org/pdf/2611.05055",
       "publication_date": "2026-11-03",
       "publication_date_precision": "unknown",
       "collection_date": null,
@@ -630,6 +632,12 @@
       ],
       "abstract_text": "Generative models of protein conformational ensembles inherit much of their design from structure prediction for folded proteins. Ordered and disordered proteins, however, occupy distinct structural regimes, and we investigate how design choices hold up across them. Using a minimal C$α$ flow-matching model, we ablate choices of architecture, sequence conditioning, rigid-body alignment and training source, and evaluate each variant against experimental SAXS and NMR chemical-shift data partitioned into ordered, disordered, multi-domain and transitional proteins. Mixture-of-experts routing, a static pair representation and a disorder probe have no detectable effect, a smaller protein language model performs worse on ordered proteins but not on disordered ones, and alignment in the loss degrades agreement with SAXS. Replacing coarse-grained simulations of disordered proteins with fragment-assembled ensembles improves agreement with chemical shifts at a cost to SAXS, while an equal mixture of the two keeps most of the gain at a smaller cost. This points to the training data, rather than the architecture, as the main constraint.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "arxiv",
           "key": "arxiv:q-bio.BM",
