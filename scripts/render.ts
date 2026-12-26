@@ -1,5 +1,6 @@
 import { XMLBuilder } from "fast-xml-parser";
 import { sourceKey, type Article, type Dataset, type Feed } from "../src/data-model.ts";
+import { describeExplainer, type Explainers } from "./explainers.ts";
 
 export class Site {
   readonly url: URL;
@@ -158,6 +159,22 @@ ${contexts}${metadata(article)}<h1>${escape(article.title)}</h1>${authors(articl
 
 export function renderNotFound(site: Site): string {
   return layout(site, "Page not found", site.path("feed.xml"), `<h1>Page not found</h1><p>This URL may belong to the retired reader.</p><a href="${site.path("")}">Open the reading site</a>`);
+}
+
+/** The one page that links to the explainers. Like them, it is unlisted. */
+export function renderExplainerIndex(site: Site, explainers: Explainers): string {
+  const items = [...explainers].map(([address, html]) => ({ address, ...describeExplainer(html) }))
+    .sort((a, b) => a.title.localeCompare(b.title, "en"))
+    .map(({ address, title, source }) => `<li class="publication">${source ? `<p class="metadata">${escape(source)}</p>` : ""}<h2><a href="${site.path(`explainers/${address}/`)}">${escape(title)}</a></h2></li>`);
+  const root = escape(site.url.pathname);
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="same-origin">
+<title>Paper explainers</title><link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="${root}apple-touch-icon.png">
+<link rel="stylesheet" href="${root}reader.css"></head>
+<body><main><header><h1>Paper explainers</h1><p class="intro">${items.length ? "In order of title." : "None yet. Each one appears here once it is published."}</p></header>
+${items.length ? `<ol class="publication-list">${items.join("")}</ol>` : ""}</main></body></html>\n`;
 }
 
 export function renderRss(site: Site, data: Dataset, feed: Feed): string {

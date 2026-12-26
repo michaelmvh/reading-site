@@ -60,8 +60,9 @@ provider matches from author names. Publication-date precision is explicit when 
 
 ## Paper explainers
 
-`explainers/some-paper.html` is served at `/explainers/some-paper/`. Nothing in the reader, its
-feeds or `status.json` links to these pages, and each one asks search engines to skip it.
+`explainers/some-paper.html` is served at `/explainers/some-paper/`, and `/explainers/` lists
+them all. Nothing in the reader, its feeds or `status.json` links to that list or to the pages, and
+each one asks search engines to skip it.
 **They are not private:** this repository is public, so anyone can find the files here, and a
 deleted page stays in the Git history.
 

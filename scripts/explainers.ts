@@ -42,6 +42,18 @@ export function finishExplainer(name: string, html: string): string {
   return html.slice(0, start) + HEAD + html.slice(start);
 }
 
+const text = (node: Node): string => "value" in node ? node.value : "childNodes" in node ? node.childNodes.map(text).join("") : "";
+
+/** What the list of explainers says about a page: its title, and the line above its heading if there is one. */
+export function describeExplainer(html: string): { title: string; source: string } {
+  const all = elements(parse(html));
+  const line = (element: Element | undefined): string => element ? text(element).replace(/\s+/g, " ").trim() : "";
+  return {
+    title: line(all.find((element) => element.tagName === "title")).replace(/^Explained:\s*/i, ""),
+    source: line(all.find((element) => element.attrs.some(({ name, value }) => name === "class" && value.split(/\s+/).includes("eyebrow")))),
+  };
+}
+
 /** Reads a folder of <address>.html files. A missing folder means there are none. */
 export async function loadExplainers(root: string): Promise<Explainers> {
   const pages = new Map<string, string>();
