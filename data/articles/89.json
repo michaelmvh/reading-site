@@ -1434,6 +1434,57 @@
       "curated_categories": []
     },
     {
+      "id": "8943cd2b25fd5eec63f7b58d6c84566fa46cd763d80d92fa81da00939f902346",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.22.776253v1",
+        "https://doi.org/10.64898/2026.12.22.776253",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.22.776253.source.xml"
+      ],
+      "title": "Spatial uncertainty in tumor architecture shapes agent-based model predictions",
+      "link": "https://doi.org/10.64898/2026.12.22.776253",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776253v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "cramer",
+          "name": "Cramer, E"
+        },
+        {
+          "key": "rocha",
+          "name": "L. Rocha, H"
+        },
+        {
+          "key": "heiland",
+          "name": "Heiland, R"
+        },
+        {
+          "key": "macklin",
+          "name": "Macklin, P"
+        },
+        {
+          "key": "heiser",
+          "name": "Heiser, L"
+        },
+        {
+          "key": "chang",
+          "name": "Chang, Y. H"
+        }
+      ],
+      "abstract_text": "Agent-based models (ABMs) of the tumor microenvironment generate spatiotemporal predictions that strongly depend upon their initial spatial arrangement of cells. Existing initialization methods either require a burn-in period to resolve artificial arrangements or treat a limited set of observed tissues as the only plausible starting conditions. We present tissueGenerator, a package that generates ensembles of tissue replicates from cell positions and phenotypes measured by multiplexed tissue imaging. Replicates preserve source-derived cell density, composition, and local cell-cell contacts on a learned neighbor graph while allowing larger-scale architecture to vary. Across 40 multiplexed ion beam imaging fields and 450 imaging mass cytometry cores, replicates preserved two published spatial biomarkers more accurately than composition-based controls. When used to initialize a tumor-immune ABM, they preserved CD8 T cell-tumor contact levels that random placement often overestimated and revealed variation in predicted cytotoxic interactions and tumor burden. By generating alternative initial conditions from a single image, tissueGenerator enables assessment of spatial uncertainty in ABM predictions.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "89451ac5f4baec5986b585de78e70677181f9e07db190ff3fe4e1d1ccec70532",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72860-4",
@@ -2557,21 +2608,19 @@
       "id": "895d07f8dfd80786db785bf4f3061fd00bebdea46ab562a087632a6fa1251a0f",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.26.769510v1",
+        "biorxiv:10.64898/2026.11.26.769510v2",
         "https://doi.org/10.64898/2026.11.26.769510",
-        "https://www.biorxiv.org/content/early/2026/11/27/2026.11.26.769510.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/27/2026.11.26.769510.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/27/2026.11.26.769510.source.xml"
       ],
-      "title": "GeneArbiter improves plant genome annotations while preserving established gene models",
+      "title": "GeneArbiter enables selective and traceable updating of plant genome annotations",
       "link": "https://doi.org/10.64898/2026.11.26.769510",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510v1.full.pdf",
-      "publication_date": "2026-11-27",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769510v2.full.pdf",
+      "publication_date": "2026-12-27",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
       "authors": [
-        {
-          "key": "zhao",
-          "name": "Zhao, H"
-        },
         {
           "key": "wang",
           "name": "Wang, X"
@@ -2587,9 +2636,17 @@
         {
           "key": "zhong",
           "name": "Zhong, R"
+        },
+        {
+          "key": "fu",
+          "name": "Fu, K"
+        },
+        {
+          "key": "zhao",
+          "name": "Zhao, H"
         }
       ],
-      "abstract_text": "As plant genome resources expand, updating established annotations requires incorporating improved gene models without disrupting correct structures or stable identifiers. We developed GeneArbiter, an evidence guided framework that treats annotation updating as a correction preservation problem. GeneArbiter uses the current annotation as a backbone, integrates alternative models with RNA splice junction and homologous protein evidence, and applies constrained language model arbitration followed by deterministic release and identifier reconciliation. In rice MH63, GeneArbiter recovered 4,701 reference loci missed by the current annotation while losing 1,890 current exact loci, yielding a net gain of 2,811 exact matches and increasing the gene level exact hit rate from 70.77% to 77.77%. It retained 97.54% of protein coding genes in the mature TAIR12 annotation and improved protein set quality metrics across 16 plant genomes. Independent transcript and protein evidence further supported GeneArbiter selected structural revisions at reference discordant loci. These results establish GeneArbiter as a conservative and traceable framework for maintaining plant genome annotations as new predictions and biological evidence accumulate.",
+      "abstract_text": "Updating genome annotations requires incorporating improved gene models while preserving reliable structures and established gene identifiers. Using the existing annotation as a backbone, GeneArbiter employs a large language model to select among predefined local gene configurations based on splice junction and protein evidence. Fixed rules then determine which revisions to accept and which gene identifiers to retain. In rice (Minghui 63), GeneArbiter increases the gene-level exact match rate from 70.76% to 78.34% while retaining 94.59% of existing exact matches. In Arabidopsis, it outperforms rice trained supervised models in cross-species candidate selection (83.27% versus 71.73 to 71.92% hit rate). Across 16 plant genomes, it improves BUSCO completeness by 1.99 percentage points on average and preserves 99.0% of original identifiers. Applied with a compact local 4 bit model across 22 rapeseed (Brassica napus) accessions, it retains 99.46% of original identifiers and increases the number of core orthogroups by 2,417. GeneArbiter enables scalable, traceable annotation updating that balances structural accuracy with release continuity.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

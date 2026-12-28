@@ -6675,6 +6675,53 @@
       "curated_categories": []
     },
     {
+      "id": "d6eed76cb3841d6fb75713eccf7d977350218d1c52946f8d10e59a1ed8429dbc",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.17.774947v1",
+        "https://doi.org/10.64898/2026.12.17.774947",
+        "https://www.biorxiv.org/content/early/2026/12/27/2026.12.17.774947.source.xml"
+      ],
+      "title": "Enhancing High-Dimensional Medical Image Classification via Hybrid Neural Quantum Embedding and Tensor Network Acceleration",
+      "link": "https://doi.org/10.64898/2026.12.17.774947",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774947v1.full.pdf",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "astuti",
+          "name": "Astuti, A"
+        },
+        {
+          "key": "shih",
+          "name": "Shih, P.-K"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, K.-T"
+        },
+        {
+          "key": "tsai",
+          "name": "Tsai, J. J. P"
+        },
+        {
+          "key": "ng",
+          "name": "Ng, K.-L"
+        }
+      ],
+      "abstract_text": "Accurate medical image classification remains challenging when training datasets are limited and feature spaces are high-dimensional. Under such conditions, both classical and quantum models may suffer from overfitting and unstable generalization. Quantum machine learning provides an alternative framework for feature representation and classification; however, its practical application remains constrained by computational cost and inconsistent predictive performance. In this study, we investigate the effectiveness of Neural Quantum Embedding (NQE) and tensor-network-accelerated quantum kernel methods for medical image classification. Four classification pipelines were evaluated on four MedMNIST datasets, namely DermaMNIST, PneumoniaMNIST, RetinaMNIST, and TissueMNIST: BSP+QSVC, NQE+SVC, NQE+BSP+QSVC, and NQE+BSP+TN+QSVC. Principal component analysis was employed to reduce image dimensionality, and experiments were performed using representations based on six and eight principal components. NQE was used to learn task-specific feature transformations, while NVIDIA cuTensorNet was employed to accelerate quantum-kernel evaluation through tensor-network contraction. The results indicate that incorporating Neural Quantum Embedding (NQE) generally improved classification performance over the BSP+QSVC baseline across the evaluated datasets. Notably, under the six-PC setting, NQE+SVC achieved the highest MCC values across all four datasets. Under the eight-PC setting, NQE+BSP+TN+QSVC achieved higher MCC values in three of the four datasets, suggesting that quantum-kernel methods may benefit from richer feature representations. Moreover, tensor-network simulation substantially reduced quantum-kernel computation time, with speed-up factors ranging from approximately 25x to 54x across datasets. These findings demonstrate that NQE enhances feature representation quality, while tensor-network contraction provides an effective strategy for accelerating simulated quantum-kernel evaluation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d6f049643dc5a47d2b71620bc6bbd27ff6536084a905d7992ceb1bade4a24e2c",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65896-5",

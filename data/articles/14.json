@@ -2328,6 +2328,49 @@
       "curated_categories": []
     },
     {
+      "id": "145971e7d90fc88eb2c4b5b6dd8af21afda99c48c66be9995a7734850a75e523",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.23.776306v1",
+        "https://doi.org/10.64898/2026.12.23.776306",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.23.776306.source.xml"
+      ],
+      "title": "Prior-informed molecular representation learning (PRIMOL) for generalizable drug discovery",
+      "link": "https://doi.org/10.64898/2026.12.23.776306",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776306v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhou",
+          "name": "Zhou, A. Z"
+        },
+        {
+          "key": "serrano",
+          "name": "Serrano, L. R"
+        },
+        {
+          "key": "ektefaie",
+          "name": "Ektefaie, Y"
+        },
+        {
+          "key": "farhat",
+          "name": "Farhat, M. R"
+        }
+      ],
+      "abstract_text": "Molecular property predictors routinely fail to generalize in drug discovery because experimental training sets are sparse, confounded by assay artifacts, or collected in surrogate screens with low biological fidelity. Training blank-slate models on such flawed labels yields models that fit scaffold shortcuts or assay artifacts rather than transferable chemistry. Yet biochemists already possess much of the mechanistic knowledge these models struggle to rediscover. Here, we introduce PRIMOL (Prior-Informed Molecular Representation Learning), a model-agnostic framework that embeds external knowledge directly into molecular representations through an intramolecular, substructure-guided contrastive objective. PRIMOL accepts either explicit medicinal chemistry rules or offline annotations from large language models (LLMs), and adds no inference-time overhead. Across ADMET benchmarks, PRIMOL enforces prescribed priors while preserving predictive accuracy. In drug discovery applications, explicit and LLM-derived priors improve out-of-distribution generalization to structurally novel compounds, de-confound noisy primary screens by suppressing assay-artifact shortcuts, and enable zero-shot cross-assay transfer from surrogate screens to translationally relevant cellular endpoints. By turning both explicit chemical priors and literature-scale LLM reasoning into a direct training signal, PRIMOL produces reliable molecular predictors in the sparse, noisy regimes that define drug discovery.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "145a268c42ff4477b48d8f52f591042c08a30b21251a61d97e390ff67495b97e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65962-y",
