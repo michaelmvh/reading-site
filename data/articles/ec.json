@@ -1768,6 +1768,121 @@
       "curated_categories": []
     },
     {
+      "id": "ec38ef1b203f1ed2c636ca6e922ee39df427d32b4888810883772805f5cb41df",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.17.774749v1",
+        "https://doi.org/10.64898/2026.12.17.774749",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.17.774749.source.xml"
+      ],
+      "title": "Extending the Receptive Field of Genomic Foundation Models through Positional Adaptation and Sparse Pretraining",
+      "link": "https://doi.org/10.64898/2026.12.17.774749",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774749v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "dahan",
+          "name": "Dahan, E"
+        },
+        {
+          "key": "bleiweiss",
+          "name": "Bleiweiss, A"
+        },
+        {
+          "key": "larey",
+          "name": "Larey, A"
+        },
+        {
+          "key": "levy",
+          "name": "Levy, J"
+        },
+        {
+          "key": "nahshan",
+          "name": "Nahshan, Y"
+        },
+        {
+          "key": "kellerman",
+          "name": "Kellerman, R"
+        },
+        {
+          "key": "nasser",
+          "name": "Nasser, R"
+        },
+        {
+          "key": "leib",
+          "name": "Leib, G"
+        },
+        {
+          "key": "nayshool",
+          "name": "Nayshool, O"
+        },
+        {
+          "key": "ofer",
+          "name": "Ofer, D"
+        },
+        {
+          "key": "zinger",
+          "name": "Zinger, T"
+        },
+        {
+          "key": "dominissini",
+          "name": "Dominissini, D"
+        },
+        {
+          "key": "rechavi",
+          "name": "Rechavi, G"
+        },
+        {
+          "key": "bussola",
+          "name": "Bussola, N"
+        },
+        {
+          "key": "connell",
+          "name": "O'Connell, S"
+        },
+        {
+          "key": "hoang",
+          "name": "Hoang, D"
+        },
+        {
+          "key": "wirth",
+          "name": "Wirth, M"
+        },
+        {
+          "key": "beckmann",
+          "name": "Beckmann, N. D"
+        },
+        {
+          "key": "lee",
+          "name": "Lee, S"
+        },
+        {
+          "key": "charney",
+          "name": "Charney, A. W"
+        },
+        {
+          "key": "daniel",
+          "name": "Daniel, N"
+        },
+        {
+          "key": "shavit",
+          "name": "Shavit, Y"
+        }
+      ],
+      "abstract_text": "To capture long-range regulatory dependencies, genomic foundation models (GFMs) have scaled context length mainly through subquadratic or state-space architectural redesigns. However, such architectural modifications require costly end-to-end pretraining and risk discarding distributed regulatory motifs due to distinct biological sequence density. Moreover, unlike large language models that often operate via in-context prompting, GFMs routinely require fine-tuning across numerous diverse downstream tasks, making heavy architectures and massive context lengths computationally prohibitive to deploy and adapt in practice. Meanwhile, low-budget methods for generalizing position encodings beyond observed context lengths, successfully demonstrated in natural language, remain largely underexplored in genomics. To address this gap, we focus specifically on efficient, position-centric extension strategies that scale context length without full long-context pretraining. We evaluate YaRN, which rescales rotary frequencies at inference, and DRoPE, which removes positional encoding after calibration. In addition, we introduce SparsePT, a novel sparse pretraining approach that samples ordered, discontinuous windows from large genomic regions while preserving their true genomic coordinates. We evaluate these methods on standard genomic benchmarks capturing interactions at different scales. We show that post-hoc context extension enables GFMs trained on short contexts to match the performance of native long-context models across lengths from 32K to 1M tokens. Across supervised long-context tasks, low-budget extension methods consistently improve upon GFM baselines. However, a comparison of YaRN, DRoPE, and SparsePT reveals that no single approach dominates, presenting distinct performance trade-offs depending on the downstream task. Overall, our study highlights position generalization as an efficient pathway for scaling GFMs without full long-context pretraining.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ec39030016ecbecca137845cf9e445a313f3107d783aefc9301675d402a7fe91",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-71169-6",

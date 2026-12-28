@@ -919,6 +919,61 @@
       "curated_categories": []
     },
     {
+      "id": "301f61e6f65289257f38115f0fc03717d5c5708a78b7164382523e9883ea1ac1",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.27.777047v1",
+        "https://doi.org/10.64898/2026.12.27.777047",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.27.777047.source.xml"
+      ],
+      "title": "cdot: resolving as many real-world HGVS strings as possible",
+      "link": "https://doi.org/10.64898/2026.12.27.777047",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777047v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lawrence",
+          "name": "Lawrence, D. M"
+        },
+        {
+          "key": "tudini",
+          "name": "Tudini, E"
+        },
+        {
+          "key": "andrews",
+          "name": "Andrews, J. N"
+        },
+        {
+          "key": "litster",
+          "name": "Litster, T"
+        },
+        {
+          "key": "kok",
+          "name": "Kok, C. H"
+        },
+        {
+          "key": "spurdle",
+          "name": "Spurdle, A"
+        },
+        {
+          "key": "scott",
+          "name": "SCOTT, H"
+        }
+      ],
+      "abstract_text": "Motivation: Clinical labs typically report variants using c.HGVS strings, which use a transcript version as the reference sequence. Versions are replaced over time, leaving a large proportion of historical clinical data recorded against legacy versions. Existing transcript resources such as the Universal Transcript Archive (UTA) and VariantValidator's VVTA are incomplete, so valid HGVS strings can fail to resolve. Many real-world strings are invalid: users of our production systems regularly entered malformed HGVS strings. Results: We introduce cdot, a Python library and transcript data resource which complements existing HGVS libraries by providing them with more transcript versions, and cleaning invalid HGVS strings. We provide 2.4M transcript/genome alignments from 35 RefSeq GFF3s and 41 Ensembl GTFs, which is 6.2x the size of UTA. We validated this against 3.3M historical ClinVar submissions (75.1% using versions no longer current). cdot matched ClinVar for 99.8% vs UTA's 82.3% and VVTA 99.5%. cdot REST was 1,139x faster than the public UTA. cdot's automated cleaning of free text HGVS entered by users in a search box improved parsing from 92.2% to 97.6%. Availability and Implementation: https://github.com/SACGF/cdot; pip install cdot; MIT licence, archived at https://doi.org/10.5281/zenodo.25705287. Data files (JSON.gz) are published under CC0 on the GitHub releases page; a REST API is served at cdotlib.org.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "301fb0b169db0fd52a2f1d373a96bc2f28fb97f1783b4c4733dd2389007d7db4",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66952-w",
