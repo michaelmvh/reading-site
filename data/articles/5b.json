@@ -5701,6 +5701,49 @@
       "curated_categories": []
     },
     {
+      "id": "5bc8926dd05ef37ca7efb018eb398c62a3b1fab1b4be1abe8e12ced966e6fba3",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.23.776349v1",
+        "https://doi.org/10.64898/2026.12.23.776349",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.23.776349.source.xml"
+      ],
+      "title": "Degeneratigs: Shortest Text Representations of k-mers using Degenerate Strings",
+      "link": "https://doi.org/10.64898/2026.12.23.776349",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776349v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bohnenkaemper",
+          "name": "Bohnenkaemper, L"
+        },
+        {
+          "key": "rempel",
+          "name": "Rempel, A"
+        },
+        {
+          "key": "stoye",
+          "name": "Stoye, J"
+        },
+        {
+          "key": "parmigiani",
+          "name": "Parmigiani, L"
+        }
+      ],
+      "abstract_text": "A k-mer is a string of length k. Given a set of k-mers, a natural compression problem is to represent the set compactly using a set of strings whose substrings of length k are exactly the input set. This problem is particularly relevant in genomics, where large collections of k-mers are used to represent genomes. Several previous works have considered variations of this problem, including eulertigs and matchtigs, which aim to find a set of strings with the smallest cumulative length that exactly represent the original k-mer set. We generalize these approaches by using degenerate strings. Unlike ordinary strings, each position in a degenerate string can be associated with more than one character. This allows us to compactly represent small variations in the original k-mer set, such as single nucleotide variants in genomic sequences. We focus on a specific class of degenerate strings, also known as 1-degenerate or indeterminate strings, where each position represents a non-empty subset of the alphabet. We formalize this concept by defining degeneratigs as a set of degenerate strings that exactly covers a given set of k-mers with minimum total length. We then prove that finding such a set is NP-hard in general, for both fixed k [&ge;] 3 and for fixed alphabet size |{Sigma}| [&ge;] 4, via a reduction from the vertex cover problem. Moreover we give exact and heuristic algorithms based on integer linear programming and evaluate degeneratigs on real genomic data.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5bc9c966ee98b7c16d3eb6603b81ce59d9a12d61ad2d24c6357cb5e3c12c6fd8",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78665-9",

@@ -845,6 +845,65 @@
       "curated_categories": []
     },
     {
+      "id": "b849b2b385f05e97032ecf474225b712193f2f52d8f6b233160579d535cacf86",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.27.777027v1",
+        "https://doi.org/10.64898/2026.12.27.777027",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.27.777027.source.xml"
+      ],
+      "title": "PyraMeth: A Lightweight Framework for Low-Coverage Nanopore 5mC Methylation Quantification",
+      "link": "https://doi.org/10.64898/2026.12.27.777027",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777027v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xiao",
+          "name": "Xiao, Y"
+        },
+        {
+          "key": "sheng",
+          "name": "Sheng, T"
+        },
+        {
+          "key": "zhong",
+          "name": "Zhong, Z"
+        },
+        {
+          "key": "zhu",
+          "name": "Zhu, Y"
+        },
+        {
+          "key": "gao",
+          "name": "Gao, Q"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, S"
+        },
+        {
+          "key": "ni",
+          "name": "Ni, P"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, J"
+        }
+      ],
+      "abstract_text": "Site-level DNA methylation frequencies underpin tumor profiling and regulatory analyses, but low-coverage nanopore datasets often contain only a few reads per CpG. Existing callers primarily optimize read-level classification and recover site-level frequencies by averaging, an approach that becomes unstable at low coverage. We introduce PyraMeth, a lightweight two-stage read-to-site framework that couples a compact hierarchical temporal encoder with a distribution-to-frequency estimator using read-probability distributions and neighboring-CpG context. Trained on HG002, PyraMeth consistently improved agreement with WGBS or EM-seq references across HG001-HG004 at 5 kHz and HG002-HG004 at 4 kHz, with the clearest gains at low coverage. Without retraining, PyraMeth preserved RRBS-supported tumor-normal methylation effects in COLO829/COLO829BL, quantified reduced-purity in silico tumor mixtures, and generalized to an independent 2.9x MinION run. Its compact encoder also enabled offline inference on consumer laptop GPUs. By treating low-coverage methylation quantification as explicit read-to-site inference, PyraMeth provides accurate and portable site-level estimates for downstream epigenomic analysis.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b84b2570d0b1f46e9b049172ae4572264f97ff6b4a893b4393f5194dbe59b324",
       "identity_keys": [
         "arxiv:2603.00709",

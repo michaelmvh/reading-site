@@ -2039,6 +2039,69 @@
       "curated_categories": []
     },
     {
+      "id": "6058266d83db0bb8a036239200408b54dd102edec93204483bf2f23fe79f98d5",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.27.777024v1",
+        "https://doi.org/10.64898/2026.12.27.777024",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.27.777024.source.xml"
+      ],
+      "title": "OnKoLoop: A Multi-Agent Framework for Evidence-Grounded Hypothesis Generation in Oncology",
+      "link": "https://doi.org/10.64898/2026.12.27.777024",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777024v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "surana",
+          "name": "Surana, P"
+        },
+        {
+          "key": "chunduru",
+          "name": "Chunduru, A"
+        },
+        {
+          "key": "gupta",
+          "name": "Gupta, N"
+        },
+        {
+          "key": "nimishakavi",
+          "name": "Nimishakavi, S"
+        },
+        {
+          "key": "nandi",
+          "name": "Nandi, T"
+        },
+        {
+          "key": "rodriguez",
+          "name": "Rodriguez, A"
+        },
+        {
+          "key": "kraus",
+          "name": "Kraus, S"
+        },
+        {
+          "key": "odunsi",
+          "name": "Odunsi, K"
+        },
+        {
+          "key": "madduri",
+          "name": "Madduri, R"
+        }
+      ],
+      "abstract_text": "Large language models (LLMs) can generate biomedical hypotheses, but the evidence supporting these hypotheses is often limited. Identifying where this limitation arises remains challenging because most systems evaluate only the final output. We investigated whether locally hosted, open-weight models can generate evidence-grounded hypotheses comparable to those of hosted models and which stages of the generation process influence evidential support. We developed OnKoLoop, a modular multi-agent framework that generates competing hypotheses and links each to source claims and supporting or contradicting evidence. Fourteen language models were evaluated on SciFact (200 claim-abstract pairs) and BioDSA-1K (59 hypothesis-validation tasks). Twelve models subsequently generated 256 hypotheses across three independent replicates using a published IDO1 inhibition study. A fixed LLM judge, blinded to model identity, evaluated each hypothesis across six dimensions. Model performance varied less on SciFact (macro-F1 0.79-0.89) than on BioDSA-1K (0.31-0.63). Hosted models outperformed local models by an average of 0.069 (95% CI 0.041-0.098) on the evaluation rubric. However, the highest-scoring local model matched one hosted model. Evidential support was the lowest-scoring dimension across all twelve models (mean 0.36), despite high falsifiability scores (mean 0.84). Evidential support correlated strongly with the number of claims extracted from the source paper (r = 0.80) and weakly with the proportion of retrieved evidence labelled as supporting (r = 0.07). The automated judge agreed with the expert majority in 19 of 26 decisive comparisons (73%, 95% CI 54-86%). Both ranked the same hypothesis and model first. These findings identify claim extraction as a potential target for improving evidence-grounded hypothesis generation. By making each stage of hypothesis development traceable and independently measurable, OnKoLoop enables researchers to assess supporting evidence, compare competing explanations and prioritize hypotheses for further experimental investigation. OnKoLoop is openly available at https://github.com/pallavisurana1/OnKoLoop.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6059dda49f3ac0e3157e7b57f8d7b13835d0e8be94aa98d3b517847aca1d709e",
       "identity_keys": [
         "https://doi.org/10.3389/frai.2025.1709505",
