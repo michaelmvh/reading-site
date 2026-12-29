@@ -2644,6 +2644,45 @@
       "curated_categories": []
     },
     {
+      "id": "4669b47f77b9dc1f49555a7b5ec10b846a0323e8330f9815e65b9e82198f7867",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775142v1",
+        "https://doi.org/10.64898/2026.12.18.775142",
+        "https://www.biorxiv.org/content/early/2026/12/29/2026.12.18.775142.source.xml"
+      ],
+      "title": "Arcane 2.0: Fast single cell gene expression quantification using a two-level gapped k-mer index",
+      "link": "https://doi.org/10.64898/2026.12.18.775142",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775142v1.full.pdf",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "schmitz",
+          "name": "Schmitz, J. E"
+        },
+        {
+          "key": "rahmann",
+          "name": "Rahmann, S"
+        },
+        {
+          "key": "zentgraf",
+          "name": "Zentgraf, J"
+        }
+      ],
+      "abstract_text": "Motivation: Single-cell RNA sequencing (scRNA-seq) allows measuring gene expression profiles of thousands of single cells in parallel. This has, for example, enabled the study of cell differentiation, cell heterogeneity and tumour progression at a large scale. The first step before any downstream analysis is to generate a cells x genes matrix of read counts from the barcoded pooled raw sequencing data: From each sequenced unit (read pair), the cell of origin must be identified from a barcode, and the gene of origin must be identified from the sequence, while unique molecular identifiers (UMIs) allow us to remove duplicates from consideration. As the data from scRNA-seq experiments continue to grow exponentially, algorithms for gene expression quantification must equally continue to improve to keep computational demands feasible. Results: We present Arcane 2.0, an alignment-free method for single cell gene expression quantification that supports data formats of several droplet-based scRNA-seq technologies, such as 10x Genomics or Drop-seq. Arcane 2.0 introduces a two-level gapped k-mer index that enables fast k-mer queries and reduces memory usage compared to the first version of Arcane. In comparison with Cell Ranger, alevin-fry and kallisto | bustools, we show that Arcane 2.0 is faster than existing methods with comparable memory requirements. Additionally, Arcane 2.0 supports splice-aware mapping, thus allowing its use for RNA velocity analysis.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "466a124773779978d182184cb3dee529dfecf393278639feb71f7f4269bd829b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67244-z",
