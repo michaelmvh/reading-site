@@ -5775,6 +5775,37 @@
       "curated_categories": []
     },
     {
+      "id": "34daf4644267f76da2a4affa712d462491df88496e594bf94bf1110638fa935e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775410v1",
+        "https://doi.org/10.64898/2026.12.18.775410",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.18.775410.source.xml"
+      ],
+      "title": "Conformal Guarantees for RNA Secondary Structure Prediction Break Under Family-Level Distribution Shift",
+      "link": "https://doi.org/10.64898/2026.12.18.775410",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775410v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "doan",
+          "name": "Doan, B. D"
+        }
+      ],
+      "abstract_text": "Base-pair probabilities from RNA secondary structure predictors are often used as confidence scores, but they do not say how many true pairs a set of high-probability pairs will miss. Conformal risk control (CRC) can bound this miss rate for any predictor, provided that calibration and test sequences are exchangeable. We tested whether this bound survives the shift to RNA families not seen during calibration. We applied CRC to base-pair probabilities from RNAfold and MXfold2 and controlled the per-sequence false negative rate (FNR). On ArchiveII, after removing sequences with at least 80% identity to MXfold2's training data, CRC met the target under random splits. When whole families were held out, four of the six well-sampled families exceeded the target at alpha = 0.1 for both predictors, with FNR up to 0.305 (tmRNA). Without the homology filter part of this failure was hidden, and a looser alpha did not remove it. On bpRNA-new (4965 sequences from 486 newer Rfam families), thresholds calibrated on ArchiveII failed in 16 of 43 well-sampled families for MXfold2 and in 7 for RNAfold, and MXfold2 also exceeded alpha on average. Calibrating separately within strata of sequence length and pairing entropy reduced the excess FNR, by about half at equal set size on ArchiveII, but did not restore the guarantee for every family, and it cannot correct families such as SRP RNA in which the model is confidently wrong. Conformal guarantees for base-pair sets should be reported per family and treated as nominal for RNAs outside the calibration families.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "34e011e6d499e3e9f0271fe11d51630bd19dff9d89ff4ad576799473d8a15b46",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65094-3",

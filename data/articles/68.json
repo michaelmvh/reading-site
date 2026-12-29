@@ -2125,6 +2125,44 @@
       "curated_categories": []
     },
     {
+      "id": "6866462157131ecdf87a625dbcfb005cecb25ff1c5aa0d1b4449c51ac0a421f2",
+      "identity_keys": [
+        "arxiv:2612.43796",
+        "https://doi.org/10.48550/arXiv.2612.43796"
+      ],
+      "title": "DeltaCell: molecular screening guided by cell-state transitions",
+      "link": "https://doi.org/10.48550/arXiv.2612.43796",
+      "pdf_url": "https://arxiv.org/pdf/2612.43796",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chen finn",
+          "name": "Finn Chen"
+        },
+        {
+          "key": "li mingyu",
+          "name": "Mingyu Li"
+        },
+        {
+          "key": "hengnan zhang",
+          "name": "Hengnan Zhang"
+        }
+      ],
+      "abstract_text": "DeltaCell ranks candidate molecules by their compatibility with a desired change in cell state. Given transcriptomic profiles of source and target populations, it can screen existing libraries or compounds proposed by external design tools without requiring a known molecular target. We tested whether DeltaCell could recover the compound that induced an observed transition in Tahoe100M, L1000 and D-spin. We grouped queries by whether the compound and the cellular background were represented in training. On Tahoe100M, the mean reciprocal rank (MRR) for training-supported compounds in held-out backgrounds was 0.8324, compared with 0.0241 for random ranking. For unseen compounds, both bootstrap intervals included the random expectation. On L1000, MRR exceeded the random expectation for both training-supported and unseen compounds in represented and held-out backgrounds. The immune-adapted model for D-spin achieved MRRs of 0.1633, 0.1027 and 0.1843 for supported compounds in represented, held-out myeloid and held-out NK backgrounds, respectively. Among the methods compared in the tables, DeltaCell had the highest MRR for unseen compounds and across D-spin contexts. DrugReflector led for supported compounds on Tahoe100M and L1000.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "686896f8006f179050d7338f1c30ef029e837adf8b1a6bd1ecc1f87390456436",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78295-1",
@@ -4120,6 +4158,73 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "68b57140692af1bedea89d907655f47451a073ee2ea281d762702804b89ad969",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.26.776900v1",
+        "https://doi.org/10.64898/2026.12.26.776900",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.26.776900.source.xml"
+      ],
+      "title": "Deep learning-based de novo peptide sequencing enables discrimination of isoleucine and leucine from conventional tandem mass spectra",
+      "link": "https://doi.org/10.64898/2026.12.26.776900",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776900v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "bittremieux",
+          "name": "Bittremieux, W"
+        },
+        {
+          "key": "straub",
+          "name": "Straub, G"
+        },
+        {
+          "key": "sanders",
+          "name": "Sanders, J"
+        },
+        {
+          "key": "hatungimana",
+          "name": "Hatungimana, B. J"
+        },
+        {
+          "key": "lundeen",
+          "name": "Lundeen, R"
+        },
+        {
+          "key": "cavacini",
+          "name": "Cavacini, L"
+        },
+        {
+          "key": "vance",
+          "name": "Vance, D. J"
+        },
+        {
+          "key": "mantis",
+          "name": "MANTIS, N. J"
+        },
+        {
+          "key": "guttman",
+          "name": "Guttman, M"
+        },
+        {
+          "key": "noble",
+          "name": "Noble, W. S"
+        }
+      ],
+      "abstract_text": "Leucine and isoleucine have identical masses and are widely considered indistinguishable by conventional tandem mass spectrometry, presenting a longstanding challenge for de novo peptide sequencing.Here we show that deep learning can resolve this ambiguity directly from standard higher-energy collisional dissociation spectra. We adapted the transformer-based sequencing model Casanovo to predict leucine and isoleucine separately, achieving an area under the receiver operating characteristic curve of 0.823 on a sequence-similarity-controlled test set, compared with 0.552 for a sequence-only classifier. During unrestricted de novo sequencing, leucine/isoleucine-specific amino acid average precision increased from 0.671 to 0.830. Spectral perturbation experiments and systematic fragment-ion analyses implicate subtle differences in local backbone fragmentation intensities as a source of discriminatory information. Applied to four independently characterized monoclonal antibodies, the model correctly assigned 88% of covered leucine and isoleucine positions in their variable regions. Our findings demonstrate that deep learning can recover previously inaccessible sequence information from routinely acquired mass spectra, without specialized fragmentation methods or additional experimental complexity.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

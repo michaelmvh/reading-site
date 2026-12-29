@@ -715,6 +715,36 @@
       "curated_categories": []
     },
     {
+      "id": "6a2c15d17632dc405399aa89e41c9dde5a32e5e1bf6d6c9d57d078a449b03939",
+      "identity_keys": [
+        "arxiv:2612.43586",
+        "https://doi.org/10.48550/arXiv.2612.43586"
+      ],
+      "title": "On the Validity of Machine Learning Evaluation for Gait-Based Parkinson's Disease Detection",
+      "link": "https://doi.org/10.48550/arXiv.2612.43586",
+      "pdf_url": "https://arxiv.org/pdf/2612.43586",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "alex martinelli",
+          "name": "Alex Martinelli"
+        }
+      ],
+      "abstract_text": "To evaluate why participant-disjoint splitting alone is insufficient for valid gait-based Parkinson's disease (PD) detection and quantify sensitivity to preprocessing and training-control protocols. We audited released implementations, deterministically replayed partitions, reconstructed LPGNet, and benchmarked direct CNN and Mamba classifiers using the PhysioNet Gait in Parkinson's Disease database. The LPGNet factorial crossed global/fold-local linear-prediction fitting with outer-test/inner-only training control. Replays identified participant overlap in released code paths without reconstructing original published experiments. A single-split LSTM scored 92.50% under recording-level and 83.08% under participant-disjoint partitioning; changed evaluation-set composition makes this partition-sensitivity evidence, not an isolated overlap effect. LPGNet participant-level accuracies were 86.06%, 84.24%, 72.73%, and 70.91% for global__test, local__test, global__inner, and local__inner. Test-control exceeded inner-control protocols by 13.33 percentage points under both LP scopes. These complete-protocol contrasts include smaller core training without final refit and, for local__inner, fewer LP-reference controls, so they cannot be attributed solely to outer-test exposure. Global-versus-local accuracy differed by 1.82 points under both control conditions, with paired participant-bootstrap intervals including zero; this small, uncertain difference does not make global preprocessing acceptable. On a separate curated cohort, CNN and Mamba seed-mean accuracies were 75.98% and 73.50%, with AUCs 0.824 and 0.820, showing no clear architectural advantage. Valid gait-based PD evaluation requires protocol-complete reporting, fold-local data-dependent operations, and participant-level uncertainty; partition, preprocessing, and training-control independence must be maintained together.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "6a2c3912a658f4fbc66a8cc17c59c9a634874dad4069a70cfca72da0f60f4986",
       "identity_keys": [
         "https://doi.org/10.1016/j.bpj.2025.12.016",
@@ -2850,6 +2880,36 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "6a735c16a585613fb93e71fc1981bd36a699babf8f2d5a4433ba00b66b5b32c9",
+      "identity_keys": [
+        "arxiv:2612.44078",
+        "https://doi.org/10.48550/arXiv.2612.44078"
+      ],
+      "title": "CellGemma-E4B degrades its baseline input on cross-cell drug responses",
+      "link": "https://doi.org/10.48550/arXiv.2612.44078",
+      "pdf_url": "https://arxiv.org/pdf/2612.44078",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "michele ronco",
+          "name": "Michele Ronco"
+        }
+      ],
+      "abstract_text": "Perturbation foundation models aim to predict how individual cellular states respond to targeted drugs, yet standard evaluation metrics such as Pearson {\\Delta} conflate average drug effects across cell lines with cell-specific responses. Here we audit Google DeepMind's 4.5-billion-parameter CellGemma-E4B on external single-cell transcriptional (MIX-Seq) and drug-sensitivity (PRISM) benchmarks against matched baselines. Although CellGemma-E4B ranks drugs globally by average MAPK suppression, on drug-mean-subtracted cross-cell residual correlation its generated outputs degrade the model's own unperturbed baseline input 8.9x across 14 experiments, capture under 10% of the biological replicate ceiling zero-shot, and fall below chance on four of five PRISM sensitivity contrasts. Probing frozen internal representations reveals intact cellular biology that collapses 2.7x at the generation boundary once perturbation conditioning is introduced, driven by active-only fine-tuning curation, Pearson {\\Delta} shrinkage and the decoder's zero-expression floor clipping. Bypassing autoregressive generation with a regularized linear readout restores cross-cell recovery 8.5x under matched cross-validation and rescues blind drug repurposing in resistant tumor models, although unperturbed baseline expression and classical models remain the stronger benchmark.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

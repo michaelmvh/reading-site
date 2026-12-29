@@ -274,6 +274,36 @@
       "curated_categories": []
     },
     {
+      "id": "d70832dc1c3654eb60507f66b02d7b08a34df273722cac498d9936124ba7b60e",
+      "identity_keys": [
+        "arxiv:2606.30842",
+        "https://doi.org/10.48550/arXiv.2606.30842"
+      ],
+      "title": "A Transferable Learned Temporal Prior for Transmission Reconstruction and Decision-Relevant Uncertainty in Real Outbreak Labels",
+      "link": "https://doi.org/10.48550/arXiv.2606.30842",
+      "pdf_url": "https://arxiv.org/pdf/2606.30842",
+      "publication_date": "2026-06-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ahsan karim md",
+          "name": "Md Ahsan Karim"
+        }
+      ],
+      "abstract_text": "Reconstructing who infected whom often relies on case timing and published transmission links. However, two important questions remain: can a temporal pattern learned from other diseases transfer to a new outbreak, and how reliable are the transmission links used as ground truth? We learned a temporal prior from eleven disease groups using logistic regression. The model was locked before any target-outbreak data were accessed and was then tested without refitting on 29 Andes virus (ANDV) parent-ranking tasks. The locked prior achieved a mean reciprocal rank (MRR) of 0.571, compared with 0.274 for the strongest fair source-trained temporal baseline (permutation p<0.001). Its Top-1 accuracy was 37.9%, compared with 13.8%. The MRR advantage remained significant unless 7-8 favorable task outcomes were reversed. We separately examined the reliability of published transmission links. Among 75 epidemiologically linked inter-host pairs from the 2022 New York City mpox outbreak, 54.67% were genomically unresolved or unsupported as direct transmission links (exact 95% CI: 42.75-66.21%). We also tested whether retaining uncertain transmission edges changed source prioritization. In ANDV and Guangdong Delta outbreak graphs, the top-5 priority sets changed, with Jaccard similarity ranging from 0.429 to 0.667. These results show that temporal information learned across diseases can provide a useful ranking signal without target-specific refitting. They also show that uncertainty in published transmission links can affect which source cases are prioritized for investigation.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d7097eca87e44f986fbd1e9cd9956fd281b3fa37b26f790911f0abb1130dfd3b",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72099-z",
@@ -5438,13 +5468,15 @@
       "id": "d7eed8fd72d04890016a4e8b2e01978eb7f8f9b8f16360b072480b6f1e90f866",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.08.765198v1",
+        "biorxiv:10.64898/2026.11.08.765198v2",
         "https://doi.org/10.64898/2026.11.08.765198",
-        "https://www.biorxiv.org/content/early/2026/11/10/2026.11.08.765198.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/10/2026.11.08.765198.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.11.08.765198.source.xml"
       ],
       "title": "Reticulation-Aware Dissimilarities for Phylogenetic Networks",
       "link": "https://doi.org/10.64898/2026.11.08.765198",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.08.765198v1.full.pdf",
-      "publication_date": "2026-11-10",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.08.765198v2.full.pdf",
+      "publication_date": "2026-12-28",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5470,7 +5502,7 @@
           "name": "Nakhleh, L"
         }
       ],
-      "abstract_text": "Dissimilarity measures play a critical role in phylogenetics. They help quantify the accuracy of inferences when the ground truth is known, allow comparisons of inferences obtained using different methods, and provide a tool for summarizing sets of phylogenies. A wide array of dissimilarity measures has been introduced for phylogenetic trees over the past half-century, and they vary in their mathematical properties, empirical behavior, and computational complexity. When the evolutionary history involves reticulate processes, such as hybridization and horizontal gene transfer, it is represented by phylogenetic networks. Although the study of phylogenetic network dissimilarity is less established than its tree counterpart, the past two decades have seen an increasing number of measures developed for phylogenetic networks. However, while some have established mathematical properties---for example, metricity on certain classes of phylogenetic networks---none properly separates reticulation disagreement from tree-like disagreement. This is the rationale behind the introduction of the hybrid ancestry error (HAE) measure by Dai and Molloy. The HAE measure, however, is too simplistic to distinguish different reticulation scenarios. In this work, we propose a novel family of network dissimilarity measures that explicitly account for reticulation differences while being more informative than HAE. We prove that our measures are pseudometrics on rooted binary phylogenetic networks on a fixed taxon set, with two instantiations yielding metrics on binary level-1 networks. Empirically, the measures remain sensitive to reticulation errors as network size grows and respond to changes in hybrid identity and parental placement. Calibration experiments further characterize the measures' behavior under network edits of various magnitudes. Data Availability: The dissimilarities are implemented in the PhyNetPy library, available at https://github.com/NakhlehLab/PhyNetPy. All the data simulated for the study is available at https://doi.org/10.5281/zenodo.23933421. Funding: This work was supported in part by the NSF grants DMS/NIGMS-2153704 and DBI-2420499. Declaration of AI-assisted technologies: During the preparation of this work, the authors used OpenAI's Codex (GPT-6 Astra) and Anthropic's Claude (Fable 5) to assist with editing manuscript text, developing proofs and analysis code, and preparing figures. The authors reviewed and edited the resulting material, verified the analyses, and take full responsibility for the content of this article.",
+      "abstract_text": "Dissimilarity measures play a critical role in phylogenetics. They help quantify the accuracy of inferences when the ground truth is known, allow comparisons of inferences obtained using different methods, and provide a tool for summarizing sets of phylogenies. A wide array of dissimilarity measures has been introduced for phylogenetic trees over the past half-century, and they vary in their mathematical properties, empirical behavior, and computational complexity. When the evolutionary history involves reticulate processes, such as hybridization and horizontal gene transfer, it is represented by phylogenetic networks. Although the study of phylogenetic network dissimilarity is less established than its tree counterpart, the past two decades have seen an increasing number of measures developed for phylogenetic networks. However, while some have established mathematical properties -- for example, metricity on certain classes of phylogenetic networks -- none properly separates reticulation disagreement from tree-like disagreement. This limitation motivated Dai and Molloy to introduce the hybrid ancestry error. However, this measure cannot distinguish different reticulation scenarios that preserve the same set of taxa with hybrid ancestry. In this work, we propose a family of network dissimilarity measures that explicitly compare reticulations through their hybrid and parental lineages. We prove that our measures are pseudometrics on rooted binary phylogenetic networks on a fixed taxon set, with two instantiations yielding metrics on binary level-1 networks. Empirically, the measures remain sensitive to reticulation errors as network size grows and respond to changes in hybrid identity and parental placement. Calibration experiments further characterize the measures' behavior under network edits of various magnitudes. Data Availability: The dissimilarities are implemented in the PhyNetPy library, available at https://github.com/NakhlehLab/PhyNetPy. All the data simulated for the study is available at https://doi.org/10.5281/zenodo.23933421. Funding: This work was supported in part by the NSF grants DMS/NIGMS-2153704 and DBI-2420499. Declaration of AI-assisted technologies: During the preparation of this work, the authors used OpenAI's Codex (GPT-6 Astra) and Anthropic's Claude (Fable 5) to assist with editing manuscript text, developing proofs and analysis code, and preparing figures. The authors reviewed and edited the resulting material, verified the analyses, and take full responsibility for the content of this article.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

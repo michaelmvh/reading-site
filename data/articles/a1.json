@@ -3100,6 +3100,36 @@
       "curated_categories": []
     },
     {
+      "id": "a17f72c2a34861c3f3398e44693dbc2190410c4e7e9d852f47ecab5507967373",
+      "identity_keys": [
+        "arxiv:2612.42287",
+        "https://doi.org/10.48550/arXiv.2612.42287"
+      ],
+      "title": "Reaction machines: universality, memory and complexity of biomolecular computation",
+      "link": "https://doi.org/10.48550/arXiv.2612.42287",
+      "pdf_url": "https://arxiv.org/pdf/2612.42287",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "briat corentin",
+          "name": "Corentin Briat"
+        }
+      ],
+      "abstract_text": "Cells continuously compute on signals from their environment. Which computations can biochemical reaction networks perform, and at what cost? We introduce reaction machines, a mathematical framework for studying computation in living cells. We prove a universality theorem for mass-action networks with at most bimolecular reactions. For any uniformly positive operator with fading memory and any prescribed accuracy, we construct a network in which the input modulates a single synthesis reaction. After a common transient, the deterministic concentration of one output species tracks the target to that accuracy for every input satisfying prescribed bounds on magnitude and rate of change. We quantify single-cell errors over finite observation intervals. We identify mechanisms of persistent memory and limitations on what simpler networks can compute. We quantify the costs of computation in molecules, reaction events, time, energy and cells. These results lay the foundations for a theory of computability and complexity in living cells.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a18076d980aea66297847229d6da49e257bc0bf69457e4384dd2aa5a9bb390bd",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67702-8",
@@ -3180,16 +3210,17 @@
     {
       "id": "a180fe35e0cd16d3b9d2b575eb7427958103c68def56f3a135ad03b9688c5853",
       "identity_keys": [
+        "https://doi.org/10.1073/pnas.2618824124",
         "https://doi.org/10.64898/2026.05.27.728205",
         "https://openalex.org/W7163071476"
       ],
       "title": "Antibody maturation increases rigidity in protein-contacting regions and flexibility at glycan interfaces",
-      "link": "https://doi.org/10.64898/2026.05.27.728205",
+      "link": "https://doi.org/10.1073/pnas.2618824124",
       "pdf_url": null,
-      "publication_date": "2026-05-31",
+      "publication_date": "2026-12-28",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "Proceedings of the National Academy of Sciences",
       "authors": [
         {
           "key": "shahlo solieva",
@@ -3216,7 +3247,7 @@
           "name": "Gregory R. Bowman"
         }
       ],
-      "abstract_text": "Antibody design is a challenging task that could be improved by understanding the conformational changes accompanying affinity maturation. Antibody maturation is a critical immune system process by which antibodies gain mutations that improve affinity and specificity for antigen targets. However, how these mutations change antibody dynamics, specifically whether antibodies become more rigid as they mature, remains a contested topic. Using adaptive sampling molecular dynamics simulations and over 8.5 milliseconds of Folding@home simulations of seven lineages, we discover that affinity maturation selectively tunes the dynamics of antibody paratope regions depending on whether they contact protein residues or glycans. We find that antibody regions that contact glycans evolve to become more flexible and, consistent with other studies, antibody regions that contact protein residues on the antigen become rigid. This pattern holds regardless of whether one includes the constant region in the simulations, indicating that the computational cost of all-atom antibody MD simulations can be reduced by half without sacrificing the accuracy of the variable region’s dynamics. We expect the principles identified in this study will enable precise, dynamics-based engineering of high-affinity antibodies and to inform immunogen design against challenging, glycan-shielded viral targets such as HIV. Significance Statement Antibodies are currently one of the most powerful therapeutics available. Our bodies evolve antibodies to bind a target (called an antigen) through a process called maturation. Understanding how antibody dynamics change during maturation would lead to improved antibody design strategies. Through extensive all-atom molecular dynamics simulations of multiple antibody lineages, we demonstrate that the dynamics accompanying affinity maturation are dependent on the antigen binding site. Antibody regions that contact protein residues on the antigen become rigid while regions that contact glycans gain flexibility with maturation. These findings can be leveraged for improved, dynamics-based antibody design.",
+      "abstract_text": "Antibody design is a challenging task that could be improved by understanding the conformational changes accompanying affinity maturation. Antibody maturation is a critical immune system process by which antibodies gain mutations that improve affinity and specificity for antigen targets. However, how these mutations change antibody dynamics, specifically whether antigen-free antibodies become more rigid as they mature, remains a contested topic. Using adaptive sampling molecular dynamics and over 9.7 ms of Folding@home simulations of seven lineages, we find that affinity maturation selectively tunes the dynamics of antibody paratope regions depending on whether they contact protein residues or glycans. Consistent with other studies, we find that antigen-contacting regions almost universally become more rigid through maturation. However, glycan-contacting residues often become more flexible. This pattern holds regardless of whether one includes the constant region in the simulations, indicating that the computational cost of all-atom antibody MD simulations can be reduced by half without sacrificing the accuracy of the variable region’s dynamics. The principles identified in this study have the potential to enable precise, dynamics-based engineering of high-affinity antibodies and to inform immunogen design against challenging, glycan-shielded viral targets such as HIV.",
       "discovery_sources": [
         {
           "kind": "open_alex",

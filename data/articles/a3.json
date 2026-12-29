@@ -1817,6 +1817,50 @@
       "curated_categories": []
     },
     {
+      "id": "a3489a05b85fb615b2ae1448dfada36afe761dc6b9568b90bd0eb6cf7445b238",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.11.21.689767v2",
+        "https://doi.org/10.1101/2025.11.21.689767",
+        "https://www.biorxiv.org/content/early/2025/11/24/2025.11.21.689767.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/28/2025.11.21.689767.source.xml"
+      ],
+      "title": "Reinforcement learning for adaptive control of phenotypically heterogeneous bacterial populations",
+      "link": "https://doi.org/10.1101/2025.11.21.689767",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.11.21.689767v2.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "kratz",
+          "name": "Kratz, J"
+        },
+        {
+          "key": "wen",
+          "name": "Wen, Z"
+        },
+        {
+          "key": "banerjee",
+          "name": "Banerjee, S"
+        },
+        {
+          "key": "carja",
+          "name": "Carja, O"
+        }
+      ],
+      "abstract_text": "Bacterial populations display extraordinary resilience to antibiotic stress, driven by diverse physiological states that allow some cells to persist and later repopulate. This phenotypic heterogeneity, amplified by environmental fluctuations, undermines the effectiveness of conventional fixed-dose treatment regimens. To address this challenge, we introduce a reinforcement learning (RL) framework that discovers adaptive control strategies using only experimentally accessible, population-level measurements. The RL agent learns to infer the hidden physiological state of the population from population growth dynamics and leverages this information to adapt treatment decisions across tested environmental conditions not encountered during training. When nutrient availability is included as a computational control variable, the agent identifies coordinated nutrient-antibiotic strategies that consistently drive population extinction in the model. When nutrient dynamics are instead unobserved and uncontrolled, the agent learns to account for their effects on physiological susceptibility and adapt antibiotic timing accordingly. Together, these results establish a computational proof of principle for feedback-guided physiological control of heterogeneous bacterial populations and provide a framework for generating adaptive control strategies to counter the growing threat of antimicrobial resistance.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a349e72b91e0a0f63bf0039180fade44b34e6a6bc735553c49e06938f61546d9",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70564-3",
@@ -3971,6 +4015,49 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "a39ec19d06e91292bf41b30a0869e2b57f13930644b512906b372a94047d529e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.27.777000v1",
+        "https://doi.org/10.64898/2026.12.27.777000",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.27.777000.source.xml"
+      ],
+      "title": "Enhanced Binding Affinity Prediction via Transformer-Based Protein Embeddings and Ensemble Learning",
+      "link": "https://doi.org/10.64898/2026.12.27.777000",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.777000v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ismail",
+          "name": "Ismail, M"
+        },
+        {
+          "key": "ismail superscript",
+          "name": "Ismail{superscript 1}, M"
+        },
+        {
+          "key": "majid superscript",
+          "name": "Majid{superscript 1}, A"
+        },
+        {
+          "key": "hashmi superscript",
+          "name": "Hashmi{superscript 2}, M. U"
+        }
+      ],
+      "abstract_text": "In the establishment of the efficacy of protein and ligand interactions, Binding Affinity Prediction plays a key role. It is very important in the discovery of drugs and development of therapeutic agents. The paper has introduced a novel hybrid ensemble learning architecture in the protein-ligand affinity prediction technique, wherein the ProtT5 protein embedding and Morgan molecular fingerprint are used in representing the ligands. The protein sequence embedding and 2,048-bit Morgan Fingerprints were used to embed the protein sequences and capture the ligand structures, respectively. The ensemble method demonstrated the best performance in the case of a Random Forest regressor, with encoded data by the T5 Transformer model, with MSE = 0.5678, R 2 = 0.6062, MAE = 0.3246 and Pearson correlation = 0.7787 on the Devis Dataset benchmark. We are unique in that our approach is a hybrid of protein sequence embeddings and offline frozen random forest regression, which augments accuracy capability as the datum is complexly interdependent and many-way in nature. Random Search was used to hyperparameter tune and ProtT5 embeddings using Morgan Fingerprints were used to represent ligands and proteins respectively. Over other older models that make use of rudimentary Rand Forest and SVR, the model boasts of better accuracy, interpretability, along with a reduced complexity in input requirements; just protein sequences and SMILES strings. Here, the interplay between advanced embeddings and classical machine learning methods are harnessed to improve the accuracy and interpretability of the model. Altogether, the analysis has shown that protein embeddings on the basis of transformer and lightweight ensemble learning offer an accurate, understandable, and computationally efficient architecture as a method of predicting the affinity between proteins and ligands.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

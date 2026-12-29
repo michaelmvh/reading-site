@@ -4635,6 +4635,60 @@
       "curated_categories": []
     },
     {
+      "id": "8e80452b94c0eb4d9977dd59de5570a9486e320157d1b72a6be4a69281def801",
+      "identity_keys": [
+        "arxiv:2612.44996",
+        "https://doi.org/10.48550/arXiv.2612.44996"
+      ],
+      "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
+      "link": "https://doi.org/10.48550/arXiv.2612.44996",
+      "pdf_url": "https://arxiv.org/pdf/2612.44996v1",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "james krieger",
+          "name": "James M. Krieger"
+        },
+        {
+          "key": "adam foster",
+          "name": "Adam Foster"
+        },
+        {
+          "key": "lewis sarah",
+          "name": "Sarah Lewis"
+        },
+        {
+          "key": "alexandru nicolae popescu",
+          "name": "Alexandru-Nicolae Popescu"
+        },
+        {
+          "key": "shing tang wai",
+          "name": "Wai Shing Tang"
+        },
+        {
+          "key": "frank noé",
+          "name": "Frank Noé"
+        },
+        {
+          "key": "enchev radoslav",
+          "name": "Radoslav I. Enchev"
+        }
+      ],
+      "abstract_text": "Cryo-electron microscopy (cryo-EM) can capture individual copies of a molecular machine at many stages of its functional cycle. In routine single-particle analysis, the demands on expert time and computing resources often limit atomic modelling to a few well-populated states. We develop CryoEmu to model a broader range of conformations directly from particle images, without first reconstructing a density map for each state. CryoEmu represents an ensemble as a mixture model in the pair representation space of a pretrained biomolecular diffusion model, either Boltz2 or BioEmu2. We train our ensembles by maximum a posteriori estimation, marginalise over unknown particle poses and adapt the number of mixture components by split-merge expectation maximisation. For the bacterial DNA damage sensor UvrA, CryoEmu recovers both activated conformations, including one that neither base model sampled. For the ABC transporter MsbA, it recovers inward- and outward-open states, a feat that requires significant large-scale conformational change away from the unguided base model. From a heterogeneous, unlabelled MsbA particle set, CryoEmu identified the known PDB-deposited states as well as hinting at a previously uncharacterised intermediate state.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "8e83e5d352741f38653db3b2c6150bda26b512d9fe48cdedca4a9c79421324f0",
       "identity_keys": [
         "https://doi.org/10.1093/bioinformatics/btag489",
@@ -5388,6 +5442,61 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "8e994f57496a7297dd647068e6e4b1778f64ded3dc659cc628404a9e3d6a2300",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.23.776530v1",
+        "https://doi.org/10.64898/2026.12.23.776530",
+        "https://www.biorxiv.org/content/early/2026/12/29/2026.12.23.776530.source.xml"
+      ],
+      "title": "Control-supported structural-functional annotation of human CWH43 D3/core nominates a membrane-associated module for functional validation",
+      "link": "https://doi.org/10.64898/2026.12.23.776530",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776530v1.full.pdf",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wang",
+          "name": "Wang, J"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, Y"
+        },
+        {
+          "key": "wei",
+          "name": "Wei, Z"
+        },
+        {
+          "key": "yan",
+          "name": "Yan, Z"
+        },
+        {
+          "key": "cheng",
+          "name": "Cheng, Y"
+        },
+        {
+          "key": "cao",
+          "name": "Cao, H"
+        },
+        {
+          "key": "yang",
+          "name": "Yang, D"
+        }
+      ],
+      "abstract_text": "Background: CWH43 has repeatedly entered the genetic landscape of normal pressure hydrocephalus, including idiopathic normal pressure hydrocephalus, but the native mammalian function of CWH43 remains incompletely defined. Yeast Cwh43 biology and mammalian GPI-anchor remodeling studies provide a membrane and lipid-remodeling context, whereas direct mammalian functional equivalence, topology, substrate identity, and mechanism remain unresolved. Approach: We developed a human-centered structural-functional annotation framework for the CWH43 D3/core region. The workflow integrated coordinate-locked sequence and structure definition, Foldseek structural-neighborhood discovery, DALI and pairwise structural-comparison analyses, internal non-D3 controls, external unrelated controls, rat/mouse D3/core robustness controls, annotation-unit hierarchy testing, membrane-topology prediction, conservation analysis, pocket/cavity prediction, comparator-reference projection, and validation-roadmap construction. Results: Foldseek recovered expected CWH43 family-context hits and nominated recurrent non-obvious structural-neighborhood comparators enriched for phosphodiesterase/TDP2/NOCT-like, EEP-family / ENPP-related, and SMPD/nSMase-like contexts. Orthogonal pairwise structural comparisons supported a D3/core-centered signal: human D3/core exceeded the working by-query TM-score threshold of 0.5 across all six representative comparators (mean TM-score, 0.659), whereas internal non-D3 CWH43 controls and external unrelated controls showed no threshold-positive comparisons (0/18 and 0/48, respectively). Rat and mouse D3/core comparisons retained the six-comparator profile (12/12 threshold-positive comparisons), supporting mammalian D3/core-level robustness. Pfam/core concentrated the signal within a nested interval (mean TM-score, 0.830), whereas retained-side and deleted-side residue-533 fragments preserved partial structural support without replacing the intact D3/core context. Topology context, full-length CWH43 ConSurf conservation, pocket/cavity prediction, and comparator-reference projection converged on an E466-neighborhood candidate surface within human D3/core. Conclusions: These analyses nominate human CWH43 D3/core as a control-supported, membrane-associated structural-functional module for validation. The residue-533 truncation is best interpreted as a boundary-partitioning event that removes conserved deleted-side and C-terminal candidate regions while leaving retained-side elements upstream of the truncation. The framework prioritizes testable models involving lipid/GPI-anchor-related membrane homeostasis, context-restricted catalytic-like potential, and non-catalytic membrane coordination, while leaving biochemical mechanism, clinical classification, and therapeutic utility unresolved.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

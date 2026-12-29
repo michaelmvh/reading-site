@@ -4673,6 +4673,80 @@
       "curated_categories": []
     },
     {
+      "id": "d581d0f633ac9c9eca7047385dda56a853e3023393dc7f70d66966473d2eae7f",
+      "identity_keys": [
+        "arxiv:2612.44960",
+        "https://doi.org/10.48550/arXiv.2612.44960"
+      ],
+      "title": "Factors shaping epidemic observability in cohort-based surveillance with self-testing and digital reporting",
+      "link": "https://doi.org/10.48550/arXiv.2612.44960",
+      "pdf_url": "https://arxiv.org/pdf/2612.44960",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kettlitz robyn",
+          "name": "Robyn J. N. Kettlitz"
+        },
+        {
+          "key": "fang fanshu",
+          "name": "Fanshu Fang"
+        },
+        {
+          "key": "anamar daza ia sanchez",
+          "name": "Anamar\\'ia Daza-Sanchez"
+        },
+        {
+          "key": "janik suer",
+          "name": "Janik Suer"
+        },
+        {
+          "key": "david medina ortiz",
+          "name": "David Medina-Ortiz"
+        },
+        {
+          "key": "zhao zhongliang",
+          "name": "Zhongliang Zhao"
+        },
+        {
+          "key": "castell stefanie",
+          "name": "Stefanie Castell"
+        },
+        {
+          "key": "andr karch",
+          "name": "Andr\\'e Karch"
+        },
+        {
+          "key": "jaeger veronika",
+          "name": "Veronika K. Jaeger"
+        },
+        {
+          "key": "alvaro nappa olivera",
+          "name": "Alvaro Olivera-Nappa"
+        },
+        {
+          "key": "karen or ostica",
+          "name": "Karen Y. Or\\'ostica"
+        },
+        {
+          "key": "contreras seba",
+          "name": "Seba Contreras"
+        }
+      ],
+      "abstract_text": "Cohort-based surveillance of respiratory infections with self-testing and digital symptom reporting offers a promising complement to sentinel programs, which are prone to selection bias. Yet how accurately and precisely such cohorts estimate incidence, and how design affects their performance, remain unclear. We develop a dual-layer framework that separates epidemic dynamics from their observation and accounts for stochasticity in both processes. We compare weekly, symptom-triggered, and mixed self-testing (symptom-triggered plus random weekly tests) under imperfect compliance with testing, time-varying test sensitivity, and co-circulation of a test-evasive pathogen. On average, estimated incidence captures only a fraction $\\theta$ of true incidence. This fraction depends on testing protocol, compliance, test sensitivity, and the asymptomatic fraction, but not on cohort size. The calibrated estimate (divided by $\\theta$) is as precise as that from a fully observed cohort with effective size $n_{\\rm eff}$, which is at most $\\theta$ times the actual cohort size. If $\\theta$ is known and infection-to-detection delays are corrected, this estimate is unbiased, and its confidence intervals have near-nominal coverage. After calibration, a larger mixed-testing cohort can be as precise as a smaller weekly-testing cohort, with fewer scheduled tests. Without calibration, mixed testing has lower mean squared error than weekly testing above a cohort-size threshold we derive in closed form. Simulations across 90 agent-based epidemics and a controlled stochastic model, with 100 replicates per design, confirm these results without fitted constants. Overall, calibration corrects observation bias, while larger cohorts reduce only sampling noise.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d583e3b51968e04031586386da3bf28d3a1b87fbbc6ccaa37d80ae9859e44713",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77447-7",
@@ -7027,6 +7101,76 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "d5e68ae116863048d10b986c06db881ab9bbf29ce87af50bb36a9ac8b3c60adb",
+      "identity_keys": [
+        "arxiv:2610.00665",
+        "https://doi.org/10.48550/arXiv.2610.00665"
+      ],
+      "title": "Analysis of Quantized and Efficiently Adapted Protein Language Models",
+      "link": "https://doi.org/10.48550/arXiv.2610.00665",
+      "pdf_url": "https://arxiv.org/pdf/2610.00665",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ilan yaniv zeisler",
+          "name": "Ilan Yaniv Zeisler"
+        },
+        {
+          "key": "clancy sebastian",
+          "name": "Sebastian Clancy"
+        },
+        {
+          "key": "bayat pouriya",
+          "name": "Pouriya Bayat"
+        },
+        {
+          "key": "raad saaim",
+          "name": "Saaim Raad"
+        },
+        {
+          "key": "ivan kraskov",
+          "name": "Ivan Kraskov"
+        },
+        {
+          "key": "matthew xie",
+          "name": "Matthew Xie"
+        },
+        {
+          "key": "vivian white",
+          "name": "Vivian White"
+        },
+        {
+          "key": "perkins spencer",
+          "name": "Spencer Perkins"
+        },
+        {
+          "key": "serena singh",
+          "name": "Serena Singh"
+        },
+        {
+          "key": "bayat sepehr",
+          "name": "Sepehr Bayat"
+        },
+        {
+          "key": "keith pardee",
+          "name": "Keith Pardee"
+        }
+      ],
+      "abstract_text": "Background: Protein language models (PLMs) are used for sequence generation and property prediction, but their size makes fine-tuning and deployment expensive. The effects of quantization and parameter-efficient fine-tuning on performance, representations and generation remain insufficiently characterized. Results: We evaluated 4-bit quantization and low-rank adapter fine-tuning (QLoRA) on ESM-2, ESMC, ProtBERT, ProtT5, Ankh, Ankh3 and Profluent-E1. Across protein prediction tasks, many model-task pairs retained 90-97% of full fine-tuning performance. Peak GPU memory savings averaged 64% (median 76%) and approached 90% for the largest models. Performance and efficiency varied by model, dataset and training configuration. Across seven models and two tasks, bf16 LoRA and QLoRA recovered 97.2% and 97.1% of full fine-tuning performance, respectively, suggesting that the performance cost arose primarily from low-rank adaptation rather than 4-bit quantization. QLoRA often preserved early-layer representations while inducing task-specific adaptations in middle and late layers, resembling full fine-tuning with smaller representational changes. Effects on training speed, power draw and energy per training sequence varied. For unconditional generation with ProLLaMA, ProtGPT2, ProGen2, ProteinGLM and ESM3, 4-bit quantization largely preserved predicted structural and secondary-structure properties, but token-level analysis revealed model-dependent shifts in autoregressive output distributions. Conclusion: Our results support QLoRA as a first-pass strategy for memory-limited PLM adaptation, reserving full fine-tuning for challenging tasks, hyperparameter-sensitive architectures or low validation recovery. For generative PLMs, sequence-level and structural metrics should be complemented with distributional analysis, since downstream predictions alone may miss quantization-induced shifts.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

@@ -713,6 +713,57 @@
       "curated_categories": []
     },
     {
+      "id": "961ada5f000dd5950b5dd499647d6ad747eb08161a632098e7ef147f23518048",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.28.777063v1",
+        "https://doi.org/10.64898/2026.12.28.777063",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.28.777063.source.xml"
+      ],
+      "title": "CATIG: a web server for context-aware CRISPR guide RNA library design",
+      "link": "https://doi.org/10.64898/2026.12.28.777063",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777063v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "guo",
+          "name": "Guo, X"
+        },
+        {
+          "key": "liang",
+          "name": "Liang, Q"
+        },
+        {
+          "key": "luo",
+          "name": "Luo, Y"
+        },
+        {
+          "key": "lu",
+          "name": "Lu, F"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Y"
+        },
+        {
+          "key": "lyu",
+          "name": "Lyu, Q. R"
+        }
+      ],
+      "abstract_text": "Perturb-seq links predefined genetic perturbations to cellular transcriptomic responses, providing training data for artificial intelligence virtual cell (AIVC) models. Reliable perturbation data depend on well-designed sgRNA libraries. CRISPR interference (CRISPRi) and activation (CRISPRa) libraries are often designed relative to reference transcription start sites (TSSs), although promoter usage varies across cell types. A guide near a reference TSS may therefore lie far from the promoter used in the cells under study. We developed CATIG, a web server that uses FANTOM5 promoter activity profiles from 1,112 human and 643 mouse contexts to select TSSs for guide RNA library design. Users can select a cell or tissue context or provide their own TSS coordinates. CATIG reports the evidence supporting each selected TSS, predicted guide specificity and reasons for incomplete gene coverage. Across four CRISPRi design tasks comprising 4,000 gene-context pairs, CATIG returned at least one guide for 89.2% of pairs and all four requested guides for 57.4%. In a retrospective analysis of three published CRISPRi screens, guide placement outside CAGE-supported TSS windows was associated with lower target-gene repression. CATIG is freely available without registration at https://catig.cc.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "961e3e4e5784aa45afe0e2043aca929f13ed3d3074537eee673069cbd16e1fe4",
       "identity_keys": [
         "https://doi.org/10.48550/arxiv.2603.25534",
@@ -3623,6 +3674,70 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "96907528bc7ba3743ad4a85e8ffc3044029be1aa7efe392f07a54a9b1b705838",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.02.20.707011v2",
+        "https://doi.org/10.64898/2026.02.20.707011",
+        "https://www.biorxiv.org/content/early/2026/02/20/2026.02.20.707011.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.02.20.707011.source.xml"
+      ],
+      "title": "ProteinConformers: large-scale and energetically profiled descriptions of protein conformational landscapes",
+      "link": "https://doi.org/10.64898/2026.02.20.707011",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.02.20.707011v2.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhou",
+          "name": "Zhou, Y"
+        },
+        {
+          "key": "wei",
+          "name": "Wei, C"
+        },
+        {
+          "key": "sun",
+          "name": "Sun, M"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, L"
+        },
+        {
+          "key": "song",
+          "name": "Song, J"
+        },
+        {
+          "key": "xu",
+          "name": "Xu, F"
+        },
+        {
+          "key": "li",
+          "name": "Li, Y"
+        },
+        {
+          "key": "zheng",
+          "name": "Zheng, W"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        }
+      ],
+      "abstract_text": "Modeling protein conformational landscapes is essential for understanding dynamics, allostery, and drug discovery, yet existing resources lack diverse conformational coverage, energetic annotations, or benchmarking standards. ProteinConformers (https://zhanggroup.org /ProteinConformers) provides 2.7 million geometry-optimized conformations generated with a multi-seed molecular dynamics strategy, paired with 22 million energy evaluations and 5.5 million similarity annotations. It delivers continuous profile of landscapes from non-native to near-native states, benchmarking framework for multi-conformation generators, and an interactive analysis platform.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

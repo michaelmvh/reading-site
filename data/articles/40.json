@@ -4140,6 +4140,41 @@
       "curated_categories": []
     },
     {
+      "id": "40906b50cf74f844bd4c4d1e17ea46738a14558048fe0dbc3f7f60199c1088f5",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.20.775684v1",
+        "https://doi.org/10.64898/2026.12.20.775684",
+        "https://www.biorxiv.org/content/early/2026/12/29/2026.12.20.775684.source.xml"
+      ],
+      "title": "xfastp: up to 7-fold faster than fastp",
+      "link": "https://doi.org/10.64898/2026.12.20.775684",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775684v1.full.pdf",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "li",
+          "name": "Li, Q"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, Y.-M"
+        }
+      ],
+      "abstract_text": "FASTQ quality control and adapter trimming are performed on essentially every sequencing dataset; fastp is the most widely used tool for this step and is highly optimized, especially for speed. We asked how much of its remaining computational cost is intrinsic to the task and how much represents overhead in the data path. We present xfastp, a reimplementation of fastp that follows fastps options, filters, and algorithms, produces the same statistics and reports, and reorganizes both the processing pipeline and the per-read operators. For 100 million human read pairs (151 bp paired-end), xfastp is 3.8-fold faster than fastp 1.4.0 on plain gzip input and 7.1-fold faster on BGZF input, with identical FASTQ output across all 45 tested option combinations; with a single processing thread, total CPU per 20 million read pairs decreases from 244 s to 51 s. By demonstrating how these gains were achieved in an already optimized and widely used tool, this study may inform the optimization of other bioinformatics software.\n\nHighlightsO_LIxfastp accepts fastps options and writes the same statistics, filters and reports.\nC_LIO_LIFor 100 million human read pairs it is 3.8- to 7.1-fold faster than fastp 1.4.0.\nC_LIO_LIThe speedup comes from optimizing the pipeline, the per-read operators and their implementation.\nC_LI",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "4092d80af1fdcef616042a54e5e3bfed993df23cced56a0158e704ffc8409190",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69862-7",

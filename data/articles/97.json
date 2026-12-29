@@ -6971,6 +6971,36 @@
       "curated_categories": []
     },
     {
+      "id": "97cd2601ef26a5ee5ba7110d53bb5c7e145cadfa9d2be24fb2a815cfa9c22bb8",
+      "identity_keys": [
+        "arxiv:2612.43740",
+        "https://doi.org/10.48550/arXiv.2612.43740"
+      ],
+      "title": "An Event-Based Causal Analysis Pipeline for Calcium Transients",
+      "link": "https://doi.org/10.48550/arXiv.2612.43740",
+      "pdf_url": "https://arxiv.org/pdf/2612.43740",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "adedayo sadiq",
+          "name": "Sadiq A. Adedayo"
+        }
+      ],
+      "abstract_text": "Background: Calcium fluorescence combines activity onset with indicator kinetics and calcium clearance. We tested the causal initiation hypothesis (CIH): when acquisition preserves event order, rising increments should recover directed edges more accurately than falling increments. Methods: We compared fluorescence representations using fastC-GC, fastC-GC*, and PCMCI+ as causal structure learning methods and conditional VAR-Granger as a predictive baseline. Synthetic experiments assessed known edges; zebrafish recordings assessed representation sensitivity. Results: Across ten independent static networks, mean edge-recovery F1 for rise versus fall was 0.833 versus 0.502 for fastC-GC and 0.462 versus 0.232 for fastC-GC*. The corresponding false-positive rate (FPR) increases were 0.010 and 0.028. This rise--fall advantage did not give a consistent ranking across dynamic scenarios or against full-trace and AR(1)-innovation inputs. Selecting rising frames also reduced the contiguous samples available for lagged inference. Shared observation noise impaired recovery across methods. Graphs from three zebrafish recordings from two fish changed with representation, method, and smoothing; their accuracy could not be measured without edge-level truth. \\textbf{Conclusions}: Rise increments improved static rise--fall recovery at an FPR cost, but the advantage depended on the simulation and analysis design. Physical timing, retained sample support, and comparisons with full trace and kinetics-aware inputs are necessary to interpret a rise-based graph. Biological edges remain putative effective connections.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "97d0d6c7d5c34c14ed17d85a17cce0c24fd9dee8051ca16ab60fbfae1f791915",
       "identity_keys": [
         "arxiv:2610.26538",

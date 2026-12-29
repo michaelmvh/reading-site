@@ -2796,6 +2796,36 @@
       "curated_categories": []
     },
     {
+      "id": "7792261d8f65f238606b51cb04352316927ed77b617466cb19b6f598dd365962",
+      "identity_keys": [
+        "arxiv:2612.43852",
+        "https://doi.org/10.48550/arXiv.2612.43852"
+      ],
+      "title": "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation",
+      "link": "https://doi.org/10.48550/arXiv.2612.43852",
+      "pdf_url": "https://arxiv.org/pdf/2612.43852v1",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "chen chi sheng",
+          "name": "Chi-Sheng Chen"
+        }
+      ],
+      "abstract_text": "Benchmarks for open-system quantum simulation need a reference that is exact and a score that asks whether a physical prediction came out right. The radical pair of spin chemistry provides both. Two electron spins coupled to spin-1/2 nuclei and recombining through Haberkorn's non-Hermitian generator fit on four qubits; the singlet yield against field angle solves a linear-algebra problem exactly and is mirror-symmetric. We score a device by the anisotropy visibility V of the singlet yield, obtained from a fit, and by the sign of its angular shape, and implement the recombination in three ways: unitary circuits with a classical decay kernel, a quantum-jump unravelling, and a post-selected non-Hermitian route. All three converge to the exact solution, the first within 16 Trotter steps (about 200 two-qubit gates) in a scaled regime far from biological conditions. Under simulated gate noise V keeps about 80% of its value where the fidelity of the deepest circuits has halved. On IBM Heron processors the first route passed on ibm_kingston (shape correlation 0.98; V = 0.063 +/- 0.003, 64% of the 0.098 that the same circuits give without noise; the exact value is 0.067) and on ibm_marrakesh (0.97). It failed on ibm_fez with an inverted curve, traced to a faulty hub qubit that neither the calibration data nor the yield level flagged; a rerun without that qubit passed. The post-selected route first failed on ibm_kingston, also inverted; same-day controls show that idle time alone inverts the curve, and with dynamical decoupling and half the checks it passes (V = 0.073 +/- 0.013 against 0.094 without noise, correlation 0.69). Simulated circuits also converge at 8 and 12 qubits, where the exact reference takes 0.14 s and 87 s per angle; memory limits our dense solver to about 16 qubits.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "779f739d520e95a87655386340d6438386a31c70a22043d9cddc90837388fcf1",
       "identity_keys": [
         "https://doi.org/10.1007/s10989-026-10876-6",

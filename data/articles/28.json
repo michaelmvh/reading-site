@@ -769,6 +769,37 @@
       "curated_categories": []
     },
     {
+      "id": "281ee8a6f96c937ecf77a2cf20a35d4ce4a523651ea62398629177aae704ed60",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.14.773810v1",
+        "https://doi.org/10.64898/2026.12.14.773810",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.14.773810.source.xml"
+      ],
+      "title": "Ranking inaccurate citations with a small decision model",
+      "link": "https://doi.org/10.64898/2026.12.14.773810",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773810v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "varonen",
+          "name": "Varonen, M"
+        }
+      ],
+      "abstract_text": "Motivation: Studies across fields of science find that about one citation in five does not support the claim it is cited for. Recent tools that compare citing sentences with the cited works ask a large generative model for a verdict on each citation. Decision models, small models trained to return the probability of yes to a fixed question, offer a faster alternative. Results: We built CiteTriage, which fetches each cited work's abstract and open-access full text and asks a decision model of 4.5 billion parameters whether the citing sentence claims more than the cited text shows. We measured how well its score ranks 2,225 citations labelled by people in the Citation-Integrity dataset. The AUC was 0.803, and 0.772 on the dataset's held-out test split. Larger decision and generative models given the same input scored at most 0.03 higher. The model reads a citation in 0.18 s on one consumer graphics card, and a preprint takes a median of 35 s from start to report. A small decision model ranks a manuscript's citations nearly as well as much larger models, fast enough to run on the author's own computer. Availability and implementation: https://github.com/CiteTriage/CiteTriage (AGPL-3.0-or-later); the version used is archived at https://doi.org/10.5281/zenodo.25186263.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "282096ba71b4fcd2dea847d2c36c83e942a2fcd536b518df5395523ed07a3688",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.03.763852v1",

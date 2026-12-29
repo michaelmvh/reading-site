@@ -711,6 +711,48 @@
       "curated_categories": []
     },
     {
+      "id": "7b11bb74dcd7e14b048b8427f9890d3bf5b7d4317b0636afcb1087fb2691760e",
+      "identity_keys": [
+        "arxiv:2612.43806",
+        "https://doi.org/10.48550/arXiv.2612.43806"
+      ],
+      "title": "Developability-Guided Antibody Design Using FlashTAP",
+      "link": "https://doi.org/10.48550/arXiv.2612.43806",
+      "pdf_url": "https://arxiv.org/pdf/2612.43806",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "haque rebonto",
+          "name": "Rebonto Haque"
+        },
+        {
+          "key": "ellmen isaac",
+          "name": "Isaac Ellmen"
+        },
+        {
+          "key": "nele quast",
+          "name": "Nele P. Quast"
+        },
+        {
+          "key": "charlotte deane",
+          "name": "Charlotte M. Deane"
+        }
+      ],
+      "abstract_text": "Antibody design usually treats developability as a filter rather than an optimisation objective. This means designs which may otherwise have ideal binding properties might still be rejected due to developability issues. We integrate FlashTAP, a differentiable predictor for four classical developability metrics, at three inference-time intervention points: post-hoc repair, fixed-backbone inverse folding and de novo backbone hallucination. On a fixed 34-antibody panel carrying 71 native classical-TAP risk flags, post-hoc repair cleared up to 85% of them with the whole Fv mutable and up to 38% with only the framework mutable. Steering a diffusion-based inverse-folding model with developability gradients doubled the flags it cleared, from 15% to 32%, at little cost to fold consistency and naturalness. In de novo design, guidance cut the mean flag count of hallucinated backbones by 58% per design. Combining guidance with repair left all 34 accepted PD-L1 designs TAP-clean, against 17 of 23 for unguided, unrepaired Germinal, at half the GPU time per clean design. Overall, we show that developability-driven guidance can be used to directly optimise antibody sequences at various stages of the design pipeline. Code is available at https://github.com/Rebonto25/developability-guided-antibody-design.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7b125de8b102a5fd43f1b3682677f43b1cf7c40c6e16a12956216c424b620e87",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66963-7",

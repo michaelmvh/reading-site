@@ -1309,6 +1309,39 @@
       "curated_categories": []
     },
     {
+      "id": "a44fcae385971b551bde48a97d974a7608f6fe0839c9d36685e625d691bd0c17",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.28.696719v3",
+        "https://doi.org/10.64898/2025.12.28.696719",
+        "https://www.biorxiv.org/content/early/2025/12/29/2025.12.28.696719.source.xml",
+        "https://www.biorxiv.org/content/early/2026/01/01/2025.12.28.696719.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/28/2025.12.28.696719.source.xml"
+      ],
+      "title": "yallHap: Y-chromosome haplogroup calling on the YFull tree for modern and ancient genomes",
+      "link": "https://doi.org/10.64898/2025.12.28.696719",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2025.12.28.696719v3.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hardie",
+          "name": "Hardie, A"
+        }
+      ],
+      "abstract_text": "Motivation: Many Y-chromosome haplogroup callers use a tree last updated in 2020, and few report how far a call from sparse or damaged DNA can be trusted. Results: yallHap calls haplogroups on YFull's tree of 69,676 nodes, from VCF or BAM files. Its heuristic engine is modelled on Yleaf's; its Bayesian engine follows pathPhynder's approach and adds an ancient DNA damage model. It suits pipelines (JSON or TSV output, exit codes, Nextflow and Snakemake workflows), records the tree release and reference-file checksums in its JSON results, and ships a skill for AI coding agents. I scored it and six other tools on YFull's tree. On ~30x genomes it was on the label's lineage for all but 2 of 1,742 men (both where YFull's and ISOGG's trees differ), as were Yleaf and HaploGrouper within a few men. With sons thinned to 100-3,000 sites, the fathers' full-depth genotypes contradicted the Bayesian engine in 1 of 3,708 draws, against 7 to 67 for the others; at 3,000 sites its call was more specific than Yleaf's in 332 of 927 draws and less specific in 54. In 39 ancient genomes thinned to Y depths of 0.05-1x, full-depth reads contradicted 4 of its 585 calls, 2 of ybyra's, and none of the heuristic's. Its posterior failed a preset calibration standard. Conclusions: On sparse modern data the Bayesian engine was no more often contradicted than any other tool, and from 300 sites up its calls were more detailed. Ancient reads can't separate it from ybyra on error. Both full-depth checks read yallHap's marker table, and no men with independently established haplogroups were tested. Availability: https://github.com/trianglegrrl/yallHap, MIT licence.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a459b64d4aafc1eab479c4b4fcd2c8be7ecddd1473a4a5fc24c4699fe09c974e",
       "identity_keys": [
         "https://doi.org/10.1039/d6sm00125d/v1/decision1",
@@ -2082,6 +2115,49 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "a47633da8abd218639c2e271a3ca9a3108732cb45b7e8a4d35aec3a253efa15d",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.21.775664v1",
+        "https://doi.org/10.64898/2026.12.21.775664",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.21.775664.source.xml"
+      ],
+      "title": "QSAR-Evo: A human-in-the-loop multi-agent framework for QSAR model evolution",
+      "link": "https://doi.org/10.64898/2026.12.21.775664",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775664v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wei",
+          "name": "Wei, J"
+        },
+        {
+          "key": "seabra",
+          "name": "Seabra, G"
+        },
+        {
+          "key": "li",
+          "name": "Li, C"
+        },
+        {
+          "key": "li",
+          "name": "Li, Y"
+        }
+      ],
+      "abstract_text": "Predicting biological activity from molecular structure is a central task in computational drug discovery. However, developing high-performing quantitative structure-activity relationship (QSAR) models remains challenging, requiring interdisciplinary expertise and iterative optimization. Recent advances in agentic AI offer opportunities to automate scientific exploration and model development. Yet real-world evidence that such approaches can achieve leading QSAR performance remains limited. Here we introduce QSAR-Evo, a general human-in-the-loop multi-agent framework for QSAR model development and evolution. Given molecular structures and experimental activity data, agents review the open-world knowledge base, propose modeling strategies and execute workflows for data preparation, feature generation, model training and evaluation. Guided by empirical results, scientific literature and human expertise, the agents iteratively explore and refine new modeling approaches. Researchers can guide this process through natural-language interaction without specialized modeling expertise. A memory system preserves findings, decisions and supporting evidence for researchers and agents to review and reuse across iterations. In the OpenADMET pregnane X receptor (PXR) blind challenge involving more than 350 participants worldwide, we used QSAR-Evo to develop the PXR-Evo model, which topped the Phase I interim leaderboard and ranked second overall on the withheld Phase II test set, first among submissions declaring no proprietary data use. These results demonstrate the practical potential of QSAR-Evo to develop highly competitive QSAR models in real-world applications.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

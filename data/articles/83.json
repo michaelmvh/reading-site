@@ -182,6 +182,80 @@
       "curated_categories": []
     },
     {
+      "id": "83048df7c794cd5c7c80d860c31636bcb24411ece33d69ca95099005862f6afc",
+      "identity_keys": [
+        "arxiv:2612.43002",
+        "https://doi.org/10.48550/arXiv.2612.43002"
+      ],
+      "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+      "link": "https://doi.org/10.48550/arXiv.2612.43002",
+      "pdf_url": "https://arxiv.org/pdf/2612.43002v1",
+      "publication_date": "2026-12-26",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "mufan qiu",
+          "name": "Mufan Qiu"
+        },
+        {
+          "key": "banerjee sharmi",
+          "name": "Sharmi Banerjee"
+        },
+        {
+          "key": "athanasios nikolakopoulos",
+          "name": "Athanasios Nikolakopoulos"
+        },
+        {
+          "key": "gherman uritskiy",
+          "name": "Gherman Uritskiy"
+        },
+        {
+          "key": "hamid mohamadi",
+          "name": "Hamid Mohamadi"
+        },
+        {
+          "key": "huda khayrallah",
+          "name": "Huda Khayrallah"
+        },
+        {
+          "key": "jonah noh",
+          "name": "Jonah Noh"
+        },
+        {
+          "key": "jiachen li",
+          "name": "Jiachen Li"
+        },
+        {
+          "key": "karimi mostafa",
+          "name": "Mostafa Karimi"
+        },
+        {
+          "key": "chen tianlong",
+          "name": "Tianlong Chen"
+        },
+        {
+          "key": "bella dubrov",
+          "name": "Bella Dubrov"
+        },
+        {
+          "key": "shang",
+          "name": "Shang Shang"
+        }
+      ],
+      "abstract_text": "Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction. How such a model should divide its capacity, between the encoder and the decoder and between dense and sparse Mixture-of-Experts (MoE) feed-forward layers, has not been measured across model scale and training data. We train 120 encoder-decoder PLMs spanning four scales from 40M to 1B active parameters, three encoder/decoder allocations of a fixed layer budget, dense and MoE feed-forward layers, and 8B to 128B training tokens, and we evaluate them by pre-training loss, zero-shot fitness prediction on 217 ProteinGym deep mutational scanning assays, and 21 supervised tasks. Two allocation rules follow. First, giving five-sixths of the layers to the encoder improves zero-shot fitness prediction in every matched comparison from 8B to 64B tokens, raising mean Spearman correlation by 0.068 for dense and 0.090 for MoE models while using 7-10% fewer active parameters; at the measured 8B-versus-64B endpoints for 100M-500M MoE models, a 5-of-6 model trained on 8B tokens scores at least as high as a symmetric model trained on 64B tokens. Second, MoE lowers the pre-training loss frontier and improves fitness prediction in all five ProteinGym function categories, and encoder-heavy allocation strengthens its advantage on most supervised tasks. Used together, the two rules raise mean ProteinGym Spearman correlation by 0.125 on average over the symmetric dense design, improving every matched comparison. Because protein sequence databases are small relative to current compute budgets, placing capacity in the encoder and in sparse experts gives a data-efficient way to scale encoder-decoder PLMs.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "83079d6e8b28090034a2be0a6e88b5f63866c2cd47395462e4255ebcaa08e067",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-73733-6",

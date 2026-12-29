@@ -134,6 +134,68 @@
       "curated_categories": []
     },
     {
+      "id": "b30c4608eb084cc9fec46be336700a65c77fb82aa527c299cfb91d6ad36897ff",
+      "identity_keys": [
+        "arxiv:2612.43883",
+        "https://doi.org/10.48550/arXiv.2612.43883"
+      ],
+      "title": "Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT",
+      "link": "https://doi.org/10.48550/arXiv.2612.43883",
+      "pdf_url": "https://arxiv.org/pdf/2612.43883v1",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "huang siyi",
+          "name": "Siyi Huang"
+        },
+        {
+          "key": "enze zhou",
+          "name": "Enze Zhou"
+        },
+        {
+          "key": "han xin",
+          "name": "Xin Han"
+        },
+        {
+          "key": "yang zehao",
+          "name": "Zehao Yang"
+        },
+        {
+          "key": "linhan yang",
+          "name": "Linhan Yang"
+        },
+        {
+          "key": "shaoyang wang",
+          "name": "Shaoyang Wang"
+        },
+        {
+          "key": "guanyu yang",
+          "name": "Guanyu Yang"
+        },
+        {
+          "key": "tianwu xie",
+          "name": "Tianwu Xie"
+        },
+        {
+          "key": "liu qian",
+          "name": "Qian Liu"
+        }
+      ],
+      "abstract_text": "Whole-brain cerebrovascular mapping in living mice through an intact skull remains inaccessible to conventional micro-CT because iodine-enhanced vessels and calcium-rich bone exhibit overlapping attenuation. Photon-counting micro-CT provides co-registered total-energy, iodine, and calcium maps, but this new modality lacks voxel-level annotations and pretrained models fail to transfer. We present a material-informed image-analysis framework combining spectral-aware reference construction and foundation-model adaptation. A multiscale 3D extended Difference-of-Gaussians pipeline gates edge responses with material maps to generate reviewable candidate masks for case-by-case manual correction, from which we constructed 11,496 labeled $128^3$ patches without assuming that full manual whole-brain delineation is a reliable reference standard. VesselSpec preserves pretrained vascular representations while accepting three spectral inputs, exposing bone-vessel separability to the model. We used 10 mice and 14 scans, with animal-disjoint development, whole-volume evaluation, and longitudinal application cohorts. On two held-out animals, VesselSpec raised whole-brain Dice from 0.262 and 0.157 under zero-shot transfer to 0.819 and 0.726 and peri-skull Dice from 0.063 and 0.064 to 0.805 and 0.735. Its TubeDice scores were 0.712 and 0.608, exceeding those of a supervised two-channel nnU-Net (0.689 and 0.569) despite comparable mean whole-brain Dice. Six-fold leave-one-animal-out evaluation yielded Dice $0.745 \\pm 0.055$ and TubeDice $0.604 \\pm 0.086$. Topology-preserving skeletonization and graph analysis enabled feasibility-level longitudinal measurements in one glioma-bearing mouse and one stroke mouse. To our knowledge, this is the first voxel-wise, quantifiable whole-brain cerebrovascular network reconstructed in vivo through an intact skull using photon-counting micro-CT.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b3103f514645567748ca8c0cff09c2a1b9ac5113fe088a8410308490c2614d72",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-71673-9",

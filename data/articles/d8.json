@@ -4799,6 +4799,36 @@
       "curated_categories": []
     },
     {
+      "id": "d8962bf1a40a4b12f38148cd150d17c40b1a2543c2bc034e08dce055855cfd0c",
+      "identity_keys": [
+        "arxiv:2407.03392",
+        "https://doi.org/10.48550/arXiv.2407.03392"
+      ],
+      "title": "M5: A Whole Genome Bacterial Encoder at Single Nucleotide Resolution",
+      "link": "https://doi.org/10.48550/arXiv.2407.03392",
+      "pdf_url": "https://arxiv.org/pdf/2407.03392",
+      "publication_date": "2024-07-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "agust egilsson",
+          "name": "Agust Egilsson"
+        }
+      ],
+      "abstract_text": "A linear attention mechanism is described to extend the context length of an encoder only transformer, called M5 in this report, to a multi-million single nucleotide resolution foundation model pretrained on bacterial whole genomes. The linear attention mechanism used approximates a full quadratic attention mechanism tightly and has a simple and lightweight implementation for the use case when the key-query embedding dimensionality is low. The M5-small model is entirely trained and tested on one A100 GPU with 40gb of memory up to 196K nucleotides during training and 2M nucleotides during testing. We test the performance of the M5-small model and record notable improvements in performance as whole genome bacterial sequence lengths are increased as well as demonstrating the stability of the full multi-head attention approximation used as sequence length is increased.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d896e6673b4ec8b9290906d45d0946c7bb0e0682e8c8496acc4f2b70090c8ea3",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75697-z",
@@ -5712,6 +5742,98 @@
         }
       ],
       "abstract_text": "Tetragonal tungsten bronze (TTB) ceramics have emerged as promising candidates for dielectric energy storage due to their intrinsic multi-site architectures. However, the limited energy storage performance achieved so far remains insufficient for advanced electronic and pulsed power applications. Here, we propose a targeted polar-entropy regulation strategy via minor multi-element substitution at the polar-active B-sites, enabling precise modulation of polar displacements and weakened coupling among polar nanoregions. Atomic-scale characterization reveals site-dependent structural responses, which collectively reshape local polarization configurations and dipolar correlations. As a result, we demonstrate the feasibility of TTB ceramics for state-of-the-art multilayer energy-storage device applications, achieving an outstanding recoverable energy density (Wrec) of 17.6 J·cm−3 with a high efficiency of 96.8%, corresponding to a high figure of merit (WF) of 550. Moreover, excellent thermal stability (ΔWrec ≤ 2.0%) is achieved, and a highest Wrec of 15.0 J·cm−3 is maintained over a wide temperature range (−40 to 125 °C). This work offers new insights into polarization regulation and provides an effective pathway for developing high-performance energy storage dielectric capacitors. The proposed targeted polar entropy regulation strategy, through precisely reshaping local polarization configurations, enables high energy density, efficiency, and thermal stability in tungsten bronze multilayer capacitors.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "d8b794b5ecd9662a653e0689e59720b6982a3672b60eb5e302b5fc95f82c13e4",
+      "identity_keys": [
+        "arxiv:2612.45361",
+        "https://doi.org/10.48550/arXiv.2612.45361"
+      ],
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "link": "https://doi.org/10.48550/arXiv.2612.45361",
+      "pdf_url": "https://arxiv.org/pdf/2612.45361v1",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "ripken winfried",
+          "name": "Winfried Ripken"
+        },
+        {
+          "key": "michael plainer",
+          "name": "Michael Plainer"
+        },
+        {
+          "key": "gregor lied",
+          "name": "Gregor Lied"
+        },
+        {
+          "key": "frank thorben",
+          "name": "J. Thorben Frank"
+        },
+        {
+          "key": "eissler max",
+          "name": "Max Eissler"
+        },
+        {
+          "key": "oliver unke",
+          "name": "Oliver T. Unke"
+        },
+        {
+          "key": "frank noé",
+          "name": "Frank Noé"
+        },
+        {
+          "key": "klaus müller robert",
+          "name": "Klaus-Robert Müller"
+        },
+        {
+          "key": "chmiela stefan",
+          "name": "Stefan Chmiela"
+        }
+      ],
+      "abstract_text": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force matching with temporal self-consistency across integration timesteps. Trained on nearly four million static structures and quantum-mechanical force labels, a single UHFM generalizes across molecular systems, conformations and a continuous range of integration timesteps without per-system fine-tuning. At timesteps of 25fs, our model closely reproduces conformational populations and transition statistics of conventional MLFF simulations and achieves 27x higher throughput than a state-of-the-art MLFF for a system of 192,000 atoms. The same UHFM model captures complex biomolecular processes, including protein-ligand dissociation. By varying the timestep, simulations can automatically fast-forward through metastable states and slow down to resolve molecular events of interest in greater detail. Thus UHFMs enable learning of transferable finite-time dynamics. Our approach opens a scalable path to accelerating long-timescale molecular simulations.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "d8b7f51dbba9ddab0d8ec400bb757520a4363dc1c79e28ca2e458f024f8e5870",
+      "identity_keys": [
+        "https://doi.org/10.7240/jeps.1987057",
+        "https://openalex.org/W7254870981"
+      ],
+      "title": "A Rational In Silico Peptide Design Workflow Using Hierarchical Sequence Expansion: The Case of the SARS-CoV-2 Spike Protein",
+      "link": "https://doi.org/10.7240/jeps.1987057",
+      "pdf_url": null,
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "International Journal of Advances in Engineering and Pure Sciences",
+      "authors": [
+        {
+          "key": "arı selcen yuka",
+          "name": "Selcen Arı Yuka"
+        }
+      ],
+      "abstract_text": "Peptide design targeting protein-protein interactions is one of the most promising approaches in drug discovery; however, the development of applicable in silico workflows for cases where no known template sequence exists for the target protein remains a significant challenge. In this study, an in silico peptide design strategy based on a hierarchical sequence expanding approach-without the use of a reference binding sequence- is presented using the SARS-CoV-2 Spike (S) protein as a model. The workflow is based on a strategy that starts with all possible 3-amino acid sequence combinations, selects the sequences with the highest binding affinity score at each step, and uses them as the core for the subsequent, longer library. In this context, the AutoDock Vina and AutoDock CrankPep (ADCP) tools were used to ensure modeling accuracy depending on peptide length, and a total of 27621 peptides were screened. The resulting library was filtered based on physicochemical properties such as the Boman index, instability index, and charge, and five peptides (MWYYWE, WWDFMQ, EWWHWY, WGWWER, WGWWEN) were selected through a final screening based on binding affinity scores. These peptides were examined for their allergenicity, hemolytic activity, and toxicity and were compared with peptides of the same length reported in the literature. Finally, when the dynamic properties of the interactions were examined using 50 ns GROMACS molecular dynamics (MD) simulation results, it was found that peptides 1, 2, 4, and 5 exhibited favorable interaction profiles. These findings demonstrate that the hierarchical sequence expansion strategy has the potential to provide a practical methodology for peptide design targeting proteins without a reference binding sequence, as it comprehensively addresses the criteria of binding affinity score, physicochemical suitability, and dynamic stability.",
       "discovery_sources": [
         {
           "kind": "open_alex",

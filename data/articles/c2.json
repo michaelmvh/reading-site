@@ -530,6 +530,49 @@
       "curated_categories": []
     },
     {
+      "id": "c21ba601b91938e8b3f8413a061a3437e35496df3542a9c1ce34d2a824f03bf3",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.23.773984v1",
+        "https://doi.org/10.64898/2026.12.23.773984",
+        "https://www.biorxiv.org/content/early/2026/12/29/2026.12.23.773984.source.xml"
+      ],
+      "title": "Treeline: losslessly compressing genetic variation datasets with minimal memory overhead",
+      "link": "https://doi.org/10.64898/2026.12.23.773984",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.773984v1.full.pdf",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "feng",
+          "name": "Feng, D. W"
+        },
+        {
+          "key": "baik",
+          "name": "Baik, J. Y"
+        },
+        {
+          "key": "shen",
+          "name": "Shen, A. W"
+        },
+        {
+          "key": "connor",
+          "name": "O'Connor, L"
+        }
+      ],
+      "abstract_text": "Motivation: Losslessly compressing biobank-scale genetic variation datasets can greatly expedite genetics research. However, compression algorithms can demand high memory requirements and subsequent compute costs. Results: We propose Treeline, a novel algorithm that losslessly compresses genetic variation datasets with minimal memory requirements. Treeline consists of a fixed-length sliding window over variants, guaranteeing O(nm) runtime and O(n) memory for n haplotypes and m variants. We benchmark Treeline against methods GRGL and Kodama, finding that Treeline requires 1-2 orders of magnitude less memory on 1000 Genomes and All of Us v9 datasets while maintaining comparable runtimes and compression. As a demonstration, Treeline compresses the All of Us v9 chromosome 1 .vcf.gz from 354.7 to 9.1 GB with a maximum RAM of 0.48 GB/CPU over one day of runtime, culminating in an algorithm compute cost under 30 USD. Availability: Treeline is implemented and freely available at https://github.com/dfeng314/Treeline and archived at https://doi.org/10.5281/zenodo.25575092. Contact: Contact danielfeng@g.harvard.edu. Supplementary Information: Supplementary information is provided online.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c21dc486d1918c2f38f1da96038e409bfbe1dfca47fed324923309ed8ac65641",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75775-2",

@@ -615,6 +615,41 @@
       "curated_categories": []
     },
     {
+      "id": "b6356003cbb11c78517bac35d9b7254998b06a9324be05a0ab845b1b58ea16ff",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.23.776539v1",
+        "https://doi.org/10.64898/2026.12.23.776539",
+        "https://www.biorxiv.org/content/early/2026/12/29/2026.12.23.776539.source.xml"
+      ],
+      "title": "How should sub-cellular spatial transcriptomics be quality controlled? A guideline from a benchmark with injected damage",
+      "link": "https://doi.org/10.64898/2026.12.23.776539",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776539v1.full.pdf",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "lin",
+          "name": "Lin, C. T"
+        },
+        {
+          "key": "hsieh",
+          "name": "Hsieh, C.-S"
+        }
+      ],
+      "abstract_text": "Background: Sub-cellular spatial transcriptomics is often analysed in bins smaller than a cell, yet its quality control (QC) methods are largely inherited from single-cell or spot-based assays. Their impact on the data has rarely been quantified, because spatial QC lacks ground truth. Results: We injected synthetic low-quality regions (LQRs) of known position, diameter and type into 40 Visium HD sections at four sequencing depths. We scored each QC method by recall and false-positive rate. On these synthetic LQRs, QC failed in three ways. First, a neighbourhood test recovered a significantly smaller share of each LQR as LQR diameter increased, and flagged almost none of a 256 m-diameter LQR. Second, a section-wide test removed significantly more non-LQR tissue as sequencing depth dropped, and reduced downstream clustering agreement across depths. Third, a region test detected significantly less of the signal-loss LQRs as sequencing depth dropped. The aggregation-and-projection (A&P) approach, which runs QC on coarser bins and returns each verdict to the native 8 m bins, mitigated all three failures, but missed the smallest LQRs and removed more intact tissue at the edge. No approach was best in every simulated condition; the best depended on sequencing depth and damage diameter and location. Conclusions: From this simulation benchmark, we propose a QC procedure that sets the test and bin size by sequencing depth and expected damage diameter and location. Its settings are starting points to be checked in each study.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b6359b6c3c957ead0688b40f5b43e2cee76893a6797e507428961608938d5e95",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-00888-z",
@@ -4712,6 +4747,56 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "b6dfa41250ffa1a97aa638f3b943150f0676d2966f1cf295f0a9e48fb70dbb65",
+      "identity_keys": [
+        "arxiv:2612.43712",
+        "https://doi.org/10.48550/arXiv.2612.43712"
+      ],
+      "title": "MEEGFlow: A Configuration-Driven Python Library for Reproducible M/EEG Preprocessing",
+      "link": "https://doi.org/10.48550/arXiv.2612.43712",
+      "pdf_url": "https://arxiv.org/pdf/2612.43712",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "belloli laouen",
+          "name": "Laouen Belloli"
+        },
+        {
+          "key": "bennis kenza",
+          "name": "Kenza Bennis"
+        },
+        {
+          "key": "giovanni marraffini",
+          "name": "Giovanni Marraffini"
+        },
+        {
+          "key": "borrell trinidad",
+          "name": "Trinidad Borrell"
+        },
+        {
+          "key": "diego fernandez slezak",
+          "name": "Diego Fernandez Slezak"
+        },
+        {
+          "key": "jacobo sitt",
+          "name": "Jacobo Sitt"
+        }
+      ],
+      "abstract_text": "Preprocessing of magnetoencephalography (MEG) and electroencephalography (EEG) data involves an ordered sequence of parameter-sensitive operations that can materially affect downstream results. Yet preprocessing choices are often reported in insufficient detail for replication, and turning them into reproducible workflows requires substantial orchestration effort. MNE-Python and MNE-BIDS provide a framework for M/EEG analysis and data organization, but deploying complete preprocessing workflows across datasets and computing environments generally requires additional workflow logic. We present MEEGFlow, a configuration-driven framework built on MNE-Python and MNE-BIDS for defining, executing, extending, and documenting reproducible M/EEG preprocessing workflows. MEEGFlow separates the scientific definition of a workflow (a plain-text YAML document specifying which steps run, in which order, and with which parameters) from data discovery and execution. Datasets are discovered through a BIDSReader or through a GlobReader for arbitrary directory layouts, and a datatype setting provides modality-specific EEG or MEG defaults. Twenty-five built-in steps cover filtering, resampling, bad-channel handling, ICA-based artifact removal, MEG procedures such as Maxwell filtering, head-movement compensation and signal-space projection, epoching, and HTML and JSON reports. User-defined steps are discovered from a configured folder, and a generic module interface incorporates functions from installed Python packages without dedicated wrappers. Recordings are processed independently, with sequential, local parallel, and scheduler-based execution on Slurm, PBS, SGE, LSF, and HTCondor. MEEGFlow aims to reduce the orchestration code needed to build and reproduce flexible M/EEG preprocessing pipelines. The code is available at https://github.com/Picnic-DoC/meegflow.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

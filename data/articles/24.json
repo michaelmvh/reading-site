@@ -5185,6 +5185,36 @@
       "curated_categories": []
     },
     {
+      "id": "24c35b67d0c76abbcafc3fc6bbd6cd52a808a4fe3ae32692070d64f8b6c128f0",
+      "identity_keys": [
+        "arxiv:2612.43743",
+        "https://doi.org/10.48550/arXiv.2612.43743"
+      ],
+      "title": "Ripple: Post-Training Language Models to Predict Genetic and Chemical Perturbation Responses as Gene Sets",
+      "link": "https://doi.org/10.48550/arXiv.2612.43743",
+      "pdf_url": "https://arxiv.org/pdf/2612.43743",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "hong mutian",
+          "name": "Mutian Hong"
+        }
+      ],
+      "abstract_text": "Virtual cell models aim to simulate how cells change under different contexts and external perturbations. Predicting the effect of a genetic or chemical perturbation is a central task, yet most existing methods fit expression values or classify genes one at a time, making it hard to capture the overall response, gene-set outputs, and readable biological explanations together. We study how perturbation prediction can be posed as a natural-language task for large language models. Given a cell-line context and a CRISPRi target or a drug, the model directly generates the sets of upregulated and downregulated differentially expressed genes (DEGs), and is evaluated on gene-set hits, direction consistency, ranking, and pathway enrichment. Unlike per-gene QA such as PerturbQA, this avoids querying each candidate gene separately and models the whole response as one set-generation task. On this basis we post-train Qwen3.5-9B for DEG-set generation in three stages: SFT on relational biological knowledge from curated databases, SFT on genetic and chemical mechanistic reasoning traces, and reinforcement learning with DAPO using a direction-sensitive set reward that favours perturbation-specific genes. Across 3,045 test perturbations in 13 cell lines, Ripple-9B improves substantially over its supervised starting point and predicts its top-ranked genes as precisely as GPT-6.2-Astra, which wrote its training traces. Under prompt-aligned, budget-matched comparisons against non-LLM baselines, Ripple-9B outperforms an scVI latent-shift model on genetic top-20 precision and surpasses ridge regression on perturbation-specific SpecF1 whenever both target and cell line are new as well as on unseen-cell-line drug screens, whereas supervised ridge retains higher overall overlap when target or cell-line lookup is available.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "24c4de658d6a8d3a0afffab30ae25b7b2dce1bc8bbe0e376f10fcac520cc8fbf",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01352-8",

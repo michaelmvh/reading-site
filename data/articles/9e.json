@@ -3810,6 +3810,45 @@
       "curated_categories": []
     },
     {
+      "id": "9eb3b75aaca6b09c4e8c568597c688714186e7dfc1d938b6324bf9945209a90e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.19.775444v1",
+        "https://doi.org/10.64898/2026.12.19.775444",
+        "https://www.biorxiv.org/content/early/2026/12/28/2026.12.19.775444.source.xml"
+      ],
+      "title": "SG-Seek: Sensitive and Efficient Protein Structure Search through a Superposition Graph",
+      "link": "https://doi.org/10.64898/2026.12.19.775444",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775444v1.full.pdf",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "hao",
+          "name": "Hao, C"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Z"
+        },
+        {
+          "key": "luo",
+          "name": "Luo, Q"
+        }
+      ],
+      "abstract_text": "Motivation: Structure databases now hold hundreds of millions of entries, too many to align a query with every structure, as exhaustive aligners do. Most database-search methods align only targets selected by comparing structural letters or embeddings; this selection can discard remote homologues, the main reason to search by structure. Large-scale search needs an efficient route to these homologues that does not depend on how similar their letters or embeddings are to the query. Results: We present SG-Seek, which walks a two-level graph index built from superpositions among database structures: clusters of similar structures and edges between cluster representatives. The number of superpositions grows linearly with database size, and along the edges a query that matches one representative reaches remote homologues whose letters or embeddings do not resemble its own. We also introduce TED-G3D, a homology benchmark of up to five million domains with labels independent of the compared methods. On SCOP140, CATH and TED-G3D, SG-Seek was more accurate than the other database-search methods, with a mean Fmax for fold-level relatives of 0.19 on TED-G3D 5M against Foldseek's 0.02. On SCOP140 and CATH, it matched or exceeded the accuracy of exhaustive aligners at 12 to 780 times their speed.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9eb49848e1f3c3933845c5f3665159353b306e9e6d7a2500203c5fdde003e0b8",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01065-y",

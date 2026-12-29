@@ -1487,6 +1487,48 @@
       "curated_categories": []
     },
     {
+      "id": "70359e314f6b68ac094f423961e0c816513fc17e773facc378d5aa36ce1cf08c",
+      "identity_keys": [
+        "arxiv:2612.43709",
+        "https://doi.org/10.48550/arXiv.2612.43709"
+      ],
+      "title": "Scaling Context in Blood Glucose Prediction with Multi-task Transformers and Unified Clinical Tokenization",
+      "link": "https://doi.org/10.48550/arXiv.2612.43709",
+      "pdf_url": "https://arxiv.org/pdf/2612.43709",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "and behalf consortium knut melissa of on strommen the",
+          "name": "Knut J. Strommen (and on behalf of the MELISSA consortium)"
+        },
+        {
+          "key": "and behalf consortium maria melissa of on panagiotou the",
+          "name": "Maria Panagiotou (and on behalf of the MELISSA consortium)"
+        },
+        {
+          "key": "and behalf brigato consortium lorenzo melissa of on the",
+          "name": "Lorenzo Brigato (and on behalf of the MELISSA consortium)"
+        },
+        {
+          "key": "and behalf consortium melissa mougiakakou of on stavroula the",
+          "name": "Stavroula Mougiakakou (and on behalf of the MELISSA consortium)"
+        }
+      ],
+      "abstract_text": "Accurate blood glucose prediction is a key enabler of proactive diabetes self-management. Yet, most existing models are trained on limited datasets spanning only a few weeks and involving a small number of participants, which do not reflect the complexity of real-world data from people with diabetes (PwD). In this work, we introduce a novel tokenizer and multi-task objective designed for transformers to handle the heterogeneity and incompleteness of real-world, incomplete data across diverse populations of PwD, glycaemic profiles, and treatment regimens. Our tokenizer incorporates both short- and long-term contextual information through specialised token mechanisms, including historical glycaemic patterns and demographic or clinical features. We evaluated the model on several datasets, including crowd-sourced, long-duration data from continuous glucose monitors, and demonstrate that, when provided with sufficient context, it substantially outperforms relevant baselines in forecasting accuracy. In addition, we show strong performance under multivariate conditions and effective early warning capabilities for hypo- and hyperglycaemic events. Our results suggest that effectively leveraging longer context and multi-task learning increases the feasibility and practicality of model deployment in real-world settings. Our code is available at https://github.com/AIHNlab/BG_forecasting.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "703e30eabf79abb1282c4964de5fc9833c5132d0b5797a467668ad902ac6fe72",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77225-5",
@@ -7213,6 +7255,60 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "70f0c1d608f32c7ad577c98d082110a514fd0bd6570f3ef551373774f9920718",
+      "identity_keys": [
+        "arxiv:2612.42039",
+        "https://doi.org/10.48550/arXiv.2612.42039"
+      ],
+      "title": "Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning",
+      "link": "https://doi.org/10.48550/arXiv.2612.42039",
+      "pdf_url": "https://arxiv.org/pdf/2612.42039",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "peng xinzhe",
+          "name": "Xinzhe Peng"
+        },
+        {
+          "key": "jielin li",
+          "name": "Jielin Li"
+        },
+        {
+          "key": "feng kun",
+          "name": "Kun Feng"
+        },
+        {
+          "key": "mengyuan zhao",
+          "name": "Mengyuan Zhao"
+        },
+        {
+          "key": "jijun tang",
+          "name": "Jijun Tang"
+        },
+        {
+          "key": "xueying zhan",
+          "name": "Xueying Zhan"
+        },
+        {
+          "key": "li zhao",
+          "name": "Zhao Li"
+        }
+      ],
+      "abstract_text": "Learning reliable predictive models from limited tabular data remains challenging, particularly in biomedicine. Whereas conventional algorithms rely primarily on empirical observations, large language models (LLMs) possess extensive pretrained domain knowledge. Here we present MetaFit, an agentic learning framework that integrates pretrained knowledge with empirical evidence to construct and optimize decision trees. MetaFit elicits domain knowledge from task metadata and iteratively refines trees through empirical feedback, yielding interpretable models requiring no LLM at inference. Across nine classification tasks, MetaFit improves macro-F1 by 8.0% on average with 60-100 labelled samples and outperforms XGBoost by 3.5% using 40% fewer samples. Replacing a 4-billion-parameter LLM with a 1.6-trillion-parameter model improves performance by 16.2%. We further introduce TreeDiff for decomposing empirical risk differences between trees and release both methods as an open-source Python library. MetaFit offers a complementary learning paradigm for scientific domains where labelled data are scarce and interpretability is essential.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

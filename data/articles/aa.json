@@ -4819,6 +4819,48 @@
       "curated_categories": []
     },
     {
+      "id": "aaf01f65757b642a9cd1cfad766713511a8b252c9864d505fe8e9b78d71d9d53",
+      "identity_keys": [
+        "arxiv:2612.41721",
+        "https://doi.org/10.48550/arXiv.2612.41721"
+      ],
+      "title": "What a virtual stain reads from the specimen and what it fills in from training",
+      "link": "https://doi.org/10.48550/arXiv.2612.41721",
+      "pdf_url": "https://arxiv.org/pdf/2612.41721",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "durongbhan pholpat",
+          "name": "Pholpat Durongbhan"
+        },
+        {
+          "key": "kosaku kurata",
+          "name": "Kosaku Kurata"
+        },
+        {
+          "key": "adachi taiji",
+          "name": "Taiji Adachi"
+        },
+        {
+          "key": "jeonghyun kim",
+          "name": "Jeonghyun Kim"
+        }
+      ],
+      "abstract_text": "Virtual staining predicts the stained counterpart of an unstained image. Predictions may look convincing and score well even when parts are filled in from training and not read from the specimen. However, measurements from filled-in regions may miss changes caused by disease or treatment. This work shows that a virtual stain can reproduce local detail in one region while filling in another from training. The spatial input ablation strategy introduced here trains separate models on human mesenchymal stem cell spheroids as brightfield information is progressively restored. The outline alone is sufficient to predict their characteristic bright rim and dark core in actin filament staining. Restoring interior texture improves prediction of nuclei but adds little for actin filaments. In two independent mouse spheroid datasets with relatively brighter actin filament cores, models given the full image follow local detail at the rim but retain the dark core, overstating the shell-to-core ratio roughly two- to fivefold. Conventional scores largely miss an error of this size. The predicted ratio depends on the network's convolutional receptive field but not consistently on the training spheroids' average filamentous actin distribution. For quantitative comparisons, virtual stains should be tested on specimens known to differ in the measured feature.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "aaf50e4b8542f46a6c1a620b852da2e334d89b398c83991c3cfe5f6f1125a0d8",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-69125-5",
