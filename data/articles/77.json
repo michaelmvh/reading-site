@@ -2891,6 +2891,49 @@
       "curated_categories": []
     },
     {
+      "id": "778d9c20c762570bfe67047862e2654de0413586d53d59341e1c3b8732d8af77",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.25.776781v1",
+        "https://doi.org/10.64898/2026.12.25.776781",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.25.776781.source.xml"
+      ],
+      "title": "S2Q: An integrated platform for single-cell segmentation and quantitative image analysis",
+      "link": "https://doi.org/10.64898/2026.12.25.776781",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776781v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "khan",
+          "name": "Khan, Z. A"
+        },
+        {
+          "key": "yabrag",
+          "name": "Yabrag, A"
+        },
+        {
+          "key": "khan",
+          "name": "Khan, Z"
+        },
+        {
+          "key": "nadeem",
+          "name": "Nadeem, A"
+        }
+      ],
+      "abstract_text": "Accurate cell segmentation is an important step towards quantitative microscopy image analysis, but translating segmentation results into reliable biological measurements remains a fragmented and often technically demanding process. Although generalist deep-learning models such as Cellpose-SAM and StarDist can segment cells across a wide range of imaging conditions, their output still needs to be corrected, quantified, evaluated and visualized using multiple separate programs, often requiring additional programming. Therefore, we developed S2Q (Segmentation to Quantification), a desktop application that integrates the entire workflow from cell segmentation to quantitative image analysis within a single graphical interface. S2Q segments images with Cellpose-SAM or StarDist, automatically pairs segmentation and measurement channels, and exports per-cell measurements. A correction editor included in the application combines pixel-level editing with Cellpose-SAM-assisted addition of missed cells, layers for other channels and time points, line-intensity profiles and intensity measurement using a single mask across several images. In addition, corrected masks can be used to fine-tune Cellpose-SAM or train StarDist models on user-provided images. S2Q automatically reserves held-out images for testing, applies early stopping, and makes trained models immediately available for segmentation. Model performance is then evaluated against pretrained models using standard instance- and pixel-level metrics, with bootstrap confidence intervals. The measurements, or any other table, can be turned into publication-ready figures with S2QPlotting, a gallery of 126 chart types with built-in statistical tests. Applied to DLD1 cells exposed to bacteria-free supernatant from Bacillus cereus, S2Q reproduced the NheABC-dependent loss of mitochondrial membrane potential at single-cell resolution and showed cell-to-cell heterogeneity that population averages hide. S2Q installs on Windows, macOS and Linux without any pre-installed software and requires no programming.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "7792261d8f65f238606b51cb04352316927ed77b617466cb19b6f598dd365962",
       "identity_keys": [
         "arxiv:2612.43852",
