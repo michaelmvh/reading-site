@@ -4827,6 +4827,69 @@
       "curated_categories": []
     },
     {
+      "id": "369f386e32cf7976072b534706b27bd9cc405cba8b08b227c263e6cbed4a6675",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.20.775667v1",
+        "https://doi.org/10.64898/2026.12.20.775667",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.20.775667.source.xml"
+      ],
+      "title": "Learning each cells fate from unpaired single-cell snapshots with a self-coupled generative model",
+      "link": "https://doi.org/10.64898/2026.12.20.775667",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775667v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "qiu",
+          "name": "Qiu, M"
+        },
+        {
+          "key": "zhang",
+          "name": "Zhang, R"
+        },
+        {
+          "key": "xu",
+          "name": "Xu, Y"
+        },
+        {
+          "key": "tsingas",
+          "name": "Tsingas, K"
+        },
+        {
+          "key": "zheng",
+          "name": "Zheng, G"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, Y"
+        },
+        {
+          "key": "ding",
+          "name": "Ding, Y"
+        },
+        {
+          "key": "long",
+          "name": "Long, Q"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, T"
+        }
+      ],
+      "abstract_text": "Predicting cell fate is central to biology, yet sequencing destroys cells, leaving unpaired snapshots. Generative models match populations, which stay unchanged when cells swap predicted futures, so population objectives do not identify individual cell fates. Here we introduce scCouple, a generative model whose learned dynamics take noise as input so one cells samples branch across fates in one step. To train it without lineage barcodes, self-coupling matches the models own samples to observed later cells and retrains the generator on the resulting per-cell targets. In lineage-traced haematopoiesis, equally accurate population models differed in per-cell information, and self-coupling raised calibrated information gain from -0.011 to 0.133 nats (published generative models, at most 0.067). For unseen progenitors in this cohort, scCouple followed clonal fate bias more closely than published generative models and Waddington-OT (correlation, 0.53-0.59 versus 0.29-0.38). On an independent haematopoietic cohort excluded from pretraining, scCouple surpassed every published generative model by 0.104-0.147 nats while avoiding their 83-100% single-fate collapse across all three cohorts. Predicted fate bias matched clonal gene rankings best across all external baselines (rank correlation, 0.72 versus 0.41-0.56), and in silico perturbations of all seven transcription factors with experimentally established roles shifted predicted fate bias in the established directions. Across nine time courses, pretrained scCouple predicted held-out cells at observed time points with energy distances 6-to 44-fold below the best published model. A small adapter on a frozen backbone pretrained mostly on mouse time courses surpassed the best fully trained published models on human islets and zebrafish embryos. Learning per-cell targets from unpaired snapshots could extend single-cell fate mapping to systems that cannot be barcoded.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "36a383e3006293cd2f3fef899b4fe833507e00ce5462c7817e3068bd54b279ad",
       "identity_keys": [
         "https://doi.org/10.1093/protein/gzad015",

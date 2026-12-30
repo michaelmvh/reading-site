@@ -1899,6 +1899,97 @@
       "curated_categories": []
     },
     {
+      "id": "5658303a66287da2b8ada4c8a11271ceb0cce3211fa0c71989863e3831324bee",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.15.774348v1",
+        "https://doi.org/10.64898/2026.12.15.774348",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.15.774348.source.xml"
+      ],
+      "title": "Disentangling Disease Signal from Confounding in Adaptive Immune Receptor Repertoire Diagnostics",
+      "link": "https://doi.org/10.64898/2026.12.15.774348",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774348v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "stadelmaier",
+          "name": "Stadelmaier, J"
+        },
+        {
+          "key": "deuren",
+          "name": "Deuren, V. V"
+        },
+        {
+          "key": "greiff",
+          "name": "Greiff, V"
+        },
+        {
+          "key": "kowarik",
+          "name": "Kowarik, M"
+        },
+        {
+          "key": "ferrandiz mariotti",
+          "name": "Mariotti-Ferrandiz, E"
+        },
+        {
+          "key": "minervina",
+          "name": "Minervina, A. A"
+        },
+        {
+          "key": "nahnsen",
+          "name": "Nahnsen, S"
+        },
+        {
+          "key": "pogorelyy",
+          "name": "Pogorelyy, M. V"
+        },
+        {
+          "key": "rawat",
+          "name": "Rawat, P"
+        },
+        {
+          "key": "sandve",
+          "name": "Sandve, G. K"
+        },
+        {
+          "key": "semerci",
+          "name": "Semerci, A"
+        },
+        {
+          "key": "stervbo",
+          "name": "Stervbo, U"
+        },
+        {
+          "key": "thomas",
+          "name": "Thomas, P. G"
+        },
+        {
+          "key": "yaari",
+          "name": "Yaari, G"
+        },
+        {
+          "key": "gabernet",
+          "name": "Gabernet, G"
+        },
+        {
+          "key": "meysman",
+          "name": "Meysman, P"
+        }
+      ],
+      "abstract_text": "Sequencing the adaptive immune receptor repertoire (AIRR-seq) provides a comprehensive view of an individuals immune state. For this reason, considerable efforts are now directed toward developing a new generation of diagnostic tools that use machine learning (ML) to identify disease-specific patterns in AIRR-seq data. However, the experimental design of training datasets and the presence of confounding variables can introduce biases that models may exploit to predict disease states, through what is known as shortcut learning. While disease classifiers with high performance have been reported, it has not been thoroughly investigated whether their performance is driven by meaningful biological signal or by shortcuts arising from the experimental design.\n\nIn this study, we compiled AIRR classification studies that achieved high predictive performance and demonstrate that their models used confounding signals as shortcuts, limiting their generalization. We show that features impacted by technical biases, such as V-gene usage and sequencing depth, are exploited by state-of-the-art models, resulting in failure to accurately predict disease in evaluations where these confounders are absent. We also demonstrate that biological confounders, such as HLA alleles, cause frequent shortcut learning either through known associations with disease or experimental design issues. Evaluations on independent datasets confirmed limited transferability of the models affected by shortcut learning, even when the data contained a transferable, disease-specific signal.\n\nBased on these findings, we provide vAIRRify, a Python package for disentangling disease-specific from confounding signals in AIRR-seq classification models, and put forward recommendations for developing reliable AIRR-based ML diagnostics for clinical use.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "56583737213a9436b9186336c8a620798aadd4cc92d777b4468d631701411c99",
       "identity_keys": [
         "arxiv:2505.03458",
