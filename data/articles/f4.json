@@ -6437,6 +6437,44 @@
       "curated_categories": []
     },
     {
+      "id": "f4e37870fb1849b772923c8bb08583a88ce39d84db909458c14570b2f452f212",
+      "identity_keys": [
+        "arxiv:2612.45825",
+        "https://doi.org/10.48550/arXiv.2612.45825"
+      ],
+      "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+      "link": "https://doi.org/10.48550/arXiv.2612.45825",
+      "pdf_url": "https://arxiv.org/pdf/2612.45825v1",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kim taewon",
+          "name": "Taewon Kim"
+        },
+        {
+          "key": "hyosoon jang",
+          "name": "Hyosoon Jang"
+        },
+        {
+          "key": "ahn sungsoo",
+          "name": "Sungsoo Ahn"
+        }
+      ],
+      "abstract_text": "Co-folding models accurately predict biomolecular complexes, yet steering them requires residue-indexed restraints or task-specific training. We introduce TalkFold, allowing frontier large language models (LLMs) to control pretrained predictors from natural language without training. An LLM inspects an initial predicted structure and its pairwise distance distribution (distogram) to ground prompts into distance clauses. We update the predictor's pair representations through its frozen distogram head to satisfy these clauses and regenerate structures. Across pairwise-trunk architectures, TalkFold outperforms supervised adapters on monomers and enables bidirectional multi-chain switching and continuous geometric control, while matching trained binding-site conditioning. Overall, TalkFold provides a general control interface that scales with LLM capability and test-time reasoning.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f4e78261062f6747ff44887e8157dc253798c89e03dc1a83ffe3082c63ef40dd",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67957-1",

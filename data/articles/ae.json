@@ -1896,7 +1896,9 @@
       "id": "ae657af9078b2b1c1a93a3a1cf156d8b771980540b12eb158b43cee7436e4e30",
       "identity_keys": [
         "arxiv:2612.44950",
-        "https://doi.org/10.48550/arXiv.2612.44950"
+        "https://doi.org/10.48550/arXiv.2612.44950",
+        "https://doi.org/10.48550/arxiv.2612.44950",
+        "https://openalex.org/W7255093702"
       ],
       "title": "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design",
       "link": "https://doi.org/10.48550/arXiv.2612.44950",
@@ -1953,6 +1955,12 @@
       ],
       "abstract_text": "Single-domain antibodies combine compact molecular architectures with remarkable functional diversity, yet the principles governing the development of foundation models for these molecules remain poorly understood. In particular, how biological repertoire diversity, model scale, and domain specialization contribute to transferable representations remains an open question. Here, we investigate these questions through a sequence-native framework spanning repertoire construction, representation learning, systematic evaluation, and antigen-conditioned generation. We assemble DualHCAb-138M, a collection of approximately 138 million unique single-domain antibody sequences integrating public camelid VHHs with proprietary immunized fully human heavy-chain-only antibodies. Using this corpus, we develop VHHlex, a family of 300M, 600M, and 6B parameter encoders alongside a retrieval-augmented 600M variant (VHHlex-RAR-600M), and evaluate their representations on VHHCompass, a unified benchmark of 20 tasks. All three single-sequence VHHlex models outperform all 14 public baselines, with domain specialization improving performance in 50 of 60 matched model-task comparisons while only six tasks improve monotonically with increasing model size. On 2,445 experimentally characterized de novo designs, VHHlex6B improves retrospective candidate ranking over its general-purpose initialization on 14 of 17 held-out targets. We further examine the role of sequence representations in computational antibody design through fixed-framework CDR redesign and VHHCast, an antigen-conditioned full-length VHH generator. Across these settings, we observe improvements in predicted structural confidence and demonstrate full-length generation without requiring a predefined antibody framework or user-supplied antigen structure.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "arxiv",
           "key": "arxiv:q-bio.QM",

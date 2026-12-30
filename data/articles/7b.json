@@ -714,12 +714,14 @@
       "id": "7b11bb74dcd7e14b048b8427f9890d3bf5b7d4317b0636afcb1087fb2691760e",
       "identity_keys": [
         "arxiv:2612.43806",
-        "https://doi.org/10.48550/arXiv.2612.43806"
+        "https://doi.org/10.48550/arXiv.2612.43806",
+        "https://doi.org/10.48550/arxiv.2612.43806",
+        "https://openalex.org/W7255057837"
       ],
       "title": "Developability-Guided Antibody Design Using FlashTAP",
-      "link": "https://doi.org/10.48550/arXiv.2612.43806",
+      "link": "https://doi.org/10.48550/arxiv.2612.43806",
       "pdf_url": "https://arxiv.org/pdf/2612.43806",
-      "publication_date": "2026-12-01",
+      "publication_date": "2026-12-08",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "arXiv",
@@ -737,12 +739,18 @@
           "name": "Nele P. Quast"
         },
         {
-          "key": "charlotte deane",
-          "name": "Charlotte M. Deane"
+          "key": "charlotte deane mary",
+          "name": "Charlotte Mary Deane"
         }
       ],
       "abstract_text": "Antibody design usually treats developability as a filter rather than an optimisation objective. This means designs which may otherwise have ideal binding properties might still be rejected due to developability issues. We integrate FlashTAP, a differentiable predictor for four classical developability metrics, at three inference-time intervention points: post-hoc repair, fixed-backbone inverse folding and de novo backbone hallucination. On a fixed 34-antibody panel carrying 71 native classical-TAP risk flags, post-hoc repair cleared up to 85% of them with the whole Fv mutable and up to 38% with only the framework mutable. Steering a diffusion-based inverse-folding model with developability gradients doubled the flags it cleared, from 15% to 32%, at little cost to fold consistency and naturalness. In de novo design, guidance cut the mean flag count of hallucinated backbones by 58% per design. Combining guidance with repair left all 34 accepted PD-L1 designs TAP-clean, against 17 of 23 for unguided, unrepaired Germinal, at half the GPU time per clean design. Overall, we show that developability-driven guidance can be used to directly optimise antibody sequences at various stages of the design pipeline. Code is available at https://github.com/Rebonto25/developability-guided-antibody-design.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "arxiv",
           "key": "arxiv:q-bio.BM",
@@ -6822,6 +6830,45 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "7bfbd844611b4dd232270a7d5f7013130244ad32e6a549c0e8031ea8ebc74b5f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.20.775671v1",
+        "https://doi.org/10.64898/2026.12.20.775671",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.20.775671.source.xml"
+      ],
+      "title": "Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet",
+      "link": "https://doi.org/10.64898/2026.12.20.775671",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775671v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, S"
+        },
+        {
+          "key": "he",
+          "name": "He, Y"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, J"
+        }
+      ],
+      "abstract_text": "Individual neurons often innervate multiple distant brain regions, yet their joint projection patterns remain difficult to resolve from spatial molecular profiles. Existing prediction approaches primarily focus on individual targets without explicitly exploiting shared relationships among them. Here, we introduce CoProjNet, which integrates population-level co-projection relationships with the molecular and anatomical identity of individual neurons. Across 124,829 cells from 36 prefrontal cortex sections of one mouse, CoProjNet improved prediction for all 15 targets and 103 of 105 target pairs over a matched SPIDER-Seq baseline, with greater gains for complex projection patterns. CoProjNet distinguished neurons with shared projection targets but distinct additional connections within the same anatomical subregions. Integrating complementary single-cell and spatial projection measurements further prioritized infralimbic neurons for unmeasured lateral entorhinal projections, a regional connection supported by independent anatomical evidence. CoProjNet extends spatially resolved neuronal connectivity inference beyond directly measured cells and projection targets.\n\nTeaserCoProjNet infers multi-target neuronal projection patterns beyond the coverage of spatial tracing.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

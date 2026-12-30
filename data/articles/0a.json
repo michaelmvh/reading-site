@@ -4158,6 +4158,49 @@
       "curated_categories": []
     },
     {
+      "id": "0a8fa85b8a7ef0a2f8673dc91bf83272d09ab06854247cfb8dd7a9e378ba6724",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.28.774136v1",
+        "https://doi.org/10.64898/2026.12.28.774136",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.28.774136.source.xml"
+      ],
+      "title": "Training-free augmentation for 100% physical validity",
+      "link": "https://doi.org/10.64898/2026.12.28.774136",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.774136v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "guan",
+          "name": "GUAN, Y"
+        },
+        {
+          "key": "liu",
+          "name": "LIU, N"
+        },
+        {
+          "key": "feng",
+          "name": "Feng, Y"
+        },
+        {
+          "key": "chen",
+          "name": "Chen, J"
+        }
+      ],
+      "abstract_text": "Co-folding models now place biomolecular complexes close to their experimental structures, and leave the local physics unresolved: atoms of different chains occupy the same space, stereocentres are built inverted, and ligand geometry is distorted. Such a structure has to be repaired before it can be minimised into a molecular dynamics run or entered into a free-energy calculation, and its interface reads as an artefact. We formulate physical validity as a feasibility problem. One set of constraints preserves local bond geometry and planarity, while the other imposes lower bounds on interatomic distances and signed volumes at stereocentres. Our method, DUET, uses alternating reflections to search for structures that satisfy both sets. It corrects the clean prediction once per step late in reverse diffusion, using a single particle and requiring no retraining, extra network evaluations or changes to the model's source. Across five benchmarks and 293 targets, Boltz-2 as shipped leaves half of PoseBusters Complex, two thirds to three quarters of two protein-nucleic sets, and twenty-seven of twenty-eight antibody-antigen targets with no valid prediction among five. DUET is valid on every target of all five, at 1.28x the cost of a plain run, with every bounded accuracy column within 0.001 of the unsteered model but one, which is within 0.003.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0a91319200bf71c5c10e85654ec6b159aeddc66c7caf2698f8d79ddf1389812b",
       "identity_keys": [
         "arxiv:2605.07746",

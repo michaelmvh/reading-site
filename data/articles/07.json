@@ -1852,7 +1852,9 @@
       "id": "07545810ff79a9adda8d9f80bc47cbed78b7c086b5c0cc0a9e4148ad0efd76dd",
       "identity_keys": [
         "arxiv:2612.43781",
-        "https://doi.org/10.48550/arXiv.2612.43781"
+        "https://doi.org/10.48550/arXiv.2612.43781",
+        "https://doi.org/10.48550/arxiv.2612.43781",
+        "https://openalex.org/W7255047915"
       ],
       "title": "Mapping geometric attention in protein design with Orbital Attention",
       "link": "https://doi.org/10.48550/arXiv.2612.43781",
@@ -1873,6 +1875,12 @@
       ],
       "abstract_text": "Protein design models are commonly evaluated by sequence recovery and structural agreement, which do not reveal which features of the input structure inform their predictions. Here, we introduce Orbital Attention (OA), an attention mechanism whose scores are explicit functions of inter-residue distance and direction in a residue-local frame, allowing attention to be analyzed as a spatial map of backbone geometry. Integrated into ProteinMPNN, OA improves sequence recovery but not refolding performance. Its attention develops reproducible directional preferences at distances associated with side-chain contacts, and perturbing attention weights reduces sequence recovery. The resulting patterns are associated with specific residue-type combinations, although residue identity does not enter the pairwise score. Analysis of annotated disulfide bonds further shows that much of the correspondence between attention scores and structural annotations is explained by backbone geometry already present in the input. Together, these results establish an approach combining reproducibility tests, perturbations, geometric characterization and independent annotations to investigate which structural patterns models represent, how their predictions depend on them, and what can be inferred from their correspondence with known structural features.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "arxiv",
           "key": "arxiv:q-bio.BM",

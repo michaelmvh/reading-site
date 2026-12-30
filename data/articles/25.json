@@ -1402,6 +1402,74 @@
       "curated_categories": []
     },
     {
+      "id": "2537ab089a5c6334b5dd54bbb741cd119cfe58986e6b976b065b2cd663e851f5",
+      "identity_keys": [
+        "arxiv:2612.45901",
+        "https://doi.org/10.48550/arXiv.2612.45901"
+      ],
+      "title": "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2612.45901",
+      "pdf_url": "https://arxiv.org/pdf/2612.45901v1",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "haojin zhou",
+          "name": "Haojin Zhou"
+        },
+        {
+          "key": "jiaqi wang",
+          "name": "Jiaqi Wang"
+        }
+      ],
+      "abstract_text": "Motivation: Peptides hold broad promise in drug discovery and materials science, yet predicting their physicochemical properties across vast sequence libraries remains a grand challenge. Viewing all peptides collectively as a physicochemical space embedded in a topological geometric space, we aim to comprehend its global structure and best utilize otherwise isolated observations. Building on Uniform Experimental Design (UD)-embedded machine learning (Yan et al., 2025; Zhu et al., 2026), we audit and refine the one-shot UD pipeline (UD-AI-Peptide), identifying three scaling bottlenecks: input-space UD under-represents rare response tails (e.g., AP > 2.3 at 0.45% of pentapeptides); GenUD scales as O(n^2 s) and can emit duplicate sequences (up to 766 at n=16,000); and the reference Transformer has implementation issues that limit tail extrapolation. Results: (i) Sub-50 ms, duplicate-free constructors (Fast-Algebraic-OA, Fast-GGLP-CF, Fast-O(1)-DD-CE) yield lower DD than GenUD at s=4, n=16,000, and construct exact Strength-3 OA(n, 5, 20, 3) designs at s = 5 in <26 ms. (ii) We prove asymptotic weighted-MSE optimality of a D1-inclusive warped-quantile double-sampling design, which matches one-shot GenUD-3000 on tetrapeptide AP with 33% fewer simulations, cuts pI-cliff RMSE by 61-73%, and on 3.2 million pentapeptides lowers tail RMSE by 30.6% (n=3,200) and 41.4% (n=4,800). (iii) Power-law learning curves show that 0.99% of tetrapeptides (n=1,590) and 0.094% of pentapeptides (n=3,021) suffice for AP MSE <= 0.0049 and 0.0040, respectively. (iv) Full-universe clustering reveals an exploration-prediction duality: one-shot UD recovers cluster shares (ARI=0.960-0.972), whereas double sampling enriches extreme clusters (1.4-2.25).",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "2538d069a85bfa26cb0804c70f336e88f884e33d5e5c42c782a5fd3ea105d612",
+      "identity_keys": [
+        "https://doi.org/10.48550/arxiv.2612.44769",
+        "https://openalex.org/W7255042147"
+      ],
+      "title": "Adapting Molecular Foundation Models for Macrocyclic Peptide Affinity Prediction via Robust Proxy Rehearsal",
+      "link": "https://doi.org/10.48550/arxiv.2612.44769",
+      "pdf_url": "https://arxiv.org/pdf/2612.44769",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "li loka",
+          "name": "Loka Li"
+        },
+        {
+          "key": "kun zhang",
+          "name": "Kun Zhang"
+        }
+      ],
+      "abstract_text": "Adapting a molecular foundation model to macrocyclic peptides should improve peptide affinity prediction without losing the small-molecule accuracy the model already has. We call keeping that accuracy retention. Retention is hard even to measure here, because the model's original affinity corpus is not released: it has to be estimated on a proxy built from public measurements, whose protein-family composition and coverage differ from the true pretraining mixture. We therefore ask which per-family quantity should be controlled when the proxy is imperfect. Minimising the largest absolute family risk is not enough, because the hardest family may be one that adaptation has already improved. Controlling each family's degradation relative to the pretrained model is enough: we show that the largest such degradation is exactly the worst-case retention over all family compositions of the source, and a conditional bound separates the effects of finite sampling, within-family mismatch and missing coverage. We turn this into Robust Proxy Rehearsal (RPR), which rehearses proxy data under reference-relative penalties and adaptively emphasises the families that degrade during adaptation. Instantiated with Boltz-2 and run over three random seeds, RPR improves on uniform replay on both sides of the trade-off, raising the median within-family Spearman correlation from 0.38 to 0.46 on small molecules and from 0.17 to 0.26 on macrocycles, while also improving two external peptide benchmarks; it also halves the largest per-family degradation on held-out small-molecule data, from 0.44 down to 0.23. The code is publicly available at https://github.com/lokali/RPR.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2539063be05d6a41c431910e7057a3fbe8ecc248f3a0c535da92436686d83f58",
       "identity_keys": [
         "https://doi.org/10.48550/arxiv.2610.16995",

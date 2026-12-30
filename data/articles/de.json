@@ -2908,6 +2908,48 @@
       "curated_categories": []
     },
     {
+      "id": "de804360a5a959ed5e8b885757cc69733fcf56e11be5b9b43e73dd04b833d148",
+      "identity_keys": [
+        "https://doi.org/10.26434/chemrxiv.15015077/v1",
+        "https://openalex.org/W7255031170"
+      ],
+      "title": "Syndirella-2: active learning over reactants recovers top-scoring fragment-derived elaborations",
+      "link": "https://doi.org/10.26434/chemrxiv.15015077/v1",
+      "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15015077/v1",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "ChemRxiv",
+      "authors": [
+        {
+          "key": "fieseler kate",
+          "name": "Kate K. Fieseler"
+        },
+        {
+          "key": "delft von",
+          "name": "F. von Delft"
+        },
+        {
+          "key": "charlotte deane mary",
+          "name": "Charlotte Mary Deane"
+        },
+        {
+          "key": "athol thompson warren",
+          "name": "Warren Athol Thompson"
+        }
+      ],
+      "abstract_text": "Fragment screens provide an information-rich starting point for designing larger derivative compounds. Syndirella is one design method which presents a candidate elaboration series around fragment-derived scaffolds, constrained to high-throughput compatible reactions and in-catalog reactants, to effectively explore the interactions available in a binding site. However, each series can comprise millions of products, and scoring every one across the hundreds of scaffolds of a fragment-based drug design campaign is infeasible, so Syndirella originally constrained the problem with a simple size threshold, scoring only the smallest elaborations. This keeps added-atom risk low, since larger elaborations might be less likely to hold the fragment’s binding pose, but discards them regardless of how well they score. Here we present Syndirella-2, which replaces the size threshold with Thompson sampling over reactant space using a mean–variance surrogate. We evaluated our method on 24 in-silico series from a crystallographic fragment screen of an Enterovirus 2A protease. At a 5% scoring budget the surrogate recovered 59.5% of the top-500 products compared to just 3.2% using Syndirella’s original size threshold. The surrogate also makes the search practical to run, finishing in 19.5 hours of wall-clock time rather than 8.9 days for sequential tabular Thompson sampling, >10× faster. Searching two fragment-related series simultaneously with a shared surrogate was explored and ultimately neutral on average for a large test set, as 103 of 111 series pairs were indistinguishable from independent searches. We therefore recommend independent Thompson sampling with a surrogate as the default. Syndirella-2 is available at https://github.com/oxpig/syndirella.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "de82031cc617f23745175ddd809112ccfb22b08b092985e3bc3677ecaa4977af",
       "identity_keys": [
         "arxiv:2611.32326",
