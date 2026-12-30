@@ -5135,13 +5135,15 @@
       "id": "cdd0caa30b1d83ee2f87b64ec53805ede23c8d17512147d95af560b040d166e9",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.27.769708v1",
+        "biorxiv:10.64898/2026.11.27.769708v2",
         "https://doi.org/10.64898/2026.11.27.769708",
-        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.27.769708.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/30/2026.11.27.769708.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.11.27.769708.source.xml"
       ],
-      "title": "Misidentified cell lines pervade public sequencing archives and can be stopped at deposition",
+      "title": "Experimental selection amplifies cell line misidentification across public sequencing archives",
       "link": "https://doi.org/10.64898/2026.11.27.769708",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769708v1.full.pdf",
-      "publication_date": "2026-11-30",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769708v2.full.pdf",
+      "publication_date": "2026-12-30",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -5171,7 +5173,7 @@
           "name": "Liu, Q"
         }
       ],
-      "abstract_text": "Human cell lines underpin biomedical research, and their public sequencing data are harvested at scale into expression atlases and machine-learning models. Cell line misidentification in sequencing studies is widely assumed to sit near the 1-2% rate of curated panels. Here we test that assumption directly from public reads. Streaming a slice of each run against the genotype of the claimed line alone shows that an estimated 11.6% of human cell line RNA-sequencing studies, assessed in a probability sample of 1,194, sequenced cells other than the labelled line, nearly always complete culture replacements rather than trace mixtures. Across a complete read scan of 115,000 labelled cell line samples in an expression atlas, a census of recent deposits, and chromatin, genome and multi-omic cohorts, 11-13% of bulk studies--and 5.5% of single-cell studies--are misidentified, nearly three times the 4.3% of studies released up to 2016, whereas ENCODE data show none. Problem-line registries, authentication declarations and post-publication review caught none of the errors we traced, including two studies of mutant KRAS whose sequenced cells lacked the mutation under study. Data resembling HeLa and HEK293 absorb nearly 30% of errors, arising both in contaminated stocks and in single-assay library swaps, and enter atlases and foundation-model corpora where they depress lineage markers and manufacture 70% of strong Hep G2 co-expression edges. celltag verifies 1,055 cell lines within minutes from 84 megabytes without contaminant genotypes, and our 114,782-sample catalogue enables immediate clean-up of derived resources.",
+      "abstract_text": "Misidentification of human cell lines in public sequencing archives is widely assumed to sit near 1-2%. By streaming small read slices from archived runs against claimed genotypes, we found 11.6% misidentification across 1,194 probability-sampled Sequence Read Archive studies, nearly tripling from 4.3% through 2016 to 12.8% in 2021-2026, alongside 10-12% across ARCHS4, ChIP-Atlas, whole-genome and multi-omic cohorts and 0% in ENCODE and inbred mice. Over 80% of errors are complete replacements driven by experimental selection: faster-growing, drug-resistant or lentiviral HEK293-family contaminants present at low levels in control arms sweep treated cultures and persist for years within institutions. These swaps span [&ge;]525 papers, erase targeted KRAS alleles, dominate differential expression and chromatin peaks, and compound with automated annotation errors in scBaseCount (22.3%). We release linegate, checking 1,055 lines from 84 megabytes in 3.6 minutes, alongside 131,722 sample-level verification calls.",
       "discovery_sources": [
         {
           "kind": "biorxiv",

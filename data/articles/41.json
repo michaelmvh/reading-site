@@ -226,6 +226,65 @@
       "curated_categories": []
     },
     {
+      "id": "410e8d4a2518e6b5a3817f104e81be14ec81d0353394c963180917a3cc0193b0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.26.776899v1",
+        "https://doi.org/10.64898/2026.12.26.776899",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.26.776899.source.xml"
+      ],
+      "title": "Reconsidering Unit Resolution: High-Performance DIA on an Ion Trap MS",
+      "link": "https://doi.org/10.64898/2026.12.26.776899",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776899v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "fields",
+          "name": "Fields, L"
+        },
+        {
+          "key": "wen",
+          "name": "Wen, B"
+        },
+        {
+          "key": "hsu",
+          "name": "Hsu, C"
+        },
+        {
+          "key": "sharma",
+          "name": "Sharma, V"
+        },
+        {
+          "key": "plubell",
+          "name": "Plubell, D. L"
+        },
+        {
+          "key": "remes",
+          "name": "Remes, P. M"
+        },
+        {
+          "key": "heil",
+          "name": "Heil, L. R"
+        },
+        {
+          "key": "maccoss",
+          "name": "MacCoss, M. J"
+        }
+      ],
+      "abstract_text": "Data-independent acquisition (DIA) was first implemented on a linear ion trap (LIT), yet the field has since moved almost entirely to high-resolution accurate mass (HRAM) instruments, and current DIA software relies on a fragment mass accuracy that a unit-resolution LIT cannot provide. Herein, we present a coupled optimization of the analysis and acquisition of DIA data on the Thermo Stellar MS, a LIT that acquires MS2 spectra at up to 200 kDa/s, equivalent to a 200 Hz mass scan-out frequency across a 200-1200 m/z MS2 range. Using gas-phase fractionation, four software changes increased precursor identifications 3.2-fold: disabling MS1 scoring, constraining the search space with a matched Orbitrap Astral measurement, recalibrating fragment m/z with MARS (Mass Accuracy Recalibration System), a new tool introduced here that conditions on the local ion environment of each peak, and refining the spectral library with Carafe. A nine-factor design of experiments then identified MS1 exclusion and a 700 ppm MS2 mass accuracy recalibration threshold as the dominant DIA-NN parameters. Optimizing injection time, scan rate, MS2 scan range, automatic gain control target, and collision energy showed that the fastest scan rate paired with 2-Th isolation windows identified 70% more precursors than the slowest. The final method identified 48,232 precursors from a single 24-min injection with 2-Th isolation windows, a 2.8-fold increase over the baseline method. In a three-proteome mixture, median log2 ratios fell within 0.22 of their expected values across 1.5- to 9-fold changes, demonstrating that a unit-resolution LIT can support deep, quantitative DIA proteomics when acquisition and analysis are optimized together.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "410ea41b6d954a4311d1f651d0836ed131fb017fb36f815cdb0056b36a0e0ded",
       "identity_keys": [
         "https://arxiv.org/abs/2308.09482",
