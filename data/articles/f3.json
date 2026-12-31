@@ -283,6 +283,45 @@
       "curated_categories": []
     },
     {
+      "id": "f306c204284f3bc043a43df2eaddb8b3b8c4f3c952d4bb43ed3a3408bb880745",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777593v1",
+        "https://doi.org/10.64898/2026.12.30.777593",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777593.source.xml"
+      ],
+      "title": "dbVisuals: interactive, database-backed visualization of spatial omics data",
+      "link": "https://doi.org/10.64898/2026.12.30.777593",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777593v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "rizvanov",
+          "name": "Rizvanov, T"
+        },
+        {
+          "key": "ruiz",
+          "name": "Ruiz, E. C"
+        },
+        {
+          "key": "dries",
+          "name": "Dries, R"
+        }
+      ],
+      "abstract_text": "High-resolution spatial omics technologies are rapidly becoming a cornerstone of tissue-based studies. Exploring these data requires iterative selection of tissue regions, cells or transcripts, followed by examination of how each selection relates to other molecular features and sample metadata. However, the latest technologies can easily generate datasets with millions of cells and transcripts, which challenge established tools for exploratory visualization. Here, we present dbVisuals, a database-backed visualization workspace that extends the dbverse framework with linked, interactive views of biological data. It can be used as a no-code workspace in the browser or from R through an interactive viewer. We demonstrate dbVisuals on real-world Vizgen MERFISH and 10x Genomics Atera datasets. In benchmarks with 20 million synthetic points, median plot startup was 11.3-fold faster with the dbVisuals R viewer than with ggplot2.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "f30714696c2ad42632e83c7a30de6519052e43fb8ca2d5d0c0a97ee87db1e384",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02374-y",
@@ -2736,6 +2775,45 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "f342f9378b6a820b8656d6782aef6b9c03fe0c91df0684630951a1a574deeffc",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777663v1",
+        "https://doi.org/10.64898/2026.12.30.777663",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777663.source.xml"
+      ],
+      "title": "PepAffBench, a benchmark for peptide-protein binding affinity prediction and candidate selection",
+      "link": "https://doi.org/10.64898/2026.12.30.777663",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777663v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zeng",
+          "name": "Zeng, Z"
+        },
+        {
+          "key": "liang",
+          "name": "Liang, C"
+        },
+        {
+          "key": "wang",
+          "name": "Wang, Z"
+        }
+      ],
+      "abstract_text": "Measurements of peptide-target binding affinity guide hit selection and lead optimization in drug discovery. Large peptide libraries often contain more candidates than can be tested individually. Reliable computational rankings could help identify which peptides to test first. PepAffBench compares methods on the same candidates, records peptide chemistry and distinguishes binding affinity from measures of inhibition. The benchmark comprises 8,023 peptide-protein pairs across 672 protein families. We evaluated eleven methods spanning machine learning, docking, co-folding and structural scoring. The method with the highest correlations across proteins ranked peptides poorly within individual targets. No method showed a clear advantage over random selection when choosing one peptide per target and endpoint. For each of four targets, a different method ranked the best measured peptide first or second. These rankings could help shortlist related peptides for testing. Co-folding models agreed more closely when scores were pooled across proteins than when ranking peptides for the same target. PepAffBench enables researchers to compare chemical coverage, computation time and the ability to identify promising peptides for a chosen target.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

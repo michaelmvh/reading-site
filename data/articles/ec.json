@@ -5532,6 +5532,41 @@
       "curated_categories": []
     },
     {
+      "id": "ecf7b932c5ec151fa89e776be60177660c3fb7e50b939d30304b142b67be327a",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777591v1",
+        "https://doi.org/10.64898/2026.12.30.777591",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777591.source.xml"
+      ],
+      "title": "How much is your proteomic classifier worth? A controlled audit of data leakage in machine learning on clinical proteogenomics",
+      "link": "https://doi.org/10.64898/2026.12.30.777591",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777591v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "da demes silva",
+          "name": "Demes da Silva, M"
+        },
+        {
+          "key": "linhares",
+          "name": "Linhares, A. D. d. S"
+        }
+      ],
+      "abstract_text": "Motivation. Machine learning applied to clinical proteomics is routinely reported with strong discrimination. Proteomic matrices, however, combine four properties that make preprocessing leakage easy to introduce and hard to notice: many more proteins than patients, missing values that depend on abundance, batch structure imposed by multiplexed quantification, and tumour and adjacent-normal samples taken from the same person. Audits published in omics have examined one form of leakage, cohort-wide feature selection, without separating it from the rest. Results. We audited five forms of leakage on the CPTAC lung adenocarcinoma cohort (213 samples from 111 patients, 10,977 proteins), enabling one leak at a time while holding the model family, the hyperparameters and the random seeds fixed, for 1,350 model fits over three tasks, three model families and five seeds. On tumour versus normal, where the honest pipeline already reached AUROC 0.98 to 1.00, no form of leakage raised AUROC at all. On the two weaker tasks, histological grade and pathological stage, two forms dominated: feature selection that reads the labels of the whole cohort (+0.152 and +0.173 median AUROC) and synthetic oversampling applied before the split (+0.199 and +0.093). Imputation and scaling fitted on the full matrix moved nothing. Splitting by sample instead of by patient, the hazard that the digital-health literature emphasises, was small here and unstable across seeds (+0.044 and +0.049). With labels permuted across patients the honest pipeline sat at chance (0.485 and 0.492), while the leaky pipelines reached 0.549 to 0.746, which places the gain in the protocol and not in the biology. Leakage also left feature rankings looking steadier: the twenty highest-ranked proteins were shared between folds at 0.39 under cohort-wide selection, against 0.24 when selection stayed inside the fold, so a leaky protocol can give a biomarker panel the appearance of reproducibility. Availability. Code, the proteoleak package and the PROBE-ML reporting checklist are at https://github.com/mardemes/proteoleak, archived at https://doi.org/10.5281/zenodo.25811054.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ecf92fd6d012313d8e654f62e1381f1ddd0f9295269d24b6a3189aa83268037d",
       "identity_keys": [
         "https://doi.org/10.1016/j.str.2025.12.010",

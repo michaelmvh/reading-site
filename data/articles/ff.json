@@ -2439,6 +2439,49 @@
       "curated_categories": []
     },
     {
+      "id": "ff75fc59b38eb0ba7ce2364d2b9f1207acf67182191100b05f47421081038e18",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777545v1",
+        "https://doi.org/10.64898/2026.12.30.777545",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777545.source.xml"
+      ],
+      "title": "Cellery: a foundation model for cellular representation learning in histopathology",
+      "link": "https://doi.org/10.64898/2026.12.30.777545",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777545v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "diab",
+          "name": "Diab, A. R"
+        },
+        {
+          "key": "morris",
+          "name": "Morris, L"
+        },
+        {
+          "key": "lamane",
+          "name": "Lamane, A"
+        },
+        {
+          "key": "lotter",
+          "name": "Lotter, W"
+        }
+      ],
+      "abstract_text": "Many histopathological assessments rely on the morphology and spatial distribution of individual cells, yet most pathology foundation models generate representations of biologically-agnostic tissue patches, while conventional cellular analysis pipelines rely on supervised learning to identify predefined cell types. Here we present Cellery, a cell-centric foundation model pretrained through self-supervised learning on 250 million nucleus-centered hematoxylin and eosin (H&E) image crops from 23,469 whole-slide images. We evaluated Cellery across 13 datasets encompassing 35 prediction tasks in cell-type classification, mitosis assessment, nuclear grading, and molecular phenotyping. Cellery outperformed all ten reference encoders in linear probing across all 13 datasets. Even with only 10% of the available task-specific training labels, linear classifiers trained on Cellery representations achieved higher mean balanced accuracy and macro F1 than those trained on any reference representations using all available labels. Cellery also required over 50-fold less computation per cell than UNI2-h, the strongest patch-level reference encoder. To complement the computational efficiency of Cellery, we developed Cellery-Det, a nucleus detector that achieves localization accuracy comparable to leading segmentation models while processing whole-slide images approximately 120 times faster than CellViT++, the highest performing reference. Together, the Cellery models provide a biologically-grounded foundation for diverse cell-level histopathology tasks, while facilitating structured spatial modeling and large-scale association studies between cellular morphology and patient outcomes.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ff765bfa3194d26be9031a0f1f77bf4dba6a184104eb7655fc95b425b0a3abe0",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-71760-x",

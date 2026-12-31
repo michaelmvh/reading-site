@@ -5153,6 +5153,45 @@
       "curated_categories": []
     },
     {
+      "id": "aaf987494d16b3118c4a716273f3cfe41427efb843d10891cd5195d744253cad",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777537v1",
+        "https://doi.org/10.64898/2026.12.30.777537",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777537.source.xml"
+      ],
+      "title": "Structure-informed protein language models for generalizable prediction of protein-protein binding affinity",
+      "link": "https://doi.org/10.64898/2026.12.30.777537",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777537v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "ekambaram",
+          "name": "Ekambaram, S"
+        },
+        {
+          "key": "abhilash",
+          "name": "Abhilash, A. K"
+        },
+        {
+          "key": "dokholyan",
+          "name": "Dokholyan, N. V"
+        }
+      ],
+      "abstract_text": "Predicting the standard binding free energy ({Delta}G) of protein-protein complexes from three-dimensional structures remains a central challenge in molecular biophysics. Although deep learning predictors often report high correlations on historical benchmarks, dataset leakage and unverified affinity labels obscure true generalization on unfamiliar interfaces. Here, we quantify these limitations and introduce SIPPI, a structure-informed protein-protein interaction affinity predictor. SIPPI, trained on 2,186 homology-filtered complexes, integrates pretrained evolutionary representations with three-dimensional interface geometry via complementary graph and cross-interface attention networks. Through controlled retraining trials, we show that exact complex overlap between training and test sets inflates correlation by +0.19 on S90 and +0.11 on S79. By examining six published methods, we find that five include historical test benchmarks in their training sets. To enable independent prospective evaluation, we curate P33, a manually verified benchmark of 33 monovalent heterodimers, with affinity measurements checked against the corresponding primary publications and linked to their PDB structures. SIPPI outperforms structure-free controls across all internal splits and achieves the highest aggregate point estimates across three exact-PDB-disjoint benchmarks with a sample-size-weighted mean absolute error of 1.52 kcal/mol. These results highlight the importance of leakage-aware evaluation and independently verified affinity measurements. We provide an open-source implementation and interactive web server (https://sippi.dokhlab.org).",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "aafccd69f904887d3d5209247d8f7ccd9d54b539c692a441ead704d8fa6f3749",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-70148-1",

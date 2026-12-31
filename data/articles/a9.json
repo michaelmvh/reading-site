@@ -6350,6 +6350,49 @@
       "curated_categories": []
     },
     {
+      "id": "a9c534cb5ba58ad381ff42cd65366fbe030757d612790716ebbc9386d3a23883",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777453v1",
+        "https://doi.org/10.64898/2026.12.30.777453",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777453.source.xml"
+      ],
+      "title": "RunePPI: Learning to rank protein pairs for efficient proteome-wide interaction screening",
+      "link": "https://doi.org/10.64898/2026.12.30.777453",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777453v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "zhang",
+          "name": "Zhang, Y"
+        },
+        {
+          "key": "lysenko",
+          "name": "Lysenko, A"
+        },
+        {
+          "key": "sharma",
+          "name": "Sharma, A"
+        },
+        {
+          "key": "tsunoda",
+          "name": "Tsunoda, T"
+        }
+      ],
+      "abstract_text": "Motivation. The human proteome contains enough proteins to form over 200 million distinct non-self pairs. Structural modeling and experimental validation can typically cover only a small fraction of these pairs. Even when a model ranks a known interaction partner above all training negatives for a given protein, many unlabeled candidates may still outrank that partner in a proteome-wide screen. Results. We present RunePPI, a retrieval model that uses only amino acid sequences. RunePPI encodes each protein independently into query (Q) and key (K) vectors and computes symmetric pair scores by matrix multiplication. During training, RunePPI periodically mines high-scoring unlabeled candidates from the full training catalog using its current QK scores. Two ranking terms encourage the model to rank known partners above labeled negatives and mined candidates, respectively. At inference, the same scoring function supports both global screening and partner retrieval for individual proteins. RunePPI achieved its largest relative gains at limited screening budgets. Among 205,920,101 human candidate pairs, RunePPI recovered an average of 1,736 known interactions in the top 100,000, 92.5% more than the strongest external baseline, LoGoPPI (902). Even among protein pairs with no shared partner in any of the four supervised models' training networks, RunePPI recovered 104.3% more known interactions than LoGoPPI. To recover 902 interactions, RunePPI required 33,875 pairs on average, reducing the shortlist by 66.1%. Screening the human proteome took 4.53 min on one GPU, about 1/33 of the time required by LoGoPPI. In yeast and fruit fly, RunePPI recovered 14.1% and 53.3% more known interactions in the top 100,000 pairs than the strongest external baseline, respectively. RunePPI ranked first in per-protein Recall@10 in all three species and in mean classification performance across five species as measured by average precision (AP). In all three training runs, global Recall@100K on the human D-SCRIPT validation set continued to improve after classification AP leveled off. Availability and implementation. The source code for RunePPI is freely available at https://github.com/RyougiGuda/RunePPI.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "a9c64d86e79082431ff4ae47994e210925c8369f5d64f98a3aefbb3309ad7988",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75673-7",
