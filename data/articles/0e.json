@@ -1532,6 +1532,41 @@
       "curated_categories": []
     },
     {
+      "id": "0e26dfc0bc936102fb56d711745e72377f310cba4980113480613b391b37fc97",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.28.777149v1",
+        "https://doi.org/10.64898/2026.12.28.777149",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.28.777149.source.xml"
+      ],
+      "title": "RIPPLE predicts single-cell perturbation responses and infers molecular targets through regulatory networks",
+      "link": "https://doi.org/10.64898/2026.12.28.777149",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777149v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "wu",
+          "name": "Wu, Y"
+        },
+        {
+          "key": "li",
+          "name": "Li, L"
+        }
+      ],
+      "abstract_text": "Single-cell perturbation screens have advanced our understanding of how cells respond to genetic perturbations, drugs and extracellular signals. However, predicting transcriptional responses to untested perturbations across cellular contexts remains challenging. A key question is how to use the regulatory relationships encoded by gene regulatory networks (GRNs) to improve these predictions. Here we introduce RIPPLE, a generative framework that uses predicted regulatory changes to guide transcriptional response prediction. Given annotated targets and control-cell profiles, RIPPLE learns context-dependent changes to GRN edge weights and incorporates the predicted network as a differentiable soft constraint on expression generation. This design balances data-driven response prediction with regulatory consistency. The trained model can also be used in reverse: its parameters are frozen while candidate target inputs are optimized to explain observed responses. Evaluations on Sci-Plex3 and Tahoe-100M demonstrated improved drug-response prediction and recovery of response differences across cellular backgrounds, alongside exploratory retrieval of annotated drug targets. RIPPLE also improved response prediction for held-out combinations of genetic perturbations relative to an additive baseline. Using receptor genes as targets, RIPPLE also predicted responses to held-out cytokines. RIPPLE supports prediction of unmeasured responses to target-annotated perturbations and prioritization of candidate molecular targets for experimental investigation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0e2f1b3b63bfeab7e5b383ce09fccdc8d41af796836eebf53199ee0a30e1f250",
       "identity_keys": [
         "https://doi.org/10.3390/ijms27135695",

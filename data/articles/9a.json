@@ -66,6 +66,50 @@
       "curated_categories": []
     },
     {
+      "id": "9a05155a7be6c11b484de108895f05d4fab2c92f9c2a46492a66d12483987218",
+      "identity_keys": [
+        "biorxiv:10.1101/2025.05.03.652008v3",
+        "https://doi.org/10.1101/2025.05.03.652008",
+        "https://www.biorxiv.org/content/early/2026/08/09/2025.05.03.652008.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/31/2025.05.03.652008.source.xml"
+      ],
+      "title": "CRISMER: A transformer-based Interpretable Deep Learning Approach for Genome-wide CRISPR Cas-9 Off-Target Prediction and Optimization",
+      "link": "https://doi.org/10.1101/2025.05.03.652008",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2025.05.03.652008v3.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "emtiaj",
+          "name": "Emtiaj, A. H"
+        },
+        {
+          "key": "rafi",
+          "name": "Rafi, R. H"
+        },
+        {
+          "key": "nayeem",
+          "name": "Nayeem, M. A"
+        },
+        {
+          "key": "rahman",
+          "name": "Rahman, M. S"
+        }
+      ],
+      "abstract_text": "Predicting CRISPR-Cas9 off-target activity requires distinguishing a small fraction of active sites from many closely related candidates. We developed CRISMER, a hybrid model that uses sparse one-hot encoding for ordered guide-DNA base pairs, extracts overlapping k-mer features at four scales through parallel convolutions, and uses a transformer to model interactions across positions. On the CRISPR-DIPOFF random-split benchmark, CRISMER achieved a bootstrap mean area under the precision-recall curve (PR-AUC) of 0.818 and a mean F1 score of 0.728. These scores exceeded the next highest means by 0.069 for PR-AUC (CRISOT) and 0.033 for F1 (CRISPR-DIPOFF). Across seven ablations, removing the convolutional block or the transformer produced the largest reductions in PR-AUC. CRISMER ranked first by mean PR-AUC across four cross-assay evaluations, although other methods achieved higher F1. With an expanded alphabet for gaps, CRISMER also ranked first by mean PR-AUC on a mixed mismatch-and-indel benchmark. CRISMER used 1.19 million trainable parameters, the fewest among the neural models compared. In the Integrated Gradients analysis, mismatch types ranked more consistently across datasets than individual positions. We used CRISMER to prioritize single-guide RNA variants for three targets in silico. Their predicted effects on specificity and on-target activity require experimental validation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9a06baa6b1887c025a24631f88a9421a7d1e1bcf13ea4b9f5b4fd0a7a6c63c47",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-02574-6",

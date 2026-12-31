@@ -521,13 +521,15 @@
       "id": "4a0ef8d3258ffeddcccf4ea3c5d20c11a29e1586f708040d6e8a66305f429b89",
       "identity_keys": [
         "biorxiv:10.64898/2026.12.29.777346v1",
+        "biorxiv:10.64898/2026.12.29.777346v2",
         "https://doi.org/10.64898/2026.12.29.777346",
-        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.29.777346.source.xml"
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.29.777346.source.xml",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.29.777346.source.xml"
       ],
-      "title": "AnnoTuneAgent: reliable local-first cell-type annotation with selective cloud escalation",
+      "title": "AnnoTuneAgent: auditable local-first single-cell annotation with selective abstention",
       "link": "https://doi.org/10.64898/2026.12.29.777346",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777346v1.full.pdf",
-      "publication_date": "2026-12-30",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777346v2.full.pdf",
+      "publication_date": "2026-12-31",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -545,7 +547,7 @@
           "name": "Li, S"
         }
       ],
-      "abstract_text": "Motivation: Large language model (LLM) tools such as GPTCelltype annotate single-cell clusters accurately from marker genes, but return natural-language labels requiring post hoc Cell Ontology (CL) mapping. Moving from raw counts to reviewed annotations also requires separate preprocessing code and manual assessment of uncertain calls. Results: AnnoTuneAgent (ATA, v0.2.8) addresses these steps in a three-call Python workflow (read_10x/read_geo [-&gt;] prepare [-&gt;] run) built for users with limited coding experience. A locally fine-tuned Qwen3.5-4B cell-type annotation model (Q6_K via llama.cpp) constrained by GBNF grammar decoding over [&le;]12 candidates selects a dictionary label, which the pipeline reports directly with its associated CL identifier. A validation-selected action-margin threshold (0.75) and deterministic marker-based checks decide whether to name, abstain, or escalate, logging the evidence and reason for every cluster. Even offline, flagged clusters include generated prompts for manual LLM-assisted review alongside editable Scanpy code for relabeling and reordering. Across 16 held-out human and mouse scRNA-seq/snRNA-seq datasets (249 clusters; 235 judged), offline 4B (0% API) assigned labels to 66.3% of all clusters (68.9% judged coverage) at 90.1% ontology-compatible precision among named clusters (62.1% overall CL-DAG accuracy [CL-Right]; 44.3% Exact), cutting incorrect assignments nearly in half versus marker scoring with the same deterministic marker-based checks (16 vs 29 at comparable coverage, adj. p = 0.014). Selective escalation to gpt-5.2 was applied to 84/249 clusters (33.7%) and yielded 75.7% CL-Right (178/235), with fewer incorrect assignments than marker scoring plus gpt-5.2 (29 vs 39, adj. p = 0.047). GPTCelltype served as a reference comparator, with its free-text labels mapped to CL post hoc.",
+      "abstract_text": "Motivation: Large language model (LLM) tools such as GPTCelltype annotate single-cell clusters accurately from marker genes, but return natural-language labels requiring post hoc Cell Ontology (CL) mapping. Moving from raw counts to reviewed annotations also requires separate preprocessing code and manual assessment of uncertain calls. Results: AnnoTuneAgent (ATA, v0.2.9) integrates preprocessing, clustering, and auditable local-first annotation with selective abstention in three Python calls (read_10x/read_geo -> prepare -> run with a local ModelChain). A fine-tuned Qwen3.5-4B model (v16, Q6_K via llama.cpp) constrained by GBNF grammar over at most 12 candidates selects a dictionary label with its Cell Ontology (CL) ID. An action-margin threshold (0.75) and deterministic marker checks govern naming, parent back-off, abstention, and optional escalation while logging evidence for each cluster. Across 16 external human and mouse scRNA-seq/snRNA-seq datasets (249 clusters; 235 judged), offline 4B (0% API) achieved 70.6% ontology-compatible accuracy (CL-Right, 166/235; 49.8% Exact; 90.7% precision; 17 wrong, 52 abstained), exceeding marker scoring with identical checks by +12.8 percentage points in CL-Right (McNemar p = 0.0002) and reducing wrong calls from 29 to 17 (p = 0.023, adj. p = 0.045). Results held across the 14 datasets with no known dataset-ID or collection overlap (71.2% vs 56.7% CL-Right; 15 vs 25 wrong; n = 208, CL-Right p = 5.2e-5). Offline parent back-off reached 72.8% CL-Right (171/235; 91.0% precision, 17 wrong). Lowering the threshold to 0.50 changed local CL-Right from 70.6% to 71.1%, with 17 versus 18 wrong calls. Abstained clusters can be reviewed offline via generated prompts; optional gpt-5.2 escalation on the 58/249 (23.3%) abstained clusters raised CL-Right to 79.6% (187/235; vs 71.5% strict and 80.9% CL-LCA for GPTCelltype) at higher error rate (31 vs 17 wrong; 85.8% precision), so escalated calls are explicitly flagged and marker-checked for audit.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
