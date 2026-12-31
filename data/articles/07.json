@@ -2606,6 +2606,49 @@
       "curated_categories": []
     },
     {
+      "id": "0772b466a4da4f848cb620118f2d27f96d50b922e5d917d584620fa5b60a315e",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777594v1",
+        "https://doi.org/10.64898/2026.12.30.777594",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777594.source.xml"
+      ],
+      "title": "Skope: streaming containment estimation using syncmers",
+      "link": "https://doi.org/10.64898/2026.12.30.777594",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777594v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "constantinides",
+          "name": "Constantinides, B"
+        },
+        {
+          "key": "groot koerkamp",
+          "name": "Groot Koerkamp, R"
+        },
+        {
+          "key": "quick",
+          "name": "Quick, J"
+        },
+        {
+          "key": "loman",
+          "name": "Loman, N. J"
+        }
+      ],
+      "abstract_text": "Motivation: A question often asked of a genome or metagenome is whether it contains particular target genes or genomes. This may be answered efficiently by sampling k-mers from target sequences and calculating the fraction of these present in an equivalent sample of (meta)genome k-mers. Representing set containment, this fraction approximates computationally expensive alignment-based estimates of sequencing coverage. Pseudorandom k-mer sampling can leave long gaps along target genomes. When screening a single sample, the FracMinHash-based tools Sourmash and Sylph show limited gains from additional CPU cores and use more memory as the sample sketch grows. Results: We describe a streaming containment and abundance estimation approach with greater accuracy than existing FracMinHash-based methods and improved performance for screening large datasets. Whereas existing FracMinHash-based approaches sample k-mers randomly, Skope selects open syncmers, reducing uncovered target positions by 78% at matched 4% density. We show that this halves containment error. Despite its more uniform k-mer sampling, Skope screened 5 Gbp of viral metagenomic sequences at 11.8 Gbp/s with 16 cores for FASTA format, and 6.7 Gbp/s for equivalent FASTQ format, 4-14x faster than Sylph and over 100x faster than Sourmash at matched density. Skope's streaming design used only 62 MB of memory to screen 10 gigabases of long reads for respiratory viruses - orders of magnitude less than existing FracMinHash-based approaches. Skope may optionally discard target k-mers shared with arbitrary background sequences in streaming fashion to increase target specificity. This approach can achieve equivalent false positive rejection to lowest common ancestor classification methods dependent on large indexes at runtime, without their memory overheads. Using its discriminatory k-mer mode, Skope estimated strain-specific containment of E. coli at low frequency in simulated mixtures. Skope's k-mer counting enables estimation of containment at abundance for user-specified thresholds. Skope is especially suited to high-throughput surveillance applications such as biosecurity and wastewater screening, as well as rapid pathogen detection in the field. The Rust implementation benefits from hardware acceleration for common processor microarchitectures and WebAssembly.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0773de06d6fc7e02f762e4a70d836343db42185da3be9373301a80fe4d2c42ec",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66910-6",
