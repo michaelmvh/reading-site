@@ -1325,6 +1325,48 @@
       "curated_categories": []
     },
     {
+      "id": "ee30bf6e7457af3c9e996898b8e4f91834768e611ad41248b3cba714a97eb9bc",
+      "identity_keys": [
+        "arxiv:2604.10609",
+        "https://doi.org/10.48550/arXiv.2604.10609"
+      ],
+      "title": "Self-supervised Pretraining of Cell Segmentation Models",
+      "link": "https://doi.org/10.48550/arXiv.2604.10609",
+      "pdf_url": "https://arxiv.org/pdf/2604.10609",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "kaden stillwagon",
+          "name": "Kaden Stillwagon"
+        },
+        {
+          "key": "alexandra dunnum vandeloo",
+          "name": "Alexandra Dunnum VandeLoo"
+        },
+        {
+          "key": "benjamin magondu",
+          "name": "Benjamin Magondu"
+        },
+        {
+          "key": "craig forest",
+          "name": "Craig R. Forest"
+        }
+      ],
+      "abstract_text": "Cell instance segmentation is essential for quantitative analysis of cellular morphology and dynamics in microscopy imaging. Deep learning methods have automated and advanced this task, but existing models struggle to generalize across cell types and imaging conditions due to the scarcity of high-quality annotated datasets. Recent approaches address this challenge by initializing models with segmentation-pretrained weights from large-scale natural-image models such as Segment Anything Model (SAM). However, representations learned from natural images often encode object and texture priors that are poorly aligned with microscopy data, which leads to degraded performance. Here we introduce DINOCell, a generalist cell segmentation model that instead leverages self-supervised visual representations from DINOv2, further adapts to microscopy through continued self-supervised pretraining on non-annotated cell images, and fine-tunes for instance cell segmentation. We focus on the more difficult domain of label-free images, which enable cell observation without fluorescent labeling, as these imaging modalities remain particularly challenging for existing segmentation models. On the LIVECell benchmark, DINOCell achieves a SEG score 10.42% higher than leading generalist models, and demonstrates strong zero-shot performance on four out-of-distribution microscopy datasets. We find that self-supervised pretraining is the primary driver of performance improvements, with continued microscopy pretraining providing additional gains on large zero-shot datasets.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ee31eefc3397fb7111a011d1aca38fd57d46ba12afdc23cc81fbf449f2c4b7ac",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-72794-x",

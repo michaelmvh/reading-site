@@ -1931,6 +1931,48 @@
       "curated_categories": []
     },
     {
+      "id": "9727d2112842e747b7c2b3077522169c6b0246de6ead95bf7f4fb1948ffb0897",
+      "identity_keys": [
+        "arxiv:2612.48764",
+        "https://doi.org/10.48550/arXiv.2612.48764"
+      ],
+      "title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "link": "https://doi.org/10.48550/arXiv.2612.48764",
+      "pdf_url": "https://arxiv.org/pdf/2612.48764v1",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "florin teleanu",
+          "name": "Florin Teleanu"
+        },
+        {
+          "key": "kushal seetharam",
+          "name": "Kushal Seetharam"
+        },
+        {
+          "key": "arthanari haribabu",
+          "name": "Haribabu Arthanari"
+        },
+        {
+          "key": "alexej jerschow",
+          "name": "Alexej Jerschow"
+        }
+      ],
+      "abstract_text": "Generative models and language-model agents now propose molecular structures directly from one-dimensional NMR spectra. When several candidates showing slightly different connectivity or stereochemistry fit the same spectra, more computation cannot supply the missing evidence. So we ask: What experiment can decide among the candidates in the shortest time? For every candidate, spin-dynamics simulations predict what a certain menu of short selective pulse sequences would show experimentally. The most informative one per spectrometer time is selected and run, and the results update the probability of each candidate by Bayes' rule. To demonstrate this principle, we simulate the chosen experiments and return their outcomes to the loop, which then selects the next experiment and repeats until one structure exceeds 99% probability. Both simulations and experiments are fast and focused on separating the candidates that remain. Furthermore, every change in confidence traces to a specific signal in a spectrum, thus preserving human interpretability. We tested this approach on ten ambiguous outputs of ChefNMR2, with follow-up spectra simulated at single-scan signal-to-noise ratios of 1000, 100, and 30. With the 1H assignment known, the loop found the correct species in 98%, 93%, and 85% of samples, in a median of about 0.7, 2, and 7 min, and a wrong one in at most 0.5%. With the assignment unknown, as is often the case for real samples, it was still correct in 93%, 87%, and 80% and wrong in at most 1.6%. The remaining samples stayed undecided. Importantly, the correct structure must be among the candidates, because the loop can choose from a list but not repair it. Each settled case also leaves a structure with the spectra that decided it, which can feed back into the AI model providing a new training data stream, and a clear strategy for disambiguating and verifying data.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "9728d39833490977baf4007f06ca52e0a1b9122e4eff3c38d5b7b777f7958a86",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66408-1",

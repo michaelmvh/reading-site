@@ -2472,6 +2472,48 @@
       "curated_categories": []
     },
     {
+      "id": "de75124f9d0f3c445892a6f75715d902ac731461264ed23848aa789d8e16da84",
+      "identity_keys": [
+        "arxiv:2506.02203",
+        "https://doi.org/10.48550/arXiv.2506.02203"
+      ],
+      "title": "Constrained Sliced Wasserstein Embedding",
+      "link": "https://doi.org/10.48550/arXiv.2506.02203",
+      "pdf_url": "https://arxiv.org/pdf/2506.02203",
+      "publication_date": "2025-06-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "naderializadeh navid",
+          "name": "Navid NaderiAlizadeh"
+        },
+        {
+          "key": "darian salehi",
+          "name": "Darian Salehi"
+        },
+        {
+          "key": "liu xinran",
+          "name": "Xinran Liu"
+        },
+        {
+          "key": "kolouri soheil",
+          "name": "Soheil Kolouri"
+        }
+      ],
+      "abstract_text": "Sliced Wasserstein (SW) distances offer an efficient method for comparing high-dimensional probability measures by projecting them onto multiple 1-dimensional probability distributions. However, identifying informative slicing directions has proven challenging, often requiring a large number of slices to achieve desirable performance, thereby increasing computational complexity. We introduce a constrained learning approach to optimize the slicing directions for SW distances. Specifically, we constrain the slice-wise transport costs corresponding to the lifted 1-dimensional transport plans in the original space, ensuring meaningful slicing directions. By leveraging continuous relaxations of these transport plans, we enable a gradient-based primal-dual approach to train the slicer parameters, alongside the remaining model parameters. We demonstrate how this constrained slicing approach can be applied to pool high-dimensional embeddings into fixed-length, permutation-invariant representations. Numerical results on foundation models trained on point clouds, images, and protein sequences showcase the efficacy of the proposed constrained learning approach in learning more informative slicing directions. Our implementation code is available at https://github.com/Stranja572/constrainedswe.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "de7663ae95efb4b620a5fe6ff0222acc46b83d89996b4f3df4de3e805db70858",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68731-7",
@@ -3742,28 +3784,28 @@
         "https://www.biorxiv.org/content/early/2026/07/07/2026.07.02.736034.source.xml",
         "https://www.biorxiv.org/content/early/2026/12/27/2026.07.02.736034.source.xml"
       ],
-      "title": "Deep-Interact Studio: An Interactive Deep Learning Model Building Platform for Biomolecular Interaction Prediction",
+      "title": "Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes",
       "link": "https://doi.org/10.64898/2026.07.02.736034",
-      "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/07/2026.07.02.736034.full.pdf",
-      "publication_date": "2026-07-07",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.07.02.736034v2.full.pdf",
+      "publication_date": "2026-12-27",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue": "bioRxiv",
       "authors": [
         {
-          "key": "dipayan sarkar",
-          "name": "Dipayan Sarkar"
+          "key": "sarkar",
+          "name": "Sarkar, D"
         },
         {
           "key": "bardhan",
-          "name": "K. D. Bardhan"
+          "name": "Bardhan, K"
         },
         {
-          "key": "chiranjib sarkar",
-          "name": "Chiranjib Sarkar"
+          "key": "sarkar",
+          "name": "Sarkar, C"
         }
       ],
-      "abstract_text": "Motivation Deep learning has rapidly become essential for predicting biomolecular interactions; however, most web-tools expose only a single, pre-built model with a fixed, non-configurable architecture that users cannot redesign, retrain on their own data, or compare; they are typically dedicated to one interaction type and often one species, and report prediction scores with little interpretability. These constraints force researchers across several disconnected, single-purpose tools and limit the flexibility, reproducibility, and long-term usability of existing platforms. Results We present Deep-Interact Studio, a unified, web-based deep-learning platform that addresses these limitations by shifting interaction prediction from a model-centric to a user-driven, comparative, and interpretable paradigm. Within a single interface spanning all four interaction classes, namely protein-protein, drugtarget, RNA-protein, and protein-DNA, users design their own model architectures layer by layer, configure training hyperparameters, and train them on their own data, including custom, species-specific datasets. Multiple user-built models can then be trained under identical conditions and compared side by side at both the training and inference levels, while integrated interpretability, including SHAP-based feature attribution, embedding-space visualization, and interaction hub analysis, turns predictions into auditable, mechanistically grounded results. Deep-Interact Studio is, to our knowledge, the only such platform to combine fine-grained per-layer model customization with multi-model comparison and interpretability, offering a flexible and transparent alternative to fixed, single-purpose tools. Availability and implementation Deep-Interact Studio is freely available as a web application at https://deepinteract.compbiosysnbu.in/, with no login or installation required.",
+      "abstract_text": "Physical interactions among proteins, RNAs, and small molecules underpin cellular function, yet experimental interactome mapping remains costly, incomplete, and biased toward model organisms. Sequence-based deep learning helps prioritize candidate interactions without resolved structures, but existing web tools expose fixed, single-task architectures that prevent redesign, species-specific retraining, or uncertainty assessment. We present Deep-Interact Studio, a unified web platform shifting sequence-based interaction prediction to a modular, comparative, and interpretable workflow. Spanning protein-protein, RNA-protein, and drug-target interactions, it pairs pretrained biomolecular language models with user-defined neural architectures and optional low-rank adaptation (LoRA) for layer-by-layer model design, hyperparameter tuning, and custom training across model and non-model organisms. The platform automatically audits datasets for duplicate, symmetric, and entity-overlapping pairs, supports entity-disjoint and homology-clustered validation, and compares models across training and inference using per-pair disagreement, modality attribution, latent-space visualization, and interaction hub analysis. Under cross-validation, platform-built models match published benchmarks, achieving AUROCs of 0.993 for protein-protein, 0.978 for RNA-protein, and 0.906 for drug-target interactions while enabling rigorous generalization testing and consensus candidate prioritization. Deep-Interact Studio is freely available at https://deepinteract.compbiosysnbu.in/ under the Apache 2.0 license, requiring neither registration nor local installation.",
       "discovery_sources": [
         {
           "kind": "open_alex",

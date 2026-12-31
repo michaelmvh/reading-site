@@ -2,6 +2,49 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "cb013af0877714fe5e155a446997d7f83dff7aa85d4d25fec46088dd80e565ac",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.29.777342v1",
+        "https://doi.org/10.64898/2026.12.29.777342",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.29.777342.source.xml"
+      ],
+      "title": "Adding a Prostate Cancer Research Agent to General Language Models: No Established Improvement in Three Pre-registered Tests",
+      "link": "https://doi.org/10.64898/2026.12.29.777342",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777342v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "yue",
+          "name": "Yue, W"
+        },
+        {
+          "key": "dixit",
+          "name": "Dixit, A"
+        },
+        {
+          "key": "tewari",
+          "name": "Tewari, A. K"
+        },
+        {
+          "key": "padanilam",
+          "name": "Padanilam, B. J"
+        }
+      ],
+      "abstract_text": "Domain research agents for biomedicine usually give a general language model curated knowledge, tools and data resources. We asked whether such an agent adds value to a model that already works as a capable coding agent. We built a prostate cancer research agent with nine core tools and 73 skill cards, served over the Model Context Protocol, and compared each model with itself, with and without the agent. Each task asked the model to find, download and analyse the public data behind a published prostate cancer study. Delivered code was replayed in a sandbox, and a language-model judge scored the analysis process from 0 to 100 against a frozen rubric. In two pre-registered held-out tests (14 tasks from 7 studies each; 336 runs), the differences (agent minus model alone) were -7.6 points (97.5% CI -31.7 to +8.3) and -5.6 (-24.0 to +11.0) for Claude Sonnet 5.5, and +0.7 (-25.4 to +25.0) and +4.4 (-12.8 to +21.4) for GPT-5.6 luna. A third pre-registered test ran the second task set with two frontier models (168 runs): -6.3 (-21.7 to +8.6) for Claude Opus 5.6 and +1.3 (-1.4 to +5.7) for GPT-6.3 Astra. No improvement was established for any of the four models. For GPT-6.3 Astra the upper confidence limit was 5.7 points in the primary analysis and reached 10.9 in sensitivity analyses; for the other models, larger gains or losses remain possible. In descriptive comparisons seven weeks apart, the two frontier models alone scored 26.1 (95% CI 3.4 to 44.9) and 24.3 (8.3 to 38.9) points above the same vendor's smaller model with the agent. Biomni, a published biomedical agent, was compared with the same model alone on two other models in five rounds (exploratory) and did not establish an improvement either. We found no evidence that this specialised agent makes a general model better at these tasks. We also report problems that affect such evaluations: models that skip the agent, refusals consistent with over-applied guidance, circumvented bot checks, and faults in our own replay and masking steps.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "cb02e68b143a0bf9cdaa7a2a7e6fdb11b8a34b7793e17a36d0b5c5cd500ffffc",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10490-y",

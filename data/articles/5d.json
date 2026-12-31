@@ -4211,6 +4211,64 @@
       "curated_categories": []
     },
     {
+      "id": "5dbd843a934bcd564f128f5e9dd833684f96e7de46f43bb7cc2605056589ecde",
+      "identity_keys": [
+        "arxiv:2612.47357",
+        "https://doi.org/10.48550/arXiv.2612.47357"
+      ],
+      "title": "SHIFT: Variance-aware Flow Transport in Gene Space for Single-Cell Perturbation Response Prediction",
+      "link": "https://doi.org/10.48550/arXiv.2612.47357",
+      "pdf_url": "https://arxiv.org/pdf/2612.47357",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "guo yucheng",
+          "name": "Yucheng Guo"
+        },
+        {
+          "key": "haotian zhang",
+          "name": "Haotian Zhang"
+        },
+        {
+          "key": "jun wang",
+          "name": "Jun Wang"
+        },
+        {
+          "key": "bozhen hu",
+          "name": "Bozhen Hu"
+        },
+        {
+          "key": "chonghang ye",
+          "name": "Chonghang Ye"
+        },
+        {
+          "key": "yang yujie",
+          "name": "Yujie Yang"
+        },
+        {
+          "key": "qirong yang",
+          "name": "Qirong Yang"
+        },
+        {
+          "key": "xiaoming zhang",
+          "name": "Xiaoming Zhang"
+        }
+      ],
+      "abstract_text": "Predicting how a cell's transcriptome responds to a perturbation, such as a gene knockdown, a drug, or a cytokine, is a central task for virtual cell models. Most recent methods treat it as distribution matching: they move a population of control cells toward the perturbed population and train with a population-level loss such as maximum mean discrepancy (MMD). Such losses constrain the population as a whole but say little about the response of each gene, so a model can satisfy them while predicting nearly the same response for every perturbation. Single-cell data are also zero-inflated: about half of all expression values are exactly zero, and a continuous generative model cannot produce them. We present SHIFT (Set-level High-dimensional In-silico Flow Transport), a flow-matching model that transports observed control cells to perturbed cells directly in gene expression space. SHIFT conditions the flow on perturbation priors from biological networks and protein language models, fused either by summation or by a learned attention query. Fold-change losses keep the predicted responses from collapsing toward an average, and a separately trained hurdle decoder restores exact zeros and per-gene variance. We evaluate SHIFT on genetic, small-molecule, and cytokine screens. In few-shot cell-line transfer on the Replogle screen, SHIFT scores best on most of the selected metrics, including the VCC 2026 score. On the Tahoe and IREA screens, which test unseen cell lines and unseen cytokines, it recovers the true differentially expressed (DE) genes better than the baselines. Our analysis also brings out two failure modes that aggregate metrics hide: response collapse, in which distinct perturbations receive nearly identical predictions, and poor modeling of the exact zeros that account for much of the variance in single-cell data.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5dc4947d040f23b3001dc6363e3c5ae26701ef9543684b0533c0ed315451c55e",
       "identity_keys": [
         "https://doi.org/10.1038/s41586-026-10414-w",

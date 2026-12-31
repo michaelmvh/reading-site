@@ -6002,6 +6002,45 @@
       "curated_categories": []
     },
     {
+      "id": "5eebef848e1eacddedf5abb0391553de8c6e8440d30a26263928fa3db69676de",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.19.775521v1",
+        "https://doi.org/10.64898/2026.12.19.775521",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.19.775521.source.xml"
+      ],
+      "title": "RustScenic accelerates atlas-scale SCENIC and shows how a scikit-learn update silently truncates GRNBoost2 training",
+      "link": "https://doi.org/10.64898/2026.12.19.775521",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775521v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "kahraman",
+          "name": "Kahraman, E"
+        },
+        {
+          "key": "huangfu",
+          "name": "Huangfu, L"
+        },
+        {
+          "key": "huang",
+          "name": "Huang, K.-l"
+        }
+      ],
+      "abstract_text": "Background: SCENIC and its Python implementation, pySCENIC, are widely used to identify the transcription factors (TFs) that define cell states in single-cell RNA data. Their network step, GRNBoost2, adds regression trees for each gene until further trees stop improving predictions. Atlas-scale analyses can take hours and over 100 GB of memory. Results: We present RustScenic, a compiled implementation of the SCENIC workflow. On 1.31 million mouse brain cells and 3,000 genes, it took 43 minutes and 7 GB vs. 180 minutes and 119 GB for pySCENIC, with 96% of the top-50 target overlap seen between replicate pySCENIC runs (94.0% to 96.5% across cell counts). Benchmarking exposed a silent change. With scikit-learn 1.3 or later, GRNBoost2 in pySCENIC and SCENIC+ compares prediction errors on different cells and stops after about 27 trees per gene. The timings above used this truncated training. At 100,000 cells, replicate pySCENIC runs shared only about 31 of each TF's top 50 targets. A fixed budget of 250 trees raised this to about 43, and RustScenic remained three times faster with 95% less memory. Restoring the original rule raised the bone marrow regulons found in every run from 90 to 153, with little median change in lineage separation. Motif-pruned targets differed between tools, mainly because of a known pySCENIC indexing error. All methods, including simple correlation, recovered ChIP-seq-supported links only modestly better than chance. Conclusions: SCENIC users should record their scikit-learn version and fitted tree counts, and consider a fixed training budget. RustScenic makes such runs practical, but more stable networks are not, by themselves, evidence of direct regulation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5eefbb3c9fdd0fca9f1a664e73ba46f065727fb64b639e313a8d7e79b019e01b",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-03105-z",

@@ -3364,6 +3364,7 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.19.775475v1",
         "https://doi.org/10.64898/2026.12.19.775475",
+        "https://openalex.org/W7255227290",
         "https://www.biorxiv.org/content/early/2026/12/30/2026.12.19.775475.source.xml"
       ],
       "title": "Pretrained protein representations encode signals of structural model quality",
@@ -3405,6 +3406,12 @@
       ],
       "abstract_text": "Accurate assessment of predicted protein structures is essential for distinguishing reliable models from structural errors, yet it remains unclear how structural quality is encoded in the representations learned by pretrained protein models. Here, we systematically investigate residue-level representations from six pretrained models spanning sequence-only, structure-aware, inverse-folding, structure-conditioned and multimodal paradigms. We find that structural quality is systematically reflected in the representation spaces of structure-dependent models, but this sensitivity does not necessarily translate into direct predictive utility. Among the evaluated frozen representations, SaProt shows the strongest overall standalone performance on CASP16, outperforming the DeepAccNet baseline in both residue-level lDDT and global TM-score prediction using only a lightweight prediction head. Integrating pretrained representations into DeepAccNet yields task- and representation-dependent benefits but does not consistently outperform the corresponding standalone predictors. Together, these findings distinguish representation-space sensitivity, direct quality decodability and the predictive benefits of representation augmentation, highlighting how the downstream utility of pretrained protein representations varies with structural model quality, prediction objectives and feature-integration strategies.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:bioinformatics",

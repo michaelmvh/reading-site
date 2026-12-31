@@ -234,6 +234,49 @@
       "curated_categories": []
     },
     {
+      "id": "5f14b6eb4dc81c4e28425526caaaf3e3f287b5e1cf29d7d006495cc5b99f3734",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.29.777311v1",
+        "https://doi.org/10.64898/2026.12.29.777311",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.29.777311.source.xml"
+      ],
+      "title": "scVouch: Topology-Weighted Contrastive Learning for Auditable Rare Immune-Cell Transfer",
+      "link": "https://doi.org/10.64898/2026.12.29.777311",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777311v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "chen",
+          "name": "Chen, X"
+        },
+        {
+          "key": "guo",
+          "name": "Guo, W"
+        },
+        {
+          "key": "xie",
+          "name": "Xie, Z"
+        },
+        {
+          "key": "li",
+          "name": "Li, M"
+        }
+      ],
+      "abstract_text": "Rare immune-cell annotation across donors requires aligning unpaired transcriptomic and surface-protein profiles through imperfect antibody-gene correspondences. Under severe class imbalance, continuous anchor weighting changes both each cell's total influence and the weight allocated to specific pairs. We introduce scVouch, a transductive framework that scores many-to-many diagonal-CCA anchors by bidirectional neighborhood overlap on fixed within-modality graphs and optimizes a weighted multi-positive contrastive loss that masks unsampled positives. Across six held-out Hao blood donors, scVouch-ST improved rare-class F1 by 5.91 percentage points over the donor-best external comparator (scVouch-ST macro-F1, +5.18 points; core scVouch rare-class F1, +4.95 points). In 17 independent Stephenson donors, core scVouch and scVouch-ST improved rare-class F1 by 4.59 and 4.67 points over the better MaxFuse configuration, with self-training adding 0.09 points. On identical retained anchors, continuous weighting beat uniform weights by 1.68 points; maximum-entropy reallocation preserving both endpoint totals improved rare-class F1 in all 17 donors (mean gain, 1.46 points), reproducing roughly 87% of the mean weighting gain, while the additional benefit of exact pairwise scoring remained unresolved. The 1.68-point weighting gain comprised 1.03 points from true-positive recovery and 0.65 from false-positive reduction. Protein-neighborhood separability tracked subtype F1 across blood and marrow, whereas plasma-cell anchor skew did not replicate. These findings motivate endpoint-preserving controls and subtype-resolved error audits in cross-modal immune annotation.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "5f19ac2fb7edf10db79c5a4d7e5a985de6af59ad228a94b51b808286cc3d3a6e",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75605-5",

@@ -404,6 +404,41 @@
       "curated_categories": []
     },
     {
+      "id": "ca1be2f88f3564f8168dea24b5b587764b4c1ffc4bdbca03c3fed56cde4858d4",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.29.777373v1",
+        "https://doi.org/10.64898/2026.12.29.777373",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.29.777373.source.xml"
+      ],
+      "title": "What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?",
+      "link": "https://doi.org/10.64898/2026.12.29.777373",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777373v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "medina",
+          "name": "Medina, A. A"
+        },
+        {
+          "key": "patacchiola",
+          "name": "Patacchiola, M"
+        }
+      ],
+      "abstract_text": "Muscle loss due to aging is a major issue in humans, causing a substantial deterioration in health and wellness, a condition known as sarcopenia. A similar loss affects astronauts, a pattern observed across many missions in the last decades. Mice flown on the International Space Station are a useful proxy to study both conditions, and a recent study by Ball et al. reported that gene patterns from these mice separated older men with sarcopenia from controls. If this holds, spaceflight mice could speed up research on muscle loss in humans. However, models carried from mice to humans often fail on unseen test subjects, or follow signals broader than the condition they were built for. This paper reproduces the published regression exactly and tests the model of Ball et al. on four sarcopenia cohorts, including two not used in the original work. A three-component classifier derived from the published components was frozen, with its coefficients fixed and genes standardized within each cohort. The area under the receiver operating characteristic curve (AUC), where 0.5 means chance, was 0.55 (95% confidence interval, 0.45 to 0.64) in the four cohorts and 0.54 in the two new ones. The test had 80% power to detect an AUC of 0.64, and the AUC of 0.72 obtained when the same people chose and tested the components lay outside the interval. In exploratory analyses of 31 cohorts and 1,282 muscle samples from about 1,130 people, the model ranked people better in disease-related weakness (median AUC 0.80) and aging (0.79) than in sarcopenia (0.56), but 40 of 47 references, including a model without mouse data, showed the same ordering, and the difference was not significant within RNA sequencing cohorts or with each laboratory counted once. The model scored 0.653 overall, similar to a model built from human data alone (0.655) and below three mouse muscle references from Earth. Specificity for sarcopenia was therefore not demonstrated, and no advantage of spaceflight data was detected. The code to reproduce the experiments is released under an open source license.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ca22add107863f1276d3b72ca97eed1ba9282935e96e86e2fa0d3d300451dd00",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67890-3",
@@ -4539,6 +4574,12 @@
       ],
       "abstract_text": "Nanopores are promising tools for biopolymer sequencing and molecular identification. Naturally occurring proteins have long served as primary nanopore platforms, while the bottom-up design of artificial nanopores has emerged as a challenging but attractive approach to improving sequencing capabilities. Here, we developed HL-SVG28, a nanopore in which an -hemolysin (HL)-derived scaffold stabilizes the assembly of a de novo-designed transmembrane {beta}-barrel and provides a platform for helicase docking. Using helicase-controlled stepwise translocation, HL-SVG28 distinguishes peptides differing in the identity or position of a single amino acid. Experimental results and molecular dynamics simulations suggest that three consecutive amino acid residues contribute predominantly to the observed sequence-dependent current signatures. These results represent a first step toward peptide sequencing using artificially designed protein nanopores.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:biophysics",

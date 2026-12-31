@@ -1903,47 +1903,54 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.28.777043v1",
         "https://doi.org/10.64898/2026.12.28.777043",
+        "https://openalex.org/W7255241261",
         "https://www.biorxiv.org/content/early/2026/12/28/2026.12.28.777043.source.xml"
       ],
       "title": "Generative modeling of microscopy reveals sequence determinants of protein localization",
       "link": "https://doi.org/10.64898/2026.12.28.777043",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777043v1.full.pdf",
+      "pdf_url": null,
       "publication_date": "2026-12-28",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "bioRxiv",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
       "authors": [
         {
-          "key": "kambhampati",
-          "name": "Kambhampati, S"
+          "key": "kambhampati sandeep",
+          "name": "Sandeep Kambhampati"
         },
         {
-          "key": "lin",
-          "name": "Lin, D"
+          "key": "diangen lin",
+          "name": "Diangen Lin"
         },
         {
-          "key": "yang",
-          "name": "Yang, K. K"
+          "key": "kaichuang kevin yang",
+          "name": "Kevin Kaichuang Yang"
         },
         {
-          "key": "zimmermann",
-          "name": "Zimmermann, E"
+          "key": "eric zimmermann",
+          "name": "Eric Zimmermann"
         },
         {
-          "key": "singh",
-          "name": "Singh, S"
+          "key": "shantanu singh",
+          "name": "Shantanu Singh"
         },
         {
-          "key": "lu",
-          "name": "Lu, A. X"
+          "key": "alex lu xijie",
+          "name": "Alex Xijie Lu"
         },
         {
-          "key": "chen",
-          "name": "Chen, F"
+          "key": "chen fei",
+          "name": "Fei Chen"
         }
       ],
       "abstract_text": "Protein sequence encodes information that directs proteins to intracellular compartments, yet the sequence features responsible for protein localization remain unknown for many human proteins. Large-scale fluorescence microscopy datasets pair protein sequences with images of their subcellular localization patterns, providing a way to learn how sequence shapes localization. Here, we show that Vermeer, an autoregressive generative image model, learns sequence determinants of protein localization by generating fluorescence images conditioned on protein sequence and landmark stains of cellular morphology. Vermeer recovers rich spatial features of protein localization, such as single-cell variability in protein localization associated with cell-cycle phase. We interpret Vermeer's learned weights and internal representations and find that Vermeer sharply identifies a diverse range of localization signals, including rare, non-canonical mechanisms of protein localization. Furthermore, Vermeer does so without any supervision from human annotations of compartment labels or targeting signals. Remarkably, although trained on wild-type protein sequences, Vermeer recapitulates experimentally observed changes in localization induced by sequence deletions. By combining attention analysis with systematic in silico mutagenesis, we identify candidate localization sequences in 322 human proteins lacking annotated targeting signals. Furthermore, fine-tuning Vermeer on an optical pooled screen of intrinsically disordered regions reveals how sequence composition and patterning influence nuclear condensate formation. Together, these findings demonstrate that generative models of cellular phenotypes can learn underlying molecular mechanisms and enable virtual perturbation experiments to discover how protein sequence shapes cellular organization.",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:bioinformatics",

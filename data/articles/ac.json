@@ -338,6 +338,45 @@
       "curated_categories": []
     },
     {
+      "id": "ac17e081ee044a977f9bca8846e38132d123473b465fb673868b496d54d72f7f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.19.775501v1",
+        "https://doi.org/10.64898/2026.12.19.775501",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.19.775501.source.xml"
+      ],
+      "title": "Pathway-grouped attention replaces pretraining scale in a single-cell atlas of endometriosis",
+      "link": "https://doi.org/10.64898/2026.12.19.775501",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775501v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "waghmare",
+          "name": "Waghmare, A"
+        },
+        {
+          "key": "sundar",
+          "name": "Sundar, S"
+        },
+        {
+          "key": "acharjee",
+          "name": "Acharjee, A"
+        }
+      ],
+      "abstract_text": "Single cell foundation models typically require large-scale pretraining, yet limited donor numbers often constrain disease-specific atlases. Here, we present ELAJ, a 1.9-million-parameter conditional variational autoencoder that replaces scale-dependent pretraining with biologically informed inductive bias. ELAJ represents each cell through 44 pathway groups, applying attention first within and then across groups. This architecture reduces the number of attention pairs by 97.6% without discarding genes. We further introduce cross-donor agreement, a strategy that excludes same-donor neighbours, which account for 44 to 71% of conventional agreement. Evaluated across all publicly available single-cell studies of endometriosis, comprising 1.58 million cells from 254 donors, ELAJ traces a Pareto frontier between donor removal and biological signal retention, outperforming nine existing methods on both dimensions, including foundation models up to 50 times larger. Ablation analyses attribute 19.8% of the disease signal to pathway grouping and 13.1% of the cycle-phase signal to order statistics. Despite its compact 16-dimensional latent space, ELAJ captures biologically meaningful properties, including cell family, menstrual cycle day and serum progesterone. ELAJ also challenges two previously published claims while reproducing a third in a dataset containing three times as many donors. Although patients separate from controls, surgical disease severity does not separate in any of the ten representations evaluated. Together, these findings demonstrate that biologically informed architectural design can provide an efficient alternative to model scale for extracting robust biological structure from donor-limited single cell disease atlases.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "ac17f28e6d3754c2a93e9e5410115e972e18294b9ea8a2def674b9b57b8f5c67",
       "identity_keys": [
         "arxiv:2603.15080",

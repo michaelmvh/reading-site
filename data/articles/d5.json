@@ -2661,6 +2661,37 @@
       "curated_categories": []
     },
     {
+      "id": "d548001c82d5f8ad547bd2219f6cdab66f64be7fadcfa4bfaea577e8fe1fd4c6",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.30.777523v1",
+        "https://doi.org/10.64898/2026.12.30.777523",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.30.777523.source.xml"
+      ],
+      "title": "CMflash: a faster reimplementation of CMfinder for RNA structural motif discovery",
+      "link": "https://doi.org/10.64898/2026.12.30.777523",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777523v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "fukunaga",
+          "name": "Fukunaga, T"
+        }
+      ],
+      "abstract_text": "Summary: Discovering structural motifs in RNA sequences is an effective approach to identifying previously unknown functional RNAs. CMfinder is widely used for this purpose, but its high computational cost limits large-scale searches. In this study, I developed CMflash, a faster C++ reimplementation of CMfinder, with AI assistance. In single-threaded comparisons with CMfinder, CMflash achieved overall speedups of 41.0-fold on the Rfam benchmark and 151.3-fold on the cyanobacterial benchmark. The two tools achieved comparable motif detection accuracy on the Rfam benchmark. Availability and implementation: CMflash is freely available at https://github.com/FukunagaLab/CMflash. Version 1.0 and both benchmark datasets are archived on Zenodo at https://doi.org/10.5281/zenodo.25764917.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "d549c60b0dc743714528793d2f040eee80f3498bb666adb97d68360f423e79f6",
       "identity_keys": [
         "https://doi.org/10.1038/d41586-026-01282-5",
@@ -5050,6 +5081,53 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "d58820abbd461e2b273a3576af3eeba46d028fd8ca7ddf370cec7d0e01a458d5",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.21.775852v1",
+        "https://doi.org/10.64898/2026.12.21.775852",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.21.775852.source.xml"
+      ],
+      "title": "TDMDErnie: Motif-Aware RNA Language Modeling with Weak Supervision for Target-Directed miRNA Degradation Prediction",
+      "link": "https://doi.org/10.64898/2026.12.21.775852",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775852v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "li",
+          "name": "Li, L"
+        },
+        {
+          "key": "li",
+          "name": "Li, L"
+        },
+        {
+          "key": "zhuang",
+          "name": "Zhuang, P"
+        },
+        {
+          "key": "xie",
+          "name": "Xie, M"
+        },
+        {
+          "key": "yin",
+          "name": "Yin, R"
+        }
+      ],
+      "abstract_text": "Motivation: Target-directed miRNA degradation (TDMD) is a critical post-transcriptional mechanism regulating miRNA levels, primarily driven by extensive pairing at the miRNA 3-prime region. Despite its biological significance, computational identification of TDMD targets remains challenging due to the complexity of miRNA-target pairing architectures and the scarcity of experimentally validated interactions. Existing methods rely primarily on rigid, threshold-based rules, which often fail to capture complex, non-linear sequence features. To address these challenges, we proposed TDMDErnie, a motif-aware RNA language modeling framework integrating weak supervision and biologically guided domain-adaptive pre-training for TDMD prediction under data-scarce conditions. Results: We constructed a large-scale heuristic-labeled dataset using established TDMD-associated pairing criteria and developed a motif-aware pre-training strategy incorporating single-side paired motif masking and an auxiliary cross-prediction objective to capture intermolecular sequence dependencies. On the heuristic-labeled dataset, TDMDErnie achieved an AUROC of 0.896, outperforming the strongest baseline RNA language model by 0.077, with consistent performance across four species (AUROC: 0.872-0.921). Ablation analyses demonstrated that cross-sequence attention contributed the greatest performance improvement, while RNA-type indicators and motif-aware pre-training provided additional gains. On 94 experimentally validated miRNA-trigger pairs, TDMDErnie correctly identified 53 of 61 validated TDMD interactions (sensitivity = 0.869), outperforming two published rule-based approaches. Attention analysis further revealed enrichment in the miRNA seed and trigger RNA 3-prime compensatory regions, consistent with established TDMD mechanisms. These findings demonstrate the potential of integrating biological knowledge with RNA language modeling to characterize TDMD-associated pairing patterns and support future computational identification of TDMD triggers.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

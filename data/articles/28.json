@@ -1502,6 +1502,57 @@
       "curated_categories": []
     },
     {
+      "id": "284c5ce7fa575ba8aefdd576014204cb88bcc314a108d32e379fc80b6adbc08f",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.19.775486v1",
+        "https://doi.org/10.64898/2026.12.19.775486",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.19.775486.source.xml"
+      ],
+      "title": "Lytic cell death recognition using teacher-student pseudo-labeling",
+      "link": "https://doi.org/10.64898/2026.12.19.775486",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775486v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "kaczynska",
+          "name": "Kaczynska, P"
+        },
+        {
+          "key": "amirinejad",
+          "name": "Amirinejad, N"
+        },
+        {
+          "key": "korwek",
+          "name": "Korwek, Z"
+        },
+        {
+          "key": "prus",
+          "name": "Prus, W"
+        },
+        {
+          "key": "czerkies",
+          "name": "Czerkies, M"
+        },
+        {
+          "key": "lipniacki",
+          "name": "Lipniacki, T"
+        }
+      ],
+      "abstract_text": "Lytic cell deaths frequently have immunogenic potential and play a key role in infections and cancer. Several distinct types of cell death, including pyroptosis, secondary necrosis, and necroptosis, converge on the formation of a lytic bubble, identification of which aids in cell death classification. Here, we propose a teacher-student pseudo-labeling pipeline that reduces manual annotation effort and enables lytic cell death classification from brightfield images. We observe that models incorporating fluorescent death markers (propidium iodide and CellEvent) achieve high performance (PR AUC {approx} 0.97) when trained on as few as 125 manually annotated cells, whereas brightfield-only models require much larger training dataset. To overcome this limitation, we train a teacher model using both brightfield and fluorescence data to generate pseudo-labels for thousands of unlabeled cell tracks. A student model is subsequently trained on a combination of manually annotated and pseudo-labeled brightfield images. We demonstrate that incorporating pseudo-labels improves the performance of brightfield-only models compared with those trained solely on manual annotations, substantially reducing manual labeling effort. Our work provides a scalable framework for morphological cell death classification and demonstrates the potential of pseudo-labeling to transfer knowledge from marker-rich to marker-poor biological imaging datasets. The single-cell image dataset and associated code are publicly available on HuggingFace and Github, respectively.\n\nAuthor summaryLytic cell deaths frequently have immunogenic potential and play important roles in immune responses to cancer and viral or bacterial infections. Here, we developed a machine-learning approach and software to detect cells exhibiting lytic morphology using brightfield microscopy. We found that incorporating fluorescent markers of nuclear morphology, membrane permeabilization, and caspase-3/7 activation enables accurate classification using a small manually annotated dataset, whereas training on brightfield images alone requires substantially more annotations. We therefore developed a teacher-student approach in which a teacher model trained on all available imaging channels generates pseudo-labels for a much larger dataset, subsequently used to train a brightfield-only student model. We demonstrate that incorporating these pseudo-labels improves classification performance compared with training on manual annotations alone. Our approach reduces the number of manually annotated cells required by approximately tenfold without compromising classification accuracy and may be applicable to other cell-imaging tasks.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "2851db872dec0d448fe6a9db9d704900361706fd113aaf59171fb0dd77c489cc",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-78258-6",

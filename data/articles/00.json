@@ -721,6 +721,81 @@
       "curated_categories": []
     },
     {
+      "id": "00158e9f7a6f22f1e0b5b5dcaed5e33c86d10530bcd9825c65ce006e19e7a4fe",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775222v1",
+        "https://doi.org/10.64898/2026.12.18.775222",
+        "https://www.biorxiv.org/content/early/2026/12/30/2026.12.18.775222.source.xml"
+      ],
+      "title": "mitoCollab: a collaborative platform for proofreading mitochondria in volume electron microscopy with AI assistance",
+      "link": "https://doi.org/10.64898/2026.12.18.775222",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775222v1.full.pdf",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "shen",
+          "name": "Shen, B"
+        },
+        {
+          "key": "liu",
+          "name": "Liu, P"
+        },
+        {
+          "key": "gohain",
+          "name": "Gohain, A"
+        },
+        {
+          "key": "wei",
+          "name": "Wei, M"
+        },
+        {
+          "key": "ho",
+          "name": "Ho, P"
+        },
+        {
+          "key": "vo",
+          "name": "Vo, V"
+        },
+        {
+          "key": "lin",
+          "name": "Lin, H"
+        },
+        {
+          "key": "li",
+          "name": "Li, R"
+        },
+        {
+          "key": "ji",
+          "name": "Ji, R.-h"
+        },
+        {
+          "key": "zsiga",
+          "name": "Zsiga, D"
+        },
+        {
+          "key": "deore",
+          "name": "Deore, K. S"
+        },
+        {
+          "key": "wei",
+          "name": "Wei, D"
+        }
+      ],
+      "abstract_text": "Quantitative analysis of mitochondria in volume electron microscopy (EM) needs an accurate 3D label for every mitochondrion. Automatic segmentation still makes many errors on mitochondria with complex shapes or close contacts, so the labels must be proofread by people. Because a dataset can span many volumes, each holding thousands of mitochondria, this work is often shared by a team, which then needs to know who corrected each volume, which version was reviewed, and which labels can be trusted. However, tools built for mitochondria offer little support for team proofreading. Most tools that do support it edit other kinds of labels, such as connections between neurons or labels on 2D slices, and those that edit voxel labels directly do not provide an explicit step in which a reviewer approves or returns each submission. To fill this gap, we present mitoCollab, a web platform for team proofreading of mitochondria. A manager assigns each volume to one annotator, and every submission is saved as an immutable snapshot. The manager then approves it or returns it with comments on specific mitochondria, and only an approved snapshot becomes the official label. Annotators correct mitochondria in 3D, mark each one as verified once it is checked, and can raise uncertain objects as hard cases for team discussion. The Segment Anything Model (SAM) can propose a mask on one plane or propagate it along z, but its output stays a preview until it is accepted, and then follows the same review path as manual edits. In our lab, two managers and six annotators have used mitoCollab to proofread about 80 cerebellum volumes of 2048 x 2048 x 256 voxels. It runs locally with Docker and is available at https://github.com/BoyuShen2004/MitoCollab under the GNU General Public License, version 3 or later, with a reproducible example on public data.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0016572881c52fe9d22e57e3b0d8d382b0da8846e3109734aed4e93e2a8a58ba",
       "identity_keys": [
         "https://doi.org/10.25582/data.2025-03.3392491/3693153",

@@ -3633,6 +3633,41 @@
       "curated_categories": []
     },
     {
+      "id": "fe8e2a6a9c60d4afcf2ed4de51b4f5fb338627425e541e1f01ef22bdfd6eee04",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.29.777360v1",
+        "https://doi.org/10.64898/2026.12.29.777360",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.29.777360.source.xml"
+      ],
+      "title": "Maximum-entropy libraries of biological sequences under additive constraints",
+      "link": "https://doi.org/10.64898/2026.12.29.777360",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777360v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "liu",
+          "name": "Liu, Z"
+        },
+        {
+          "key": "kinney",
+          "name": "Kinney, J. B"
+        }
+      ],
+      "abstract_text": "Sequence-to-function (S2F) models are rapidly advancing efforts to design proteins and gene regulatory elements that have desired properties. A major open problem in sequence design is how to create libraries of sequences that satisfy constraints on S2F-predicted traits but that are otherwise maximally random. Here we show that this problem is highly tractable when the S2F models are additive. First, we show how to generate \"mean-constrained\" libraries, which have a user-specified mean trait value but are otherwise as diverse as possible, as quantified by Shannon entropy. This process is very fast--essentially as fast as generating random sequences--and can constrain multiple additive traits simultaneously. Next, we adapt this approach to yield two additional types of maximum-entropy libraries: \"region-constrained\" libraries, in which sequences are restricted to a specified region of trait space; and \"region-spanning\" libraries, in which trait values are distributed approximately uniformly throughout such regions. Finally, we show that region-spanning libraries are particularly useful for exploring local regions of the S2F landscapes predicted by genomic AI models, despite the strong global nonadditivity of these models. These methods have been incorporated into a Python package called FujiSampler. Taken together, our results largely solve the problem of biological sequence design for additive S2F models.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:synthetic_biology",
+          "label": "bioRxiv: Synthetic Biology",
+          "url": "https://www.biorxiv.org/collection/synthetic-biology"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "fe9338ba9d8fd05a000cb5c73b5dec4089b06066ab0124cac7e617b2aa058b58",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67505-x",
@@ -4641,6 +4676,45 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "feb67ce24cefc254e845adaec80ece98eb88086f74dec5fa2125f7ec5578e865",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.29.775746v1",
+        "https://doi.org/10.64898/2026.12.29.775746",
+        "https://www.biorxiv.org/content/early/2026/12/31/2026.12.29.775746.source.xml"
+      ],
+      "title": "inferRecom: a Bioconductor package for detection of meiotic recombination in nuclear families",
+      "link": "https://doi.org/10.64898/2026.12.29.775746",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.775746v1.full.pdf",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "mahoney",
+          "name": "Mahoney, C. F"
+        },
+        {
+          "key": "salter townshend",
+          "name": "Salter-Townshend, M"
+        },
+        {
+          "key": "shields",
+          "name": "Shields, D. C"
+        }
+      ],
+      "abstract_text": "Summary: The R/Bioconductor package inferRecom detects recombination analytically in nuclear families with two parents and two or more children, applies a genetic distance and/or SNP-based filter to remove artifacts inconsistent with homologous recombination due to interference, implements chromosome-scale phasing at informative markers, and integrates with genomic visualization tools such as the UCSC Genome Browser. For two-child families, the location of the recombination is identified, while in those with [&ge;]3 children, the individual carrying the recombination is additionally inferred. The package has utility in nuclear family genome-wide analyses for a wide variety of applications including human disease, animal and plant studies and evolutionary research. It includes utilities to detect runs of homozygosity that impact detection resolution and a novel phasing algorithm. Availability and implementation: inferRecom is available on Bioconductor 3.24 under a GPL license. Supporting code for this application note is available at https://github.com/catherinefayemahoney/inferRecom-platinum-pedigree (https://doi.org/10.5281/zenodo.25477292). Platinum Pedigree Consortium data are available from https://github.com/Platinum-Pedigree-Consortium. Contact: denis.shields@ucd.ie Supplementary Information: Supplementary data are available online.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

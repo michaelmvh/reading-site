@@ -3154,6 +3154,7 @@
       "identity_keys": [
         "biorxiv:10.64898/2026.12.23.776524v1",
         "https://doi.org/10.64898/2026.12.23.776524",
+        "https://openalex.org/W7255247239",
         "https://www.biorxiv.org/content/early/2026/12/28/2026.12.23.776524.source.xml"
       ],
       "title": "Promera-2: few-shot antibody design with an open-source generative model",
@@ -3183,6 +3184,12 @@
       ],
       "abstract_text": "Generative antibody design promises to enable the rapid exploration of therapeutic ideas, but open-source tools have trailed proprietary models in terms of experimental validation, capabilities, and reliability. We release Promera-2, a nanobody design pipeline that aims to substantially close this gap. Promera-2 consists of a co-folding model tailored for backprop-based design, inference scaling algorithms for sequence refinement, and techniques that optimize a principled tradeoff between design quality and diversity. In a broad experimental validation on therapeutically relevant targets, Promera-2 yielded hits on nearly all targets (15/17) with panels of only 24 designs, with a double-digit (13%) per-design hit rate. We demonstrate applicability to functional design objectives beyond binding by designing and validating a candidate partial agonist of the apelin receptor (APJ), a G protein-coupled receptor (GPCR).",
       "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        },
         {
           "kind": "biorxiv",
           "key": "biorxiv:bioinformatics",
@@ -4448,7 +4455,7 @@
           "name": "Xindong Chen"
         }
       ],
-      "abstract_text": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
+      "abstract_text": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody–antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic’s Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling. Abstract Figure",
       "discovery_sources": [
         {
           "kind": "open_alex",
@@ -5869,6 +5876,44 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "b5dea139c5495c005f92328e752fc150c2bdd5cbe638203dbffb6b70cf860d23",
+      "identity_keys": [
+        "arxiv:2612.47321",
+        "https://doi.org/10.48550/arXiv.2612.47321"
+      ],
+      "title": "Bridging scales to learn cell-cell adhesion from partial trajectory data",
+      "link": "https://doi.org/10.48550/arXiv.2612.47321",
+      "pdf_url": "https://arxiv.org/pdf/2612.47321",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "carrillo jose",
+          "name": "Jose A. Carrillo"
+        },
+        {
+          "key": "estrada gissell rodriguez",
+          "name": "Gissell Estrada-Rodriguez"
+        },
+        {
+          "key": "gomes susana",
+          "name": "Susana N. Gomes"
+        }
+      ],
+      "abstract_text": "Cell-cell adhesion drives collective behaviors such as segregation, mixing, and invasion, but the underlying interaction parameters are not directly observable. We develop a Bayesian framework that infers these parameters from partial cell trajectories by linking microscopic stochastic dynamics with macroscopic population densities. The resulting likelihood enables estimation of adhesion strengths, repulsion radii, and nonlinear diffusion coefficients, with uncertainty quantified through preconditioned Crank-Nicolson MCMC sampling. We validate the method for one population and then estimate six parameters for two interacting populations across four distinct dynamical regimes. Experiments with synthetic trajectories show accurate recovery of the main parameters, reduced uncertainty with additional trajectories, and robustness to MCMC tuning and prior choices. The framework provides a basis for inferring quantitative interaction laws from experimental cell-trajectory data.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

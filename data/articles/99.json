@@ -1186,6 +1186,48 @@
       "curated_categories": []
     },
     {
+      "id": "9931b89be281963f4b0504bca46dc74ad8de6d926b1805468ccab9891b101946",
+      "identity_keys": [
+        "arxiv:2603.11344",
+        "https://doi.org/10.48550/arXiv.2603.11344"
+      ],
+      "title": "Hybrid eTFCE-GRF: Union-Find Cluster Retrieval with Analytical Inference for Voxelwise T1-Weighted Intensity Analysis",
+      "link": "https://doi.org/10.48550/arXiv.2603.11344",
+      "pdf_url": "https://arxiv.org/pdf/2603.11344",
+      "publication_date": "2026-03-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "don yin",
+          "name": "Don Yin"
+        },
+        {
+          "key": "chen hao",
+          "name": "Hao Chen"
+        },
+        {
+          "key": "miki takeshi",
+          "name": "Takeshi Miki"
+        },
+        {
+          "key": "enyu yang",
+          "name": "Enyu Yang"
+        }
+      ],
+      "abstract_text": "Probabilistic threshold-free cluster enhancement (pTFCE) avoids TFCE's permutation cost through analytical Gaussian random field (GRF) inference. Hybrid exact TFCE-GRF (eTFCE-GRF) accelerates pTFCE via a lazy-offset active-root union-find sweep above $z_{\\mathrm{est}}=1.3$ and a cumulative-sum lookup below it. It keeps pTFCE's exact GRF model and nominal calibration unchanged while removing coarse-grid artefacts and converging at $O(1/n)$ to a grid-free limit $\\sqrt{2I}$. On 1-mm T1-weighted Information eXtraction from Images (IXI) maps, it runs 43-134x faster than C++ connected-component pTFCE in pure Python and 160-235x with optional Numba, and matches the C++ output to machine precision. Across 13 IXI maps, original R pTFCE returns non-finite (NaN) values on five and silently omits 58,951 real-age detections; restricting its Bayes normalising integral to $[1.3,\\infty)$ removes all failures and restores exact agreement with Python. Both analytical methods remain conservative on stationary Gaussian phantoms (1.40% family-wise error rate, FWER), whereas same-site IXI null splits inflate 5% FWER to 20.5-28.0% (3.5 mm) and 7.0-9.5% (8 mm). Diagnostics and eight-regime simulations link this inflation to heavy-tailed long-range autocorrelation (14-23x Gaussian at 10 mm; simulated FWER up to 13.5% versus 2.0-7.5% for FSL randomise TFCE) and smoothness non-stationarity. On real-age data (Dice $=0.9856$ versus FSL), 98.7% of hybrid-only detections form a contiguous cluster border. We release pytfce with criteria separating reliable analytical GRF regimes from data requiring permutation or empirical calibration.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "99340302b049c680365df4a695c07d2d26e3b4345c7f0ca3d2b7582acc6b79f9",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-77281-x",
