@@ -6164,6 +6164,36 @@
       "curated_categories": []
     },
     {
+      "id": "c8c9051d31ebd876b1153b281a578a78cb967c8c3c5e81f07381ebad6b822189",
+      "identity_keys": [
+        "https://doi.org/10.83249/h818-v393",
+        "https://openalex.org/W7255424464"
+      ],
+      "title": "Benchmarking open-weight LLM agents on in silico protein binder design",
+      "link": "https://doi.org/10.83249/h818-v393",
+      "pdf_url": null,
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "alphaXiv",
+      "authors": [
+        {
+          "key": "cunningham michae",
+          "name": "Michae Cunningham"
+        }
+      ],
+      "abstract_text": "Reliable de novo design of protein binders remains a challenge for biotechnology and drug development. There is growing interest in reducing its time and cost by using large language models (LLMs) to orchestrate binder design campaigns. A recent study by Anthropic researchers demonstrated that frontier Claude models equipped with a selection of optimized protein design tools and 24 hours of GPU time to run them on could produce constructs with high ipSAE scores, associated with lab-confirmed binding. We used a similar experimental setup to determine whether agents utilizing the open-weight LLMs Kimi K3 and GLM-5.3 and architected on LangChain’s open-source Deep Agents harness could also produce promising binders against five protein targets. Across four of these, our designs’ median ipSAE scores were similar to or higher than those of lab-confirmed binders scored using a matching scoring method in an earlier Anthropic study. The open models also achieved comparable scores to the frontier ones on both small, monomeric proteins, while scoring somewhat lower on larger and multimeric targets. These results demonstrate that open-weight LLMs can successfully orchestrate campaigns to design protein binders with comparable in silico binding scores to lab-confirmed binders, matching those of much more capable and expensive frontier models on some targets.",
+      "discovery_sources": [
+        {
+          "kind": "open_alex",
+          "key": "openalex",
+          "label": "OpenAlex",
+          "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c8cff0e88ab1107e8e4416f8504d0afb0cc0b29b518d4b8a3e1d062b38acfc92",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-67324-0",
@@ -7704,6 +7734,56 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "c8f892020af93f08e83918e3b08f849f99126c09fa476140f19d0da4e0b9e203",
+      "identity_keys": [
+        "arxiv:2612.49772",
+        "https://doi.org/10.48550/arXiv.2612.49772"
+      ],
+      "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "link": "https://doi.org/10.48550/arXiv.2612.49772",
+      "pdf_url": "https://arxiv.org/pdf/2612.49772v1",
+      "publication_date": "2026-12-31",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "junda ying",
+          "name": "Junda Ying"
+        },
+        {
+          "key": "zeng zhiwei",
+          "name": "Zhiwei Zeng"
+        },
+        {
+          "key": "siyi song",
+          "name": "Siyi Song"
+        },
+        {
+          "key": "hu muxin",
+          "name": "Muxin Hu"
+        },
+        {
+          "key": "peijie zhou",
+          "name": "Peijie Zhou"
+        },
+        {
+          "key": "lei zhang",
+          "name": "Lei Zhang"
+        }
+      ],
+      "abstract_text": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences knowledge provided by lineage barcodes. Conversely, OT-based methods that exploit such knowledge are largely static, leaving principled continuous time reconstruction underexplored. To bridge this gap, we introduce Coupled OT Flow Matching (COT-FM), a framework that encodes partial correspondence knowledge through a shared deformation field to guide both transport couplings and continuous time dynamics. Theoretically, we develop a dynamic formulation of COT and establish its static-dynamic equivalence. Algorithmically, we derive an efficient, simulation-free flow matching method for learning dynamic COT flows. Experiments demonstrate that COT-FM effectively incorporates lineage knowledge into dynamics inference and generalizes to unseen clonal lineages.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
         }
       ],
       "curated_categories": []

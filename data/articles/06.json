@@ -1405,6 +1405,40 @@
       "curated_categories": []
     },
     {
+      "id": "06340649dbd51745c7062d2fa05b4122b3bb4efc2fc5c7dbc6a8c3a9e21dc10a",
+      "identity_keys": [
+        "arxiv:2612.50539",
+        "https://doi.org/10.48550/arXiv.2612.50539"
+      ],
+      "title": "Can Patient Reviews Predict New Uses for Existing Drugs? A Temporal Benchmark Across 397,223 Deduplicated Multi-Platform Medication Reviews",
+      "link": "https://doi.org/10.48550/arXiv.2612.50539",
+      "pdf_url": "https://arxiv.org/pdf/2612.50539",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "karsten palmer",
+          "name": "Karsten Palmer"
+        },
+        {
+          "key": "khylkouski nickita",
+          "name": "Nickita Khylkouski"
+        }
+      ],
+      "abstract_text": "Unexpected therapeutic benefits noticed by patients -- from weight loss on GLP-1 agonists to hair regrowth on oral minoxidil -- have historically triggered major drug repurposing breakthroughs. We evaluate whether consumer medication reviews can surface future FDA indication expansions before authorization, and we map where patient self-reports fail. Auditing 501,411 raw reviews across Drugs.com, WebMD, and Erowid (2000-2026), we apply unified two-stage header-stripped deduplication (401,272 unique bodies) and remove 4,048 HTML pagination/concatenation artifacts plus 1 impossible pre-launch timestamp to build a clean corpus of 397,223 reviews. We test 30 historical FDA indication expansions (21 patient-perceptible, 9 organ/cardiovascular/renal) against 215 matched in-class controls strictly prior to FDA approval (and prior to pivotal Phase-3 readouts), restricting narrative features to non-target-indication reviews. Using DuMouchel Gamma-Poisson Empirical-Bayes disproportionality with persistence checks, organic non-target narratives (Channel A) alert on 4/21 perceptible expansions (3 pre-Phase-3; control false-alarm rate 5.3%, Fisher p = 0.0470); adding off-label condition tags reaches 8/21 (control FAR 9.9%, p = 0.0023) versus 0/9 silent organ endpoints. Under active-moiety-grouped five-fold CV with strictly pre-cutoff features, polarity models reach ROC-AUC 0.796 (Brier skill +18.3%; chronological 2016-2023 transfer 0.730, ensemble 0.796), and non-target signals replicate independently across Drugs.com and WebMD (n = 23, Spearman rho = 0.660, p = 0.0006; Pearson r = 0.750). Patient narratives provide a selective, polarity-dependent early sensor for perceptible somatic phenotypes -- never a substitute for silent-endpoint outcomes trials.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.QM",
+          "label": "arXiv: Quantitative Methods",
+          "url": "https://arxiv.org/list/q-bio.QM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "0636aa1012415c7e971f470be1fdc729beca842f2bb995fb3008797d27edcb77",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68956-6",

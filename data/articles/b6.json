@@ -3453,6 +3453,36 @@
       "curated_categories": []
     },
     {
+      "id": "b69721a6a1ca9a58ff5fa7863dec122dce29bfb486ef8f7a2579fa6e9212ac89",
+      "identity_keys": [
+        "arxiv:2607.05691",
+        "https://doi.org/10.48550/arXiv.2607.05691"
+      ],
+      "title": "Where to cut, how deep: BPE and Unigram-LM on chemistry SMILES",
+      "link": "https://doi.org/10.48550/arXiv.2607.05691",
+      "pdf_url": "https://arxiv.org/pdf/2607.05691",
+      "publication_date": "2026-07-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "arXiv",
+      "authors": [
+        {
+          "key": "heidenreich hunter",
+          "name": "Hunter Heidenreich"
+        }
+      ],
+      "abstract_text": "Every chemical language model reading SMILES begins with a tokenizer, yet the field has inherited byte-pair encoding (BPE) from natural language with little scrutiny. Whether BPE and its principal alternative, Unigram-LM, build genuinely different vocabularies once a complete atomic alphabet already covers every conformant molecule remains an open controlled question. We compare both algorithms over a fixed 165-token OpenSMILES base across 22 matched conditions spanning four chemistry corpora, both pre-tokenization boundary policies, and an eightfold vocabulary range (V=256-2,048), plus a V=8,192 scale anchor. The two neither converge wholesale nor diverge cleanly; instead, they split by frequency. Moderate vocabulary-type overlap (0.20-0.48) masks high token-weighted overlap over learned pieces (0.48-0.84): both algorithms learn the same high-frequency chemical backbone and diverge primarily in the long tail. Held-out fertility differs by only 2-12%, and across main-grid vocabularies of 1,024-2,048 over 95% of molecules have strictly nested parses, showing agreement on both where to cut and roughly how deep. Residual differences are consistent in direction: BPE yields a flatter token-frequency distribution across all 22 conditions, whereas Unigram-LM is more stable under randomized and cross-toolkit SMILES rewrites. Once coverage is closed, the subword algorithm is therefore a secondary modeling trade-off shaping tail inventory, frequency balance, and write-stability, rather than a wholesale split in how molecules are parsed. Code, public tokenizers, and measurement deposits are openly released.",
+      "discovery_sources": [
+        {
+          "kind": "arxiv",
+          "key": "arxiv:q-bio.BM",
+          "label": "arXiv: Biomolecules",
+          "url": "https://arxiv.org/list/q-bio.BM/recent"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "b6a3a5822fc00fb7082ac5d547a0db939f168c9c063eb7ab3bb0d71fb7a4adb4",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-66283-w",

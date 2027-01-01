@@ -4815,9 +4815,13 @@
         {
           "key": "agust egilsson",
           "name": "Agust Egilsson"
+        },
+        {
+          "key": "agust agustsson bjarki",
+          "name": "Agust Bjarki Agustsson"
         }
       ],
-      "abstract_text": "A linear attention mechanism is described to extend the context length of an encoder only transformer, called M5 in this report, to a multi-million single nucleotide resolution foundation model pretrained on bacterial whole genomes. The linear attention mechanism used approximates a full quadratic attention mechanism tightly and has a simple and lightweight implementation for the use case when the key-query embedding dimensionality is low. The M5-small model is entirely trained and tested on one A100 GPU with 40gb of memory up to 196K nucleotides during training and 2M nucleotides during testing. We test the performance of the M5-small model and record notable improvements in performance as whole genome bacterial sequence lengths are increased as well as demonstrating the stability of the full multi-head attention approximation used as sequence length is increased.",
+      "abstract_text": "A linear attention mechanism is described to extend the context length of an encoder only transformer, called M5 in this report, to a multi-million single nucleotide resolution foundation model pretrained on bacterial whole genomes. The linear attention mechanism used approximates a full quadratic attention mechanism tightly and has a simple and lightweight implementation for the use case when the key-query embedding dimensionality is low. The M5-small model is entirely trained and tested on one A100 GPU with 40gb of memory up to 196K nucleotides during training and 2M nucleotides during testing. We test the performance of the M5-small model and record notable improvements in performance as whole genome bacterial sequence lengths are increased as well as demonstrating the stability of the full multi-head attention approximation used as sequence length is increased. This second version adds two extensions of the attention mechanism. A symmetric form of the feature maps removes repeated coordinates and reduces the number of features per attention head from $1+d_k+\\cdots+d_k^n$ to $\\binom{d_k+n}{n}$ for a polynomial of degree $n$ and key-query dimension $d_k$, without changing the attention output. This makes polynomials of higher degree affordable, and we give polynomials of degree 5 and 7 that approximate the exponential function $\\exp(x/\\sqrt{d_k})$ with a relative error below $1\\%$ on the intervals $[-1,9]$ and $[-1,15]$ for $d_k=4$, where the cubic used by M5-small is designed for $[-1,2]$. We also state a condition under which the attention weights are guaranteed to stay within a known distance of the softmax weights: the product of the largest query norm and the largest key norm must not exceed a bound given by the interval. Weight decay on the key and query matrices is used to keep this product small, and it can be monitored during training.",
       "discovery_sources": [
         {
           "kind": "arxiv",
@@ -5822,7 +5826,7 @@
       ],
       "title": "A Rational In Silico Peptide Design Workflow Using Hierarchical Sequence Expansion: The Case of the SARS-CoV-2 Spike Protein",
       "link": "https://doi.org/10.7240/jeps.1987057",
-      "pdf_url": null,
+      "pdf_url": "https://dergipark.org.tr/en/download/article-file/6185856",
       "publication_date": "2026-12-28",
       "publication_date_precision": "unknown",
       "collection_date": null,
