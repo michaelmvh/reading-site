@@ -5139,6 +5139,90 @@
       "curated_categories": []
     },
     {
+      "id": "24c18e7fc1ef3d7c28392fc3cbf6fa741dc689ab2af64af22c6d08ac5777d9f4",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.06.29.735389v2",
+        "https://doi.org/10.64898/2026.06.29.735389",
+        "https://www.biorxiv.org/content/early/2026/07/03/2026.06.29.735389.source.xml",
+        "https://www.biorxiv.org/content/early/2027/01/01/2026.06.29.735389.source.xml"
+      ],
+      "title": "Raw-count embeddings and joint pretraining improve single-cell foundation models",
+      "link": "https://doi.org/10.64898/2026.06.29.735389",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.06.29.735389v2.full.pdf",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "schlede",
+          "name": "Schlede, S. H"
+        },
+        {
+          "key": "muruganandam",
+          "name": "Muruganandam, T. P"
+        },
+        {
+          "key": "gojjam kantharaju",
+          "name": "Gojjam Kantharaju, S"
+        },
+        {
+          "key": "kisis",
+          "name": "Kisis, I"
+        },
+        {
+          "key": "boecker",
+          "name": "Boecker, M"
+        },
+        {
+          "key": "alves carpinteiro kim",
+          "name": "Kim Alves Carpinteiro, M"
+        },
+        {
+          "key": "schmitz",
+          "name": "Schmitz, A"
+        },
+        {
+          "key": "buchwald",
+          "name": "Buchwald, L. M"
+        },
+        {
+          "key": "sakthivelu",
+          "name": "Sakthivelu, V"
+        },
+        {
+          "key": "balta gu lcu ler",
+          "name": "Gülcüler Balta, G. S"
+        },
+        {
+          "key": "ansto tz",
+          "name": "Anstötz, M"
+        },
+        {
+          "key": "rueger",
+          "name": "Rueger, M. A"
+        },
+        {
+          "key": "thomas",
+          "name": "Thomas, R. K"
+        },
+        {
+          "key": "beleggia",
+          "name": "Beleggia, F"
+        }
+      ],
+      "abstract_text": "Single-cell transformer foundation models have grown to hundreds of millions of parameters, yet the preprocessing choices that underlie them, including gene ranking and library-size normalisation, have not been systematically benchmarked. Comparing nine input and pretraining strategies in a common transformer framework trained on 96 million human cells, we find that these preprocessing steps are redundant and lower accuracy in specific tasks. The best-performing model, Gene Intelligence, projects log1p-transformed raw counts directly onto each gene-token embedding and jointly predicts masked tokens and counts, using no library-size normalisation or positional encoding. Despite this simplicity, it achieves state-of-the-art performance in the tested gene-level tasks and in doublet detection, and matches large current foundation models on cell-classification tasks while using 10- to 25-fold fewer parameters. These results establish raw-count embeddings and joint pretraining as an effective basis for improved single-cell foundation models.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "24c2a69fb1cf8d5705c6725bdc42bbd5f6d06b6acad7331da9db1d110ce3fe82",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-68787-5",

@@ -7566,6 +7566,53 @@
       "curated_categories": []
     },
     {
+      "id": "97e34ecc32b792c249b074e9e9a1f77f07730b582aa03650cfbf9add21211ce9",
+      "identity_keys": [
+        "biorxiv:10.1101/2023.12.20.572698v2",
+        "https://doi.org/10.1101/2023.12.20.572698",
+        "https://www.biorxiv.org/content/early/2027/01/01/2023.12.20.572698.source.xml"
+      ],
+      "title": "BulkLMM: Real-time genome scans for multiple quantitative traits using linear mixed models",
+      "link": "https://doi.org/10.1101/2023.12.20.572698",
+      "pdf_url": "https://www.biorxiv.org/content/10.1101/2023.12.20.572698v2.full.pdf",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "yu",
+          "name": "Yu, Z"
+        },
+        {
+          "key": "farage",
+          "name": "Farage, G"
+        },
+        {
+          "key": "williams",
+          "name": "Williams, R. W"
+        },
+        {
+          "key": "broman",
+          "name": "Broman, K. W"
+        },
+        {
+          "key": "sen",
+          "name": "Sen, S"
+        }
+      ],
+      "abstract_text": "Advances in high-throughput phenotyping enable the measurement of thousands of quantitative traits in the same individuals, creating a need for efficient genome-wide association scans. Linear mixed models (LMMs) account for genetic relatedness, but scanning each trait separately is computationally expensive. We developed BulkLMM, a set of three algorithms that accelerate many-trait LMM genome scans through vectorized matrix operations, multithreading, and numerical approximations to variance-component estimation. These algorithms offer different trade-offs between computational speed and numerical accuracy. We benchmarked BulkLMM using two biological datasets: liver proteomic measurements from BXD recombinant inbred mouse strains and prelimbic cortex RNA-sequencing data from heterogeneous stock (HS) rats. These datasets comprise tens of thousands of quantitative traits and genetic marker panels ranging from thousands to more than one hundred thousand markers. Our fastest algorithm completed genome-wide scans in seconds for both datasets, achieving orders-of-magnitude speedups over existing methods while maintaining close agreement in association statistics. Our proposed BulkLMM algorithms are implemented as a software package in the Julia programming language, freely available at https://github.com/senresearch/BulkLMM.jl under the GNU Affero General Public License.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "97e8b86e1d3f5512b2d57b46eb54a6a86d9c4c1ec8da78a3a56ac480ac6f22f9",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-025-65148-6",
