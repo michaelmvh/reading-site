@@ -1854,6 +1854,53 @@
       "curated_categories": []
     },
     {
+      "id": "c55996ffd6c7e534c9e6d7ba1da06f17bfe91aab478c65daaed7e4dbd124ece0",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.21.775789v1",
+        "https://doi.org/10.64898/2026.12.21.775789",
+        "https://www.biorxiv.org/content/early/2027/01/01/2026.12.21.775789.source.xml"
+      ],
+      "title": "miREvidence: grounded and verifiable evidence reports for experimentally supported miRNA-target interactions",
+      "link": "https://doi.org/10.64898/2026.12.21.775789",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775789v1.full.pdf",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "grigoriadis",
+          "name": "Grigoriadis, D"
+        },
+        {
+          "key": "mageiros",
+          "name": "Mageiros, L"
+        },
+        {
+          "key": "chan",
+          "name": "Chan, C. S. Y"
+        },
+        {
+          "key": "perdikopanis",
+          "name": "Perdikopanis, N"
+        },
+        {
+          "key": "georgakopoulos soares",
+          "name": "Georgakopoulos-Soares, I"
+        }
+      ],
+      "abstract_text": "Thousands of microRNA (miRNA)-target interactions (MTIs) have been experimentally tested and curated in public databases. However, translating these findings into biological insights remains challenging, requiring the integration of heterogeneous experimental evidence and the interpretation of findings dispersed across the scientific literature. We present miREvidence, a web server that answers plain-language questions about microRNA-target interactions (MTIs) with evidence reports grounded in experimentally supported interactions from curated public resources and in publications retrieved from PubMed. Each question is turned into structured filters with normalized miRNA and gene names. Matching interactions are retrieved from a merged database of 11.2 million miRNA-gene pairs (6,783 miRNAs and 65,012 genes) linked to 12,177 publications. They are ranked by the strength of their experimental evidence and given transparent evidence levels, and conflicting records are reported openly. An LLM writes short summaries from the retrieved facts and quoted sentences only. Every citation, gene name and number in a summary is checked automatically against the retrieved evidence, and any problem is shown to the user. Each interaction links to its publications, to sentences from PubMed full texts, to a publication timeline and to its tissue context. In a benchmark of 60 questions, 99.8% of the interactions named in miREvidence summaries were in the source databases and 99.9% of citations were linked to their corresponding interactions, while the same LLM without retrieval cited no paper linked to the interaction it described. miREvidence is freely available without registration at https://www.mir-evidence.org.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
       "id": "c55b6f01d71e7295d624c2e6159327f135236ff666c8a0978c78f7fd43f9a626",
       "identity_keys": [
         "https://doi.org/10.1038/s41467-026-75545-0",
@@ -1949,7 +1996,7 @@
       "publication_date": "2024-01-01",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "neural information processing systems",
+      "venue": "Neural Information Processing Systems",
       "authors": [
         {
           "key": "gao zhangyang",
@@ -4086,7 +4133,7 @@
       "publication_date": "2023-01-01",
       "publication_date_precision": "unknown",
       "collection_date": null,
-      "venue": "neural information processing systems",
+      "venue": "Neural Information Processing Systems",
       "authors": [
         {
           "key": "luhuan wu",
@@ -5774,6 +5821,61 @@
           "key": "openalex",
           "label": "OpenAlex",
           "url": "https://openalex.org/"
+        }
+      ],
+      "curated_categories": []
+    },
+    {
+      "id": "c5d0c5736f3a753997523b4798e1c88e1ffe55ea6a07260082c0a48d614dde36",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774484v1",
+        "https://doi.org/10.64898/2026.12.16.774484",
+        "https://www.biorxiv.org/content/early/2027/01/01/2026.12.16.774484.source.xml"
+      ],
+      "title": "SWAPS-FFM: Feature Morphology and Context-Aware Image-based Match-Between-Runs for Deep and Consistent MS1 Quantification in ddaPASEF",
+      "link": "https://doi.org/10.64898/2026.12.16.774484",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774484v1.full.pdf",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "unknown",
+      "collection_date": null,
+      "venue": "bioRxiv",
+      "authors": [
+        {
+          "key": "xiao",
+          "name": "Xiao, Z"
+        },
+        {
+          "key": "kaspar nefeld scho",
+          "name": "Kaspar-Schönefeld, S"
+        },
+        {
+          "key": "strohmidel",
+          "name": "Strohmidel, P"
+        },
+        {
+          "key": "joham",
+          "name": "Joham, K"
+        },
+        {
+          "key": "shaus tu",
+          "name": "Tüshaus, J"
+        },
+        {
+          "key": "kuster",
+          "name": "Kuster, B"
+        },
+        {
+          "key": "wilhelm",
+          "name": "Wilhelm, M"
+        }
+      ],
+      "abstract_text": "Match-between-runs (MBR) mitigates missing values in data-dependent acquisition (DDA) proteomics by transferring peptide identifications across liquid chromatography-mass spectrometry (LC-MS) runs using precursor m/z, retention time (RT), and ion mobility (IM). However, conventional MBR frames transfer as an asymmetric identification-to-feature problem, relying on per-run peak tracing and scalar descriptors while ignoring feature morphology and local spectral neighborhood context. Here, we introduce Feature-Feature Match (FFM), built on the Scan-Wise Activation and Peak Selection (SWAPS) framework. The resulting open-source Python package, SWAPS-FFM, is compatible with FragPipe, MaxQuant, and Sage and reframes MBR as a direct comparison between observed 2D (RT x IM) activation images deconvoluted from PASEF data. FFM aligns and averages per-run activation images into a denoised consensus representation, applies watershed segmentation to define unified peak boundaries, and extracts morphological and contextual descriptors. Local bounding-box decoy swapping combined with Percolator provides a target-decoy FDR estimate for each transfer. Benchmarked on timsTOF HT and timsTOF Ultra AIP datasets, SWAPS-FFM achieved 96.4% data completeness across 10 HeLa replicates, and increased quantifiable proteins by 21% on a human-yeast-E. coli (HYE) mixture while maintaining quantification accuracy via dataset-level noise-floor subtraction. Evaluated on a three-proteome entrapment (HeLa + HYE) setup, SWAPS-FFM consistently outperformed existing MBR methods by maximizing target match recovery while effectively suppressing false transfers. Across a low-input K562 dilution series, declining signal-to-noise drastically lowered SWAPS-FFMs MBR fill rate at 1% FDR, yet transferred matches retained high replicate intensity correlation even at relaxed FDR thresholds. Applied to 41 runs spanning 14 human brain regions, SWAPS-FFM quantified 27% more proteins per run and expanded region-specific differential abundance and pathway coverage, establishing a sensitive, robust MBR solution for label-free ddaPASEF proteomics.\n\nIn BriefStochastic precursor sampling causes missing values in label-free ddaPASEF proteomics. We developed SWAPS-FFM, an open-source Python tool that reframes match-between-runs as direct 2D (RT x IM) activation image matching rather than identification-to-feature transfer. By integrating consensus watershed segmentation, morphological and contextual descriptors, and local bounding-box decoy-based FDR estimation, SWAPS-FFM increases precursor and protein quantification depth across FragPipe, MaxQuant, and Sage searches while maintaining quantitative accuracy and consistency across dilution series and human brain tissue.",
+      "discovery_sources": [
+        {
+          "kind": "biorxiv",
+          "key": "biorxiv:bioinformatics",
+          "label": "bioRxiv: Bioinformatics",
+          "url": "https://www.biorxiv.org/collection/bioinformatics"
         }
       ],
       "curated_categories": []

@@ -2147,13 +2147,15 @@
       "id": "f32cafa1ed32e8a72c9430f73ed5a3030374280226679e2a284545e0d28ab02f",
       "identity_keys": [
         "biorxiv:10.64898/2026.11.01.763464v1",
+        "biorxiv:10.64898/2026.11.01.763464v2",
         "https://doi.org/10.64898/2026.11.01.763464",
-        "https://www.biorxiv.org/content/early/2026/11/04/2026.11.01.763464.source.xml"
+        "https://www.biorxiv.org/content/early/2026/11/04/2026.11.01.763464.source.xml",
+        "https://www.biorxiv.org/content/early/2027/01/02/2026.11.01.763464.source.xml"
       ],
       "title": "The Segmentome: a novel representation of the DNA methylome identified by a Bayesian HMM framework",
       "link": "https://doi.org/10.64898/2026.11.01.763464",
-      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.01.763464v1.full.pdf",
-      "publication_date": "2026-11-04",
+      "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.01.763464v2.full.pdf",
+      "publication_date": "2027-01-02",
       "publication_date_precision": "unknown",
       "collection_date": null,
       "venue": "bioRxiv",
@@ -2171,7 +2173,7 @@
           "name": "Mehrmohamadi, M"
         }
       ],
-      "abstract_text": "Motivation: DNA methylation is organized along the genome into regions of relatively stable methylation (i.e. fully methylated or fully unmethylated regions), separated by transition zones. Differences in the boundaries of these methylation zones across cells can result from various regulatory and epigenetic mechanisms. Most DNA methylome studies, however, are focused on the detection of differentially methylated regions (DMRs), and this organization within a single methylome remains under explored. Furthermore it is unclear whether a segment-level descriptor can capture cell identity. Results: We introduce the segmentome, a segment-level representation of the methylome, and an unsupervised Bayesian hidden Markov model that infers it from WGBS data without predefined methylation thresholds or labels. The model combines CpG methylation levels with read-pattern entropy, local CpG correlation and CpG count to divide the genome into unmethylated, methylated and transition zones, the last characterized by heterogeneous read patterns. Applied to 207 samples of 39 human cell types, segmentome profiles grouped samples by cell type in an unsupervised manner (adjusted Rand index 0.55, adjusted mutual information 0.72). We next generated a segmentome atlas consisting of top segmentome biomarkers per human cell-type. These markers were capable of cell-of-origin determining in cell-free DNA and white blood cell samples. These results suggest that segmentation is a unique framework for analyzing DNA methylome.",
+      "abstract_text": "DNA methylation is organized along the genome into regions of relatively stable methylation (i.e. fully methylated or fully unmethylated regions), separated by transition zones. Differences in the boundaries of these methylation zones across cell types can result from various regulatory and epigenetic mechanisms. Most DNA methylome studies, however, are focused on the detection of differentially methylated regions (DMRs) between different cell types, and this organization within a single methylome remains under explored. Furthermore it is unclear whether the positions of the methylation change boundaries, represented by a segment-level descriptor can capture cell identity. We introduce the segmentome, a segment-level representation of the methylome, and an unsupervised Bayesian hidden Markov model that infers it from whole genome bisulfite sequencing (WGBS) data without predefined methylation thresholds or labels. Our method is available as segmentometools, an open-source Python package. The model combines read-level CpG methylation levels with methylation-pattern entropy, local CpG correlation and CpG count to divide the genome into unmethylated, methylated and transition zones, the last characterized by heterogeneous read patterns. Applied to 207 samples of 39 human cell types, segmentome profiles grouped samples by cell type in an unsupervised manner. We next generated a segmentome atlas consisting of top segmentome biomarkers per human cell-type. These markers were capable of cell-of-origin deconvolution in cell-free DNA and white blood cell samples. These results suggest that segmentation is a unique framework for analyzing DNA methylome profiles, capturing potential complementary information beyond standard differential methylation measurements.",
       "discovery_sources": [
         {
           "kind": "biorxiv",
